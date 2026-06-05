@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Management | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="vehicle_management.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                    <h2>Safiri by Citrus</h2>
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Your maintenance request #M2345 has been approved</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-gas-pump"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Fuel reimbursement of KES 5,000 has been processed</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Scheduled maintenance reminder: Oil change due in 3 days</p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Pre-trip inspection report submitted successfully</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Vehicle Management Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Vehicle Management</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-gas-pump"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Fuel Level</h3>
+                            <div class="stat-number">85%</div>
+                            <span>Last refuel: Yesterday</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Odometer</h3>
+                            <div class="stat-number">45,678 km</div>
+                            <span>+152 km this week</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Maintenance Status</h3>
+                            <div class="stat-number">Good</div>
+                            <span>Next service: 2,322 km</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Vehicle Checks</h3>
+                            <div class="stat-number">Complete</div>
+                            <span>Last check: Today</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Tabs -->
+                <div class="vehicle-tabs">
+                    <button class="tab-btn active" data-tab="vehicle-info">Vehicle Information</button>
+                    <button class="tab-btn" data-tab="condition-reports">Condition Reports</button>
+                    <button class="tab-btn" data-tab="refueling">Refueling Logs</button>
+                    <button class="tab-btn" data-tab="maintenance">Maintenance</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Vehicle Information Tab -->
+                    <div class="tab-pane active" id="vehicle-info">
+                        <div class="vehicle-details">
+                            <div class="detail-header">
+                                <h2>Assigned Vehicle</h2>
+                                <button class="action-btn" id="printVehicleBtn">
+                                    <i class="fas fa-print"></i> Print Details
+                                </button>
+                            </div>
+
+                            <div class="vehicle-image">
+                                <img src="https://via.placeholder.com/800x400" alt="Toyota Coaster Bus"
+                                    class="vehicle-img">
+                            </div>
+
+                            <div class="vehicle-detail-cards">
+                                <div class="detail-card">
+                                    <div class="detail-card-header">
+                                        <h3>Basic Information</h3>
+                                    </div>
+                                    <div class="detail-card-body">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Vehicle Type:</span>
+                                            <span class="detail-value">School Bus</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Make:</span>
+                                            <span class="detail-value">Toyota</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Model:</span>
+                                            <span class="detail-value">Coaster</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Year:</span>
+                                            <span class="detail-value">2022</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Color:</span>
+                                            <span class="detail-value">White</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Seating Capacity:</span>
+                                            <span class="detail-value">29 Students</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Fuel Type:</span>
+                                            <span class="detail-value">Diesel</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="detail-card">
+                                    <div class="detail-card-header">
+                                        <h3>Registration Information</h3>
+                                    </div>
+                                    <div class="detail-card-body">
+                                        <div class="detail-item">
+                                            <span class="detail-label">License Plate:</span>
+                                            <span class="detail-value">KDD 123Z</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Registration No:</span>
+                                            <span class="detail-value">REG12345678</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Insurance Policy:</span>
+                                            <span class="detail-value">INS-2025-78901</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Insurance Valid Until:</span>
+                                            <span class="detail-value">December 31, 2025</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Inspection Valid Until:</span>
+                                            <span class="detail-value">October 15, 2025</span>
+                                        </div>
+                                        <div class="detail-item status-item">
+                                            <span class="detail-label">Registration Status:</span>
+                                            <span class="status-badge valid">Valid</span>
+                                        </div>
+                                        <div class="detail-item status-item">
+                                            <span class="detail-label">Insurance Status:</span>
+                                            <span class="status-badge valid">Valid</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="detail-card">
+                                    <div class="detail-card-header">
+                                        <h3>School Ownership</h3>
+                                    </div>
+                                    <div class="detail-card-body">
+                                        <div class="detail-item">
+                                            <span class="detail-label">School:</span>
+                                            <span class="detail-value">Sunshine International School</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Contact Person:</span>
+                                            <span class="detail-value">Mrs. Jane Muthoni</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Contact Number:</span>
+                                            <span class="detail-value">+254 712 345 678</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Contact Email:</span>
+                                            <span class="detail-value">transport@sunshine.edu.ke</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Assignment Date:</span>
+                                            <span class="detail-value">January 15, 2025</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Assigned Routes:</span>
+                                            <span class="detail-value">Morning Route 3, Afternoon Route 3</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="detail-card">
+                                    <div class="detail-card-header">
+                                        <h3>Vehicle Tech Specs</h3>
+                                    </div>
+                                    <div class="detail-card-body">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Engine:</span>
+                                            <span class="detail-value">4.0L Diesel Turbo</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Transmission:</span>
+                                            <span class="detail-value">5-Speed Manual</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Fuel Capacity:</span>
+                                            <span class="detail-value">95 Liters</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Avg. Fuel Economy:</span>
+                                            <span class="detail-value">12 Km/L</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">GPS Tracking:</span>
+                                            <span class="detail-value">Enabled</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Safety Features:</span>
+                                            <span class="detail-value">ABS, Airbags, First Aid Kit, Fire
+                                                Extinguisher</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vehicle Condition Reports Tab -->
+                    <div class="tab-pane" id="condition-reports">
+                        <div class="condition-reports-section">
+                            <div class="section-header">
+                                <h2>Daily Vehicle Checklist</h2>
+                                <div class="section-actions">
+                                    <button class="primary-btn" id="newInspectionBtn">
+                                        <i class="fas fa-plus"></i> New Inspection
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Inspection Type Selector -->
+                            <div class="inspection-selector">
+                                <button class="inspection-type-btn active" data-type="pre-trip">
+                                    <i class="fas fa-clipboard-check"></i>
+                                    <span>Pre-Trip Inspection</span>
+                                </button>
+                                <button class="inspection-type-btn" data-type="post-trip">
+                                    <i class="fas fa-clipboard-list"></i>
+                                    <span>Post-Trip Inspection</span>
+                                </button>
+                            </div>
+
+                            <!-- Pre-Trip Inspection Form -->
+                            <div class="inspection-form active" id="pre-trip-form">
+                                <div class="form-header">
+                                    <h3>Pre-Trip Inspection</h3>
+                                    <p>Complete this inspection before starting your route</p>
+                                </div>
+
+                                <form id="preInspectionForm">
+                                    <!-- Exterior Checks -->
+                                    <div class="check-section">
+                                        <h4>Exterior Checks</h4>
+                                        <div class="check-items">
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="exterior-lights" required>
+                                                    <span>All Lights Working</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="exterior-tires" required>
+                                                    <span>Tires & Pressure</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="exterior-body" required>
+                                                    <span>Body Condition</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="exterior-mirrors" required>
+                                                    <span>Mirrors & Windows</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="exterior-wipers" required>
+                                                    <span>Wipers</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Interior Checks -->
+                                    <div class="check-section">
+                                        <h4>Interior Checks</h4>
+                                        <div class="check-items">
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="interior-seats" required>
+                                                    <span>Seats & Seatbelts</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="interior-controls" required>
+                                                    <span>Dashboard Controls</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="interior-cleanliness" required>
+                                                    <span>General Cleanliness</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="interior-horn" required>
+                                                    <span>Horn</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="interior-ac" required>
+                                                    <span>Air Conditioning</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Safety Equipment Checks -->
+                                    <div class="check-section">
+                                        <h4>Safety Equipment Checks</h4>
+                                        <div class="check-items">
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="safety-firstaid" required>
+                                                    <span>First Aid Kit</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="safety-fireext" required>
+                                                    <span>Fire Extinguisher</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="safety-reflective" required>
+                                                    <span>Reflective Triangles</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                            <div class="check-item">
+                                                <label class="check-label">
+                                                    <input type="checkbox" name="safety-emergencykit" required>
+                                                    <span>Emergency Kit</span>
+                                                </label>
+                                                <div class="check-notes">
+                                                    <input type="text" placeholder="Notes (if issue found)">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Additional Comments -->
+                                    <div class="check-section">
+                                        <h4>Additional Comments</h4>
+                                        <textarea name="additional-comments" rows="4"
+                                            placeholder="Any other notes or observations about the vehicle..."></textarea>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button type="submit" class="primary-btn submit-btn">
+                                            <i class="fas fa-check"></i> Submit Inspection
+                                        </button>
+                                        <button type="button" class="secondary-btn" id="reportIssueBtn">
+                                            <i class="fas fa-exclamation-triangle"></i> Report Major Issue
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <!-- Post-Trip Inspection Form -->
+                            <div class="inspection-form" id="post-trip-form">
+                                <div class="form-header">
+                                    <h3>Post-Trip Inspection</h3>
+                                    <p>Complete this inspection after finishing your route</p>
+                                </div>
+
+                                <form id="postInspectionForm">
+                                    <!-- Vehicle Status -->
+                                    <div class="check-section">
+                                        <h4>Vehicle Status</h4>
+                                        <div class="check-items">
+                                            <h4>Vehicle Status</h4>
+                                            <div class="check-items">
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="post-lights" required>
+                                                        <span>All Lights Turned Off</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="post-fuel" required>
+                                                        <span>Fuel Level Checked</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="post-keys" required>
+                                                        <span>Keys Secured</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="post-windows" required>
+                                                        <span>Windows Closed</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="post-doors" required>
+                                                        <span>All Doors Locked</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Interior Cleanliness -->
+                                        <div class="check-section">
+                                            <h4>Interior Cleanliness</h4>
+                                            <div class="check-items">
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="cleanliness-trash" required>
+                                                        <span>All Trash Removed</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="cleanliness-items" required>
+                                                        <span>No Student Items Left Behind</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="cleanliness-seats" required>
+                                                        <span>Seats Clean</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                                <div class="check-item">
+                                                    <label class="check-label">
+                                                        <input type="checkbox" name="cleanliness-floor" required>
+                                                        <span>Floor Swept</span>
+                                                    </label>
+                                                    <div class="check-notes">
+                                                        <input type="text" placeholder="Notes (if issue found)">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Issue Reporting -->
+                                        <div class="check-section">
+                                            <h4>Issues Encountered During Trip</h4>
+                                            <div class="check-options">
+                                                <div class="radio-group">
+                                                    <label>
+                                                        <input type="radio" name="issues-found" value="no" checked>
+                                                        <span>No Issues Encountered</span>
+                                                    </label>
+                                                </div>
+                                                <div class="radio-group">
+                                                    <label>
+                                                        <input type="radio" name="issues-found" value="yes">
+                                                        <span>Yes, Issues Encountered</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+
+                                            <div class="issue-details" id="issueDetails">
+                                                <div class="form-group">
+                                                    <label>Issue Type</label>
+                                                    <select name="issue-type">
+                                                        <option value="">Select issue type</option>
+                                                        <option value="mechanical">Mechanical Problem</option>
+                                                        <option value="safety">Safety Concern</option>
+                                                        <option value="cleanliness">Cleanliness Issue</option>
+                                                        <option value="other">Other</option>
+                                                    </select>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label>Issue Description</label>
+                                                    <textarea name="issue-description" rows="3"
+                                                        placeholder="Describe the issue in detail..."></textarea>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label>Issue Severity</label>
+                                                    <select name="issue-severity">
+                                                        <option value="low">Low - Can be addressed later</option>
+                                                        <option value="medium">Medium - Should be fixed soon</option>
+                                                        <option value="high">High - Needs immediate attention</option>
+                                                        <option value="critical">Critical - Vehicle not operational
+                                                        </option>
+                                                    </select>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label>Upload Photo (Optional)</label>
+                                                    <input type="file" name="issue-photo" accept="image/*">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Additional Comments -->
+                                        <div class="check-section">
+                                            <h4>Additional Comments</h4>
+                                            <textarea name="post-comments" rows="4"
+                                                placeholder="Any other notes or observations about the vehicle..."></textarea>
+                                        </div>
+
+                                        <div class="form-actions">
+                                            <button type="submit" class="primary-btn submit-btn">
+                                                <i class="fas fa-check"></i> Submit Inspection
+                                            </button>
+                                            <button type="button" class="secondary-btn" id="reportCleaningBtn">
+                                                <i class="fas fa-broom"></i> Request Deep Cleaning
+                                            </button>
+                                        </div>
+                                </form>
+                            </div>
+
+                            <!-- Recent Inspection History -->
+                            <div class="inspection-history">
+                                <div class="section-header">
+                                    <h3>Recent Inspection History</h3>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export Reports
+                                    </button>
+                                </div>
+
+                                <div class="history-table-container">
+                                    <table class="history-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Type</th>
+                                                <th>Completed By</th>
+                                                <th>Status</th>
+                                                <th>Issues Reported</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>March 12, 2025 - 06:45 AM</td>
+                                                <td>Pre-Trip</td>
+                                                <td>John Driver</td>
+                                                <td><span class="status-badge valid">Passed</span></td>
+                                                <td>0</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>March 11, 2025 - 04:15 PM</td>
+                                                <td>Post-Trip</td>
+                                                <td>John Driver</td>
+                                                <td><span class="status-badge valid">Passed</span></td>
+                                                <td>0</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>March 11, 2025 - 06:50 AM</td>
+                                                <td>Pre-Trip</td>
+                                                <td>John Driver</td>
+                                                <td><span class="status-badge valid">Passed</span></td>
+                                                <td>0</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>March 10, 2025 - 04:20 PM</td>
+                                                <td>Post-Trip</td>
+                                                <td>John Driver</td>
+                                                <td><span class="status-badge warning">Minor Issues</span></td>
+                                                <td>1</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>March 10, 2025 - 06:40 AM</td>
+                                                <td>Pre-Trip</td>
+                                                <td>John Driver</td>
+                                                <td><span class="status-badge valid">Passed</span></td>
+                                                <td>0</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Refueling Logs Tab -->
+                    <div class="tab-pane" id="refueling">
+                        <div class="refueling-section">
+                            <div class="section-header">
+                                <h2>Refueling Logs</h2>
+                                <div class="section-actions">
+                                    <button class="primary-btn" id="addRefuelingBtn">
+                                        <i class="fas fa-plus"></i> Add Refueling Entry
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Fuel Consumption Graph -->
+                            <div class="fuel-graph-container">
+                                <div class="graph-header">
+                                    <h3>Fuel Consumption Trends</h3>
+                                    <div class="period-filter">
+                                        <button class="period-btn active" data-period="week">Week</button>
+                                        <button class="period-btn" data-period="month">Month</button>
+                                        <button class="period-btn" data-period="quarter">Quarter</button>
+                                    </div>
+                                </div>
+                                <div class="graph-area">
+                                    <canvas id="fuelConsumptionChart"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Add Refueling Form -->
+                            <div class="refueling-form" id="refuelingForm">
+                                <div class="form-header">
+                                    <h3>Add Refueling Entry</h3>
+                                </div>
+
+                                <form id="addRefuelingForm">
+                                    <div class="form-columns">
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>Date</label>
+                                                <input type="date" name="fuel-date" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Time</label>
+                                                <input type="time" name="fuel-time" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Odometer Reading (km)</label>
+                                                <input type="number" name="odometer" placeholder="e.g., 45678" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Fuel Type</label>
+                                                <select name="fuel-type" required>
+                                                    <option value="diesel">Diesel</option>
+                                                    <option value="petrol">Petrol</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>Fuel Amount (Liters)</label>
+                                                <input type="number" step="0.01" name="fuel-amount"
+                                                    placeholder="e.g., 45.5" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Cost per Liter (KES)</label>
+                                                <input type="number" step="0.01" name="cost-per-liter"
+                                                    placeholder="e.g., 179.50" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Total Cost (KES)</label>
+                                                <input type="number" step="0.01" name="total-cost"
+                                                    placeholder="Will calculate automatically">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Fuel Station</label>
+                                                <input type="text" name="fuel-station"
+                                                    placeholder="e.g., Shell Westlands">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Upload Receipt Photo</label>
+                                        <input type="file" name="receipt-photo" accept="image/*">
+                                        <p class="form-hint">Please upload a clear photo of the receipt for
+                                            reimbursement</p>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Notes</label>
+                                        <textarea name="fuel-notes" rows="3"
+                                            placeholder="Any additional notes about this refueling..."></textarea>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button type="button" class="secondary-btn" id="cancelRefuelingBtn">
+                                            <i class="fas fa-times"></i> Cancel
+                                        </button>
+                                        <button type="submit" class="primary-btn">
+                                            <i class="fas fa-save"></i> Save Entry
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <!-- Refueling History -->
+                            <div class="refueling-history">
+                                <div class="history-header">
+                                    <h3>Refueling History</h3>
+                                    <div class="history-actions">
+                                        <div class="history-filter">
+                                            <label>View:</label>
+                                            <select id="refuelingPeriodFilter">
+                                                <option value="all">All Entries</option>
+                                                <option value="week" selected>This Week</option>
+                                                <option value="month">This Month</option>
+                                                <option value="quarter">Last 3 Months</option>
+                                            </select>
+                                        </div>
+                                        <button class="action-btn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="history-table-container">
+                                    <table class="history-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Odometer</th>
+                                                <th>Fuel Amount</th>
+                                                <th>Cost</th>
+                                                <th>Fuel Economy</th>
+                                                <th>Station</th>
+                                                <th>Receipt</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Mar 11, 2025</td>
+                                                <td>45,678 km</td>
+                                                <td>58.5 L</td>
+                                                <td>KES 10,530</td>
+                                                <td>12.4 km/L</td>
+                                                <td>Shell Westlands</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Receipt">
+                                                        <i class="fas fa-receipt"></i>
+                                                    </button>
+                                                </td>
+                                                <td>
+                                                    <button class="icon-btn" title="Edit Entry">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 07, 2025</td>
+                                                <td>45,102 km</td>
+                                                <td>55.0 L</td>
+                                                <td>KES 9,900</td>
+                                                <td>12.8 km/L</td>
+                                                <td>Total Upperhill</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Receipt">
+                                                        <i class="fas fa-receipt"></i>
+                                                    </button>
+                                                </td>
+                                                <td>
+                                                    <button class="icon-btn" title="Edit Entry">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 04, 2025</td>
+                                                <td>44,600 km</td>
+                                                <td>60.2 L</td>
+                                                <td>KES 10,836</td>
+                                                <td>11.9 km/L</td>
+                                                <td>Shell Kiambu Road</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Receipt">
+                                                        <i class="fas fa-receipt"></i>
+                                                    </button>
+                                                </td>
+                                                <td>
+                                                    <button class="icon-btn" title="Edit Entry">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Feb 28, 2025</td>
+                                                <td>43,985 km</td>
+                                                <td>57.8 L</td>
+                                                <td>KES 10,404</td>
+                                                <td>12.5 km/L</td>
+                                                <td>Total Karen</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Receipt">
+                                                        <i class="fas fa-receipt"></i>
+                                                    </button>
+                                                </td>
+                                                <td>
+                                                    <button class="icon-btn" title="Edit Entry">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Feb 24, 2025</td>
+                                                <td>43,395 km</td>
+                                                <td>55.5 L</td>
+                                                <td>KES 9,990</td>
+                                                <td>12.7 km/L</td>
+                                                <td>Shell Mombasa Road</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Receipt">
+                                                        <i class="fas fa-receipt"></i>
+                                                    </button>
+                                                </td>
+                                                <td>
+                                                    <button class="icon-btn" title="Edit Entry">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Maintenance Tab -->
+                    <div class="tab-pane" id="maintenance">
+                        <div class="maintenance-section">
+                            <div class="section-header">
+                                <h2>Maintenance Requests & History</h2>
+                                <div class="section-actions">
+                                    <button class="primary-btn" id="newMaintenanceBtn">
+                                        <i class="fas fa-plus"></i> New Maintenance Request
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Maintenance Status Overview -->
+                            <div class="maintenance-overview">
+                                <div class="overview-card">
+                                    <div class="overview-icon">
+                                        <i class="fas fa-oil-can"></i>
+                                    </div>
+                                    <div class="overview-details">
+                                        <h4>Next Oil Change</h4>
+                                        <div class="overview-value">2,322 km</div>
+                                        <div class="progress-bar">
+                                            <div class="progress" style="width: 65%"></div>
+                                        </div>
+                                        <span class="overview-info">Due in approximately 2 weeks</span>
+                                    </div>
+                                </div>
+
+                                <div class="overview-card">
+                                    <div class="overview-icon">
+                                        <i class="fas fa-cog"></i>
+                                    </div>
+                                    <div class="overview-details">
+                                        <h4>Next Major Service</h4>
+                                        <div class="overview-value">7,322 km</div>
+                                        <div class="progress-bar">
+                                            <div class="progress" style="width: 35%"></div>
+                                        </div>
+                                        <span class="overview-info">Due in approximately 6 weeks</span>
+                                    </div>
+                                </div>
+
+                                <div class="overview-card">
+                                    <div class="overview-icon">
+                                        <i class="fas fa-car-battery"></i>
+                                    </div>
+                                    <div class="overview-details">
+                                        <h4>Battery Health</h4>
+                                        <div class="overview-value">Good</div>
+                                        <div class="progress-bar">
+                                            <div class="progress" style="width: 85%"></div>
+                                        </div>
+                                        <span class="overview-info">Last checked: 2 weeks ago</span>
+                                    </div>
+                                </div>
+
+                                <div class="overview-card">
+                                    <div class="overview-icon">
+                                        <i class="fas fa-car"></i>
+                                    </div>
+                                    <div class="overview-details">
+                                        <h4>Tire Rotation</h4>
+                                        <div class="overview-value">4,322 km</div>
+                                        <div class="progress-bar">
+                                            <div class="progress" style="width: 55%"></div>
+                                        </div>
+                                        <span class="overview-info">Due in approximately 4 weeks</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Maintenance Request Form -->
+                            <div class="maintenance-form" id="maintenanceForm">
+                                <div class="form-header">
+                                    <h3>Submit Maintenance Request</h3>
+                                </div>
+
+                                <form id="submitMaintenanceForm">
+                                    <div class="form-columns">
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>Issue Type</label>
+                                                <select name="issue-type" required>
+                                                    <option value="">Select issue type</option>
+                                                    <option value="engine">Engine Problem</option>
+                                                    <option value="brakes">Brakes</option>
+                                                    <option value="lights">Lights/Electrical</option>
+                                                    <option value="tires">Tires/Wheels</option>
+                                                    <option value="aircon">Air Conditioning</option>
+                                                    <option value="routine">Routine Maintenance</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Priority Level</label>
+                                                <select name="priority" required>
+                                                    <option value="low">Low - Can be addressed during routine
+                                                        maintenance</option>
+                                                    <option value="medium">Medium - Should be fixed within a week
+                                                    </option>
+                                                    <option value="high">High - Needs attention within 48 hours</option>
+                                                    <option value="critical">Critical - Vehicle not operational,
+                                                        immediate attention required</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Vehicle Operational?</label>
+                                                <div class="radio-options">
+                                                    <label class="radio-label">
+                                                        <input type="radio" name="operational" value="yes" checked>
+                                                        <span>Yes, vehicle can be driven</span>
+                                                    </label>
+                                                    <label class="radio-label">
+                                                        <input type="radio" name="operational" value="limited">
+                                                        <span>Limited operation</span>
+                                                    </label>
+                                                    <label class="radio-label">
+                                                        <input type="radio" name="operational" value="no">
+                                                        <span>No, vehicle cannot be driven</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>When Did You Notice The Issue?</label>
+                                                <input type="date" name="issue-date" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Current Odometer Reading</label>
+                                                <input type="number" name="current-odometer" required
+                                                    placeholder="e.g., 45678">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Upload Photos (Optional)</label>
+                                                <input type="file" name="issue-photos" accept="image/*" multiple>
+                                                <p class="form-hint">You can upload up to 3 photos of the issue</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Issue Description</label>
+                                        <textarea name="issue-description" rows="5" required
+                                            placeholder="Please describe the issue in detail. Include when it occurs, any sounds, smells, or visual indicators, and how it affects the vehicle's operation..."></textarea>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Preferred Service Time (if vehicle is operational)</label>
+                                        <div class="checkbox-group">
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="service-time" value="weekday-morning">
+                                                <span>Weekday Morning (before 9AM)</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="service-time" value="weekday-evening">
+                                                <span>Weekday Evening (after 4PM)</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="service-time" value="weekend">
+                                                <span>Weekend</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button type="button" class="secondary-btn" id="cancelMaintenanceBtn">
+                                            <i class="fas fa-times"></i> Cancel
+                                        </button>
+                                        <button type="submit" class="primary-btn">
+                                            <i class="fas fa-paper-plane"></i> Submit Request
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <!-- Maintenance Requests Tracking -->
+                            <div class="maintenance-tracking">
+                                <div class="tracking-header">
+                                    <h3>Maintenance Request Status</h3>
+                                    <div class="tracking-filter">
+                                        <button class="filter-btn active" data-filter="all">All</button>
+                                        <button class="filter-btn" data-filter="pending">Pending</button>
+                                        <button class="filter-btn" data-filter="approved">Approved</button>
+                                        <button class="filter-btn" data-filter="in-progress">In Progress</button>
+                                        <button class="filter-btn" data-filter="completed">Completed</button>
+                                    </div>
+                                </div>
+
+                                <div class="tracking-table-container">
+                                    <table class="tracking-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Request ID</th>
+                                                <th>Date Submitted</th>
+                                                <th>Issue Type</th>
+                                                <th>Priority</th>
+                                                <th>Status</th>
+                                                <th>Last Update</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>M2345</td>
+                                                <td>Mar 10, 2025</td>
+                                                <td>Brakes</td>
+                                                <td>High</td>
+                                                <td><span class="status-badge approved">Approved</span></td>
+                                                <td>Mar 12, 2025</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>M2322</td>
+                                                <td>Mar 05, 2025</td>
+                                                <td>Routine Maintenance</td>
+                                                <td>Medium</td>
+                                                <td><span class="status-badge in-progress">In Progress</span></td>
+                                                <td>Mar 11, 2025</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>M2298</td>
+                                                <td>Feb 28, 2025</td>
+                                                <td>Lights/Electrical</td>
+                                                <td>Medium</td>
+                                                <td><span class="status-badge completed">Completed</span></td>
+                                                <td>Mar 08, 2025</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>M2256</td>
+                                                <td>Feb 20, 2025</td>
+                                                <td>Air Conditioning</td>
+                                                <td>Low</td>
+                                                <td><span class="status-badge completed">Completed</span></td>
+                                                <td>Feb 25, 2025</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>M2187</td>
+                                                <td>Feb 10, 2025</td>
+                                                <td>Tires/Wheels</td>
+                                                <td>High</td>
+                                                <td><span class="status-badge completed">Completed</span></td>
+                                                <td>Feb 15, 2025</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Maintenance History -->
+                            <div class="maintenance-history">
+                                <div class="history-header">
+                                    <h3>Maintenance History</h3>
+                                    <div class="history-actions">
+                                        <div class="date-range">
+                                            <label>From:</label>
+                                            <input type="date" id="historyFromDate">
+                                            <label>To:</label>
+                                            <input type="date" id="historyToDate">
+                                            <button class="action-btn" id="applyDateFilterBtn">
+                                                <i class="fas fa-check"></i> Apply
+                                            </button>
+                                        </div>
+                                        <button class="action-btn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="history-table-container">
+                                    <table class="history-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Service Date</th>
+                                                <th>Service Type</th>
+                                                <th>Description</th>
+                                                <th>Performed By</th>
+                                                <th>Odometer</th>
+                                                <th>Cost</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Mar 08, 2025</td>
+                                                <td>Repair</td>
+                                                <td>Replaced headlight assembly</td>
+                                                <td>Sunshine Auto Service</td>
+                                                <td>45,400 km</td>
+                                                <td>KES 12,500</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Feb 25, 2025</td>
+                                                <td>Repair</td>
+                                                <td>AC compressor servicing</td>
+                                                <td>Sunshine Auto Service</td>
+                                                <td>43,500 km</td>
+                                                <td>KES 8,000</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Feb 15, 2025</td>
+                                                <td>Repair</td>
+                                                <td>Tire rotation and wheel alignment</td>
+                                                <td>Toyota Service Center</td>
+                                                <td>42,800 km</td>
+                                                <td>KES 5,500</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Jan 30, 2025</td>
+                                                <td>Routine</td>
+                                                <td>Oil change, filter replacement, general inspection</td>
+                                                <td>Toyota Service Center</td>
+                                                <td>40,200 km</td>
+                                                <td>KES 9,500</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Jan 10, 2025</td>
+                                                <td>Emergency</td>
+                                                <td>Replaced faulty alternator</td>
+                                                <td>Roadside Assistance</td>
+                                                <td>38,500 km</td>
+                                                <td>KES 22,000</td>
+                                                <td>
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View Inspection Report Modal -->
+            <div class="modal" id="inspectionReportModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Inspection Report</h3>
+                        <button class="close-modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="report-info">
+                            <div class="report-date">March 12, 2025 - 06:45 AM</div>
+                            <div class="report-type">Pre-Trip Inspection</div>
+                            <div class="report-status">Passed</div>
+                        </div>
+
+                        <div class="report-section">
+                            <h4>Exterior Checks</h4>
+                            <ul class="check-list">
+                                <li class="check-passed">All Lights Working</li>
+                                <li class="check-passed">Tires & Pressure</li>
+                                <li class="check-passed">Body Condition</li>
+                                <li class="check-passed">Mirrors & Windows</li>
+                                <li class="check-passed">Wipers</li>
+                            </ul>
+                        </div>
+
+                        <div class="report-section">
+                            <h4>Interior Checks</h4>
+                            <ul class="check-list">
+                                <li class="check-passed">Seats & Seatbelts</li>
+                                <li class="check-passed">Dashboard Controls</li>
+                                <li class="check-passed">General Cleanliness</li>
+                                <li class="check-passed">Horn</li>
+                                <li class="check-passed">Air Conditioning</li>
+                            </ul>
+                        </div>
+
+                        <div class="report-section">
+                            <h4>Safety Equipment Checks</h4>
+                            <ul class="check-list">
+                                <li class="check-passed">First Aid Kit</li>
+                                <li class="check-passed">Fire Extinguisher</li>
+                                <li class="check-passed">Reflective Triangles</li>
+                                <li class="check-passed">Emergency Kit</li>
+                            </ul>
+                        </div>
+
+                        <div class="report-section">
+                            <h4>Additional Comments</h4>
+                            <p>No issues found. Vehicle is in good condition and ready for the day's route.</p>
+                        </div>
+
+                        <div class="report-footer">
+                            <div class="report-signature">
+                                <span>Inspected By:</span>
+                                <span class="inspector-name">John Driver</span>
+                            </div>
+                            <div class="report-actions">
+                                <button class="secondary-btn">
+                                    <i class="fas fa-download"></i> Download PDF
+                                </button>
+                                <button class="primary-btn">
+                                    <i class="fas fa-print"></i> Print Report
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View Maintenance Details Modal -->
+            <div class="modal" id="maintenanceDetailsModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Maintenance Request Details</h3>
+                        <button class="close-modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="request-info">
+                            <div class="request-id">Request ID: M2345</div>
+                            <div class="request-dates">
+                                <span>Submitted: Mar 10, 2025</span>
+                                <span>Last Updated: Mar 12, 2025</span>
+                            </div>
+                            <div class="request-status">
+                                <span class="status-badge approved">Approved</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Request Details</h4>
+                            <div class="detail-row">
+                                <span class="detail-label">Issue Type:</span>
+                                <span class="detail-value">Brakes</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Priority:</span>
+                                <span class="detail-value">High</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Vehicle Operational:</span>
+                                <span class="detail-value">Yes, with caution</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Odometer Reading:</span>
+                                <span class="detail-value">45,400 km</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Issue Description</h4>
+                            <p>Squealing noise when braking. Braking distance seems longer than usual. Most noticeable
+                                when coming to a complete stop. Issue has been getting worse over the past 3 days.</p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Service Schedule</h4>
+                            <div class="detail-row">
+                                <span class="detail-label">Service Date:</span>
+                                <span class="detail-value">March 15, 2025</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Estimated Time:</span>
+                                <span class="detail-value">3 hours</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Service Center:</span>
+                                <span class="detail-value">Toyota Service Center, Westlands</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Contact Number:</span>
+                                <span class="detail-value">+254 712 345 678</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>School Transport Officer's Notes</h4>
+                            <p>Approved for brake pad replacement and rotor inspection. Please arrive on time for your
+                                scheduled appointment. A replacement vehicle will be provided for your route on that
+                                day.</p>
+                        </div>
+
+                        <div class="detail-actions">
+                            <button class="secondary-btn">
+                                <i class="fas fa-calendar-alt"></i> Add to Calendar
+                            </button>
+                            <button class="primary-btn">
+                                <i class="fas fa-print"></i> Print Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View Receipt Modal -->
+            <div class="modal" id="receiptModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Fuel Receipt</h3>
+                        <button class="close-modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="receipt-image-container">
+                            <img src="https://via.placeholder.com/600x800" alt="Fuel Receipt"
+                                class="receipt-image-large">
+                        </div>
+
+                        <div class="receipt-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Date:</span>
+                                <span class="detail-value">Mar 11, 2025</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Fuel Station:</span>
+                                <span class="detail-value">Shell Westlands</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Fuel Type:</span>
+                                <span class="detail-value">Diesel</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Liters:</span>
+                                <span class="detail-value">58.5 L</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Price per Liter:</span>
+                                <span class="detail-value">KES 180.00</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Total Amount:</span>
+                                <span class="detail-value">KES 10,530.00</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Odometer:</span>
+                                <span class="detail-value">45,678 km</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Payment Method:</span>
+                                <span class="detail-value">Fuel Card</span>
+                            </div>
+                        </div>
+
+                        <div class="receipt-actions">
+                            <button class="secondary-btn">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                            <button class="primary-btn">
+                                <i class="fas fa-print"></i> Print Receipt
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                                alt="Safiri by Citrus Logo" class="footer-logo-img">
+                        </a>
+                        <p>Smart. Safe. Seamless.</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <p>Connect with us</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                    <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                        Website</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="vehicle_management.js"></script>
+</body>
+
+</html>

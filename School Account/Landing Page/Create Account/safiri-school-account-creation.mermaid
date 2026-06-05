@@ -1,0 +1,49 @@
+flowchart TD
+    Start([Start]) --> LandingPage[Landing Page]
+    LandingPage --> CreateAccount[Create Account Page]
+    
+    CreateAccount --> SchoolDetails[School Details Entry]
+    SchoolDetails --> ContactInfo[Contact Information Entry]
+    
+    subgraph "Core Registration Functionality"
+        SchoolDetails --> |User Inputs| SchoolInput[/"School Name\nAddress\nP.O. Box\nCity\nCounty\nAccreditation Details"/]
+        ContactInfo --> |User Inputs| ContactInput[/"Primary Contact Name\nPosition\nPhone Number\nOfficial Email Address"/]
+    end
+    
+    ContactInfo --> SecurityCompliance[Security & Compliance]
+    SecurityCompliance --> |User Inputs| SecurityInput[/"CAPTCHA Verification\nTerms & Conditions Checkbox"/]
+    
+    SecurityCompliance --> |Real-time Validation| ValidationCheck{Data Validated?}
+    ValidationCheck --> |No| ValidationErrors[Display Error Messages]
+    ValidationErrors --> SecurityCompliance
+    
+    ValidationCheck --> |Yes| EdgeIntegration[Edge by Citrus Integration Check]
+    
+    subgraph "Sales Personnel Verification"
+        EdgeIntegration --> CredentialsCheck{Active Credentials?}
+        CredentialsCheck --> |No| CredentialsError[Display Error Message]
+        CredentialsError --> EdgeSupport[Prompt to Contact Sales]
+        
+        CredentialsCheck --> |Yes| SalesPersonInfo[Display Sales Personnel Info]
+        SalesPersonInfo --> UserConfirmation{Confirm Sales Person?}
+        UserConfirmation --> |No| EdgeSupport
+        UserConfirmation --> |Yes| SalesRecordLogging[Log Sales Record in System]
+    end
+    
+    SalesRecordLogging --> SubmitRegistration[Submit Registration]
+    
+    SubmitRegistration --> SecureStorage[Secure Data Storage]
+    SecureStorage --> RoleAssignment[Assign Admin Permissions]
+    
+    RoleAssignment --> SystemIntegration[Integration with Safiri & Edge]
+    
+    SystemIntegration --> ConfirmationPage[Display Confirmation Message]
+    ConfirmationPage --> EmailConfirmation[Send Confirmation Email]
+    
+    EmailConfirmation --> OnboardingOption{Schedule Onboarding?}
+    OnboardingOption --> |Yes| ScheduleSession[Schedule Guided Session]
+    OnboardingOption --> |No| AccountComplete
+    
+    ScheduleSession --> AccountComplete
+    
+    AccountComplete([Account Creation Complete])

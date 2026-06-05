@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Safiri by Citrus</title>
+    
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon" type="image/x-icon">
+    
+    <!-- Google Fonts - Montserrat, Inter, and Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo">
+                    </a>
+                </div>
+                <nav class="navigation">
+                    <ul class="nav-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">Home</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Learn More\learn_more.html">Learn More</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Log In\log_in.html">Log In</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a></li>
+                    </ul>
+                    <div class="hamburger-menu">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Frequently Asked Questions</h1>
+                <p>Find answers to common questions about your Safiri by Citrus Driver Account</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Category Section -->
+    <section class="faq-categories">
+        <div class="container">
+            <div class="categories-wrapper">
+                <div class="category-card" data-category="account-management">
+                    <div class="category-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Account Management</h3>
+                    <p>Registration, verification, and password resets</p>
+                </div>
+                <div class="category-card" data-category="daily-operations">
+                    <div class="category-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Daily Operations</h3>
+                    <p>Routes, trip management, and incident reporting</p>
+                </div>
+                <div class="category-card" data-category="security">
+                    <div class="category-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>Data protection and privacy measures</p>
+                </div>
+                <div class="category-card" data-category="support-access">
+                    <div class="category-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Support & Access</h3>
+                    <p>Technical support and platform compatibility</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-wrapper">
+                <h2>Have a specific question?</h2>
+                <div class="search-bar">
+                    <input type="text" id="faq-search" placeholder="Search for answers...">
+                    <button id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Content Section -->
+    <section class="faq-content">
+        <div class="container">
+            <div class="faq-wrapper">
+                <!-- Sidebar for FAQ Navigation -->
+                <div class="faq-sidebar">
+                    <h3>FAQ Topics</h3>
+                    <ul class="faq-nav">
+                        <li><a href="#faq1" class="faq-nav-link active">What is the Safiri by Citrus Driver account?</a></li>
+                        <li><a href="#faq2" class="faq-nav-link">How do I create a Driver account?</a></li>
+                        <li><a href="#faq3" class="faq-nav-link">What if my registration details are incorrect?</a></li>
+                        <li><a href="#faq4" class="faq-nav-link">How is my account verified?</a></li>
+                        <li><a href="#faq5" class="faq-nav-link">How do I access real-time route updates?</a></li>
+                        <li><a href="#faq6" class="faq-nav-link">What features are available in the dashboard?</a></li>
+                        <li><a href="#faq7" class="faq-nav-link">How secure is my data on the Platform?</a></li>
+                        <li><a href="#faq8" class="faq-nav-link">What should I do if I forget my password?</a></li>
+                        <li><a href="#faq9" class="faq-nav-link">Who can I contact for technical support?</a></li>
+                        <li><a href="#faq10" class="faq-nav-link">How do I report an incident or safety concern?</a></li>
+                        <li><a href="#faq11" class="faq-nav-link">Can I view my trip history and metrics?</a></li>
+                        <li><a href="#faq12" class="faq-nav-link">What devices and browsers are supported?</a></li>
+                        <li><a href="#faq13" class="faq-nav-link">Is there a mobile application available?</a></li>
+                    </ul>
+                </div>
+
+                <!-- FAQ Items Container -->
+                <div class="faq-items">
+                    <!-- FAQ Item 1 -->
+                    <div id="faq1" class="faq-item" data-categories="account-management">
+                        <div class="faq-question">
+                            <h3>1. What is the Safiri by Citrus Driver account?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The Driver account is a dedicated, user-friendly platform designed exclusively for school transport drivers. It provides real-time route updates, streamlined trip management, and tools to track student pick-ups and drop-offs. The dashboard also enables seamless communication with school administrators and parents while allowing drivers to monitor vehicle performance.</p>
+                            
+                            <div class="feature-highlights">
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-tachometer-alt"></i>
+                                    </div>
+                                    <p>User-friendly platform for school transport drivers</p>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-map-marked-alt"></i>
+                                    </div>
+                                    <p>Real-time route updates</p>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-tasks"></i>
+                                    </div>
+                                    <p>Trip management</p>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-user-check"></i>
+                                    </div>
+                                    <p>Student tracking</p>
+                                </div>
+                                <div class="feature">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-comments"></i>
+                                    </div>
+                                    <p>Communication tools</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div id="faq2" class="faq-item" data-categories="account-management">
+                        <div class="faq-question">
+                            <h3>2. How do I create a Driver account?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can register by visiting the Safiri by Citrus Driver portal. During registration, you will be required to enter your personal details, driver credentials (such as your driver's license information), and vehicle details. Once submitted, your account will be verified against pre-registered school records, and you will receive a confirmation notification.</p>
+                            
+                            <div class="steps-container">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Register via Driver portal</h4>
+                                        <p>Visit the Safiri by Citrus Driver registration page</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Enter personal details</h4>
+                                        <p>Provide your name, contact information, and other personal details</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Enter driver credentials</h4>
+                                        <p>Submit your driver's license information and other required credentials</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Enter vehicle details</h4>
+                                        <p>Provide information about the vehicle you'll be using for transportation</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">5</div>
+                                    <div class="step-content">
+                                        <h4>Verification process</h4>
+                                        <p>Wait for verification against school records and receive confirmation</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="call-to-action">
+                                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Your Account Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div id="faq3" class="faq-item" data-categories="account-management">
+                        <div class="faq-question">
+                            <h3>3. What if my registration details are incorrect or incomplete?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Accurate information is essential for proper account verification. If your details are incorrect or incomplete, the registration process may be delayed or your account may be rejected. Please ensure all information is up to date and matches your official documents.</p>
+                            
+                            <div class="alert alert-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>To prevent delays, double-check all information before submitting your registration.</p>
+                            </div>
+                            
+                            <p>If you've already submitted incorrect information, please contact our support team at <a href="mailto:support@citruslabs.co.ke">support@citruslabs.co.ke</a> to update your details.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div id="faq4" class="faq-item" data-categories="account-management">
+                        <div class="faq-question">
+                            <h3>4. How is my account verified?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Your account is verified automatically through our system, which checks your provided details against school records. This ensures that only qualified and authorized drivers are granted access to the Platform.</p>
+                            
+                            <div class="verification-process">
+                                <div class="process-step">
+                                    <div class="process-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="process-text">
+                                        <h4>Document Submission</h4>
+                                        <p>Your credentials are received by our system</p>
+                                    </div>
+                                </div>
+                                <div class="process-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="process-step">
+                                    <div class="process-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <div class="process-text">
+                                        <h4>Record Matching</h4>
+                                        <p>Information is cross-checked with school records</p>
+                                    </div>
+                                </div>
+                                <div class="process-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="process-step">
+                                    <div class="process-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="process-text">
+                                        <h4>Verification Complete</h4>
+                                        <p>Account is activated upon successful verification</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 5 -->
+                    <div id="faq5" class="faq-item" data-categories="daily-operations">
+                        <div class="faq-question">
+                            <h3>5. How do I access real-time route updates and trip information?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Once your account is active, you can log in to the dashboard to view your daily route assignments, live bus tracking, and real-time notifications regarding any schedule changes or emergencies.</p>
+                            
+                            <div class="image-placeholder">
+                                <div class="placeholder-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <p>Dashboard Route View Example</p>
+                            </div>
+                            
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle"></i>
+                                <p>The route information automatically refreshes every 30 seconds to ensure you have the most current data.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 6 -->
+                    <div id="faq6" class="faq-item" data-categories="daily-operations">
+                        <div class="faq-question">
+                            <h3>6. What features are available in the Driver dashboard?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The dashboard includes features for trip management, student management, communication, vehicle performance monitoring, and notifications.</p>
+                            
+                            <div class="dashboard-features">
+                                <div class="feature-category">
+                                    <div class="feature-header">
+                                        <i class="fas fa-route"></i>
+                                        <h4>Trip Management</h4>
+                                    </div>
+                                    <ul class="feature-list">
+                                        <li>Start and complete trips</li>
+                                        <li>View your daily schedule</li>
+                                        <li>Access trip history</li>
+                                    </ul>
+                                </div>
+                                <div class="feature-category">
+                                    <div class="feature-header">
+                                        <i class="fas fa-user-graduate"></i>
+                                        <h4>Student Management</h4>
+                                    </div>
+                                    <ul class="feature-list">
+                                        <li>Mark student pick-ups and drop-offs</li>
+                                        <li>Record attendance</li>
+                                    </ul>
+                                </div>
+                                <div class="feature-category">
+                                    <div class="feature-header">
+                                        <i class="fas fa-comments"></i>
+                                        <h4>Communication</h4>
+                                    </div>
+                                    <ul class="feature-list">
+                                        <li>Send messages to administrators and parents</li>
+                                        <li>Receive messages from stakeholders</li>
+                                    </ul>
+                                </div>
+                                <div class="feature-category">
+                                    <div class="feature-header">
+                                        <i class="fas fa-car"></i>
+                                        <h4>Vehicle Performance</h4>
+                                    </div>
+                                    <ul class="feature-list">
+                                        <li>Monitor vehicle details</li>
+                                        <li>Receive maintenance alerts</li>
+                                    </ul>
+                                </div>
+                                <div class="feature-category">
+                                    <div class="feature-header">
+                                        <i class="fas fa-bell"></i>
+                                        <h4>Notifications</h4>
+                                    </div>
+                                    <ul class="feature-list">
+                                        <li>Route updates alerts</li>
+                                        <li>Delay notifications</li>
+                                        <li>Emergency alerts</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="call-to-action">
+                                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Learn More\learn_more.html" class="btn-secondary">Learn More About Dashboard Features</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 7 -->
+                    <div id="faq7" class="faq-item" data-categories="security">
+                        <div class="faq-question">
+                            <h3>7. How secure is my data on the Platform?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Your data is protected with industry-standard security measures including encryption, secure cloud storage, and strict access controls. We adhere to Kenyan data protection laws to ensure your personal information is safeguarded at all times.</p>
+                            
+                            <div class="security-features">
+                                <div class="security-feature">
+                                    <div class="security-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="security-text">
+                                        <h4>Industry-standard security</h4>
+                                        <p>We use the latest security protocols to protect your information</p>
+                                    </div>
+                                </div>
+                                <div class="security-feature">
+                                    <div class="security-icon">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                    <div class="security-text">
+                                        <h4>Encryption</h4>
+                                        <p>All data is encrypted both in transit and at rest</p>
+                                    </div>
+                                </div>
+                                <div class="security-feature">
+                                    <div class="security-icon">
+                                        <i class="fas fa-cloud"></i>
+                                    </div>
+                                    <div class="security-text">
+                                        <h4>Secure cloud storage</h4>
+                                        <p>Data is stored on secure, enterprise-grade cloud servers</p>
+                                    </div>
+                                </div>
+                                <div class="security-feature">
+                                    <div class="security-icon">
+                                        <i class="fas fa-user-lock"></i>
+                                    </div>
+                                    <div class="security-text">
+                                        <h4>Strict access controls</h4>
+                                        <p>Only authorized personnel can access sensitive information</p>
+                                    </div>
+                                </div>
+                                <div class="security-feature">
+                                    <div class="security-icon">
+                                        <i class="fas fa-gavel"></i>
+                                    </div>
+                                    <div class="security-text">
+                                        <h4>Kenyan data protection compliance</h4>
+                                        <p>We adhere to all relevant data protection regulations</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="more-info">
+                                <p>For more details about how we protect your data, please review our <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Privacy Policy\privacy_policy.html">Privacy Policy</a> and <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Data Policy\data_policy.html">Data Policy</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 8 -->
+                    <div id="faq8" class="faq-item" data-categories="account-management">
+                        <div class="faq-question">
+                            <h3>8. What should I do if I forget my password?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>If you forget your password, use the "Forgot Password" feature on the login page to receive a password reset link via email. Follow the instructions provided in the email to create a new password.</p>
+                            
+                            <div class="password-reset-steps">
+                                <div class="reset-step">
+                                    <div class="step-icon">
+                                        <i class="fas fa-mouse-pointer"></i>
+                                    </div>
+                                    <p>Click "Forgot Password" on the login screen</p>
+                                </div>
+                                <div class="step-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="reset-step">
+                                    <div class="step-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <p>Enter your registered email address</p>
+                                </div>
+                                <div class="step-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="reset-step">
+                                    <div class="step-icon">
+                                        <i class="fas fa-link"></i>
+                                    </div>
+                                    <p>Check your email for the password reset link</p>
+                                </div>
+                                <div class="step-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                                <div class="reset-step">
+                                    <div class="step-icon">
+                                        <i class="fas fa-key"></i>
+                                    </div>
+                                    <p>Create a new secure password</p>
+                                </div>
+                            </div>
+                            
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle"></i>
+                                <p>For security reasons, password reset links expire after 24 hours. If your link has expired, you'll need to request a new one.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 9 -->
+                    <div id="faq9" class="faq-item" data-categories="support-access">
+                        <div class="faq-question">
+                            <h3>9. Who can I contact for technical support?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>For technical support or any issues related to your Driver account, please contact our support team at support@citruslabs.co.ke or call +254 112 400 000 during business hours.</p>
+                            
+                            <div class="contact-options">
+                                <div class="contact-option">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Email Support</h4>
+                                        <p><a href="mailto:support@citruslabs.co.ke">support@citruslabs.co.ke</a></p>
+                                    </div>
+                                </div>
+                                <div class="contact-option">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Phone Support</h4>
+                                        <p><a href="tel:+254112400000">+254 112 400 000</a></p>
+                                    </div>
+                                </div>
+                                <div class="contact-option">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Business Hours</h4>
+                                        <p>Monday to Friday: 8:00 AM - 5:00 PM</p>
+                                        <p>Saturday: 9:00 AM - 1:00 PM</p>
+                                        <p>Sunday: Closed</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="call-to-action">
+                                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html" class="btn-primary">Contact Support Team</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 10 -->
+                    <div id="faq10" class="faq-item" data-categories="daily-operations">
+                        <div class="faq-question">
+                            <h3>10. How do I report an incident or safety concern?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The Platform includes an incident reporting tool within the Driver dashboard. You can report any issues related to safety or trip management, and your report will be forwarded to the appropriate school administrators for prompt action.</p>
+                            
+                            <div class="reporting-steps">
+                                <div class="reporting-step">
+                                    <span class="step-number">1</span>
+                                    <p>Navigate to the "Incident Reporting" section in your dashboard</p>
+                                </div>
+                                <div class="reporting-step">
+                                    <span class="step-number">2</span>
+                                    <p>Select the incident type from the dropdown menu</p>
+                                </div>
+                                <div class="reporting-step">
+                                    <span class="step-number">3</span>
+                                    <p>Enter all relevant details about the incident</p>
+                                </div>
+                                <div class="reporting-step">
+                                    <span class="step-number">4</span>
+                                    <p>Submit the report to alert school administrators</p>
+                                </div>
+                                <div class="reporting-step">
+                                    <span class="step-number">5</span>
+                                    <p>Follow up as needed through the dashboard communication tools</p>
+                                </div>
+                            </div>
+                            
+                            <div class="alert alert-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>For emergencies requiring immediate attention, please also contact the school directly by phone.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 11 -->
+                    <div id="faq11" class="faq-item" data-categories="daily-operations">
+                        <div class="faq-question">
+                            <h3>11. Can I view my trip history and performance metrics?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, the dashboard allows you to access detailed trip histories, including pick-up and drop-off logs, and view performance metrics related to your driving activities.</p>
+                            
+                            <div class="metrics-overview">
+                                <div class="metric-item">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-history"></i>
+                                    </div>
+                                    <div class="metric-details">
+                                        <h4>Trip History</h4>
+                                        <p>View complete records of all your past trips</p>
+                                    </div>
+                                </div>
+                                <div class="metric-item">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="metric-details">
+                                        <h4>On-Time Performance</h4>
+                                        <p>Track your adherence to scheduled pick-up and drop-off times</p>
+                                    </div>
+                                </div>
+                                <div class="metric-item">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-tachometer-alt"></i>
+                                    </div>
+                                    <div class="metric-details">
+                                        <h4>Route Efficiency</h4>
+                                        <p>View data on optimal route following and time management</p>
+                                    </div>
+                                </div>
+                                <div class="metric-item">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="metric-details">
+                                        <h4>Performance Trends</h4>
+                                        <p>See how your performance metrics change over time</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 12 -->
+                    <div id="faq12" class="faq-item" data-categories="support-access">
+                        <div class="faq-question">
+                            <h3>12. What devices and browsers are supported?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The Safiri by Citrus Driver platform is optimized for both desktop and mobile devices. It supports major browsers such as Google Chrome, Mozilla Firefox, Safari, and Microsoft Edge. For the best experience, ensure your device and browser are up to date.</p>
+                            
+                            <div class="devices-browsers">
+                                <div class="compatibility-section">
+                                    <h4>Supported Devices</h4>
+                                    <div class="compatibility-items">
+                                        <div class="compatibility-item">
+                                            <i class="fas fa-desktop"></i>
+                                            <p>Desktop Computers</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fas fa-laptop"></i>
+                                            <p>Laptops</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fas fa-tablet-alt"></i>
+                                            <p>Tablets</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fas fa-mobile-alt"></i>
+                                            <p>Smartphones</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="compatibility-section">
+                                    <h4>Supported Browsers</h4>
+                                    <div class="compatibility-items">
+                                        <div class="compatibility-item">
+                                            <i class="fab fa-chrome"></i>
+                                            <p>Google Chrome</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fab fa-firefox-browser"></i>
+                                            <p>Mozilla Firefox</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fab fa-safari"></i>
+                                            <p>Safari</p>
+                                        </div>
+                                        <div class="compatibility-item">
+                                            <i class="fab fa-edge"></i>
+                                            <p>Microsoft Edge</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle"></i>
+                                <p>We recommend using the latest version of these browsers for optimal performance and security.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 13 -->
+                    <div id="faq13" class="faq-item" data-categories="support-access">
+                        <div class="faq-question">
+                            <h3>13. Is there a mobile application available for drivers?</h3>
+                            <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, the Platform offers a mobile-optimized interface for drivers to access real-time updates and manage their trips on the go. Check the official app stores for the latest version of the Safiri by Citrus mobile app.</p>
+                            
+                            <div class="app-downloads">
+                                <a href="#" class="app-download-btn">
+                                    <i class="fab fa-google-play"></i>
+                                    <div class="download-text">
+                                        <span>Get it on</span>
+                                        <strong>Google Play</strong>
+                                    </div>
+                                </a>
+                                <a href="#" class="app-download-btn">
+                                    <i class="fab fa-apple"></i>
+                                    <div class="download-text">
+                                        <span>Download on the</span>
+                                        <strong>App Store</strong>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="app-features">
+                                <h4>Mobile App Features</h4>
+                                <ul class="features-list">
+                                    <li><i class="fas fa-check-circle"></i> Real-time route navigation</li>
+                                    <li><i class="fas fa-check-circle"></i> Push notifications for updates</li>
+                                    <li><i class="fas fa-check-circle"></i> Offline functionality for poor network areas</li>
+                                    <li><i class="fas fa-check-circle"></i> Easy student check-in/check-out</li>
+                                    <li><i class="fas fa-check-circle"></i> One-touch communication with schools and parents</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Need Help Section -->
+    <section class="need-help">
+        <div class="container">
+            <div class="help-wrapper">
+                <h2>Still Need Help?</h2>
+                <p>If you couldn't find the answer you're looking for, our support team is here to help.</p>
+                <div class="help-options">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html" class="help-option">
+                        <div class="option-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Contact Support</h3>
+                        <p>Get assistance from our dedicated support team</p>
+                    </a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Driver Support\driver_support.html" class="help-option">
+                        <div class="option-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Driver Support</h3>
+                        <p>Access comprehensive guides and tutorials</p>
+                    </a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Safety Guidelines\safety_guidelines.html" class="help-option">
+                        <div class="option-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Safety Guidelines</h3>
+                        <p>Learn about best practices for safe transportation</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column about-column">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Our Mission\our_mission.html">Our Mission</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\How It Works\how_it_works.html">How It Works</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Testimonials\testimonials.html">Testimonials</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column resources-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\FAQ\faq.html">FAQ</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Driver Support\driver_support.html">Driver Support</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Safety Guidelines\safety_guidelines.html">Safety Guidelines</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Blog\blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column legal-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms of Service</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column connect-column">
+                    <h3>Connect with Us</h3>
+                    <div class="footer-social-icons">
+                        <a href="https://www.instagram.com/@citruske" target="_blank" class="footer-social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/LabsCitrus" target="_blank" class="footer-social-icon"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" class="footer-social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@citrus-labs" target="_blank" class="footer-social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com/company/citrus-labs" target="_blank" class="footer-social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="corporate-site">
+                        <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="faq.js"></script>
+</body>
+</html>

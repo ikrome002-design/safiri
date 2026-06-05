@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earnings & Payments | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="earnings_&_payments.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                    <h2>Safiri by Citrus</h2>
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Your payment of KES 15,000 has been processed</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Reimbursement request #REQ1234 has been approved</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-file-invoice"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>March payment statement is now available</p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Please submit your February fuel receipts</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Earnings & Payments Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Earnings & Payments</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Quick Overview Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Current Month Earnings</h3>
+                            <div class="stat-number">KES 45,600</div>
+                            <span>+8% from last month</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Pending Payments</h3>
+                            <div class="stat-number">KES 12,500</div>
+                            <span>Processing on 30th March</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Reimbursement Requests</h3>
+                            <div class="stat-number">2</div>
+                            <span>1 approved, 1 pending</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-gas-pump"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Fuel Expenses (Month)</h3>
+                            <div class="stat-number">KES 8,200</div>
+                            <span>75% reimbursed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Tabs -->
+                <div class="earnings-tabs">
+                    <button class="tab-btn active" data-tab="earnings">Earnings Overview</button>
+                    <button class="tab-btn" data-tab="reimbursement">Reimbursement Requests</button>
+                    <button class="tab-btn" data-tab="expenses">Expense Tracking</button>
+                    <button class="tab-btn" data-tab="payment-history">Payment History</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Earnings Overview Tab -->
+                    <div class="tab-pane active" id="earnings">
+                        <!-- Earnings Period Selector -->
+                        <div class="period-selector">
+                            <div class="selector-label">View Earnings For:</div>
+                            <div class="period-buttons">
+                                <button class="period-btn active" data-period="daily">Daily</button>
+                                <button class="period-btn" data-period="weekly">Weekly</button>
+                                <button class="period-btn" data-period="monthly">Monthly</button>
+                            </div>
+
+                            <div class="date-filter">
+                                <label for="dateRange">Date Range:</label>
+                                <select id="dateRange" class="date-select">
+                                    <option value="current">Current Period</option>
+                                    <option value="previous">Previous Period</option>
+                                    <option value="custom">Custom Range</option>
+                                </select>
+                                <div class="custom-date-range" id="customDateRange">
+                                    <input type="date" id="startDate">
+                                    <span>to</span>
+                                    <input type="date" id="endDate">
+                                    <button class="apply-btn">Apply</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Earnings Chart -->
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h3>Earnings Trend</h3>
+                                <div class="chart-controls">
+                                    <button class="chart-control active" data-chart="earnings">Earnings</button>
+                                    <button class="chart-control" data-chart="trips">Trips</button>
+                                    <button class="chart-control" data-chart="combined">Combined</button>
+                                </div>
+                            </div>
+                            <div class="chart-area">
+                                <canvas id="earningsChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Trip-Based Earnings -->
+                        <div class="trip-earnings">
+                            <div class="section-header">
+                                <h3>Trip-Based Earnings</h3>
+                                <div class="route-filter">
+                                    <select id="routeFilter" class="route-select">
+                                        <option value="all">All Routes</option>
+                                        <option value="morning">Morning Routes</option>
+                                        <option value="afternoon">Afternoon Routes</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="trip-table-container">
+                                <table class="trip-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date</th>
+                                            <th>Route Type</th>
+                                            <th>Students</th>
+                                            <th>Distance</th>
+                                            <th>Base Earnings</th>
+                                            <th>Bonus</th>
+                                            <th>Total</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>12 Mar 2025</td>
+                                            <td>Morning</td>
+                                            <td>15</td>
+                                            <td>12.5 km</td>
+                                            <td>KES 1,200</td>
+                                            <td>KES 300</td>
+                                            <td>KES 1,500</td>
+                                        </tr>
+                                        <tr>
+                                            <td>12 Mar 2025</td>
+                                            <td>Afternoon</td>
+                                            <td>15</td>
+                                            <td>12.5 km</td>
+                                            <td>KES 1,200</td>
+                                            <td>KES 300</td>
+                                            <td>KES 1,500</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11 Mar 2025</td>
+                                            <td>Morning</td>
+                                            <td>14</td>
+                                            <td>12.5 km</td>
+                                            <td>KES 1,150</td>
+                                            <td>KES 200</td>
+                                            <td>KES 1,350</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11 Mar 2025</td>
+                                            <td>Afternoon</td>
+                                            <td>14</td>
+                                            <td>12.5 km</td>
+                                            <td>KES 1,150</td>
+                                            <td>KES 200</td>
+                                            <td>KES 1,350</td>
+                                        </tr>
+                                        <tr>
+                                            <td>10 Mar 2025</td>
+                                            <td>Morning</td>
+                                            <td>15</td>
+                                            <td>12.5 km</td>
+                                            <td>KES 1,200</td>
+                                            <td>KES 300</td>
+                                            <td>KES 1,500</td>
+                                        </tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <td colspan="4">Total for Period:</td>
+                                            <td>KES 5,900</td>
+                                            <td>KES 1,300</td>
+                                            <td>KES 7,200</td>
+                                        </tr>
+                                    </tfoot>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Payment Status -->
+                        <div class="payment-status">
+                            <div class="section-header">
+                                <h3>Payment Status</h3>
+                                <div class="status-filter">
+                                    <select id="statusFilter" class="status-select">
+                                        <option value="all">All Payments</option>
+                                        <option value="pending">Pending Payments</option>
+                                        <option value="completed">Completed Payments</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="status-cards">
+                                <div class="status-card pending">
+                                    <div class="status-header">
+                                        <h4>March 2025 Payment</h4>
+                                        <span class="status-badge pending">Pending</span>
+                                    </div>
+                                    <div class="status-details">
+                                        <div class="status-row">
+                                            <span class="status-label">Amount:</span>
+                                            <span class="status-value">KES 45,600</span>
+                                        </div>
+                                        <div class="status-row">
+                                            <span class="status-label">Payment Date:</span>
+                                            <span class="status-value">30 Mar 2025</span>
+                                        </div>
+                                        <div class="status-row">
+                                            <span class="status-label">Payment Method:</span>
+                                            <span class="status-value">Bank Transfer</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-actions">
+                                        <button class="action-btn">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="status-card completed">
+                                    <div class="status-header">
+                                        <h4>February 2025 Payment</h4>
+                                        <span class="status-badge completed">Completed</span>
+                                    </div>
+                                    <div class="status-details">
+                                        <div class="status-row">
+                                            <span class="status-label">Amount:</span>
+                                            <span class="status-value">KES 42,250</span>
+                                        </div>
+                                        <div class="status-row">
+                                            <span class="status-label">Payment Date:</span>
+                                            <span class="status-value">28 Feb 2025</span>
+                                        </div>
+                                        <div class="status-row">
+                                            <span class="status-label">Transaction ID:</span>
+                                            <span class="status-value">TRX-28022025-1234</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-actions">
+                                        <button class="action-btn">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                        <button class="action-btn">
+                                            <i class="fas fa-download"></i> Download Receipt
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reimbursement Requests Tab -->
+                    <div class="tab-pane" id="reimbursement">
+                        <!-- Create New Request Section -->
+                        <div class="create-request">
+                            <div class="section-header">
+                                <h3>Create New Reimbursement Request</h3>
+                            </div>
+
+                            <form id="reimbursementForm" class="request-form">
+                                <div class="form-group">
+                                    <label for="expenseType">Expense Type</label>
+                                    <select id="expenseType" name="expenseType" required>
+                                        <option value="">Select expense type</option>
+                                        <option value="fuel">Fuel</option>
+                                        <option value="maintenance">Maintenance</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="expenseAmount">Amount (KES)</label>
+                                    <input type="number" id="expenseAmount" name="expenseAmount" min="0" step="0.01"
+                                        placeholder="Enter amount" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="expenseDate">Date of Expense</label>
+                                    <input type="date" id="expenseDate" name="expenseDate" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="receiptUpload">Attach Receipt/Photo</label>
+                                    <input type="file" id="receiptUpload" name="receiptUpload"
+                                        accept="image/*, application/pdf">
+                                    <div class="file-info" id="fileInfo">No file selected</div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="expenseDescription">Description</label>
+                                    <textarea id="expenseDescription" name="expenseDescription" rows="4"
+                                        placeholder="Provide details about this expense..." required></textarea>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="reset" class="secondary-btn">
+                                        <i class="fas fa-times"></i> Cancel
+                                    </button>
+                                    <button type="submit" class="primary-btn">
+                                        <i class="fas fa-paper-plane"></i> Submit Request
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Request Status Section -->
+                        <div class="request-status">
+                            <div class="section-header">
+                                <h3>Reimbursement Request Status</h3>
+                                <div class="request-filter">
+                                    <select id="requestFilter" class="request-select">
+                                        <option value="all">All Requests</option>
+                                        <option value="pending">Pending Requests</option>
+                                        <option value="approved">Approved Requests</option>
+                                        <option value="rejected">Rejected Requests</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="requests-table-container">
+                                <table class="requests-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Request ID</th>
+                                            <th>Date</th>
+                                            <th>Type</th>
+                                            <th>Amount</th>
+                                            <th>Status</th>
+                                            <th>Notes</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>REQ1234</td>
+                                            <td>10 Mar 2025</td>
+                                            <td>Fuel</td>
+                                            <td>KES 5,800</td>
+                                            <td><span class="status-badge approved">Approved</span></td>
+                                            <td>Reimbursement processed</td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>REQ1235</td>
+                                            <td>11 Mar 2025</td>
+                                            <td>Maintenance</td>
+                                            <td>KES 2,400</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                            <td>Under review</td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Edit Request">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>REQ1200</td>
+                                            <td>25 Feb 2025</td>
+                                            <td>Fuel</td>
+                                            <td>KES 6,200</td>
+                                            <td><span class="status-badge approved">Approved</span></td>
+                                            <td>Reimbursement processed</td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>REQ1187</td>
+                                            <td>18 Feb 2025</td>
+                                            <td>Other</td>
+                                            <td>KES 800</td>
+                                            <td><span class="status-badge rejected">Rejected</span></td>
+                                            <td>Invalid receipt provided</td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Resubmit">
+                                                    <i class="fas fa-redo"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expense Tracking Tab -->
+                    <div class="tab-pane" id="expenses">
+                        <!-- Log New Expense Section -->
+                        <div class="log-expense">
+                            <div class="section-header">
+                                <h3>Log New Expense</h3>
+                            </div>
+
+                            <div class="expense-types">
+                                <button class="expense-type-btn active" data-type="fuel">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>Fuel Expense</span>
+                                </button>
+                                <button class="expense-type-btn" data-type="maintenance">
+                                    <i class="fas fa-wrench"></i>
+                                    <span>Maintenance</span>
+                                </button>
+                                <button class="expense-type-btn" data-type="other">
+                                    <i class="fas fa-money-bill"></i>
+                                    <span>Other Expense</span>
+                                </button>
+                            </div>
+
+                            <form id="expenseForm" class="expense-form">
+                                <!-- Form fields will change based on selected expense type -->
+                                <div class="form-fields" id="fuelFields">
+                                    <div class="form-group">
+                                        <label for="fuelDate">Date</label>
+                                        <input type="date" id="fuelDate" name="fuelDate" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelAmount">Amount (KES)</label>
+                                        <input type="number" id="fuelAmount" name="fuelAmount" min="0" step="0.01"
+                                            placeholder="Enter amount" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelLiters">Liters</label>
+                                        <input type="number" id="fuelLiters" name="fuelLiters" min="0" step="0.01"
+                                            placeholder="Enter liters" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelStation">Fuel Station</label>
+                                        <input type="text" id="fuelStation" name="fuelStation"
+                                            placeholder="Enter fuel station name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelReceipt">Attach Receipt</label>
+                                        <input type="file" id="fuelReceipt" name="fuelReceipt"
+                                            accept="image/*, application/pdf">
+                                        <div class="file-info">No file selected</div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelOdometer">Odometer Reading (km)</label>
+                                        <input type="number" id="fuelOdometer" name="fuelOdometer" min="0"
+                                            placeholder="Enter current reading" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="fuelNotes">Notes</label>
+                                        <textarea id="fuelNotes" name="fuelNotes" rows="3"
+                                            placeholder="Additional information..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="reset" class="secondary-btn">
+                                        <i class="fas fa-times"></i> Cancel
+                                    </button>
+                                    <button type="submit" class="primary-btn">
+                                        <i class="fas fa-save"></i> Save Expense
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Expense History Section -->
+                        <div class="expense-history">
+                            <div class="section-header">
+                                <h3>Expense History</h3>
+                                <div class="history-filter">
+                                    <div class="filter-item">
+                                        <label for="expenseTypeFilter">Type:</label>
+                                        <select id="expenseTypeFilter" class="filter-select">
+                                            <option value="all">All Types</option>
+                                            <option value="fuel">Fuel</option>
+                                            <option value="maintenance">Maintenance</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="filter-item">
+                                        <label for="expenseDateFilter">Period:</label>
+                                        <select id="expenseDateFilter" class="filter-select">
+                                            <option value="month">This Month</option>
+                                            <option value="quarter">Last 3 Months</option>
+                                            <option value="year">This Year</option>
+                                            <option value="custom">Custom Range</option>
+                                        </select>
+                                    </div>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="expense-summary">
+                                <div class="summary-item">
+                                    <span class="summary-label">Total Expenses:</span>
+                                    <span class="summary-value">KES 18,460</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-label">Fuel:</span>
+                                    <span class="summary-value">KES 12,000</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-label">Maintenance:</span>
+                                    <span class="summary-value">KES 5,660</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-label">Other:</span>
+                                    <span class="summary-value">KES 800</span>
+                                </div>
+                            </div>
+
+                            <div class="expenses-table-container">
+                                <table class="expenses-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date</th>
+                                            <th>Type</th>
+                                            <th>Description</th>
+                                            <th>Amount</th>
+                                            <th>Reimbursement Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>11 Mar 2025</td>
+                                            <td>Maintenance</td>
+                                            <td>Oil change and filter replacement</td>
+                                            <td>KES 2,400</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Edit Expense">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>10 Mar 2025</td>
+                                            <td>Fuel</td>
+                                            <td>Fuel refill - Shell Westlands</td>
+                                            <td>KES 5,800</td>
+                                            <td><span class="status-badge approved">Approved</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>05 Mar 2025</td>
+                                            <td>Fuel</td>
+                                            <td>Fuel refill - Total Kiambu Road</td>
+                                            <td>KES 6,200</td>
+                                            <td><span class="status-badge approved">Approved</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>28 Feb 2025</td>
+                                            <td>Maintenance</td>
+                                            <td>Brake pad replacement</td>
+                                            <td>KES 3,260</td>
+                                            <td><span class="status-badge approved">Approved</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>25 Feb 2025</td>
+                                            <td>Other</td>
+                                            <td>Car wash and interior cleaning</td>
+                                            <td>KES 800</td>
+                                            <td><span class="status-badge rejected">Rejected</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="pagination">
+                                <button class="page-btn prev-btn" disabled>
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="page-btn active">1</button>
+                                <button class="page-btn">2</button>
+                                <button class="page-btn">3</button>
+                                <button class="page-btn next-btn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment History Tab -->
+                    <div class="tab-pane" id="payment-history">
+                        <div class="payment-history-section">
+                            <div class="section-header">
+                                <h3>Payment Records</h3>
+                                <div class="history-controls">
+                                    <div class="search-box">
+                                        <input type="text" id="paymentSearch" placeholder="Search payments...">
+                                        <button class="search-btn">
+                                            <i class="fas fa-search"></i>
+                                        </button>
+                                    </div>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Download Summary
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="payment-filters">
+                                <div class="filter-group">
+                                    <label>Period:</label>
+                                    <div class="btn-filter-group">
+                                        <button class="filter-btn active" data-filter="all">All Time</button>
+                                        <button class="filter-btn" data-filter="year">This Year</button>
+                                        <button class="filter-btn" data-filter="quarter">Last Quarter</button>
+                                        <button class="filter-btn" data-filter="custom">Custom</button>
+                                    </div>
+                                </div>
+
+                                <div class="filter-group">
+                                    <label>Status:</label>
+                                    <div class="btn-filter-group">
+                                        <button class="filter-btn active" data-status="all">All</button>
+                                        <button class="filter-btn" data-status="completed">Completed</button>
+                                        <button class="filter-btn" data-status="pending">Pending</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="payments-table-container">
+                                <table class="payments-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Payment ID</th>
+                                            <th>Period</th>
+                                            <th>Date</th>
+                                            <th>Amount</th>
+                                            <th>Payment Method</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>PAY20250312</td>
+                                            <td>March 2025</td>
+                                            <td>Scheduled: 30 Mar 2025</td>
+                                            <td>KES 45,600</td>
+                                            <td>Bank Transfer</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>PAY20250228</td>
+                                            <td>February 2025</td>
+                                            <td>28 Feb 2025</td>
+                                            <td>KES 42,250</td>
+                                            <td>Bank Transfer</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Download Receipt">
+                                                    <i class="fas fa-download"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>PAY20250131</td>
+                                            <td>January 2025</td>
+                                            <td>31 Jan 2025</td>
+                                            <td>KES 44,800</td>
+                                            <td>Bank Transfer</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Download Receipt">
+                                                    <i class="fas fa-download"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>PAY20241231</td>
+                                            <td>December 2024</td>
+                                            <td>31 Dec 2024</td>
+                                            <td>KES 40,100</td>
+                                            <td>Bank Transfer</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Download Receipt">
+                                                    <i class="fas fa-download"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>PAY20241130</td>
+                                            <td>November 2024</td>
+                                            <td>30 Nov 2024</td>
+                                            <td>KES 43,500</td>
+                                            <td>Bank Transfer</td>
+                                            <td><span class="status-badge completed">Completed</span></td>
+                                            <td>
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Download Receipt">
+                                                    <i class="fas fa-download"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="pagination">
+                                <button class="page-btn prev-btn" disabled>
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="page-btn active">1</button>
+                                <button class="page-btn">2</button>
+                                <button class="page-btn">3</button>
+                                <button class="page-btn next-btn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Details Modal -->
+            <div class="modal" id="paymentDetailsModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Payment Details</h3>
+                        <button class="close-modal" id="closePaymentModal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="payment-detail-section">
+                            <h4>February 2025 Payment</h4>
+                            <div class="detail-row">
+                                <span class="detail-label">Payment ID:</span>
+                                <span class="detail-value">PAY20250228</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Period:</span>
+                                <span class="detail-value">01 Feb 2025 - 28 Feb 2025</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Payment Date:</span>
+                                <span class="detail-value">28 Feb 2025</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Status:</span>
+                                <span class="detail-value"><span class="status-badge completed">Completed</span></span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Transaction ID:</span>
+                                <span class="detail-value">TRX-28022025-1234</span>
+                            </div>
+                        </div>
+
+                        <div class="payment-detail-section">
+                            <h4>Payment Breakdown</h4>
+                            <div class="detail-table-container">
+                                <table class="detail-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Base Earnings</td>
+                                            <td>KES 36,000</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Performance Bonus</td>
+                                            <td>KES 4,500</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Attendance Bonus</td>
+                                            <td>KES 2,000</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Fuel Reimbursements</td>
+                                            <td>KES 6,200</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Maintenance Reimbursements</td>
+                                            <td>KES 3,260</td>
+                                        </tr>
+                                        <tr class="deduction">
+                                            <td>Administrative Fee</td>
+                                            <td>-KES 1,800</td>
+                                        </tr>
+                                        <tr class="deduction">
+                                            <td>Driver App Subscription</td>
+                                            <td>-KES 910</td>
+                                        </tr>
+                                        <tr class="deduction">
+                                            <td>Withholding Tax</td>
+                                            <td>-KES 7,000</td>
+                                        </tr>
+                                        <tr class="total">
+                                            <td>Total Payment</td>
+                                            <td>KES 42,250</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="payment-detail-section">
+                            <h4>Payment Method</h4>
+                            <div class="detail-row">
+                                <span class="detail-label">Method:</span>
+                                <span class="detail-value">Bank Transfer</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Bank:</span>
+                                <span class="detail-value">Equity Bank</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Account:</span>
+                                <span class="detail-value">XXXX-XXXX-1234</span>
+                            </div>
+                        </div>
+
+                        <div class="modal-actions">
+                            <button class="secondary-btn" id="downloadPaymentReceipt">
+                                <i class="fas fa-download"></i> Download Receipt
+                            </button>
+                            <button class="primary-btn" id="reportPaymentIssue">
+                                <i class="fas fa-flag"></i> Report Issue
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expense Details Modal -->
+            <div class="modal" id="expenseDetailsModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Expense Details</h3>
+                        <button class="close-modal" id="closeExpenseModal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="expense-detail-section">
+                            <h4>Fuel Expense</h4>
+                            <div class="detail-row">
+                                <span class="detail-label">Date:</span>
+                                <span class="detail-value">10 Mar 2025</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Amount:</span>
+                                <span class="detail-value">KES 5,800</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Liters:</span>
+                                <span class="detail-value">58.00 L</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Fuel Station:</span>
+                                <span class="detail-value">Shell Westlands</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Odometer Reading:</span>
+                                <span class="detail-value">45,678 km</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Reimbursement Status:</span>
+                                <span class="detail-value"><span class="status-badge approved">Approved</span></span>
+                            </div>
+                        </div>
+
+                        <div class="expense-detail-section">
+                            <h4>Receipt</h4>
+                            <div class="receipt-container">
+                                <img src="https://via.placeholder.com/600x400" alt="Receipt for fuel expense"
+                                    class="receipt-image">
+                            </div>
+                        </div>
+
+                        <div class="expense-detail-section">
+                            <h4>Notes</h4>
+                            <p class="expense-notes">Full tank refill before morning route. Fuel price was KES 100 per
+                                liter.</p>
+                        </div>
+
+                        <div class="modal-actions">
+                            <button class="secondary-btn" id="downloadExpenseReceipt">
+                                <i class="fas fa-download"></i> Download Receipt
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                            alt="Safiri by Citrus Logo" class="footer-logo-img">
+                        <p>Smart. Safe. Seamless.</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <p>Connect with us</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                    <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                        Website</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="earnings_&_payments.js"></script>
+</body>
+
+</html>

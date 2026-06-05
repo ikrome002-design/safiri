@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Tracking - Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="transport_tracking.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <a
+                href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                    alt="Safiri by Citrus Logo" class="logo">
+            </a>
+        </div>
+
+        <div class="header-right">
+            <!-- Notification Icon -->
+            <div class="notification-icon" id="notification-toggle">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+
+            <!-- User Profile -->
+            <div class="user-profile" id="profile-toggle">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                    alt="User Profile" class="profile-image">
+                <span class="profile-name">Jane Doe</span>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notifications-popup">
+                <div class="notifications-header">
+                    <h3>Notifications</h3>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Notifications/notifications.html"
+                        class="view-all">View All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-bus"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Your bus is approaching pickup location (5 minutes away)</p>
+                            <span class="notification-time">Just now</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Route change alert: Bus will take alternative route due to traffic</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Lisa has boarded the bus</p>
+                            <span class="notification-time">15 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Weather alert: Heavy rain might cause slight delays</p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Tomorrow's pickup time adjusted to 7:15 AM</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Popup -->
+            <div class="profile-popup" id="profile-popup">
+                <div class="profile-popup-header">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                        alt="User Profile" class="popup-profile-image">
+                    <div>
+                        <h3>Jane Doe</h3>
+                        <p>jane.doe@example.com</p>
+                    </div>
+                </div>
+                <ul class="profile-popup-menu">
+                    <li><a href="#"><i class="fas fa-user"></i> My Profile</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                    <li><a href="#"><i class="fas fa-history"></i> Activity History</a></li>
+                    <li><a href="#"><i class="fas fa-question-circle"></i> Help & Support</a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Landing Page/landing_page.html"><i
+                                class="fas fa-sign-out-alt"></i> Log Out</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <div class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html"><i
+                                class="fas fa-tachometer-alt"></i> <span>Dashboard</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html"><i
+                                class="fas fa-user-cog"></i> <span>Account Management</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Student Management/student_management.html"><i
+                                class="fas fa-user-graduate"></i> <span>Student Management</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Subscription/transport_subscription.html"><i
+                                class="fas fa-ticket-alt"></i> <span>Transport Subscription</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Payments & Billing/payments_&_billing.html"><i
+                                class="fas fa-credit-card"></i> <span>Payments & Billing</span></a></li>
+                    <li class="active"><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Tracking/transport_tracking.html"><i
+                                class="fas fa-map-marker-alt"></i> <span>Transport Tracking</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Attendance Management/attendance_management.html"><i
+                                class="fas fa-clipboard-check"></i> <span>Attendance Management</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Communication Center/communication_center.html"><i
+                                class="fas fa-comments"></i> <span>Communication Center</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Ride Verification/ride_verification.html"><i
+                                class="fas fa-check-circle"></i> <span>Ride Verification</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Reports & Analytics/reports_&_analytics.html"><i
+                                class="fas fa-chart-bar"></i> <span>Reports & Analytics</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Language & Accessibility/language_&_accessibility.html"><i
+                                class="fas fa-language"></i> <span>Language & Accessibility</span></a></li>
+                    <li><a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Support & Help/support_&_help.html"><i
+                                class="fas fa-question-circle"></i> <span>Support & Help</span></a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Transport Tracking</h1>
+                <p class="date-time" id="current-date-time">Thursday, 13 March 2025 | 10:45 AM</p>
+            </div>
+
+            <!-- Student & Vehicle Selection -->
+            <div class="tracking-filters">
+                <div class="filter-group">
+                    <label for="student-select">Select Student:</label>
+                    <select id="student-select" class="filter-select">
+                        <option value="all">All Students</option>
+                        <option value="lisa">Lisa Doe</option>
+                        <option value="james">James Doe</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="vehicle-select">Select Vehicle:</label>
+                    <select id="vehicle-select" class="filter-select">
+                        <option value="bus001">Bus 001 - Morning Route</option>
+                        <option value="bus002">Bus 002 - Afternoon Route</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="date-select">View Date:</label>
+                    <input type="date" id="date-select" class="filter-select" value="2025-03-13">
+                </div>
+            </div>
+
+            <!-- Live Tracking Section -->
+            <section class="tracking-section">
+                <h2>Live Bus Location</h2>
+                <div class="map-container">
+                    <div id="tracking-map"></div>
+                    <div class="map-controls">
+                        <button id="zoom-in" class="map-control-btn"><i class="fas fa-plus"></i></button>
+                        <button id="zoom-out" class="map-control-btn"><i class="fas fa-minus"></i></button>
+                        <button id="refresh-location" class="map-control-btn"><i class="fas fa-sync-alt"></i></button>
+                        <button id="center-map" class="map-control-btn"><i class="fas fa-crosshairs"></i></button>
+                    </div>
+                    <div class="map-info">
+                        <div class="info-item">
+                            <span class="info-label">Current Speed:</span>
+                            <span class="info-value">32 km/h</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Last Updated:</span>
+                            <span class="info-value">Just now</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ETA Section -->
+            <div class="info-card-container">
+                <section class="info-card">
+                    <h2>ETA Updates</h2>
+                    <div class="eta-info">
+                        <div class="eta-item">
+                            <div class="eta-icon"><i class="fas fa-arrow-circle-up"></i></div>
+                            <div class="eta-details">
+                                <h3>Pickup ETA</h3>
+                                <p class="eta-time">07:35 AM</p>
+                                <div class="eta-meta">
+                                    <span><i class="fas fa-road"></i> 1.2 km away</span>
+                                    <span><i class="fas fa-clock"></i> 5 min remaining</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="eta-item">
+                            <div class="eta-icon"><i class="fas fa-arrow-circle-down"></i></div>
+                            <div class="eta-details">
+                                <h3>Drop-off ETA</h3>
+                                <p class="eta-time">08:15 AM</p>
+                                <div class="eta-meta">
+                                    <span><i class="fas fa-road"></i> 4.5 km to school</span>
+                                    <span><i class="fas fa-stop-circle"></i> 2 stops remaining</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 40%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="eta-notes">
+                        <i class="fas fa-info-circle"></i>
+                        <p>ETA adjusted for current traffic conditions. Weather: Light rain expected.</p>
+                    </div>
+                </section>
+
+                <!-- Student Status Section -->
+                <section class="info-card">
+                    <h2>Student Status</h2>
+                    <div class="student-status-container">
+                        <div class="student-status-item">
+                            <img src="/api/placeholder/80/80" alt="Lisa Doe" class="student-status-image">
+                            <div class="student-status-info">
+                                <h3>Lisa Doe</h3>
+                                <span class="status-badge ongoing">In Transit</span>
+                                <p class="status-text">Boarded at 07:35 AM</p>
+                                <div class="status-details">
+                                    <span><i class="fas fa-check-circle"></i> Attendance Confirmed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-status-item">
+                            <img src="/api/placeholder/80/80" alt="James Doe" class="student-status-image">
+                            <div class="student-status-info">
+                                <h3>James Doe</h3>
+                                <span class="status-badge pending">Not Started</span>
+                                <p class="status-text">Pickup scheduled for 07:55 AM</p>
+                                <div class="status-details">
+                                    <span><i class="fas fa-clock"></i> Waiting for pickup</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Alerts Section -->
+            <section class="tracking-section">
+                <h2>Arrival/Departure Alerts</h2>
+                <div class="alerts-container">
+                    <div class="alerts-settings">
+                        <h3>Alert Preferences</h3>
+                        <div class="alert-preference">
+                            <label>
+                                <input type="checkbox" checked> Bus Approaching (5 min before)
+                            </label>
+                        </div>
+                        <div class="alert-preference">
+                            <label>
+                                <input type="checkbox" checked> Bus Arrived
+                            </label>
+                        </div>
+                        <div class="alert-preference">
+                            <label>
+                                <input type="checkbox" checked> Student Boarded
+                            </label>
+                        </div>
+                        <div class="alert-preference">
+                            <label>
+                                <input type="checkbox" checked> Nearing Destination
+                            </label>
+                        </div>
+                        <div class="alert-preference">
+                            <label>
+                                <input type="checkbox" checked> Student Alighted
+                            </label>
+                        </div>
+                        <div class="alert-method">
+                            <h4>Alert Methods:</h4>
+                            <div class="method-option">
+                                <label>
+                                    <input type="checkbox" checked> In-App
+                                </label>
+                            </div>
+                            <div class="method-option">
+                                <label>
+                                    <input type="checkbox" checked> SMS
+                                </label>
+                            </div>
+                            <div class="method-option">
+                                <label>
+                                    <input type="checkbox" checked> Email
+                                </label>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary save-preferences">Save Preferences</button>
+                    </div>
+                    <div class="recent-alerts">
+                        <h3>Recent Alerts</h3>
+                        <div class="alert-item">
+                            <div class="alert-icon"><i class="fas fa-bus"></i></div>
+                            <div class="alert-content">
+                                <p>Bus approaching pickup location</p>
+                                <span class="alert-time">Today, 07:30 AM</span>
+                            </div>
+                        </div>
+                        <div class="alert-item">
+                            <div class="alert-icon"><i class="fas fa-user-check"></i></div>
+                            <div class="alert-content">
+                                <p>Lisa boarded the bus</p>
+                                <span class="alert-time">Today, 07:35 AM</span>
+                            </div>
+                        </div>
+                        <div class="alert-item">
+                            <div class="alert-icon"><i class="fas fa-route"></i></div>
+                            <div class="alert-content">
+                                <p>Route changed due to traffic</p>
+                                <span class="alert-time">Today, 07:42 AM</span>
+                            </div>
+                        </div>
+                        <div class="alert-item">
+                            <div class="alert-icon"><i class="fas fa-school"></i></div>
+                            <div class="alert-content">
+                                <p>Approaching school (5 minutes away)</p>
+                                <span class="alert-time">Today, 08:10 AM</span>
+                            </div>
+                        </div>
+                        <div class="alert-item">
+                            <div class="alert-icon"><i class="fas fa-door-open"></i></div>
+                            <div class="alert-content">
+                                <p>Lisa alighted at school</p>
+                                <span class="alert-time">Today, 08:15 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trip History Section -->
+            <section class="tracking-section">
+                <h2>Trip History</h2>
+                <div class="history-tabs">
+                    <button class="history-tab active" data-tab="today">Today's Trips</button>
+                    <button class="history-tab" data-tab="week">Weekly Report</button>
+                    <button class="history-tab" data-tab="month">Monthly Summary</button>
+                </div>
+                <div class="history-content">
+                    <div class="history-tab-content active" id="today-content">
+                        <div class="trip-card">
+                            <div class="trip-header">
+                                <h3>Morning Pickup - Lisa</h3>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <div class="trip-details">
+                                <div class="trip-detail-item">
+                                    <span class="label">Pickup Time:</span>
+                                    <span class="value">07:35 AM</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Drop-off Time:</span>
+                                    <span class="value">08:15 AM</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Driver:</span>
+                                    <span class="value">Michael Johnson</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Vehicle:</span>
+                                    <span class="value">Bus 001 (KBZ 123X)</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Total Distance:</span>
+                                    <span class="value">8.2 km</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Journey Time:</span>
+                                    <span class="value">40 minutes</span>
+                                </div>
+                            </div>
+                            <div class="trip-actions">
+                                <button class="btn btn-outline"><i class="fas fa-map"></i> View Route</button>
+                                <button class="btn btn-outline"><i class="fas fa-download"></i> Download</button>
+                            </div>
+                        </div>
+                        <div class="trip-card">
+                            <div class="trip-header">
+                                <h3>Morning Pickup - James</h3>
+                                <span class="status-badge pending">Scheduled</span>
+                            </div>
+                            <div class="trip-details">
+                                <div class="trip-detail-item">
+                                    <span class="label">Pickup Time:</span>
+                                    <span class="value">07:55 AM (Estimated)</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Drop-off Time:</span>
+                                    <span class="value">08:35 AM (Estimated)</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Driver:</span>
+                                    <span class="value">Michael Johnson</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Vehicle:</span>
+                                    <span class="value">Bus 001 (KBZ 123X)</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Total Distance:</span>
+                                    <span class="value">7.8 km (Estimated)</span>
+                                </div>
+                                <div class="trip-detail-item">
+                                    <span class="label">Journey Time:</span>
+                                    <span class="value">40 minutes (Estimated)</span>
+                                </div>
+                            </div>
+                            <div class="trip-actions">
+                                <button class="btn btn-outline"><i class="fas fa-map"></i> View Route</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="history-tab-content" id="week-content">
+                        <div class="weekly-summary">
+                            <h3>Week of March 10 - March 16, 2025</h3>
+                            <div class="summary-stats">
+                                <div class="stat-item">
+                                    <span class="stat-value">8</span>
+                                    <span class="stat-label">Total Trips</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">7</span>
+                                    <span class="stat-label">Completed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">1</span>
+                                    <span class="stat-label">Pending</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">0</span>
+                                    <span class="stat-label">Missed</span>
+                                </div>
+                            </div>
+                            <div class="weekly-chart">
+                                <canvas id="weeklyTripsChart"></canvas>
+                            </div>
+                            <div class="weekly-trip-list">
+                                <!-- Weekly trips would be listed here -->
+                                <p class="placeholder-text">Select a day from the chart to view trip details</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="history-tab-content" id="month-content">
+                        <div class="monthly-summary">
+                            <h3>March 2025</h3>
+                            <div class="summary-stats">
+                                <div class="stat-item">
+                                    <span class="stat-value">42</span>
+                                    <span class="stat-label">Total Trips</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">39</span>
+                                    <span class="stat-label">Completed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">3</span>
+                                    <span class="stat-label">Missed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">93%</span>
+                                    <span class="stat-label">On-Time Rate</span>
+                                </div>
+                            </div>
+                            <div class="monthly-chart">
+                                <canvas id="monthlyTripsChart"></canvas>
+                            </div>
+                            <button class="btn btn-primary download-report">Download Monthly Report</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Communication Section -->
+            <section class="tracking-section">
+                <h2>Quick Communication</h2>
+                <div class="communication-cards">
+                    <div class="communication-card">
+                        <div class="comm-icon"><i class="fas fa-phone-alt"></i></div>
+                        <h3>Contact Driver</h3>
+                        <p>Michael Johnson</p>
+                        <button class="btn btn-primary"><i class="fas fa-phone"></i> Call</button>
+                        <button class="btn btn-outline"><i class="fas fa-comment-alt"></i> Message</button>
+                    </div>
+                    <div class="communication-card">
+                        <div class="comm-icon"><i class="fas fa-school"></i></div>
+                        <h3>Contact School</h3>
+                        <p>Greenview Academy</p>
+                        <button class="btn btn-primary"><i class="fas fa-phone"></i> Call</button>
+                        <button class="btn btn-outline"><i class="fas fa-envelope"></i> Email</button>
+                    </div>
+                    <div class="communication-card">
+                        <div class="comm-icon"><i class="fas fa-exclamation-circle"></i></div>
+                        <h3>Emergency Contacts</h3>
+                        <p>Safety & Support Team</p>
+                        <button class="btn btn-danger"><i class="fas fa-exclamation-triangle"></i> Emergency</button>
+                        <button class="btn btn-outline"><i class="fas fa-info-circle"></i> Help</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank">citruslabs.co.ke</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+    <script src="transport_tracking.js"></script>
+
+
+
+</body>
+
+</html>

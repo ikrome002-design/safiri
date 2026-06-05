@@ -1,0 +1,1337 @@
+/*
+ * Safiri by Citrus - Financial Reporting CSS
+ * 
+ * This file contains custom styles for the financial reporting page.
+ * Following the brand identity guidelines with primary colors:
+ * - Primary: Deep Blue (#1A73E8)
+ * - Secondary: Soft Yellow (#FFC107)
+ * - Accent: Fresh Green (#4CAF50)
+ * - Neutral: Light Gray (#F5F5F5)
+ */
+
+/* ========== PAGE HEADER ========== */
+.page-header {
+    margin-bottom: 2rem;
+}
+
+/* ========== FILTER STYLES ========== */
+.date-filter {
+    display: flex;
+    align-items: center;
+}
+
+.date-filter label {
+    margin-right: 0.5rem;
+    font-weight: 500;
+}
+
+.filter-select, .date-input, .text-input {
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    font-family: 'Inter', sans-serif;
+}
+
+.filter-select:focus, .date-input:focus, .text-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.custom-date-range {
+    display: none;
+    align-items: center;
+    margin-left: 0.5rem;
+}
+
+.custom-date-range.visible {
+    display: flex;
+}
+
+.custom-date-range span {
+    margin: 0 0.5rem;
+}
+
+.apply-date-btn {
+    padding: 0.5rem 0.75rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.apply-date-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.filter-actions {
+    display: flex;
+    align-items: center;
+}
+
+.export-btn {
+    margin-left: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background-color: var(--neutral-color);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.export-btn i {
+    margin-right: 0.5rem;
+}
+
+.export-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    background-color: var(--neutral-color);
+    padding: 1rem;
+    border-radius: var(--border-radius-md);
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+}
+
+.filter-group label {
+    margin-right: 0.5rem;
+    font-weight: 500;
+}
+
+.apply-filter-btn, .reset-filter-btn {
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.apply-filter-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.apply-filter-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.reset-filter-btn {
+    background-color: white;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    margin-left: 0.5rem;
+}
+
+.reset-filter-btn:hover {
+    background-color: var(--neutral-color);
+}
+
+.chart-filters {
+    display: flex;
+    align-items: center;
+}
+
+/* ========== REVENUE CHART SECTION ========== */
+.revenue-chart-section {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+.chart-container {
+    height: 300px;
+    position: relative;
+}
+
+/* ========== TABLE STYLES ========== */
+.transaction-table-container, .balances-table-container, .invoice-table-container {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    overflow: auto;
+    max-height: 500px;
+    margin-bottom: 1rem;
+}
+
+.transaction-table, .balances-table, .invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transaction-table th, .balances-table th, .invoice-table th {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    text-align: left;
+    padding: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.transaction-table td, .balances-table td, .invoice-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.transaction-table tr:last-child td, .balances-table tr:last-child td, .invoice-table tr:last-child td {
+    border-bottom: none;
+}
+
+.transaction-table tr:hover td, .balances-table tr:hover td, .invoice-table tr:hover td {
+    background-color: rgba(26, 115, 232, 0.05);
+}
+
+.table-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.table-action-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: var(--border-radius-sm);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.table-action-btn:hover {
+    background-color: var(--neutral-color);
+    color: var(--primary-color);
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.status-badge.success {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--accent-color);
+}
+
+.status-badge.warning {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: var(--secondary-dark);
+}
+
+.status-badge.danger {
+    background-color: rgba(244, 67, 54, 0.1);
+    color: var(--danger-color);
+}
+
+.status-badge.info {
+    background-color: rgba(26, 115, 232, 0.1);
+    color: var(--primary-color);
+}
+
+/* ========== PAYMENT STATUS SUMMARY ========== */
+.payment-status-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.status-card {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-info h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.status-count {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.progress-circle {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-ring-circle-bg {
+    stroke: #e0e0e0;
+}
+
+.progress-ring-circle {
+    transform: rotate(-90deg);
+    transform-origin: center;
+    transition: stroke-dashoffset 0.5s;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ========== BULK ACTIONS ========== */
+.bulk-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.bulk-action-btn {
+    padding: 0.6rem 1.25rem;
+    background-color: white;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.bulk-action-btn i {
+    margin-right: 0.5rem;
+}
+
+.bulk-action-btn:hover {
+    background-color: rgba(26, 115, 232, 0.05);
+}
+
+/* ========== PAYMENT SETTLEMENTS SECTION ========== */
+.payment-settlements-section {
+    margin-bottom: 2rem;
+}
+
+.settlement-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.settlement-card {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.settlement-card h3 {
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.fee-details {
+    margin-bottom: 1.5rem;
+}
+
+.fee-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.fee-item.total {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-color);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.fee-label {
+    color: var(--text-secondary);
+}
+
+.fee-value {
+    font-weight: 500;
+}
+
+.fee-value.negative {
+    color: var(--danger-color);
+}
+
+.settlement-cycle {
+    margin-bottom: 1.5rem;
+}
+
+.cycle-indicator {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.cycle-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    position: relative;
+}
+
+.cycle-dot.completed {
+    background-color: var(--accent-color);
+}
+
+.cycle-dot.current {
+    background-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+.cycle-line {
+    flex: 1;
+    height: 2px;
+    background-color: #e0e0e0;
+}
+
+.cycle-line.completed {
+    background-color: var(--accent-color);
+}
+
+.cycle-labels {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cycle-label {
+    font-size: 0.8rem;
+    text-align: center;
+    width: 25%;
+    color: var(--text-secondary);
+}
+
+.cycle-label .date {
+    font-size: 0.75rem;
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--text-secondary);
+}
+
+.upcoming-settlement {
+    margin-bottom: 1.25rem;
+}
+
+.upcoming-settlement h4 {
+    margin-bottom: 0.75rem;
+}
+
+.settlement-date, .settlement-amount {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.settlement-date i, .settlement-amount i {
+    margin-right: 0.5rem;
+    width: 16px;
+}
+
+.view-settlement-history {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-weight: 500;
+}
+
+/* ========== SMS BILLING CARD ========== */
+.sms-billing-card {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.sms-billing-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.manage-sms-btn {
+    padding: 0.5rem 0.75rem;
+    background-color: var(--neutral-color);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.manage-sms-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.sms-usage {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.usage-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    flex: 1;
+}
+
+.usage-stat {
+    padding: 0.75rem;
+    background-color: var(--neutral-color);
+    border-radius: var(--border-radius-sm);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.stat-value {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.usage-progress {
+    flex: 1;
+    min-width: 250px;
+}
+
+.progress-label {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.progress-bar {
+    height: 6px;
+    background-color: #e0e0e0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: var(--primary-color);
+    border-radius: 3px;
+    transition: width 0.5s;
+}
+
+/* ========== UNPAID INVOICES SUMMARY ========== */
+.unpaid-invoices-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.5rem;
+}
+
+.summary-info h3 {
+    margin-bottom: 0.5rem;
+}
+
+.invoice-count {
+    color: var(--text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.total-amount {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.summary-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.action-btn {
+    padding: 0.6rem 1.25rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.action-btn i {
+    margin-right: 0.5rem;
+}
+
+.action-btn.primary {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.action-btn.primary:hover {
+    background-color: var(--primary-dark);
+}
+
+.action-btn.secondary {
+    background-color: white;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.action-btn.secondary:hover {
+    background-color: rgba(26, 115, 232, 0.05);
+}
+
+/* ========== EXPORT DATA SECTION ========== */
+.export-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.export-card {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.export-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.export-card h3 {
+    margin-bottom: 0.75rem;
+}
+
+.export-card p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.export-btn {
+    padding: 0.6rem 1.25rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    margin-bottom: 0.75rem;
+    width: 100%;
+    justify-content: center;
+}
+
+.export-btn i {
+    margin-right: 0.5rem;
+}
+
+.export-btn.excel, .export-btn.csv {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+}
+
+.export-btn.excel:hover, .export-btn.csv:hover {
+    background-color: rgba(76, 175, 80, 0.2);
+}
+
+.export-btn.pdf {
+    background-color: rgba(244, 67, 54, 0.1);
+    color: var(--danger-color);
+    border: 1px solid var(--danger-color);
+}
+
+.export-btn.pdf:hover {
+    background-color: rgba(244, 67, 54, 0.2);
+}
+
+.export-btn.custom {
+    background-color: rgba(26, 115, 232, 0.1);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.export-btn.custom:hover {
+    background-color: rgba(26, 115, 232, 0.2);
+}
+
+/* ========== MODAL STYLES ========== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-lg);
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.wide-modal {
+    max-width: 800px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.close-modal {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.close-modal:hover {
+    color: var(--text-primary);
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+/* Transaction Detail Modal */
+.transaction-detail-section {
+    margin-bottom: 1.5rem;
+}
+
+.transaction-detail-section h4 {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-table td {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.detail-table tr:last-child td {
+    border-bottom: none;
+}
+
+.detail-table td:first-child {
+    width: 40%;
+    color: var(--text-secondary);
+}
+
+.detail-table td:last-child {
+    font-weight: 500;
+}
+
+.total-row td {
+    padding-top: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.transaction-detail-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* Process Payment Modal */
+.payment-tabs, .payment-method-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.payment-tab, .payment-method-tab {
+    padding: 0.75rem 1.25rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    border-bottom: 2px solid transparent;
+}
+
+.payment-tab.active, .payment-method-tab.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+.payment-tab:hover, .payment-method-tab:hover {
+    background-color: var(--neutral-color);
+}
+
+.payment-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    font-family: 'Inter', sans-serif;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.saved-number-option, .save-card-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.saved-number-option input, .save-card-option input {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+.payment-summary {
+    background-color: var(--neutral-color);
+    border-radius: var(--border-radius-md);
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.payment-summary h4 {
+    margin-bottom: 1rem;
+}
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary-table td {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.summary-table tr:last-child td {
+    border-bottom: none;
+}
+
+.summary-table td:first-child {
+    color: var(--text-secondary);
+}
+
+.summary-table td:last-child {
+    text-align: right;
+    font-weight: 500;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.cancel-btn, .primary-btn, .secondary-btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.cancel-btn {
+    background-color: var(--neutral-color);
+    border: none;
+    color: var(--text-primary);
+}
+
+.cancel-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.primary-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.secondary-btn {
+    background-color: white;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.secondary-btn:hover {
+    background-color: rgba(26, 115, 232, 0.05);
+}
+
+.card-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.saved-cards {
+    margin-bottom: 1.5rem;
+}
+
+.saved-cards h4 {
+    margin-bottom: 1rem;
+}
+
+.card-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card-option {
+    display: flex;
+    align-items: center;
+}
+
+.card-option input {
+    margin-right: 0.75rem;
+    width: auto;
+}
+
+.card-option label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.card-option input:checked + label {
+    border-color: var(--primary-color);
+    background-color: rgba(26, 115, 232, 0.05);
+}
+
+.card-option label:hover {
+    background-color: var(--neutral-color);
+}
+
+.card-info i {
+    margin-right: 0.5rem;
+}
+
+.file-upload-info {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+/* Payment Confirmation Modal */
+.confirmation-icon {
+    font-size: 4rem;
+    color: var(--accent-color);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.confirmation-message {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.confirmation-message p {
+    margin-bottom: 0.5rem;
+}
+
+#confirmation-transaction-id {
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.confirmation-details {
+    margin-bottom: 1.5rem;
+}
+
+.confirmation-details h4 {
+    margin-bottom: 1rem;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Send Reminder Modal */
+.reminder-summary {
+    margin-bottom: 1.5rem;
+}
+
+.method-options {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.method-option {
+    display: flex;
+    align-items: center;
+}
+
+.method-option input {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+.message-preview {
+    margin-top: 1rem;
+    background-color: var(--neutral-color);
+    border-radius: var(--border-radius-md);
+    padding: 1.25rem;
+}
+
+.message-preview h4 {
+    margin-bottom: 0.75rem;
+}
+
+.preview-content p {
+    margin-bottom: 0.75rem;
+}
+
+/* Apply Discount Modal */
+.discount-summary {
+    margin-bottom: 1.5rem;
+}
+
+.discount-type-options {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.discount-type-option {
+    display: flex;
+    align-items: center;
+}
+
+.discount-type-option input {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+.input-suffix {
+    margin-left: 0.5rem;
+    font-weight: 500;
+}
+
+/* Export Options Modal */
+.export-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.export-option {
+    display: flex;
+    align-items: center;
+}
+
+.export-option input {
+    margin-right: 0.75rem;
+    width: auto;
+}
+
+.export-option label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.export-option i {
+    font-size: 1.5rem;
+    margin-right: 0.75rem;
+}
+
+.export-option i.fa-file-excel {
+    color: var(--accent-color);
+}
+
+.export-option i.fa-file-csv {
+    color: var(--primary-color);
+}
+
+.export-option i.fa-file-pdf {
+    color: var(--danger-color);
+}
+
+.custom-date-range-export {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.data-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.data-option {
+    display: flex;
+    align-items: center;
+}
+
+.data-option input {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+/* Custom Report Modal */
+.report-builder {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.custom-date-range-report {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.section-options, .filter-options {
+    margin-top: 1rem;
+}
+
+.section-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.section-option input {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+.report-preview {
+    background-color: var(--neutral-color);
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+}
+
+.report-preview h4 {
+    margin-bottom: 1rem;
+}
+
+.preview-panel {
+    background-color: white;
+    border-radius: var(--border-radius-sm);
+    padding: 1.5rem;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.preview-placeholder {
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.preview-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* ========== RESPONSIVE STYLES ========== */
+@media screen and (max-width: 992px) {
+    .revenue-chart-section {
+        height: auto;
+    }
+    
+    .report-builder {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .filter-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .filter-group {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+    
+    .filter-actions {
+        margin-top: 1rem;
+    }
+    
+    .status-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .status-percentage {
+        margin-top: 1rem;
+    }
+    
+    .payment-status-summary {
+        grid-template-columns: 1fr;
+    }
+    
+    .settlement-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .sms-usage {
+        flex-direction: column;
+    }
+    
+    .unpaid-invoices-summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .summary-actions {
+        margin-top: 1.5rem;
+    }
+    
+    .export-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .transaction-detail-actions {
+        flex-direction: column;
+    }
+    
+    .confirmation-actions {
+        flex-direction: column;
+    }
+    
+    .modal-content {
+        width: 95%;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .date-filter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .custom-date-range {
+        margin-left: 0;
+        margin-top: 1rem;
+        width: 100%;
+    }
+    
+    .custom-date-range input {
+        flex: 1;
+    }
+    
+    .card-details {
+        grid-template-columns: 1fr;
+    }
+    
+    .method-options {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .discount-type-options {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .data-options {
+        grid-template-columns: 1fr;
+    }
+}

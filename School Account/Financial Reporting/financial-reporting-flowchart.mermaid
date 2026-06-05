@@ -1,0 +1,79 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> H[Financial Reporting]
+    
+    %% Transaction History Section
+    H --> H1[Transaction History]
+    H1 --> H1a[View All Transactions]
+    H1a --> H1a1[Platform Payments]
+    H1a --> H1a2[External Payments]
+    H1a --> H1a3[Refunds]
+    
+    H1 --> H1b[Filter Transactions]
+    H1b --> H1b1[By Date Range]
+    H1b --> H1b2[By Payment Method]
+    H1b --> H1b3[By Parent/Student]
+    
+    H1 --> H1c[Transaction Details]
+    H1c --> H1c1[Payment Information]
+    H1c --> H1c2[Service Fee Breakdown]
+    H1c --> H1c3[SMS Billing]
+    
+    %% Outstanding Balances Section
+    H --> H2[Outstanding Balances]
+    H2 --> H2a[View Due Payments]
+    H2a --> H2a1[Overdue Payments]
+    H2a --> H2a2[Upcoming Payments]
+    
+    H2 --> H2b[Parent Payment Status]
+    H2b --> H2b1[Fully Paid]
+    H2b --> H2b2[Partially Paid]
+    H2b --> H2b3[Unpaid]
+    
+    H2 --> H2c[Take Actions]
+    H2c --> H2c1[Send Payment Reminders]
+    H2c --> H2c2[Mark as Paid]
+    H2c --> H2c3[Apply Discounts]
+    
+    %% Payment Settlements Section
+    H --> H3[Payment Settlements]
+    H3 --> H3a[Platform Fees Summary]
+    H3a --> H3a1[Service Fees Collected]
+    H3a --> H3a2[Subscription Fees Due]
+    
+    H3 --> H3b[Revenue Breakdown]
+    H3b --> H3b1[Total Transport Revenue]
+    H3b --> H3b2[Platform Fee Deductions]
+    H3b --> H3b3[Net School Earnings]
+    
+    H3 --> H3c[Settlement Schedule]
+    H3c --> H3c1[View Payment Cycle]
+    H3c --> H3c2[Upcoming Settlements]
+    H3c --> H3c3[Settlement History]
+    
+    %% Export Financial Data Section
+    H --> H4[Export Financial Data]
+    H4 --> H4a[Format Options]
+    H4a --> H4a1[Excel/CSV]
+    H4a --> H4a2[PDF]
+    
+    H4 --> H4b[Report Types]
+    H4b --> H4b1[Transaction Reports]
+    H4b --> H4b2[Revenue Reports]
+    H4b --> H4b3[Payment Status Reports]
+    
+    H4 --> H4c[Data Integration]
+    H4c --> H4c1[Accounting Software]
+    H4c --> H4c2[School ERP]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class H subNode;
+    class H1,H2,H3,H4 actionNode;
+    class H1a,H1b,H1c,H2a,H2b,H2c,H3a,H3b,H3c,H4a,H4b,H4c optionNode;

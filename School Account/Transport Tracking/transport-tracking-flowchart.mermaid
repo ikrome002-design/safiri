@@ -1,0 +1,87 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> I[Transport Tracking]
+    
+    %% Live GPS Monitoring Section
+    I --> I1[Live GPS Monitoring]
+    I1 --> I1a[Real-time Map View]
+    I1a --> I1a1[Active Vehicles]
+    I1a --> I1a2[Route Visualization]
+    I1a --> I1a3[Traffic Conditions]
+    
+    I1 --> I1b[Vehicle Status]
+    I1b --> I1b1[En Route]
+    I1b --> I1b2[At Pickup/Drop-off]
+    I1b --> I1b3[Completed Trips]
+    I1b --> I1b4[Delayed Vehicles]
+    
+    I1 --> I1c[Trip Details]
+    I1c --> I1c1[Vehicle Information]
+    I1c --> I1c2[Driver Information]
+    I1c --> I1c3[Student Manifest]
+    I1c --> I1c4[ETA Information]
+    
+    %% Arrival/Departure Logs Section
+    I --> I2[Arrival/Departure Logs]
+    I2 --> I2a[Daily Trip Records]
+    I2a --> I2a1[Morning Pickups]
+    I2a --> I2a2[School Arrivals]
+    I2a --> I2a3[Afternoon Departures]
+    I2a --> I2a4[Home Drop-offs]
+    
+    I2 --> I2b[Student Attendance]
+    I2b --> I2b1[Present Students]
+    I2b --> I2b2[Absent Students]
+    I2b --> I2b3[Parent-notified Absences]
+    
+    I2 --> I2c[Transport Punctuality]
+    I2c --> I2c1[On-time Performance]
+    I2c --> I2c2[Delay Reports]
+    I2c --> I2c3[Schedule Adherence]
+    
+    %% Send Custom Notifications Section
+    I --> I3[Send Custom Notifications]
+    I3 --> I3a[Notification Templates]
+    I3a --> I3a1[Route Changes]
+    I3a --> I3a2[Schedule Updates]
+    I3a --> I3a3[Weather Alerts]
+    
+    I3 --> I3b[Target Recipients]
+    I3b --> I3b1[All Parents]
+    I3b --> I3b2[Route-specific Parents]
+    I3b --> I3b3[Specific Drivers]
+    
+    I3 --> I3c[Delivery Methods]
+    I3c --> I3c1[In-app Notification]
+    I3c --> I3c2[SMS Alert]
+    I3c --> I3c3[Email Notification]
+    
+    %% Emergency Alerts Section
+    I --> I4[Emergency Alerts]
+    I4 --> I4a[Alert Types]
+    I4a --> I4a1[Vehicle Breakdown]
+    I4a --> I4a2[Traffic Incident]
+    I4a --> I4a3[Medical Emergency]
+    I4a --> I4a4[Route Diversion]
+    
+    I4 --> I4b[Alert Actions]
+    I4b --> I4b1[Send Parent Notifications]
+    I4b --> I4b2[Contact Emergency Services]
+    I4b --> I4b3[Dispatch Backup Vehicle]
+    
+    I4 --> I4c[Emergency Response]
+    I4c --> I4c1[Incident Documentation]
+    I4c --> I4c2[Resolution Tracking]
+    I4c --> I4c3[Parent Follow-up]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class I subNode;
+    class I1,I2,I3,I4 actionNode;
+    class I1a,I1b,I1c,I2a,I2b,I2c,I3a,I3b,I3c,I4a,I4b,I4c optionNode;

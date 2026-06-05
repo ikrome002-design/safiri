@@ -1,0 +1,67 @@
+flowchart TD
+    A[Landing Page] --> B[Login]
+    A --> C[About Safiri]
+    A --> D[Contact Support]
+    A --> E[FAQ Section]
+    
+    B --> F[Dashboard]
+    
+    F --> G[Profile Management]
+    F --> H[Trip Management]
+    F --> I[Student Management]
+    F --> J[Communication Center]
+    F --> K[Earnings & Payments]
+    F --> L[Vehicle Management]
+    F --> M[Support & Help]
+    
+    G --> G1[Personal Details]
+    G --> G2[Contact Information]
+    G --> G3[Emergency Contacts]
+    G --> G4[Photo Update]
+    
+    H --> H1[View Today's Schedule]
+    H --> H2[Route Navigation]
+    H --> H3[Trip Start/Complete]
+    H --> H4[Trip History]
+    H --> H5[Incident Reports]
+    
+    I --> I1[Student List]
+    I --> I2[Attendance Marking]
+    I --> I3[QR/PIN Verification]
+    I --> I4[Absentee Tracking]
+    
+    J --> J1[School Admin Chat]
+    J --> J2[Parent Messages]
+    J --> J3[Route Group Chat]
+    J --> J4[Emergency Alerts]
+    
+    K --> K1[Trip Earnings]
+    K --> K2[Reimbursement Requests]
+    K --> K3[Expense Tracking]
+    K --> K4[Payment History]
+    
+    L --> L1[Assigned Vehicle Details]
+    L --> L2[Vehicle Condition Reports]
+    L --> L3[Maintenance Alerts]
+    L --> L4[Fuel Tracking]
+    
+    M --> M1[Live Chat Support]
+    M --> M2[Help Center/FAQs]
+    M --> M3[Tutorial Videos]
+    M --> M4[Emergency Contacts]
+    
+    %% Adding response flows
+    H3 --> I2
+    H3 --> I3
+    I3 --> J4
+    H5 --> J4
+    H1 --> H2
+    H2 --> H3
+    
+    classDef primary fill:#4682B4,stroke:#333,stroke-width:1px,color:white;
+    classDef secondary fill:#90EE90,stroke:#333,stroke-width:1px,color:black;
+    classDef tertiary fill:#FFD700,stroke:#333,stroke-width:1px,color:black;
+    
+    class A,F primary;
+    class G,H,I,J,K,L,M secondary;
+    class G1,G2,G3,G4,H1,H2,H3,H4,H5,I1,I2,I3,I4,J1,J2,J3,J4,K1,K2,K3,K4,L1,L2,L3,L4,M1,M2,M3,M4 tertiary;

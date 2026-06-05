@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Support - Safiri by Citrus</title>
+    <meta name="description" content="Contact our dedicated support team for questions, technical assistance, or feedback about the Safiri by Citrus school transportation platform.">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Font imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="contact_support.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-container">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">Home</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Learn More\learn_more.html">Learn More</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Log In\log_in.html">Log In</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Support</h1>
+                <p class="tagline">We're Here to Help, Every Step of the Way</p>
+                <p class="hero-description">At Safiri by Citrus, we believe that clear communication is key to a smart, safe, and seamless experience. Whether you have questions, need technical assistance, or want to share your feedback, our dedicated support team is ready to assist you. Explore our comprehensive support channels below and reach out with confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Info Layout -->
+    <section class="contact-layout">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form Section -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2>Get in Touch</h2>
+                        <p>Fill out our simple contact form for any inquiries, support requests, or feedback:</p>
+                        
+                        <form id="contact-form" class="support-form">
+                            <div class="form-group">
+                                <label for="name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number (Optional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="technical">Technical Support</option>
+                                    <option value="billing">Billing Question</option>
+                                    <option value="onboarding">School Onboarding</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <label for="privacy">I agree to the <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a> <span class="required">*</span></label>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary submit-btn">
+                                <span>Submit Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        
+                        <div id="form-success" class="form-success hidden">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for contacting us. We've received your message and will respond within 24 hours.</p>
+                            <button class="btn-secondary" id="send-another">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information Section -->
+                <div class="contact-info-section">
+                    <!-- Support Channels -->
+                    <div class="info-card support-channels">
+                        <h2>Support Channels</h2>
+                        <div class="channel-container">
+                            <div class="channel-item">
+                                <div class="channel-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <h3>Email Support</h3>
+                                    <p>Send your support requests to <a href="mailto:support@citruslabs.co.ke">support@citruslabs.co.ke</a>. We are committed to responding within 24 hours.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="channel-item">
+                                <div class="channel-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <h3>Phone Support</h3>
+                                    <p>Call us at <a href="tel:+254112400000">+254 112 400 000</a> during our support hours: Monday to Friday, 8 AM – 5 PM EAT.</p>
+                                    <button class="btn-secondary callback-btn">
+                                        <i class="fas fa-phone"></i>
+                                        <span>Request Callback</span>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="channel-item">
+                                <div class="channel-icon">
+                                    <i class="fas fa-ticket-alt"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <h3>Support Ticket System</h3>
+                                    <p>Create a new support ticket or track an existing one through our online portal.</p>
+                                    <div class="ticket-buttons">
+                                        <button class="btn-secondary" id="new-ticket-btn">
+                                            <i class="fas fa-plus-circle"></i>
+                                            <span>New Ticket</span>
+                                        </button>
+                                        <button class="btn-secondary" id="track-ticket-btn">
+                                            <i class="fas fa-search"></i>
+                                            <span>Track Ticket</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="channel-item">
+                                <div class="channel-icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <h3>Help Center</h3>
+                                    <p>Visit our Help Center for interactive tutorials, FAQs, and troubleshooting guides to get instant answers.</p>
+                                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Help Center\help_center.html" class="btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Visit Help Center</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Operating Hours -->
+                    <div class="info-card operating-hours">
+                        <h2>Operating Hours</h2>
+                        <div class="hours-container">
+                            <div class="hours-item">
+                                <div class="day">Monday - Friday</div>
+                                <div class="time">8:00 AM - 5:00 PM EAT</div>
+                            </div>
+                            <div class="hours-item">
+                                <div class="day">Saturday</div>
+                                <div class="time">9:00 AM - 1:00 PM EAT</div>
+                            </div>
+                            <div class="hours-item">
+                                <div class="day">Sunday</div>
+                                <div class="time">Closed</div>
+                            </div>
+                        </div>
+                        <div class="note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>For urgent matters outside these hours, please email us at <a href="mailto:support@citruslabs.co.ke">support@citruslabs.co.ke</a> with "URGENT" in the subject line.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Contact Sections -->
+    <section class="additional-contact">
+        <div class="container">
+            <!-- General Inquiries -->
+            <div class="contact-category">
+                <div class="category-header">
+                    <h2>General Inquiries</h2>
+                    <p>Have a question about our services or need more information? We're here to help.</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <h3>Information Requests</h3>
+                        <p>For detailed information about our platform and its features, please email us at <a href="mailto:info@citruslabs.co.ke">info@citruslabs.co.ke</a> or use the contact form above.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-box-open"></i>
+                        </div>
+                        <h3>Product Inquiries</h3>
+                        <p>Learn more about how Safiri by Citrus can transform school transportation. Reach out to request product demos, brochures, and in-depth details about our innovative web app.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Partnership Information</h3>
+                        <p>Interested in collaborating with us? Contact our partnerships team at <a href="mailto:partners@citruslabs.co.ke">partners@citruslabs.co.ke</a> to discuss opportunities and learn how you can join the Safiri by Citrus network.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Feedback System -->
+            <div class="contact-category">
+                <div class="category-header">
+                    <h2>Feedback System</h2>
+                    <p>Your insights help us improve our services and platform.</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Suggestion Box</h3>
+                        <p>Share your ideas and suggestions through our online suggestion box to help enhance our platform.</p>
+                        <button class="btn-secondary suggestion-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Share a Suggestion</span>
+                        </button>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-comment-alt"></i>
+                        </div>
+                        <h3>Platform Feedback</h3>
+                        <p>Tell us about your experience with Safiri by Citrus by submitting your feedback directly on our feedback page. We review every comment to drive continuous improvement.</p>
+                        <button class="btn-secondary feedback-btn">
+                            <i class="fas fa-comment-dots"></i>
+                            <span>Submit Feedback</span>
+                        </button>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Feature Requests</h3>
+                        <p>Looking for a specific feature? Submit your request through our dedicated feature request form, and we'll consider it for future updates.</p>
+                        <button class="btn-secondary feature-btn">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Request Feature</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- School-Related Contact -->
+            <div class="contact-category">
+                <div class="category-header">
+                    <h2>School-Related Contact</h2>
+                    <p>If you're a school administrator or educator seeking specific information on integrating Safiri by Citrus into your institution, we're here to support you.</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3>School Inquiries</h3>
+                        <p>For questions regarding school partnerships, transport logistics, or integration details, contact our school support team at <a href="mailto:schoolsupport@citruslabs.co.ke">schoolsupport@citruslabs.co.ke</a>.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-search-location"></i>
+                        </div>
+                        <h3>School Finder</h3>
+                        <p>Use our interactive School Finder tool on the website to locate partner schools in your area and explore the transport services they offer.</p>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Partnered Schools\partnered_schools.html" class="btn-secondary">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Find Schools</span>
+                        </a>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bus"></i>
+                        </div>
+                        <h3>Transport Information</h3>
+                        <p>For comprehensive details on route schedules, safety protocols, and transport options for schools, visit our School Transport Information section or reach out to our school liaison.</p>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\How It Works\how_it_works.html" class="btn-secondary">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Transport Info</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Business Inquiries -->
+            <div class="contact-category">
+                <div class="category-header">
+                    <h2>Business Inquiries</h2>
+                    <p>For sales, media, and onboarding information, our business team is ready to assist.</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Sales Inquiries</h3>
+                        <p>Contact our sales team at <a href="mailto:sales@citruslabs.co.ke">sales@citruslabs.co.ke</a> for detailed information on pricing, subscription plans, and partnership opportunities.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>School Onboarding Info</h3>
+                        <p>Interested in bringing Safiri by Citrus to your school? Email our onboarding specialists at <a href="mailto:onboarding@citruslabs.co.ke">onboarding@citruslabs.co.ke</a> for a step-by-step guide and personalized consultation.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3>Media Contact</h3>
+                        <p>For press and media inquiries, please reach out to our communications team at <a href="mailto:media@citruslabs.co.ke">media@citruslabs.co.ke</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our support process:</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How quickly will I receive a response to my inquiry?</h3>
+                        <div class="toggle-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We strive to respond to all inquiries within 24 hours during business days. For urgent matters, please call our customer support line or mark your email as "URGENT" in the subject line.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What information should I include in my support request?</h3>
+                        <div class="toggle-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To help us assist you more efficiently, please include:</p>
+                        <ul>
+                            <li>Your full name and contact information</li>
+                            <li>Your account email address</li>
+                            <li>A detailed description of your issue or question</li>
+                            <li>Screenshots or error messages (if applicable)</li>
+                            <li>Steps you've already taken to resolve the issue</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does the support ticket system work?</h3>
+                        <div class="toggle-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our support ticket system allows you to submit, track, and manage your support requests in one place. After submitting a ticket, you'll receive a confirmation email with a unique ticket number. You can use this number to check the status of your request at any time through our online portal. Our support team will update the ticket with responses and resolution steps, keeping you informed throughout the process.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How can I escalate an urgent issue?</h3>
+                        <div class="toggle-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For urgent issues requiring immediate attention:</p>
+                        <ol>
+                            <li>Call our support hotline at +254 112 400 000 during business hours</li>
+                            <li>If after hours, email support@citruslabs.co.ke with "URGENT" in the subject line</li>
+                            <li>If you have an existing ticket, you can request escalation by replying to your ticket email with "ESCALATE REQUEST" in the subject line</li>
+                        </ol>
+                        <p>Our team prioritizes urgent issues and will respond as quickly as possible.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are your typical response times for different inquiries?</h3>
+                        <div class="toggle-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our typical response times are:</p>
+                        <ul>
+                            <li><strong>Critical issues:</strong> 1-2 hours during business hours</li>
+                            <li><strong>Technical support:</strong> 4-8 hours</li>
+                            <li><strong>General inquiries:</strong> 24 hours</li>
+                            <li><strong>Feature requests:</strong> 2-3 business days</li>
+                            <li><strong>Feedback:</strong> 2-3 business days with acknowledgment</li>
+                        </ul>
+                        <p>These times may vary depending on the complexity of the issue and current support volume.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-more">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\FAQ\faq.html" class="btn-secondary">
+                    <span>View All FAQs</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect With Us Section -->
+    <section class="connect-section">
+        <div class="container">
+            <div class="connect-content">
+                <h2>Connect With Us</h2>
+                <p>Follow us on social media for the latest updates, tips, and news about Safiri by Citrus.</p>
+                
+                <div class="social-links-large">
+                    <a href="https://www.instagram.com/@citruske" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://x.com/LabsCitrus" class="social-link" aria-label="X (Twitter)">
+                        <i class="fab fa-x-twitter"></i>
+                        <span>X (Twitter)</span>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="https://www.youtube.com/@citrus-labs" class="social-link" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="https://linkedin.com/company/citrus-labs" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Callback Modal -->
+    <div class="modal" id="callback-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request a Callback</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Please fill in your details, and our support team will call you back as soon as possible.</p>
+                <form id="callback-form">
+                    <div class="form-group">
+                        <label for="callback-name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="callback-name" name="callback-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="callback-phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="callback-phone" name="callback-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="callback-time">Preferred Time <span class="required">*</span></label>
+                        <select id="callback-time" name="callback-time" required>
+                            <option value="" disabled selected>Select preferred time</option>
+                            <option value="morning">Morning (8 AM - 12 PM)</option>
+                            <option value="afternoon">Afternoon (12 PM - 3 PM)</option>
+                            <option value="evening">Evening (3 PM - 5 PM)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="callback-reason">Reason for Call</label>
+                        <textarea id="callback-reason" name="callback-reason" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Request Callback</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- New Ticket Modal -->
+    <div class="modal" id="new-ticket-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Support Ticket</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Fill in the details below to create a new support ticket. Our team will respond as soon as possible.</p>
+                <form id="ticket-form">
+                    <div class="form-group">
+                        <label for="ticket-name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="ticket-name" name="ticket-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="ticket-email" name="ticket-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-subject">Subject <span class="required">*</span></label>
+                        <input type="text" id="ticket-subject" name="ticket-subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-priority">Priority <span class="required">*</span></label>
+                        <select id="ticket-priority" name="ticket-priority" required>
+                            <option value="" disabled selected>Select priority</option>
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                            <option value="urgent">Urgent</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-category">Category <span class="required">*</span></label>
+                        <select id="ticket-category" name="ticket-category" required>
+                            <option value="" disabled selected>Select category</option>
+                            <option value="account">Account Issues</option>
+                            <option value="app">App Functionality</option>
+                            <option value="tracking">Tracking Issues</option>
+                            <option value="billing">Billing & Payments</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-description">Description <span class="required">*</span></label>
+                        <textarea id="ticket-description" name="ticket-description" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Create Ticket</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Track Ticket Modal -->
+    <div class="modal" id="track-ticket-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Track Existing Ticket</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Enter your ticket number to check its status and updates.</p>
+                <form id="track-form">
+                    <div class="form-group">
+                        <label for="ticket-number">Ticket Number <span class="required">*</span></label>
+                        <input type="text" id="ticket-number" name="ticket-number" placeholder="e.g., SCT-12345" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-email-verification">Email Address <span class="required">*</span></label>
+                        <input type="email" id="ticket-email-verification" name="ticket-email-verification" placeholder="Enter the email used to create the ticket" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Track Ticket</button>
+                </form>
+                <div class="ticket-status hidden" id="ticket-status">
+                    <div class="status-header">
+                        <h3>Ticket Status</h3>
+                        <div class="status-badge" id="status-badge">In Progress</div>
+                    </div>
+                    <div class="status-details">
+                        <div class="status-row">
+                            <span class="status-label">Ticket #:</span>
+                            <span class="status-value" id="status-ticket-number">SCT-12345</span>
+                        </div>
+                        <div class="status-row">
+                            <span class="status-label">Created:</span>
+                            <span class="status-value" id="status-created">March 10, 2025</span>
+                        </div>
+                        <div class="status-row">
+                            <span class="status-label">Last Updated:</span>
+                            <span class="status-value" id="status-updated">March 10, 2025</span>
+                        </div>
+                        <div class="status-row">
+                            <span class="status-label">Category:</span>
+                            <span class="status-value" id="status-category">App Functionality</span>
+                        </div>
+                        <div class="status-row">
+                            <span class="status-label">Assigned To:</span>
+                            <span class="status-value" id="status-assigned">Support Team</span>
+                        </div>
+                    </div>
+                    <div class="status-timeline">
+                        <h4>Recent Updates</h4>
+                        <div class="timeline-container" id="timeline-container">
+                            <!-- Will be filled with JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Suggestion Modal -->
+    <div class="modal" id="suggestion-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Share Your Suggestion</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>We value your input! Please share your suggestions on how we can improve Safiri by Citrus.</p>
+                <form id="suggestion-form">
+                    <div class="form-group">
+                        <label for="suggestion-name">Name <span class="required">*</span></label>
+                        <input type="text" id="suggestion-name" name="suggestion-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="suggestion-email">Email <span class="required">*</span></label>
+                        <input type="email" id="suggestion-email" name="suggestion-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="suggestion-area">Area of Improvement <span class="required">*</span></label>
+                        <select id="suggestion-area" name="suggestion-area" required>
+                            <option value="" disabled selected>Select area</option>
+                            <option value="user-interface">User Interface</option>
+                            <option value="tracking">Tracking Features</option>
+                            <option value="communication">Communication Tools</option>
+                            <option value="notifications">Notifications</option>
+                            <option value="billing">Billing & Payments</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="suggestion-details">Your Suggestion <span class="required">*</span></label>
+                        <textarea id="suggestion-details" name="suggestion-details" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Submit Suggestion</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section quick-links">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\About\about_safiri.html">About Safiri</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Features\key_features.html">Key Features</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Partnered Schools\partnered_schools.html">Partnered Schools</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\How It Works\how_it_works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section support">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Contact Support\contact_support.html">Contact Support</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\FAQ\faq.html">FAQ</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Help Center\help_center.html">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section legal">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms of Service</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/@citruske" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/LabsCitrus" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@citrus-labs" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com/company/citrus-labs" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="website-link">
+                        <a href="https://citruslabs.co.ke/">Visit our corporate website</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="contact_support.js"></script>
+</body>
+</html>

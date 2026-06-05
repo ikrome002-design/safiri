@@ -1,0 +1,91 @@
+flowchart TD
+    A[Landing Page] --> B[Login/Registration]
+    A --> C[About Safiri]
+    A --> D[Benefits for Schools]
+    A --> E[Pricing Plans]
+    A --> F[Partner Schools]
+    A --> G[Contact Citrus Labs]
+    A --> H[Help Center]
+    
+    B --> B1[Self-Registration]
+    B --> B2[Citrus Labs Onboarding]
+    B --> B3[Verification Process]
+    
+    B1 & B2 & B3 --> I[Admin Dashboard]
+    
+    I --> J[Account Management]
+    I --> K[Student & Parent Management]
+    I --> L[Driver & Vehicle Management]
+    I --> M[Transport Fee Management]
+    I --> N[Transport Tracking]
+    I --> O[Communication Center]
+    I --> P[Security & Verification]
+    I --> Q[Reports & Analytics]
+    I --> R[Support & Help]
+    
+    J --> J1[School Profile]
+    J --> J2[Service Configuration]
+    J --> J3[Transport Pricing Setup]
+    J --> J4[Payment Preferences]
+    J --> J5[Sub-Admin Management]
+    
+    K --> K1[Add Students Manually]
+    K --> K2[Bulk Import Students]
+    K --> K3[Parent Approval Management]
+    K --> K4[Parent Directory]
+    K --> K5[Attendance Tracking]
+    
+    L --> L1[Add/Edit Drivers]
+    L --> L2[Vehicle Registration]
+    L --> L3[Route Planning]
+    L --> L4[Driver Assignment]
+    L --> L5[Performance Monitoring]
+    
+    M --> M1[Set Fee Structure]
+    M --> M2[Route-specific Pricing]
+    M --> M3[Invoice Management]
+    M --> M4[Payment Tracking]
+    M --> M5[Subscription Fee Management]
+    M --> M6[Financial Reports]
+    
+    N --> N1[Live Vehicle Tracking]
+    N --> N2[Arrival/Departure Logs]
+    N --> N3[Notification Management]
+    N --> N4[Emergency Alerts]
+    
+    O --> O1[Parent Messaging]
+    O --> O2[Driver Communication]
+    O --> O3[Group Chats]
+    O --> O4[Announcements]
+    O --> O5[Message History]
+    
+    P --> P1[Student Check-in/Check-out]
+    P --> P2[Authorized Pickup Management]
+    P --> P3[Incident Management]
+    P --> P4[Security Reports]
+    
+    Q --> Q1[Transport Dashboard]
+    Q --> Q2[Financial Analysis]
+    Q --> Q3[Driver Performance]
+    Q --> Q4[Safety Compliance]
+    Q --> Q5[Export Data]
+    
+    R --> R1[Live Chat Support]
+    R --> R2[FAQ & Resources]
+    R --> R3[Ticketing System]
+    
+    %% Add connections between related sections
+    J3 --> M1
+    K3 --> O1
+    L4 --> N1
+    M3 --> M4
+    L5 --> Q3
+    P3 --> Q4
+    
+    classDef primary fill:#4682B4,stroke:#333,stroke-width:1px,color:white;
+    classDef secondary fill:#90EE90,stroke:#333,stroke-width:1px,color:black;
+    classDef tertiary fill:#FFD700,stroke:#333,stroke-width:1px,color:black;
+    
+    class A,I primary;
+    class B,J,K,L,M,N,O,P,Q,R secondary;
+    class B1,B2,B3,J1,J2,J3,J4,J5,K1,K2,K3,K4,K5,L1,L2,L3,L4,L5,M1,M2,M3,M4,M5,M6,N1,N2,N3,N4,O1,O2,O3,O4,O5,P1,P2,P3,P4,Q1,Q2,Q3,Q4,Q5,R1,R2,R3 tertiary;

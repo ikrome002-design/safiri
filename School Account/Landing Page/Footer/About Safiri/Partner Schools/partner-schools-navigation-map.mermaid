@@ -1,0 +1,58 @@
+flowchart TB
+    LP[Landing Page] --> PS[Partner Schools Page]
+    
+    PS --> Overview[Partner Schools Overview]
+    Overview --> Introduction[Introduction to Partner Program]
+    Overview --> ValueProp[Value for Schools]
+    
+    PS --> SchoolDirectory[School Directory]
+    SchoolDirectory --> SearchFilters[Search & Filters]
+    SearchFilters --> LocationFilter[Filter by Location]
+    SearchFilters --> TypeFilter[Filter by School Type]
+    SearchFilters --> NameSearch[Search by Name]
+    
+    SchoolDirectory --> SchoolList[Partner Schools List]
+    SchoolList --> FeaturedSchools[Featured Schools]
+    SchoolList --> AllSchools[All Partner Schools]
+    
+    PS --> SchoolDetails[School Details]
+    SchoolDetails --> SD_Profile[School Profile]
+    SD_Profile --> SD_Info[Basic Information]
+    SD_Profile --> SD_Contact[Contact Details]
+    SD_Profile --> SD_Transport[Transport Services]
+    
+    SchoolDetails --> SD_Routes[Available Routes]
+    SchoolDetails --> SD_Pricing[Transport Pricing]
+    SchoolDetails --> SD_Reviews[Parent Reviews & Ratings]
+    
+    PS --> JoinProcess[Becoming a Partner School]
+    JoinProcess --> JP_Benefits[Benefits for Schools]
+    JP_Benefits --> JP_Management[Transport Management]
+    JP_Benefits --> JP_Efficiency[Operational Efficiency]
+    JP_Benefits --> JP_Safety[Enhanced Safety]
+    JP_Benefits --> JP_Communication[Seamless Communication]
+    JP_Benefits --> JP_Financial[Financial Management]
+    
+    JoinProcess --> JP_Requirements[Requirements]
+    JP_Requirements --> JP_Documents[Required Documents]
+    JP_Requirements --> JP_Verification[Verification Process]
+    
+    JoinProcess --> JP_Steps[Onboarding Steps]
+    JP_Steps --> JP_Registration[School Registration]
+    JP_Steps --> JP_Verification[Document Verification]
+    JP_Steps --> JP_Configuration[System Configuration]
+    JP_Steps --> JP_Training[Staff Training]
+    JP_Steps --> JP_Launch[Platform Launch]
+    
+    PS --> Testimonials[School Testimonials]
+    Testimonials --> CaseStudies[Success Stories]
+    Testimonials --> AdminFeedback[Administrator Feedback]
+    
+    PS --> FAQ[Frequently Asked Questions]
+    FAQ --> SchoolFAQ[For Schools]
+    FAQ --> ParentFAQ[For Parents]
+    
+    PS --> CTAs[Call to Action]
+    CTAs --> RegisterSchool[Register Your School]
+    CTAs --> ContactSales[Contact Sales Team]
+    CTAs --> RequestDemo[Request Demo]

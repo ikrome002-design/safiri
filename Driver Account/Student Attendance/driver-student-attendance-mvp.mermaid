@@ -1,0 +1,65 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Student Attendance]
+    
+    C --> D[Today's Attendance]
+    D --> D1[View Student List]
+    D1 --> D1a[Morning Route]
+    D1 --> D1b[Afternoon Route]
+    
+    D --> D2[Mark Attendance]
+    D2 --> D2a[Scan QR Code]
+    D2 --> D2b[Enter PIN]
+    D2 --> D2c[Manual Attendance]
+    D2c --> D2c1[Mark Present]
+    D2c --> D2c2[Mark Absent]
+    D2c --> D2c3[Add Note]
+    
+    C --> E[Absentee Management]
+    E --> E1[View Absentee List]
+    E1 --> E1a[Today's Absentees]
+    E1 --> E1b[Parent-reported Absences]
+    E --> E2[Confirm Absence]
+    E2 --> E2a[Notify School]
+    E2 --> E2b[Record Reason]
+    
+    C --> F[Incident Reporting]
+    F --> F1[Safety Concerns]
+    F1 --> F1a[Student Behavior]
+    F1 --> F1b[Route Safety Issues]
+    F1 --> F1c[Unauthorized Pickup]
+    
+    F --> F2[Delays]
+    F2 --> F2a[Traffic Delays]
+    F2 --> F2b[Weather Delays]
+    F2 --> F2c[Other Delays]
+    
+    F --> F3[Vehicle Issues]
+    F3 --> F3a[Mechanical Problems]
+    F3 --> F3b[Fuel Issues]
+    F3 --> F3c[Cleanliness Issues]
+    
+    C --> G[Attendance History]
+    G --> G1[View Past Records]
+    G --> G2[Weekly Summary]
+    
+    C --> H[Emergency Support]
+    H --> H1[Quick Alert to School]
+    H --> H2[Contact Parent]
+    
+    subgraph "Key MVP Features"
+        D1
+        D2a
+        D2b
+        D2c1
+        D2c2
+        E1a
+        F1
+        F2
+        F3
+        H1
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D2a,D2b,D2c1,D2c2,E1a,F1,F2,F3,H1 mvpFeature;

@@ -1,0 +1,91 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Language & Accessibility]
+    
+    %% Change Language Section
+    B --> C[Change Language]
+    C --> C1[Language Selection]
+    C1 --> C1a[English]
+    C1 --> C1b[Swahili]
+    C1 --> C1c[French]
+    C1 --> C1d[Arabic]
+    C1 --> C1e[Other Languages]
+    
+    C --> C2[Language Preferences]
+    C2 --> C2a[App Interface]
+    C2 --> C2b[Notifications]
+    C2 --> C2c[SMS Messages]
+    C2 --> C2d[Email Communication]
+    
+    C --> C3[Regional Settings]
+    C3 --> C3a[Date Format]
+    C3 --> C3b[Time Format]
+    C3 --> C3c[Currency Format]
+    
+    C --> C4[Translation Quality]
+    C4 --> C4a[Report Translation Issue]
+    C4 --> C4b[Suggest Translation]
+    
+    %% Accessibility Settings Section
+    B --> D[Accessibility Settings]
+    D --> D1[Visual Accessibility]
+    D1 --> D1a[Text Size]
+    D1a --> D1a1[Small]
+    D1a --> D1a2[Medium]
+    D1a --> D1a3[Large]
+    D1a --> D1a4[Extra Large]
+    
+    D1 --> D1b[Contrast Settings]
+    D1b --> D1b1[Standard]
+    D1b --> D1b2[High Contrast]
+    D1b --> D1b3[Custom]
+    
+    D1 --> D1c[Color Blindness Support]
+    D1c --> D1c1[Deuteranopia]
+    D1c --> D1c2[Protanopia]
+    D1c --> D1c3[Tritanopia]
+    
+    D1 --> D1d[Reduce Animations]
+    
+    D --> D2[Hearing & Motor Accessibility]
+    D2 --> D2a[Screen Reader Support]
+    D2 --> D2b[Voice Commands]
+    D2 --> D2c[Alternative Navigation]
+    
+    D --> D3[Cognitive Accessibility]
+    D3 --> D3a[Simplified Interface]
+    D3 --> D3b[Reading Level]
+    D3 --> D3c[Extra Time Settings]
+    
+    %% Application Appearance
+    B --> E[Application Appearance]
+    E --> E1[Theme Selection]
+    E1 --> E1a[Light Mode]
+    E1 --> E1b[Dark Mode]
+    E1 --> E1c[System Default]
+    
+    E --> E2[Font Settings]
+    E2 --> E2a[Font Family]
+    E2 --> E2b[Font Weight]
+    
+    E --> E3[Layout Options]
+    E3 --> E3a[Compact View]
+    E3 --> E3b[Standard View]
+    E3 --> E3c[Expanded View]
+    
+    %% Device-specific Settings
+    B --> F[Device-specific Settings]
+    F --> F1[Mobile Optimization]
+    F --> F2[Tablet Layout]
+    F --> F3[Desktop Experience]
+    
+    %% Family Settings
+    B --> G[Family Settings]
+    G --> G1[Apply to All Family Members]
+    G --> G2[Individual Settings]
+    G --> G3[Sync Preferences]
+    
+    %% Accessibility Help
+    B --> H[Accessibility Help]
+    H --> H1[Accessibility Guide]
+    H --> H2[Request Assistance]
+    H --> H3[Feedback on Accessibility]

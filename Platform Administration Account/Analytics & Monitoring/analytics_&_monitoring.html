@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics & Monitoring | Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon"
+        type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Chart.js for Data Visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="analytics_&_monitoring.css">
+</head>
+
+<body>
+    <!-- Header Section with Navigation Menu -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html"
+                            class="nav-link">
+                            <i class="fas fa-tachometer-alt"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Platform Administration/platform_administration.html"
+                            class="nav-link">
+                            <i class="fas fa-cogs"></i> Administration
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Revenue Management/revenue_management.html"
+                            class="nav-link">
+                            <i class="fas fa-money-bill-wave"></i> Revenue
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Analytics & Monitoring/analytics_&_monitoring.html"
+                            class="nav-link active">
+                            <i class="fas fa-chart-line"></i> Analytics
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Communication Management/communication_management.html"
+                            class="nav-link">
+                            <i class="fas fa-comments"></i> Communication
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Customer Support/customer_support.html"
+                            class="nav-link">
+                            <i class="fas fa-headset"></i> Support
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Security & Compliance/security_&_compliance.html"
+                            class="nav-link">
+                            <i class="fas fa-shield-alt"></i> Security
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Right Side Controls -->
+            <div class="controls">
+                <!-- Notifications -->
+                <div class="notifications-container">
+                    <button class="notifications-btn" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">4</span>
+                    </button>
+                </div>
+
+                <!-- User Profile -->
+                <div class="user-profile-container">
+                    <button class="user-profile-btn" id="userProfileBtn">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                            alt="User Profile" class="user-avatar">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-btn" id="closeNotificationsBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">High traffic detected on Route #B23 - Brookside School</p>
+                    <p class="notification-time">10 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon alert">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Bus #SB-45 reported mechanical issue, trip delayed by 15 minutes</p>
+                    <p class="notification-time">25 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon info">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Usage analytics report for March 2025 is now available</p>
+                    <p class="notification-time">2 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon alert">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Unusual transaction pattern detected for Victory Preparatory</p>
+                    <p class="notification-time">3 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon success">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">All buses operating normally for Highland Academy</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="popup-footer">
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Notifications/notifications.html"
+                class="view-all-btn">View All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-btn" id="closeProfileBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-content">
+            <div class="profile-info">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                    alt="User Profile" class="profile-picture">
+                <div class="profile-details">
+                    <h4>Mark Johnson</h4>
+                    <p>Analytics Manager</p>
+                    <p>mark.johnson@citruscorp.com</p>
+                </div>
+            </div>
+            <ul class="profile-menu">
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-user"></i> My Profile
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-cog"></i> Settings
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-history"></i> Activity History
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-question-circle"></i> Help & Support
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Landing Page/landing_page.html"
+                        class="profile-menu-link">
+                        <i class="fas fa-sign-out-alt"></i> Log Out
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">Analytics & Monitoring</h1>
+            <div class="breadcrumb">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">Dashboard</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="current-page">Analytics & Monitoring</span>
+            </div>
+        </div>
+
+        <!-- Dashboard Summary Cards -->
+        <div class="dashboard-summary">
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="summary-content">
+                    <h3>Active Users</h3>
+                    <div class="summary-value">3,842</div>
+                    <div class="summary-change positive">
+                        <i class="fas fa-arrow-up"></i> 6.8% from last month
+                    </div>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <div class="summary-content">
+                    <h3>Trips Completed</h3>
+                    <div class="summary-value">14,276</div>
+                    <div class="summary-change positive">
+                        <i class="fas fa-arrow-up"></i> 3.2% from last month
+                    </div>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <div class="summary-content">
+                    <h3>Transactions</h3>
+                    <div class="summary-value">2,568</div>
+                    <div class="summary-change positive">
+                        <i class="fas fa-arrow-up"></i> 4.5% from last month
+                    </div>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="summary-content">
+                    <h3>Incidents</h3>
+                    <div class="summary-value">23</div>
+                    <div class="summary-change negative">
+                        <i class="fas fa-arrow-down"></i> 12.4% from last month
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analytics Tabs -->
+        <div class="analytics-tabs">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <i class="fas fa-chart-bar"></i> Analytics & Monitoring
+                    </h2>
+                    <div class="panel-controls">
+                        <div class="date-range">
+                            <label for="dateRange">Time Period:</label>
+                            <select id="dateRange">
+                                <option value="7days">Last 7 Days</option>
+                                <option value="30days" selected>Last 30 Days</option>
+                                <option value="90days">Last 90 Days</option>
+                                <option value="year">Last Year</option>
+                                <option value="custom">Custom Range</option>
+                            </select>
+                        </div>
+                        <button class="action-btn">
+                            <i class="fas fa-download"></i> Export Data
+                        </button>
+                    </div>
+                </div>
+                <div class="panel-content">
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="user-statistics">User Statistics</button>
+                        <button class="tab-btn" data-tab="transaction-monitoring">Transaction Monitoring</button>
+                        <button class="tab-btn" data-tab="basic-reports">Basic Reports</button>
+                        <button class="tab-btn" data-tab="live-transport">Live Transport</button>
+                        <button class="tab-btn" data-tab="safety-tracking">Safety & Incident Tracking</button>
+                    </div>
+
+                    <!-- User Statistics Tab -->
+                    <div class="tab-content active" id="user-statistics">
+                        <div class="tab-header">
+                            <h3>User Statistics</h3>
+                            <div class="tab-actions">
+                                <div class="filter-dropdown">
+                                    <button class="filter-btn">
+                                        <i class="fas fa-filter"></i> Filter
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                    <div class="filter-dropdown-content">
+                                        <label class="filter-option">
+                                            <input type="checkbox" checked> School Admins
+                                        </label>
+                                        <label class="filter-option">
+                                            <input type="checkbox" checked> Parents/Students
+                                        </label>
+                                        <label class="filter-option">
+                                            <input type="checkbox" checked> Drivers
+                                        </label>
+                                    </div>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-sync-alt"></i> Refresh
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Active Users Chart -->
+                        <div class="chart-container full-width">
+                            <div class="chart-header">
+                                <h4>Active Users Over Time</h4>
+                                <div class="chart-actions">
+                                    <button class="chart-action-btn" title="Download Chart">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                    <button class="chart-action-btn" title="Expand Chart">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="activeUsersChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- User Breakdown Charts -->
+                        <div class="chart-grid">
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>User Type Distribution</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Expand Chart">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="userTypeChart"></canvas>
+                                </div>
+                            </div>
+
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>User Activity by Time of Day</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Expand Chart">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="activityTimeChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Trip Completion Rates -->
+                        <div class="section-divider">
+                            <h4>Trip Completion Rates</h4>
+                        </div>
+
+                        <div class="chart-grid">
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>Completion Rate by School</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Expand Chart">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="completionRateSchoolChart"></canvas>
+                                </div>
+                            </div>
+
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>Completion Rate by Region</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Expand Chart">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="completionRateRegionChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Service Quality Scores -->
+                        <div class="quality-scores">
+                            <div class="quality-header">
+                                <h4>Service Quality Scores</h4>
+                                <div class="quality-controls">
+                                    <select id="qualityScoreFilter">
+                                        <option value="all">All Schools</option>
+                                        <option value="brookside">Brookside School</option>
+                                        <option value="highland">Highland Academy</option>
+                                        <option value="victory">Victory Preparatory</option>
+                                        <option value="greenfield">Greenfield Elementary</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="scores-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>School</th>
+                                            <th>Timeliness Score</th>
+                                            <th>Safety Score</th>
+                                            <th>Communication Score</th>
+                                            <th>App Experience Score</th>
+                                            <th>Overall Score</th>
+                                            <th>Trend</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Brookside School</td>
+                                            <td><span class="score-value high">4.7</span></td>
+                                            <td><span class="score-value high">4.9</span></td>
+                                            <td><span class="score-value medium">4.3</span></td>
+                                            <td><span class="score-value high">4.6</span></td>
+                                            <td><span class="score-value high">4.6</span></td>
+                                            <td><span class="trend-indicator up"><i class="fas fa-arrow-up"></i>
+                                                    0.2</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Highland Academy</td>
+                                            <td><span class="score-value medium">4.2</span></td>
+                                            <td><span class="score-value high">4.8</span></td>
+                                            <td><span class="score-value high">4.5</span></td>
+                                            <td><span class="score-value high">4.7</span></td>
+                                            <td><span class="score-value high">4.5</span></td>
+                                            <td><span class="trend-indicator up"><i class="fas fa-arrow-up"></i>
+                                                    0.1</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Victory Preparatory</td>
+                                            <td><span class="score-value medium">4.0</span></td>
+                                            <td><span class="score-value high">4.6</span></td>
+                                            <td><span class="score-value medium">4.2</span></td>
+                                            <td><span class="score-value medium">4.3</span></td>
+                                            <td><span class="score-value medium">4.3</span></td>
+                                            <td><span class="trend-indicator flat"><i class="fas fa-minus"></i>
+                                                    0.0</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Greenfield Elementary</td>
+                                            <td><span class="score-value high">4.5</span></td>
+                                            <td><span class="score-value high">4.7</span></td>
+                                            <td><span class="score-value medium">4.1</span></td>
+                                            <td><span class="score-value medium">4.2</span></td>
+                                            <td><span class="score-value medium">4.4</span></td>
+                                            <td><span class="trend-indicator down"><i class="fas fa-arrow-down"></i>
+                                                    0.1</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sunshine Academy</td>
+                                            <td><span class="score-value medium">4.3</span></td>
+                                            <td><span class="score-value high">4.8</span></td>
+                                            <td><span class="score-value medium">4.4</span></td>
+                                            <td><span class="score-value medium">4.3</span></td>
+                                            <td><span class="score-value medium">4.4</span></td>
+                                            <td><span class="trend-indicator up"><i class="fas fa-arrow-up"></i>
+                                                    0.3</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transaction Monitoring Tab -->
+                    <div class="tab-content" id="transaction-monitoring">
+                        <div class="tab-header">
+                            <h3>Transaction Monitoring</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search transactions...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-sync-alt"></i> Refresh
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Transaction Summary -->
+                        <div class="transaction-summary">
+                            <div class="transaction-stat">
+                                <div class="stat-label">Successful Transactions</div>
+                                <div class="stat-value success">2,486</div>
+                                <div class="stat-percentage">96.8%</div>
+                            </div>
+                            <div class="transaction-stat">
+                                <div class="stat-label">Failed Transactions</div>
+                                <div class="stat-value danger">82</div>
+                                <div class="stat-percentage">3.2%</div>
+                            </div>
+                            <div class="transaction-stat">
+                                <div class="stat-label">M-Pesa Transactions</div>
+                                <div class="stat-value">2,107</div>
+                                <div class="stat-percentage">82.1%</div>
+                            </div>
+                            <div class="transaction-stat">
+                                <div class="stat-label">Bank Transfers</div>
+                                <div class="stat-value">461</div>
+                                <div class="stat-percentage">17.9%</div>
+                            </div>
+                        </div>
+
+                        <!-- Payment Verification -->
+                        <div class="section-divider">
+                            <h4>Payment Verification</h4>
+                        </div>
+
+                        <div class="transaction-monitoring-tabs">
+                            <button class="sub-tab-btn active" data-subtab="mpesa-transactions">M-Pesa
+                                Transactions</button>
+                            <button class="sub-tab-btn" data-subtab="bank-transfers">Bank Transfers</button>
+                            <button class="sub-tab-btn" data-subtab="failed-transactions">Failed Transactions</button>
+                            <button class="sub-tab-btn" data-subtab="fraud-detection">Fraud Detection</button>
+                        </div>
+
+                        <div class="sub-tab-content active" id="mpesa-transactions">
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Transaction ID</th>
+                                            <th>Date</th>
+                                            <th>School</th>
+                                            <th>Amount (KES)</th>
+                                            <th>M-Pesa Ref</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>TXN-38642</td>
+                                            <td>Mar 15, 2025</td>
+                                            <td>Brookside School</td>
+                                            <td>45,000</td>
+                                            <td>OLK7PQ4R9S</td>
+                                            <td><span class="status-badge success">Verified</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38640</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Sunshine Academy</td>
+                                            <td>35,000</td>
+                                            <td>OLK7PJ8F2Z</td>
+                                            <td><span class="status-badge success">Verified</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38638</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Victory Preparatory</td>
+                                            <td>36,500</td>
+                                            <td>OLK7PH6D1W</td>
+                                            <td><span class="status-badge warning">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn verify" title="Verify Payment">
+                                                        <i class="fas fa-check-circle"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38636</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Summit International</td>
+                                            <td>42,000</td>
+                                            <td>OLK7PG5C0V</td>
+                                            <td><span class="status-badge warning">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn verify" title="Verify Payment">
+                                                        <i class="fas fa-check-circle"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38635</td>
+                                            <td>Mar 13, 2025</td>
+                                            <td>Greenfield Elementary</td>
+                                            <td>28,000</td>
+                                            <td>OLK7PE3A9T</td>
+                                            <td><span class="status-badge success">Verified</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="sub-tab-content" id="bank-transfers">
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Transaction ID</th>
+                                            <th>Date</th>
+                                            <th>School</th>
+                                            <th>Amount (KES)</th>
+                                            <th>Ref Number</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>TXN-38641</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Evergreen Academy</td>
+                                            <td>52,500</td>
+                                            <td>BT-23587</td>
+                                            <td><span class="status-badge success">Verified</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38637</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Westlands Primary</td>
+                                            <td>30,500</td>
+                                            <td>BT-23586</td>
+                                            <td><span class="status-badge warning">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn verify" title="Verify Payment">
+                                                        <i class="fas fa-check-circle"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38634</td>
+                                            <td>Mar 13, 2025</td>
+                                            <td>Blue Bells International</td>
+                                            <td>48,750</td>
+                                            <td>BT-23585</td>
+                                            <td><span class="status-badge success">Verified</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="sub-tab-content" id="failed-transactions">
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Transaction ID</th>
+                                            <th>Date</th>
+                                            <th>School</th>
+                                            <th>Amount (KES)</th>
+                                            <th>Payment Method</th>
+                                            <th>Failure Reason</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>TXN-38639</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Westlands Primary</td>
+                                            <td>30,500</td>
+                                            <td>Bank Transfer</td>
+                                            <td>Insufficient Details</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn retry" title="Retry Transaction">
+                                                        <i class="fas fa-redo"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Contact School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38621</td>
+                                            <td>Mar 12, 2025</td>
+                                            <td>Highland Academy</td>
+                                            <td>32,000</td>
+                                            <td>M-Pesa</td>
+                                            <td>Timeout Error</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn retry" title="Retry Transaction">
+                                                        <i class="fas fa-redo"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Contact School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38608</td>
+                                            <td>Mar 10, 2025</td>
+                                            <td>Sunshine Academy</td>
+                                            <td>35,000</td>
+                                            <td>M-Pesa</td>
+                                            <td>Invalid Account Number</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn retry" title="Retry Transaction">
+                                                        <i class="fas fa-redo"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Contact School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="sub-tab-content" id="fraud-detection">
+                            <div class="fraud-alerts">
+                                <div class="alert-card high">
+                                    <div class="alert-icon">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <div class="alert-content">
+                                        <h5>Unusual Transaction Pattern</h5>
+                                        <p>Multiple large transactions from Victory Preparatory detected in a short time
+                                            frame.</p>
+                                        <div class="alert-meta">
+                                            <span><i class="fas fa-calendar"></i> Mar 14, 2025</span>
+                                            <span><i class="fas fa-tag"></i> High Priority</span>
+                                        </div>
+                                    </div>
+                                    <div class="alert-actions">
+                                        <button class="action-btn">Investigate</button>
+                                    </div>
+                                </div>
+
+                                <div class="alert-card medium">
+                                    <div class="alert-icon">
+                                        <i class="fas fa-exclamation-circle"></i>
+                                    </div>
+                                    <div class="alert-content">
+                                        <h5>Duplicate Payment Detection</h5>
+                                        <p>Possible duplicate payment from Highland Academy for March invoice.</p>
+                                        <div class="alert-meta">
+                                            <span><i class="fas fa-calendar"></i> Mar 12, 2025</span>
+                                            <span><i class="fas fa-tag"></i> Medium Priority</span>
+                                        </div>
+                                    </div>
+                                    <div class="alert-actions">
+                                        <button class="action-btn">Investigate</button>
+                                    </div>
+                                </div>
+
+                                <div class="alert-card low">
+                                    <div class="alert-icon">
+                                        <i class="fas fa-info-circle"></i>
+                                    </div>
+                                    <div class="alert-content">
+                                        <h5>Uncommon Transaction Location</h5>
+                                        <p>Transaction initiated from unusual location for Brookside School account.</p>
+                                        <div class="alert-meta">
+                                            <span><i class="fas fa-calendar"></i> Mar 09, 2025</span>
+                                            <span><i class="fas fa-tag"></i> Low Priority</span>
+                                        </div>
+                                    </div>
+                                    <div class="alert-actions">
+                                        <button class="action-btn">Investigate</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="fraud-metrics">
+                                <h5>Fraud Prevention Metrics</h5>
+                                <div class="fraud-metrics-grid">
+                                    <div class="metric-card">
+                                        <div class="metric-value">98.7%</div>
+                                        <div class="metric-label">Transaction Success Rate</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">0.8%</div>
+                                        <div class="metric-label">Fraud Detection Rate</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">12</div>
+                                        <div class="metric-label">Fraud Alerts This Month</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">1.2h</div>
+                                        <div class="metric-label">Avg Investigation Time</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Basic Reports Tab -->
+                    <div class="tab-content" id="basic-reports">
+                        <div class="tab-header">
+                            <h3>Basic Reports</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Create New Report
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="reports-section">
+                            <div class="report-types">
+                                <div class="report-category">
+                                    <h4><i class="fas fa-school"></i> School Performance</h4>
+                                    <div class="report-list">
+                                        <div class="report-item">
+                                            <div class="report-title">Transport Efficiency Report</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                        <div class="report-item">
+                                            <div class="report-title">Driver Performance Analytics</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                        <div class="report-item">
+                                            <div class="report-title">School Comparison Report</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="report-category">
+                                    <h4><i class="fas fa-money-bill-wave"></i> Financial Reports</h4>
+                                    <div class="report-list">
+                                        <div class="report-item">
+                                            <div class="report-title">Revenue Breakdown</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                        <div class="report-item">
+                                            <div class="report-title">Outstanding Payments</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                        <div class="report-item">
+                                            <div class="report-title">Monthly Financial Summary</div>
+                                            <div class="report-actions">
+                                                <button class="action-btn"><i class="fas fa-download"></i> CSV</button>
+                                                <button class="action-btn"><i class="fas fa-file-pdf"></i> PDF</button>
+                                                <button class="action-btn"><i class="fas fa-file-excel"></i>
+                                                    Excel</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="recent-reports">
+                            <h4>Recently Generated Reports</h4>
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Report Name</th>
+                                            <th>Type</th>
+                                            <th>Date Generated</th>
+                                            <th>Generated By</th>
+                                            <th>Format</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>March 2025 Transport Efficiency</td>
+                                            <td>School Performance</td>
+                                            <td>Mar 15, 2025</td>
+                                            <td>Mark Johnson</td>
+                                            <td>PDF</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Report">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Share Report">
+                                                        <i class="fas fa-share-alt"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Q1 2025 Revenue Breakdown</td>
+                                            <td>Financial Report</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Jane Smith</td>
+                                            <td>Excel</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Report">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Share Report">
+                                                        <i class="fas fa-share-alt"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Driver Performance Q1 2025</td>
+                                            <td>School Performance</td>
+                                            <td>Mar 12, 2025</td>
+                                            <td>Mark Johnson</td>
+                                            <td>PDF</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Report">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Share Report">
+                                                        <i class="fas fa-share-alt"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Outstanding Payments March 2025</td>
+                                            <td>Financial Report</td>
+                                            <td>Mar 10, 2025</td>
+                                            <td>Jane Smith</td>
+                                            <td>CSV</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Report">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Share Report">
+                                                        <i class="fas fa-share-alt"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Transport Tab -->
+                    <div class="tab-content" id="live-transport">
+                        <div class="tab-header">
+                            <h3>Live Transport Monitoring</h3>
+                            <div class="tab-actions">
+                                <div class="refresh-controls">
+                                    <span class="last-updated">Last updated: <span
+                                            id="lastUpdatedTime">15:42:35</span></span>
+                                    <button class="action-btn">
+                                        <i class="fas fa-sync-alt"></i> Refresh
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="live-transport-stats">
+                            <div class="live-stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-bus"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value">48</div>
+                                    <div class="stat-label">Active Buses</div>
+                                </div>
+                            </div>
+                            <div class="live-stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-route"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value">37</div>
+                                    <div class="stat-label">Active Routes</div>
+                                </div>
+                            </div>
+                            <div class="live-stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value">4</div>
+                                    <div class="stat-label">Delayed Buses</div>
+                                </div>
+                            </div>
+                            <div class="live-stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value">896</div>
+                                    <div class="stat-label">Students In Transit</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Live Map Placeholder -->
+                        <div class="live-map-container">
+                            <div class="map-controls">
+                                <button class="map-control-btn" title="Zoom In">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                                <button class="map-control-btn" title="Zoom Out">
+                                    <i class="fas fa-search-minus"></i>
+                                </button>
+                                <button class="map-control-btn" title="Center Map">
+                                    <i class="fas fa-compress-arrows-alt"></i>
+                                </button>
+                                <select class="map-filter">
+                                    <option value="all">All Schools</option>
+                                    <option value="brookside">Brookside School</option>
+                                    <option value="highland">Highland Academy</option>
+                                    <option value="victory">Victory Preparatory</option>
+                                    <option value="greenfield">Greenfield Elementary</option>
+                                </select>
+                            </div>
+                            <div class="live-map" id="transportMap">
+                                <!-- Map will be inserted here via JavaScript -->
+                                <div class="map-placeholder">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <p>Interactive Map Loading...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="active-trips">
+                            <div class="trips-header">
+                                <h4>Active Trips</h4>
+                                <div class="trips-filter">
+                                    <select id="tripStatusFilter">
+                                        <option value="all">All Statuses</option>
+                                        <option value="ontime">On Time</option>
+                                        <option value="delayed">Delayed</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Trip ID</th>
+                                            <th>School</th>
+                                            <th>Route</th>
+                                            <th>Bus</th>
+                                            <th>Driver</th>
+                                            <th>Students</th>
+                                            <th>Status</th>
+                                            <th>ETA</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>TRP-1285</td>
+                                            <td>Brookside School</td>
+                                            <td>Route A</td>
+                                            <td>BS-12</td>
+                                            <td>John Kamau</td>
+                                            <td>32</td>
+                                            <td><span class="status-badge success">On Time</span></td>
+                                            <td>15:55</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Trip">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Message Driver">
+                                                        <i class="fas fa-comment"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TRP-1284</td>
+                                            <td>Highland Academy</td>
+                                            <td>Route C</td>
+                                            <td>HA-05</td>
+                                            <td>Lucy Wanjiru</td>
+                                            <td>28</td>
+                                            <td><span class="status-badge danger">Delayed</span></td>
+                                            <td>16:10</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Trip">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Message Driver">
+                                                        <i class="fas fa-comment"></i>
+                                                    </button>
+                                                    <button class="icon-btn alert" title="Send Alert">
+                                                        <i class="fas fa-exclamation-triangle"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TRP-1283</td>
+                                            <td>Victory Preparatory</td>
+                                            <td>Route B</td>
+                                            <td>VP-08</td>
+                                            <td>Daniel Muthoni</td>
+                                            <td>35</td>
+                                            <td><span class="status-badge success">On Time</span></td>
+                                            <td>16:05</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Trip">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Message Driver">
+                                                        <i class="fas fa-comment"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TRP-1282</td>
+                                            <td>Greenfield Elementary</td>
+                                            <td>Route D</td>
+                                            <td>GF-03</td>
+                                            <td>Sarah Njoroge</td>
+                                            <td>26</td>
+                                            <td><span class="status-badge warning">Slight Delay</span></td>
+                                            <td>16:15</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Trip">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Message Driver">
+                                                        <i class="fas fa-comment"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="route-analysis">
+                            <div class="analysis-header">
+                                <h4>Route Analysis</h4>
+                            </div>
+                            <div class="analysis-content">
+                                <div class="chart-container full-width">
+                                    <div class="chart-header">
+                                        <h4>Traffic Pattern Analysis</h4>
+                                        <div class="chart-actions">
+                                            <button class="chart-action-btn" title="Download Chart">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="chart-action-btn" title="Expand Chart">
+                                                <i class="fas fa-expand"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="chart-body">
+                                        <canvas id="trafficPatternChart"></canvas>
+                                    </div>
+                                </div>
+
+                                <div class="optimization-suggestions">
+                                    <h5>Route Optimization Suggestions</h5>
+                                    <div class="suggestion-list">
+                                        <div class="suggestion-item">
+                                            <div class="suggestion-icon">
+                                                <i class="fas fa-map-signs"></i>
+                                            </div>
+                                            <div class="suggestion-content">
+                                                <h6>Route B - Victory Preparatory</h6>
+                                                <p>Consider alternative path via Langata Road to avoid construction
+                                                    delays. Estimated time savings: 8-12 minutes.</p>
+                                            </div>
+                                            <div class="suggestion-actions">
+                                                <button class="action-btn">Apply</button>
+                                            </div>
+                                        </div>
+                                        <div class="suggestion-item">
+                                            <div class="suggestion-icon">
+                                                <i class="fas fa-map-signs"></i>
+                                            </div>
+                                            <div class="suggestion-content">
+                                                <h6>Route C - Highland Academy</h6>
+                                                <p>High traffic congestion on current route. Alternative via Ngong Road
+                                                    would reduce travel time by approximately 15 minutes.</p>
+                                            </div>
+                                            <div class="suggestion-actions">
+                                                <button class="action-btn">Apply</button>
+                                            </div>
+                                        </div>
+                                        <div class="suggestion-item">
+                                            <div class="suggestion-icon">
+                                                <i class="fas fa-clock"></i>
+                                            </div>
+                                            <div class="suggestion-content">
+                                                <h6>Route A - Brookside School</h6>
+                                                <p>Consider adjusting departure time by 15 minutes earlier to avoid peak
+                                                    traffic period.</p>
+                                            </div>
+                                            <div class="suggestion-actions">
+                                                <button class="action-btn">Apply</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Safety & Incident Tracking Tab -->
+                    <div class="tab-content" id="safety-tracking">
+                        <div class="tab-header">
+                            <h3>Safety & Incident Tracking</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Report Incident
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="safety-stats">
+                            <div class="safety-stat">
+                                <div class="stat-value success">98.4%</div>
+                                <div class="stat-label">Safety Compliance</div>
+                            </div>
+                            <div class="safety-stat">
+                                <div class="stat-value">23</div>
+                                <div class="stat-label">Total Incidents</div>
+                            </div>
+                            <div class="safety-stat">
+                                <div class="stat-value success">95%</div>
+                                <div class="stat-label">Resolution Rate</div>
+                            </div>
+                            <div class="safety-stat">
+                                <div class="stat-value">1.5h</div>
+                                <div class="stat-label">Avg. Response Time</div>
+                            </div>
+                        </div>
+
+                        <div class="incident-tabs">
+                            <button class="sub-tab-btn active" data-subtab="incident-reports">Incident Reports</button>
+                            <button class="sub-tab-btn" data-subtab="resolution-tracking">Resolution Tracking</button>
+                        </div>
+
+                        <div class="sub-tab-content active" id="incident-reports">
+                            <div class="incident-filters">
+                                <div class="filter-group">
+                                    <label>Type:</label>
+                                    <select id="incidentTypeFilter">
+                                        <option value="all">All Types</option>
+                                        <option value="safety">Safety Concerns</option>
+                                        <option value="vehicle">Vehicle Issues</option>
+                                        <option value="behavior">Behavior Issues</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="filter-group">
+                                    <label>Status:</label>
+                                    <select id="incidentStatusFilter">
+                                        <option value="all">All Statuses</option>
+                                        <option value="open">Open</option>
+                                        <option value="inprogress">In Progress</option>
+                                        <option value="resolved">Resolved</option>
+                                    </select>
+                                </div>
+                                <div class="filter-group">
+                                    <label>Priority:</label>
+                                    <select id="incidentPriorityFilter">
+                                        <option value="all">All Priorities</option>
+                                        <option value="high">High</option>
+                                        <option value="medium">Medium</option>
+                                        <option value="low">Low</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Incident ID</th>
+                                            <th>Date</th>
+                                            <th>School</th>
+                                            <th>Type</th>
+                                            <th>Description</th>
+                                            <th>Status</th>
+                                            <th>Priority</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>INC-0342</td>
+                                            <td>Mar 16, 2025</td>
+                                            <td>Highland Academy</td>
+                                            <td>Vehicle Issue</td>
+                                            <td>Bus HA-05 reported brake system warning light</td>
+                                            <td><span class="status-badge warning">In Progress</span></td>
+                                            <td><span class="priority-badge high">High</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Update Status">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INC-0341</td>
+                                            <td>Mar 15, 2025</td>
+                                            <td>Brookside School</td>
+                                            <td>Safety Concern</td>
+                                            <td>Parent reported unsafe dropoff location</td>
+                                            <td><span class="status-badge warning">In Progress</span></td>
+                                            <td><span class="priority-badge medium">Medium</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Update Status">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INC-0340</td>
+                                            <td>Mar 15, 2025</td>
+                                            <td>Victory Preparatory</td>
+                                            <td>Behavior Issue</td>
+                                            <td>Disruptive behavior reported on afternoon bus</td>
+                                            <td><span class="status-badge warning">In Progress</span></td>
+                                            <td><span class="priority-badge low">Low</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Update Status">
+                                                        <i class="fas fa-edit"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INC-0339</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Greenfield Elementary</td>
+                                            <td>Vehicle Issue</td>
+                                            <td>Air conditioning malfunction on bus GF-03</td>
+                                            <td><span class="status-badge success">Resolved</span></td>
+                                            <td><span class="priority-badge medium">Medium</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INC-0338</td>
+                                            <td>Mar 14, 2025</td>
+                                            <td>Sunshine Academy</td>
+                                            <td>Other</td>
+                                            <td>GPS tracking system intermittent on bus SA-07</td>
+                                            <td><span class="status-badge success">Resolved</span></td>
+                                            <td><span class="priority-badge medium">Medium</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="sub-tab-content" id="resolution-tracking">
+                            <div class="resolution-metrics">
+                                <div class="chart-container full-width">
+                                    <div class="chart-header">
+                                        <h4>Incident Resolution Metrics</h4>
+                                        <div class="chart-actions">
+                                            <button class="chart-action-btn" title="Download Chart">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="chart-action-btn" title="Expand Chart">
+                                                <i class="fas fa-expand"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="chart-body">
+                                        <canvas id="resolutionMetricsChart"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="chart-grid">
+                                <div class="chart-container">
+                                    <div class="chart-header">
+                                        <h4>Incident Response Time</h4>
+                                        <div class="chart-actions">
+                                            <button class="chart-action-btn" title="Download Chart">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="chart-action-btn" title="Expand Chart">
+                                                <i class="fas fa-expand"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="chart-body">
+                                        <canvas id="responseTimeChart"></canvas>
+                                    </div>
+                                </div>
+
+                                <div class="chart-container">
+                                    <div class="chart-header">
+                                        <h4>Issue Resolution Rate</h4>
+                                        <div class="chart-actions">
+                                            <button class="chart-action-btn" title="Download Chart">
+                                                <i class="fas fa-download"></i>
+                                            </button>
+                                            <button class="chart-action-btn" title="Expand Chart">
+                                                <i class="fas fa-expand"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="chart-body">
+                                        <canvas id="resolutionRateChart"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="resolution-performance">
+                                <h5>Resolution Performance by School</h5>
+                                <div class="performance-table-container">
+                                    <table class="data-table">
+                                        <thead>
+                                            <tr>
+                                                <th>School</th>
+                                                <th>Incidents</th>
+                                                <th>Avg. Response Time</th>
+                                                <th>Avg. Resolution Time</th>
+                                                <th>Resolution Rate</th>
+                                                <th>Performance</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Brookside School</td>
+                                                <td>6</td>
+                                                <td>0.8h</td>
+                                                <td>24.5h</td>
+                                                <td>100%</td>
+                                                <td><span class="performance-indicator excellent">Excellent</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Highland Academy</td>
+                                                <td>5</td>
+                                                <td>1.2h</td>
+                                                <td>32.7h</td>
+                                                <td>80%</td>
+                                                <td><span class="performance-indicator good">Good</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Victory Preparatory</td>
+                                                <td>4</td>
+                                                <td>1.5h</td>
+                                                <td>36.2h</td>
+                                                <td>100%</td>
+                                                <td><span class="performance-indicator good">Good</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Greenfield Elementary</td>
+                                                <td>3</td>
+                                                <td>0.9h</td>
+                                                <td>18.4h</td>
+                                                <td>100%</td>
+                                                <td><span class="performance-indicator excellent">Excellent</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Sunshine Academy</td>
+                                                <td>5</td>
+                                                <td>2.3h</td>
+                                                <td>48.1h</td>
+                                                <td>80%</td>
+                                                <td><span class="performance-indicator average">Average</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" target="_blank" class="social-icon">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank" class="footer-link">Corporate Website</a>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="analytics_&_monitoring.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Admin Dashboard | Safiri by Citrus</title>
+    
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts - Montserrat and Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="school_admin_dashboard.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo-container">
+                <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            
+            <ul class="nav-links">
+                <li class="active">
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Account Administration/account_administration.html">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Account Administration</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Student Management/student_management.html">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Student Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Driver Management/driver_management.html">
+                        <i class="fas fa-id-card"></i>
+                        <span>Driver Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Vehicle & Route Management/vehicle_&_route_management.html">
+                        <i class="fas fa-bus"></i>
+                        <span>Vehicle & Route Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Fee Management/transport_fee_management.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Transport Fee Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Financial Reporting/financial_reporting.html">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Financial Reporting</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Tracking/transport_tracking.html">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Transport Tracking</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Communication Center/communication_center.html">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication Center</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Safety & Security/safety_&_security.html">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safety & Security</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Reporting & Analytics/reporting_&_analytics.html">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Reporting & Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Support & Help/support_&_help.html">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Support & Help</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <!-- Top Navigation Bar -->
+            <header class="top-nav">
+                <div class="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <div class="nav-right">
+                    <div class="notification-icon" id="notificationIcon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    
+                    <div class="user-profile" id="userProfileIcon">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Profile">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h1>Welcome to Safiri by Citrus Dashboard</h1>
+                <p class="subtitle">School Transport Management System</p>
+
+                <!-- Quick Stats Section -->
+                <section class="stats-section">
+                    <h2>Quick Stats</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Students</h3>
+                                <p class="stat-number">458</p>
+                                <p class="stat-change positive">+12 this week</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Active Drivers</h3>
+                                <p class="stat-number">24</p>
+                                <p class="stat-change">No change</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Vehicles</h3>
+                                <p class="stat-number">18</p>
+                                <p class="stat-change positive">+2 this month</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Revenue</h3>
+                                <p class="stat-number">KES. 1.2M</p>
+                                <p class="stat-change positive">+8% this term</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Active Transport Section -->
+                <section class="active-transport-section">
+                    <div class="section-header">
+                        <h2>Active Transport</h2>
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Tracking/transport_tracking.html" class="view-all">View All</a>
+                    </div>
+                    <div class="active-vehicles">
+                        <div class="vehicle-card">
+                            <div class="vehicle-status active">
+                                <span>Active</span>
+                            </div>
+                            <h3>Bus A1</h3>
+                            <p>Route: North Campus Circuit</p>
+                            <p>Driver: John Mwangi</p>
+                            <p>Students on board: 32</p>
+                            <div class="vehicle-progress">
+                                <div class="progress-text">
+                                    <span>Progress: 65%</span>
+                                    <span>ETA: 15 min</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 65%;"></div>
+                                </div>
+                            </div>
+                            <button class="track-button">Track Now</button>
+                        </div>
+                        
+                        <div class="vehicle-card">
+                            <div class="vehicle-status active">
+                                <span>Active</span>
+                            </div>
+                            <h3>Van B3</h3>
+                            <p>Route: South Campus Loop</p>
+                            <p>Driver: Jane Kamau</p>
+                            <p>Students on board: 14</p>
+                            <div class="vehicle-progress">
+                                <div class="progress-text">
+                                    <span>Progress: 38%</span>
+                                    <span>ETA: 22 min</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 38%;"></div>
+                                </div>
+                            </div>
+                            <button class="track-button">Track Now</button>
+                        </div>
+                        
+                        <div class="vehicle-card">
+                            <div class="vehicle-status completed">
+                                <span>Completed</span>
+                            </div>
+                            <h3>Bus C2</h3>
+                            <p>Route: East Campus Route</p>
+                            <p>Driver: Peter Omondi</p>
+                            <p>Students delivered: 28</p>
+                            <div class="vehicle-progress">
+                                <div class="progress-text">
+                                    <span>Progress: 100%</span>
+                                    <span>Completed at: 8:15 AM</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            <button class="track-button completed">View Summary</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Activity & Announcements Row -->
+                <div class="two-column-section">
+                    <!-- Recent Activity Section -->
+                    <section class="recent-activity-section">
+                        <div class="section-header">
+                            <h2>Recent Activity</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Bus A1 completed morning pickup route</p>
+                                    <p class="activity-time">Today, 8:15 AM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">3 new students added to transport system</p>
+                                    <p class="activity-time">Yesterday, 2:30 PM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-route"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Route 'South Campus Loop' updated</p>
+                                    <p class="activity-time">Yesterday, 11:45 AM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Transport fee payment received - KES. 45,000</p>
+                                    <p class="activity-time">March 18, 2025, 9:20 AM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Emergency alert resolved - Bus C2</p>
+                                    <p class="activity-time">March 17, 2025, 3:45 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Announcements Section -->
+                    <section class="announcements-section">
+                        <div class="section-header">
+                            <h2>Announcements</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="announcements-list">
+                            <div class="announcement-item">
+                                <h3>System Maintenance</h3>
+                                <p>Scheduled maintenance on Saturday, March 22, 2025, from 2:00 AM to 4:00 AM EAT.</p>
+                                <p class="announcement-date">Posted: March 18, 2025</p>
+                            </div>
+                            
+                            <div class="announcement-item">
+                                <h3>New Mobile App Update</h3>
+                                <p>Version 2.5 of the Safiri app is now available with improved tracking and notifications.</p>
+                                <p class="announcement-date">Posted: March 15, 2025</p>
+                            </div>
+                            
+                            <div class="announcement-item">
+                                <h3>End of Term Transport Schedule</h3>
+                                <p>Please review and confirm the end of term transport schedule by March 25, 2025.</p>
+                                <p class="announcement-date">Posted: March 12, 2025</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Quick Actions Section -->
+                <section class="quick-actions-section">
+                    <h2>Quick Actions</h2>
+                    <div class="actions-grid">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Student Management/student_management.html" class="action-card">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Add Student</span>
+                        </a>
+                        
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Driver Management/driver_management.html" class="action-card">
+                            <i class="fas fa-id-card"></i>
+                            <span>Add Driver</span>
+                        </a>
+                        
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Vehicle & Route Management/vehicle_&_route_management.html" class="action-card">
+                            <i class="fas fa-bus"></i>
+                            <span>Register Vehicle</span>
+                        </a>
+                        
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Communication Center/communication_center.html" class="action-card">
+                            <i class="fas fa-envelope"></i>
+                            <span>Send Message</span>
+                        </a>
+                        
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Fee Management/transport_fee_management.html" class="action-card">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <span>Generate Invoice</span>
+                        </a>
+                        
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Reporting & Analytics/reporting_&_analytics.html" class="action-card">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>View Reports</span>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="closeNotifications">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Emergency alert: Bus A1 encountered a delay</p>
+                    <p class="notification-time">10 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">5 new student transport requests pending approval</p>
+                    <p class="notification-time">1 hour ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Transport fee payment received: KSh 28,500</p>
+                    <p class="notification-time">3 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">System maintenance scheduled for Saturday</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Vehicle registration approved: Van B4</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Notifications/notifications.html">View All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-popup" id="closeUserProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png" alt="User Profile">
+                </div>
+                <div class="user-details">
+                    <h4>Sarah Kimani</h4>
+                    <p>School Administrator</p>
+                    <p>Greenhill Academy</p>
+                </div>
+            </div>
+            
+            <ul class="profile-options">
+                <li>
+                    <a href="#" id="myProfileOption">
+                        <i class="fas fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="settingsOption">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="activityHistoryOption">
+                        <i class="fas fa-history"></i>
+                        <span>Activity History</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="subscriptionsOption">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Subscriptions & Plans</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Additional Profile Sections (Hidden by Default) -->
+    <!-- My Profile Section -->
+    <div class="profile-section" id="myProfileSection">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="closeMyProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png" alt="Profile Picture">
+                <button class="change-image-btn">Change Picture</button>
+            </div>
+            
+            <form class="profile-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" value="Sarah Kimani">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="sarah.k@greenhill.edu">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" value="+254 712 345 678">
+                </div>
+                
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" value="School Administrator" disabled>
+                </div>
+                
+                <div class="form-group">
+                    <label for="school">School</label>
+                    <input type="text" id="school" value="Greenhill Academy" disabled>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="profile-section" id="settingsSection">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="closeSettings">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Change Password</span>
+                            <button class="change-btn">Change</button>
+                        </div>
+                        <p class="settings-description">Update your account password</p>
+                    </div>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Add an extra layer of security to your account</p>
+                    </div>
+                </div>
+                
+                <div class="settings-group">
+                    <h4>Notification Preferences</h4>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via email</p>
+                    </div>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via SMS</p>
+                    </div>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Alert Preferences</span>
+                            <button class="settings-btn">Customize</button>
+                        </div>
+                        <p class="settings-description">Choose which alerts you want to receive</p>
+                    </div>
+                </div>
+                
+                <div class="settings-group">
+                    <h4>Display Settings</h4>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Dark Mode</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Switch between light and dark themes</p>
+                    </div>
+                    
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en">English</option>
+                                <option value="sw">Swahili</option>
+                            </select>
+                        </div>
+                        <p class="settings-description">Choose your preferred language</p>
+                    </div>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activityHistorySection">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="closeActivityHistory">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="activityType">Filter by:</label>
+                    <select id="activityType">
+                        <option value="all">All Activities</option>
+                        <option value="drivers">Drivers</option>
+                        <option value="students">Students</option>
+                        <option value="vehicles">Vehicles</option>
+                        <option value="payments">Payments</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="dateRange">Date Range:</label>
+                    <select id="dateRange">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month" selected>This Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:15 AM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">John Mwangi (Driver)</p>
+                        <p class="activity-description">Started morning route with Bus A1</p>
+                    </div>
+                </div>
+                
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">8:30 AM</span>
+                    </div>
+                    <div class="activity-icon admin">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Updated route schedule for Bus C2</p>
+                    </div>
+                </div>
+                
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">3:45 PM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Emma Wanjiku (Student)</p>
+                        <p class="activity-description">Checked in for afternoon transport</p>
+                    </div>
+                </div>
+                
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">1:20 PM</span>
+                    </div>
+                    <div class="activity-icon payment">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">David Mwangi (Parent)</p>
+                        <p class="activity-description">Made transport fee payment of KSh 28,500</p>
+                    </div>
+                </div>
+                
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">9:15 AM</span>
+                    </div>
+                    <div class="activity-icon vehicle">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Bus A1</p>
+                        <p class="activity-description">Scheduled for maintenance on March 24, 2025</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">Page 1 of 5</div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscriptions & Plans Section -->
+    <div class="profile-section" id="subscriptionsSection">
+        <div class="popup-header">
+            <h3>Subscriptions & Plans</h3>
+            <button class="close-popup" id="closeSubscriptions">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <span class="plan-badge premium">Premium</span>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Annual</p>
+                        <p><strong>Next Billing Date:</strong> January 15, 2026</p>
+                        <p><strong>Amount:</strong> KSh 180,000 / year</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Features Included:</h5>
+                        <ul>
+                            <li>Unlimited students</li>
+                            <li>Up to 30 vehicles</li>
+                            <li>Real-time GPS tracking</li>
+                            <li>Advanced analytics & reporting</li>
+                            <li>API access</li>
+                            <li>Priority support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <button class="change-plan-btn">Change Plan</button>
+                    <button class="manage-payment-btn">Manage Payment Methods</button>
+                </div>
+            </div>
+            
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2025</div>
+                        <div class="payment-description">Annual Premium Plan</div>
+                        <div class="payment-amount">KSh 180,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2024</div>
+                        <div class="payment-description">Annual Standard Plan</div>
+                        <div class="payment-amount">KSh 120,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2023</div>
+                        <div class="payment-description">Annual Basic Plan</div>
+                        <div class="payment-amount">KSh 84,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay background for popups -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="school_admin_dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> L[Reporting & Analytics]
+    
+    %% Transport Efficiency Reports Section
+    L --> L1[Transport Efficiency Reports]
+    L1 --> L1a[Route Performance]
+    L1a --> L1a1[Travel Time Analysis]
+    L1a --> L1a2[Distance Optimization]
+    L1a --> L1a3[Capacity Utilization]
+    
+    L1 --> L1b[Schedule Adherence]
+    L1b --> L1b1[On-time Departure]
+    L1b --> L1b2[On-time Arrival]
+    L1b --> L1b3[Delay Patterns]
+    
+    L1 --> L1c[Fuel & Resource Usage]
+    L1c --> L1c1[Fuel Consumption]
+    L1c --> L1c2[Maintenance Costs]
+    L1c --> L1c3[Cost per Student]
+    
+    %% Payment Analytics Section
+    L --> L2[Payment Analytics]
+    L2 --> L2a[Revenue Overview]
+    L2a --> L2a1[Total Revenue]
+    L2a --> L2a2[Platform Fee Breakdown]
+    L2a --> L2a3[Net School Earnings]
+    
+    L2 --> L2b[Payment Trends]
+    L2b --> L2b1[Monthly Comparisons]
+    L2b --> L2b2[Payment Method Analysis]
+    L2b --> L2b3[Collection Efficiency]
+    
+    L2 --> L2c[Outstanding Balances]
+    L2c --> L2c1[Aging Analysis]
+    L2c --> L2c2[Risk Assessment]
+    L2c --> L2c3[Collection Forecasts]
+    
+    %% Safety Compliance Reports Section
+    L --> L3[Safety Compliance Reports]
+    L3 --> L3a[Incident Analysis]
+    L3a --> L3a1[Incident Types]
+    L3a --> L3a2[Frequency Reports]
+    L3a --> L3a3[Resolution Time]
+    
+    L3 --> L3b[Safety Check Compliance]
+    L3b --> L3b1[Vehicle Inspections]
+    L3b --> L3b2[Driver Verification]
+    L3b --> L3b3[Route Safety Audits]
+    
+    L3 --> L3c[Check-in/Check-out Analysis]
+    L3c --> L3c1[System Usage]
+    L3c --> L3c2[Verification Success Rate]
+    L3c --> L3c3[Unauthorized Attempt Tracking]
+    
+    %% Driver Performance Analysis Section
+    L --> L4[Driver Performance Analysis]
+    L4 --> L4a[Driver Ratings]
+    L4a --> L4a1[Parent Feedback]
+    L4a --> L4a2[Rating Trends]
+    L4a --> L4a3[Areas for Improvement]
+    
+    L4 --> L4b[Punctuality & Reliability]
+    L4b --> L4b1[On-time Performance]
+    L4b --> L4b2[Attendance Records]
+    L4b --> L4b3[Route Completion]
+    
+    L4 --> L4c[Safety Record]
+    L4c --> L4c1[Incident Reports]
+    L4c --> L4c2[Traffic Violations]
+    L4c --> L4c3[Safety Protocol Adherence]
+    
+    %% Analytics Dashboard & Customization Section
+    L --> L5[Analytics Dashboard & Customization]
+    L5 --> L5a[Dashboard Configuration]
+    L5a --> L5a1[KPI Selection]
+    L5a --> L5a2[Chart Customization]
+    L5a --> L5a3[Layout Settings]
+    
+    L5 --> L5b[Report Generation]
+    L5b --> L5b1[Scheduled Reports]
+    L5b --> L5b2[Custom Reports]
+    L5b --> L5b3[Export Options]
+    
+    L5 --> L5c[Data Visualization]
+    L5c --> L5c1[Interactive Charts]
+    L5c --> L5c2[Map Visualizations]
+    L5c --> L5c3[Trend Analysis]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class L subNode;
+    class L1,L2,L3,L4,L5 actionNode;
+    class L1a,L1b,L1c,L2a,L2b,L2c,L3a,L3b,L3c,L4a,L4b,L4c,L5a,L5b,L5c optionNode;

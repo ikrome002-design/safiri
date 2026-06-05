@@ -1,0 +1,72 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Notifications]
+    
+    C --> D[Real-Time Alerts]
+    D --> D1[Trip Assignments]
+    D1 --> D1a[New Trips]
+    D1 --> D1b[Modified Trips]
+    D1 --> D1c[Cancelled Trips]
+    
+    D --> D2[Route Changes]
+    D2 --> D2a[New Route Assignments]
+    D2 --> D2b[Modified Routes]
+    
+    D --> D3[Emergency Alerts]
+    D3 --> D3a[Vehicle Issues]
+    D3 --> D3b[Safety Alerts]
+    D3 --> D3c[Weather Warnings]
+    
+    D --> D4[System Updates]
+    D4 --> D4a[Maintenance Notifications]
+    D4 --> D4b[Feature Updates]
+    
+    C --> E[Categorized Notification List]
+    E --> E1[Trip Updates]
+    E --> E2[Schedule Changes]
+    E --> E3[Urgent Alerts]
+    E --> E4[General Information]
+    
+    C --> F[Notification Management]
+    F --> F1[Read/Unread Status]
+    F1 --> F1a[View Unread Notifications]
+    F1 --> F1b[Mark as Read]
+    F1 --> F1c[Mark All as Read]
+    
+    F --> F2[Actionable Notifications]
+    F2 --> F2a[View Details]
+    F2 --> F2b[Acknowledge]
+    F2 --> F2c[Confirm Start]
+    
+    C --> G[Notification Filters]
+    G --> G1[Filter by Category]
+    G --> G2[Filter by Date]
+    G --> G3[Search Notifications]
+    
+    C --> H[Notification Settings]
+    H --> H1[Auto-Refresh]
+    H --> H2[Manual Refresh]
+    
+    C --> I[Notification History]
+    I --> I1[Archive Notifications]
+    I --> I2[Delete Notifications]
+    I --> I3[View Archived]
+    
+    subgraph "Key MVP Features"
+        D1
+        D2
+        D3
+        E1
+        E2
+        E3
+        F1
+        F1a
+        F1b
+        F2
+        F2a
+        F2b
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D2,D3,E1,E2,E3,F1,F1a,F1b,F2,F2a,F2b mvpFeature;

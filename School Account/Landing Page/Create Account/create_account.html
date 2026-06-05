@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Safiri by Citrus School Account</title>
+    
+    <!-- Favicon Links -->
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="shortcut icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="manifest" href="site.webmanifest">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="create_account.css">
+    
+    <!-- Google Fonts (Montserrat, Inter, and Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+        </header>
+        
+        <main>
+            <div class="registration-container">
+                <h1>Create School Account</h1>
+                <p class="tagline">Smart. Safe. Seamless.</p>
+                
+                <!-- Progress Indicator -->
+                <div class="progress-bar-container">
+                    <div class="progress-bar">
+                        <div class="progress" id="registration-progress"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step active" data-step="school-details">1</div>
+                        <div class="step" data-step="contact-info">2</div>
+                        <div class="step" data-step="security">3</div>
+                        <div class="step" data-step="edge-integration">4</div>
+                    </div>
+                </div>
+                
+                <!-- Multi-step Form -->
+                <form id="registration-form">
+                    <!-- Step 1: School Details -->
+                    <div class="form-step" id="step-school-details">
+                        <h2>School Details</h2>
+                        
+                        <div class="form-group">
+                            <label for="school-name">School Name</label>
+                            <input type="text" id="school-name" name="school-name" required>
+                            <span class="error-message" id="school-name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="school-address">Address</label>
+                            <input type="text" id="school-address" name="school-address" required>
+                            <span class="error-message" id="school-address-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="po-box">P.O. Box</label>
+                            <input type="text" id="po-box" name="po-box">
+                            <span class="error-message" id="po-box-error"></span>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city" required>
+                                <span class="error-message" id="city-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="county">County</label>
+                                <input type="text" id="county" name="county" required>
+                                <span class="error-message" id="county-error"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="accreditation">Accreditation Details</label>
+                            <input type="text" id="accreditation" name="accreditation">
+                            <span class="error-message" id="accreditation-error"></span>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-btn" id="back-to-landing">Back</button>
+                            <button type="button" class="primary-btn" id="to-contact-info">Next</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Contact Information -->
+                    <div class="form-step" id="step-contact-info" style="display: none;">
+                        <h2>Contact Information</h2>
+                        
+                        <div class="form-group">
+                            <label for="contact-name">Primary Contact Name</label>
+                            <input type="text" id="contact-name" name="contact-name" required>
+                            <span class="error-message" id="contact-name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="position">Position</label>
+                            <input type="text" id="position" name="position" required>
+                            <span class="error-message" id="position-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-message" id="phone-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Official Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-btn" id="back-to-school-details">Back</button>
+                            <button type="button" class="primary-btn" id="to-security">Next</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Security & Compliance -->
+                    <div class="form-step" id="step-security" style="display: none;">
+                        <h2>Security & Compliance</h2>
+                        
+                        <div class="form-group">
+                            <label for="captcha">CAPTCHA Verification</label>
+                            <div class="captcha-container">
+                                <div id="captcha-challenge"></div>
+                                <button type="button" id="refresh-captcha" aria-label="Refresh CAPTCHA">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <input type="text" id="captcha-input" name="captcha" required placeholder="Enter the characters above">
+                            <span class="error-message" id="captcha-error"></span>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the <a href="#" id="open-terms">Terms & Conditions</a></label>
+                            <span class="error-message" id="terms-error"></span>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-btn" id="back-to-contact-info">Back</button>
+                            <button type="button" class="primary-btn" id="to-edge-integration">Next</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Edge by Citrus Integration -->
+                    <div class="form-step" id="step-edge-integration" style="display: none;">
+                        <h2>Edge by Citrus Integration</h2>
+                        
+                        <div id="edge-verification-container">
+                            <p>We'll connect your account with your Edge by Citrus sales representative.</p>
+                            
+                            <div id="loading-verification" class="verification-status">
+                                <div class="loading-spinner"></div>
+                                <p>Verifying Edge by Citrus credentials...</p>
+                            </div>
+                            
+                            <div id="sales-person-info" class="verification-status" style="display: none;">
+                                <div class="sales-rep-card">
+                                    <div class="sales-rep-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                            <circle cx="12" cy="7" r="4"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="sales-rep-details">
+                                        <h3>Your Sales Representative</h3>
+                                        <p id="sales-rep-name"></p>
+                                        <p id="sales-rep-email"></p>
+                                        <p id="sales-rep-phone"></p>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="confirm-sales-rep" name="confirm-sales-rep" required>
+                                    <label for="confirm-sales-rep">I confirm this is my sales representative</label>
+                                    <span class="error-message" id="confirm-sales-rep-error"></span>
+                                </div>
+                            </div>
+                            
+                            <div id="no-credentials" class="verification-status" style="display: none;">
+                                <div class="error-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                                    </svg>
+                                </div>
+                                <h3>No Active Edge by Citrus Credentials Found</h3>
+                                <p>Please contact our sales team to get started with Safiri by Citrus.</p>
+                                <a href="#" class="contact-sales-btn">Contact Sales</a>
+                            </div>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-btn" id="back-to-security">Back</button>
+                            <button type="button" class="primary-btn" id="submit-registration" disabled>Create Account</button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Confirmation Message -->
+                <div class="success-message" id="registration-success" style="display: none;">
+                    <div class="success-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h2>Account Created Successfully!</h2>
+                    <p>A confirmation email has been sent to your official email address.</p>
+                    
+                    <div class="onboarding-option">
+                        <h3>Would you like to schedule an onboarding session?</h3>
+                        <div class="onboarding-buttons">
+                            <button type="button" class="secondary-btn" id="skip-onboarding">Skip for Now</button>
+                            <button type="button" class="primary-btn" id="schedule-onboarding">Schedule Session</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 Safiri by Citrus. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#" id="support-link">Contact Support</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Terms & Conditions Modal -->
+    <div class="modal" id="terms-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-terms">&times;</span>
+            <h2>Terms & Conditions</h2>
+            <div class="terms-content">
+                <h3>1. General Terms</h3>
+                <p>By creating an account with Safiri by Citrus, you agree to comply with and be bound by the following terms and conditions.</p>
+                
+                <h3>2. Data Privacy</h3>
+                <p>Safiri by Citrus takes data privacy seriously. All information provided during registration will be stored securely and used only for the purposes of providing the service.</p>
+                
+                <h3>3. Account Responsibilities</h3>
+                <p>School administrators are responsible for maintaining the security of their account credentials and ensuring that access is limited to authorized personnel only.</p>
+                
+                <h3>4. Service Usage</h3>
+                <p>The Safiri by Citrus platform is designed for school transportation management. Any other use of the system is prohibited.</p>
+                
+                <h3>5. Compliance</h3>
+                <p>Schools must ensure compliance with all local regulations regarding student transportation and data protection.</p>
+            </div>
+            <button type="button" class="primary-btn" id="accept-terms">I Accept</button>
+        </div>
+    </div>
+    
+    <!-- Support Modal -->
+    <div class="modal" id="support-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-support">&times;</span>
+            <h2>Contact Support</h2>
+            <p>Need help with your registration? Our support team is here to assist you.</p>
+            <p><strong>Email:</strong> support@safiribycitrus.com</p>
+            <p><strong>Phone:</strong> +1-800-SAFIRI-HELP</p>
+            <p><strong>Hours:</strong> Monday - Friday, 8am - 6pm EST</p>
+        </div>
+    </div>
+    
+    <!-- Onboarding Modal -->
+    <div class="modal" id="onboarding-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-onboarding">&times;</span>
+            <h2>Schedule Onboarding Session</h2>
+            <p>Select a convenient date and time for your guided onboarding session:</p>
+            
+            <div class="form-group">
+                <label for="onboarding-date">Date</label>
+                <input type="date" id="onboarding-date" name="onboarding-date" min="" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="onboarding-time">Time (EST)</label>
+                <select id="onboarding-time" name="onboarding-time" required>
+                    <option value="">Select a time</option>
+                    <option value="9:00">9:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="14:00">2:00 PM</option>
+                    <option value="15:00">3:00 PM</option>
+                    <option value="16:00">4:00 PM</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="onboarding-notes">Special Requests or Notes</label>
+                <textarea id="onboarding-notes" name="onboarding-notes" rows="3"></textarea>
+            </div>
+            
+            <button type="button" class="primary-btn" id="confirm-onboarding">Confirm Session</button>
+        </div>
+    </div>
+    
+    <!-- JavaScript Link -->
+    <script src="create_account.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+flowchart TD
+    A[Privacy Policy\nPlatform Administrator Account] --> B[1. Introduction & Overview]
+    A --> C[2. Definitions]
+    A --> D[3. Data Collection]
+    A --> E[4. Legal Basis for Processing]
+    A --> F[5. Purpose & Use of Data]
+    A --> G[6. Data Storage & Security Measures]
+    A --> H[7. Data Sharing & Third-Party Disclosures]
+    A --> I[8. User Rights]
+    A --> J[9. Data Retention and Deletion]
+    A --> K[10. Data Breach Notification]
+    A --> L[11. Cookies & Tracking Technologies]
+    A --> M[12. Policy Updates]
+    A --> N[13. Contact Information and Complaints]
+    A --> O[14. Governing Law & Jurisdiction]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[Compliance with Kenyan\nData Protection laws]
+    B --> B2[Applies to Platform Administrators\noverseeing school transport system]
+    
+    C --> C1[Personal Data]
+    C --> C2[Processing]
+    C --> C3[Data Subject]
+    C --> C4[Data Controller]
+    C --> C5[Data Processor]
+    C --> C6[Sensitive Data]
+    C --> C7[Cookies]
+    
+    D --> D1[Personal Information]
+    D --> D2[Usage Data]
+    D --> D3[Device Information]
+    D --> D4[Cookies and Tracking Data]
+    D --> D5[Sensitive Data]
+    
+    E --> E1[Consent]
+    E --> E2[Contractual Necessity]
+    E --> E3[Legal Obligation]
+    E --> E4[Legitimate Interests]
+    
+    F --> F1[Service Delivery]
+    F --> F2[Customer Support]
+    F --> F3[System Improvement]
+    F --> F4[Security]
+    F --> F5[Marketing & Communication]
+    F --> F6[Compliance]
+    
+    G --> G1[Data Storage]
+    G --> G2[Security Measures]
+    G2 --> G2a[Encryption]
+    G2 --> G2b[Access Controls]
+    G2 --> G2c[Regular Audits]
+    G2 --> G2d[Backup & Recovery]
+    
+    H --> H1[Third-Party Service Providers]
+    H --> H2[Legal Disclosures]
+    H --> H3[Cross-Border Transfers]
+    
+    I --> I1[Right to Access]
+    I --> I2[Right to Rectification]
+    I --> I3[Right to Erasure]
+    I --> I4[Right to Restrict Processing]
+    I --> I5[Right to Data Portability]
+    I --> I6[Right to Object]
+    
+    J --> J1[Retention Period]
+    J --> J2[Deletion Process]
+    
+    K --> K1[Detection and Response]
+    K --> K2[Notification]
+    K --> K3[Response Plan]
+    
+    L --> L1[Use of Cookies]
+    L --> L2[User Management]
+    
+    M --> M1[Amendments]
+    M --> M2[Acceptance]
+    
+    N --> N1[Contact Details]
+    N --> N2[Escalation Process]
+    
+    O --> O1[Governed by laws of Kenya]
+    O --> O2[Exclusive jurisdiction of\ncourts in Nairobi]
+    
+    %% Document metadata
+    P[Document Metadata] --> P1[Effective Date: January 11th, 2025]
+    P --> P2[Last Updated: March 17th, 2025]
+    P --> P3[Contact Information]
+    P3 --> P3a[Email: legal@citruslabs.co.ke]
+    P3 --> P3b[Mailing Address: P.O. Box 23983 - 00100]
+    P3 --> P3c[Phone: +254 712 400 000]
+    
+    %% Administrator Specific Functions
+    Q[Administrator Platform Functions] --> Q1[School Registration Management]
+    Q --> Q2[User Account Administration]
+    Q --> Q3[System Performance Monitoring]
+    Q --> Q4[Revenue & Payment Configuration]
+    Q --> Q5[Security Protocol Enforcement]
+    
+    %% Administrator Privacy Responsibilities
+    R[Administrator Privacy\nResponsibilities] --> R1[Ensuring Proper Data Handling]
+    R --> R2[Respecting User Privacy Rights]
+    R --> R3[Managing Data Access Privileges]
+    R --> R4[Reporting Privacy Incidents]
+    R --> R5[Maintaining Privacy Compliance]
+    
+    %% Connect metadata, functions and responsibilities to main flow
+    A --- P
+    A --- Q
+    A --- R
+    
+    %% Styling
+    classDef mainSection fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subSection fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef detailPoint fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef metaData fill:#F5EEF8,stroke:#8E44AD,stroke-width:2px;
+    classDef adminFunctions fill:#FADBD8,stroke:#E74C3C,stroke-width:2px;
+    classDef adminResponsibilities fill:#D5F5E3,stroke:#27AE60,stroke-width:2px;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O mainSection;
+    class B1,B2,C1,C2,C3,C4,C5,C6,C7,D1,D2,D3,D4,D5,E1,E2,E3,E4,F1,F2,F3,F4,F5,F6,G1,G2,H1,H2,H3,I1,I2,I3,I4,I5,I6,J1,J2,K1,K2,K3,L1,L2,M1,M2,N1,N2,O1,O2 subSection;
+    class G2a,G2b,G2c,G2d detailPoint;
+    class P,P1,P2,P3,P3a,P3b,P3c metaData;
+    class Q,Q1,Q2,Q3,Q4,Q5 adminFunctions;
+    class R,R1,R2,R3,R4,R5 adminResponsibilities;

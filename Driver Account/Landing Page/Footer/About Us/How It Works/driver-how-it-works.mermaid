@@ -1,0 +1,136 @@
+flowchart TD
+    Start[Landing Page] --> HowItWorks[Driver Account - How It Works]
+    
+    %% Main Process Sections
+    HowItWorks --> GetStarted[1. Getting Started]
+    HowItWorks --> DailyTrips[2. Managing Daily Trips]
+    HowItWorks --> Students[3. Student Management]
+    HowItWorks --> Communication[4. Communication System]
+    HowItWorks --> Payments[5. Payment & Expenses]
+    HowItWorks --> Security[6. Security Measures]
+    
+    %% Getting Started Details
+    GetStarted --> SchoolInvite[School Adds You as Driver]
+    GetStarted --> CredentialsReceived[Receive Login Credentials]
+    GetStarted --> FirstLogin[Complete First-time Login]
+    GetStarted --> ProfileSetup[Set Up Your Profile]
+    GetStarted --> RouteAssignment[Receive Route & Vehicle Assignment]
+    
+    SchoolInvite --> DriverDetails[School Enters Your Details]
+    CredentialsReceived --> TempPassword[Temporary Password via SMS/Email]
+    FirstLogin --> PasswordChange[Change Temporary Password]
+    FirstLogin --> VerifyID[Verify Your Identity]
+    ProfileSetup --> ContactInfo[Add Contact Information]
+    ProfileSetup --> EmergencyContacts[Add Emergency Contacts]
+    ProfileSetup --> ProfilePhoto[Upload Profile Photo]
+    RouteAssignment --> ViewRoutes[View Assigned Routes]
+    RouteAssignment --> StudentList[View Student List]
+    
+    %% Daily Trips Details
+    DailyTrips --> BeforeTrip[Before the Trip]
+    DailyTrips --> DuringTrip[During the Trip]
+    DailyTrips --> AfterTrip[After the Trip]
+    
+    BeforeTrip --> CheckSchedule[Check Daily Schedule]
+    BeforeTrip --> VehicleCheck[Complete Vehicle Check]
+    BeforeTrip --> VerifyIdentity[Verify Your Identity]
+    BeforeTrip --> StartTrip[Start Trip with One Tap]
+    
+    DuringTrip --> Navigation[Follow GPS Navigation]
+    DuringTrip --> StudentPickup[Student Pickup Process]
+    DuringTrip --> ETAUpdates[Automatic ETA Updates]
+    DuringTrip --> DelayHandling[Handling Delays]
+    
+    StudentPickup --> ScanQR[Scan Student QR Code]
+    StudentPickup --> EnterPIN[Or Enter Student PIN]
+    StudentPickup --> ConfirmBoarding[Confirm Student Boarding]
+    StudentPickup --> NotifyStakeholders[Auto-notify Parents & School]
+    
+    DelayHandling --> SendAlert[Send Delay Alert]
+    DelayHandling --> UpdateETA[System Updates ETA]
+    
+    AfterTrip --> DropoffVerification[Verify Student Drop-offs]
+    AfterTrip --> CompleteTrip[Mark Trip as Complete]
+    AfterTrip --> TripSummary[Review Trip Summary]
+    AfterTrip --> FeedbackSystem[Receive/View Feedback]
+    
+    %% Student Management Details
+    Students --> Attendance[Attendance Tracking]
+    Students --> SafetyChecks[Safety Checks]
+    Students --> IncidentReporting[Incident Reporting]
+    
+    Attendance --> MarkPresent[Mark Students Present]
+    Attendance --> NotifyAbsence[System Notifies About Absences]
+    
+    SafetyChecks --> VerifyHandover[Verify Student Handover]
+    SafetyChecks --> SecurityCode[Check Security Code from Parent]
+    SafetyChecks --> UnauthorizedAlert[Alert for Unauthorized Pickup]
+    
+    IncidentReporting --> ReportBehavior[Report Unsafe Behavior]
+    IncidentReporting --> ReportAccidents[Report Accidents]
+    IncidentReporting --> ReportPickupIssues[Report Pickup/Drop-off Issues]
+    
+    %% Communication System Details
+    Communication --> SchoolComms[Communication with School]
+    Communication --> ParentComms[Communication with Parents]
+    Communication --> GroupChats[Route-Based Group Chats]
+    Communication --> MessageFeatures[Messaging Features]
+    
+    SchoolComms --> RouteAdjustments[Route Adjustments]
+    SchoolComms --> ScheduleChanges[Schedule Changes]
+    
+    ParentComms --> PickupUpdates[Pickup Updates]
+    ParentComms --> DelayNotifications[Delay Notifications]
+    
+    GroupChats --> RouteUpdates[Route Updates]
+    GroupChats --> ThreadedDiscussions[Threaded Discussions]
+    
+    MessageFeatures --> ReadReceipts[Read Receipts]
+    MessageFeatures --> TypingIndicators[Typing Indicators]
+    MessageFeatures --> OfflineSMS[Offline SMS Messaging]
+    
+    %% Payment & Expenses Details
+    Payments --> TripEarnings[View Trip Earnings]
+    Payments --> ExpenseManagement[Expense Management]
+    Payments --> Reimbursements[Reimbursement Requests]
+    
+    TripEarnings --> EarningsHistory[View Earnings History]
+    TripEarnings --> PendingPayments[Check Pending Payments]
+    
+    ExpenseManagement --> LogFuel[Log Fuel Expenses]
+    ExpenseManagement --> LogMaintenance[Log Maintenance Costs]
+    ExpenseManagement --> LogDeviations[Log Route Deviations]
+    
+    Reimbursements --> SubmitRequest[Submit Reimbursement Request]
+    Reimbursements --> TrackApproval[Track Approval Status]
+    
+    %% Security Measures Details
+    Security --> IdentityChecks[Identity Verification]
+    Security --> StudentSafety[Student Safety Measures]
+    Security --> EmergencyProtocols[Emergency Protocols]
+    Security --> PerformanceTracking[Performance Tracking]
+    
+    IdentityChecks --> FacialRecognition[Facial Recognition]
+    IdentityChecks --> PINVerification[PIN Verification]
+    
+    StudentSafety --> BoardingVerification[Boarding Verification]
+    StudentSafety --> GuardianVerification[Guardian Verification]
+    
+    EmergencyProtocols --> SOSButton[SOS Button]
+    EmergencyProtocols --> QuickContacts[Quick Access to Contacts]
+    EmergencyProtocols --> AccidentReporting[Accident Reporting]
+    
+    PerformanceTracking --> PunctualityScores[Punctuality Scores]
+    PerformanceTracking --> SafetyRatings[Safety Ratings]
+    PerformanceTracking --> ParentFeedback[Parent Feedback]
+    
+    %% Styling
+    classDef section fill:#f9f,stroke:#333,stroke-width:2px
+    classDef subsection fill:#bbf,stroke:#333,stroke-width:1px
+    classDef process fill:#dfd,stroke:#333,stroke-width:1px
+    classDef action fill:#ffe,stroke:#333,stroke-width:1px
+    
+    class GetStarted,DailyTrips,Students,Communication,Payments,Security section
+    class SchoolInvite,CredentialsReceived,FirstLogin,ProfileSetup,RouteAssignment,BeforeTrip,DuringTrip,AfterTrip,Attendance,SafetyChecks,IncidentReporting,SchoolComms,ParentComms,GroupChats,MessageFeatures,TripEarnings,ExpenseManagement,Reimbursements,IdentityChecks,StudentSafety,EmergencyProtocols,PerformanceTracking subsection
+    class DriverDetails,TempPassword,PasswordChange,VerifyID,ContactInfo,EmergencyContacts,ProfilePhoto,ViewRoutes,StudentList,CheckSchedule,VehicleCheck,VerifyIdentity,StartTrip,Navigation,StudentPickup,ETAUpdates,DelayHandling,DropoffVerification,CompleteTrip,TripSummary,FeedbackSystem,MarkPresent,NotifyAbsence,VerifyHandover,SecurityCode,UnauthorizedAlert,ReportBehavior,ReportAccidents,ReportPickupIssues,RouteAdjustments,ScheduleChanges,PickupUpdates,DelayNotifications,RouteUpdates,ThreadedDiscussions,ReadReceipts,TypingIndicators,OfflineSMS,EarningsHistory,PendingPayments,LogFuel,LogMaintenance,LogDeviations,SubmitRequest,TrackApproval,FacialRecognition,PINVerification,BoardingVerification,GuardianVerification,SOSButton,QuickContacts,AccidentReporting,PunctualityScores,SafetyRatings,ParentFeedback process
+    class ScanQR,EnterPIN,ConfirmBoarding,NotifyStakeholders,SendAlert,UpdateETA action

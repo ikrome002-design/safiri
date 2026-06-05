@@ -1,0 +1,126 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Payments & Billing]
+    
+    %% Make Payment Section
+    B --> C[Make Payment]
+    C --> C1[Platform Payment]
+    
+    C1 --> C1a[M-Pesa]
+    C1a --> C1a1[Default M-Pesa Details]
+    C1a --> C1a2[Alternative Phone Number]
+    C1a --> C1a3[Confirm Transaction]
+    C1a --> C1a4[M-Pesa Transaction Confirmation]
+    C1a4 --> C1a4a[Download Receipt]
+    C1a4 --> C1a4b[Email Receipt]
+    C1a4 --> C1a4c[Done]
+    C1a4 --> C1a4d[Make Another Payment]
+    
+    C1 --> C1b[Card Payment]
+    C1b --> C1b1[Default Card Details]
+    C1b --> C1b2[Secondary Card Details]
+    C1b2 --> C1b2a[Enter Cardholder Name]
+    C1b2 --> C1b2b[Enter Card Number]
+    C1b2 --> C1b2c[Enter Expiry Date]
+    C1b2 --> C1b2d[Enter CVV/CVC]
+    C1b --> C1b3[Card Payment Confirmation]
+    C1b3 --> C1b3a[Download Receipt]
+    C1b3 --> C1b3b[Email Receipt]
+    C1b3 --> C1b3c[Done]
+    C1b3 --> C1b3d[Save Payment Details]
+    
+    %% Unpaid Invoices Pop-up
+    C --> C3[Unpaid Invoices & Total Balance]
+    C3 --> C3a[Invoice Table]
+    C3a --> C3a1[Pay Individual Invoice]
+    C3a --> C3a2[Proceed to Pay All]
+    C3a --> C3a3[Cancel]
+    
+    C --> C2[External Payment]
+    C2 --> C2a[Record Manual Payment]
+    C2 --> C2b[Enter Payment Details]
+    C2 --> C2c[Upload Payment Proof]
+    C2 --> C2d[Track Verification Status]
+    
+    %% View Invoices Section
+    B --> D[View Invoices]
+    D --> D1[Current Invoices]
+    D1 --> D1a[Pay Now]
+    D1a --> D1a1[Choose Payment Method]
+    D1a1 --> C1a
+    D1a1 --> C1b
+    
+    D --> D2[Past Invoices]
+    D --> D3[Download Invoice]
+    D3 --> D3a[PDF Format]
+    D3 --> D3b[Email Invoice]
+    D3 --> D3c[Print Invoice]
+    
+    %% Fee Breakdown
+    D --> D4[Fee Breakdown]
+    D4 --> D4a[Transport Cost]
+    D4 --> D4b[Service Fee (10%)]
+    D4 --> D4c[SMS Charges]
+    
+    %% Transaction History Section
+    B --> E[Transaction History]
+    E --> E1[All Transactions]
+    E --> E2[Filter Transactions]
+    E2 --> E2a[By Date]
+    E2 --> E2b[By Student]
+    E2 --> E2c[By Payment Method]
+    E2 --> E2d[By Status]
+    
+    E --> E3[Payment Status]
+    E3 --> E3a[Successful]
+    E3 --> E3b[Pending]
+    E3 --> E3c[Failed]
+    
+    E --> E4[Export Transaction History]
+    E4 --> E4a[PDF Format]
+    E4 --> E4b[CSV Format]
+    
+    %% SMS Billing Section
+    B --> F[SMS Billing]
+    F --> F1[SMS Usage Summary]
+    F --> F2[Billing Details]
+    F --> F3[Manage SMS Preferences]
+    
+    %% Payment Methods Management
+    B --> G[Payment Methods]
+    G --> G1[Saved Payment Methods]
+    G1 --> G1a[Mobile Money]
+    G1a --> G1a1[M-Pesa]
+    G1a1 --> G1a1a[Enter Phone Number]
+    G1a1 --> G1a1b[Enter Registered Name]
+    G1a1 --> G1a1c[Set as Default]
+    
+    G1 --> G1b[Debit/Credit Card]
+    G1b --> G1b1[Select Card Option]
+    G1b1 --> G1b1a[Enter Card Number]
+    G1b1 --> G1b1b[Enter Expiry Date]
+    G1b1 --> G1b1c[Enter CVV]
+    G1b1 --> G1b1d[Enter Name on Card]
+    G1b1 --> G1b1e[Set as Default]
+    
+    G --> G2[Add Payment Method]
+    G --> G3[Remove Payment Method]
+    G --> G4[Set Default Payment Method]
+    
+    %% Multi-student Billing
+    B --> H[Multi-student Billing]
+    H --> H1[Combined Invoices]
+    H --> H2[Individual Student Invoices]
+    H --> H3[Family Discounts]
+    
+    %% Payment Reminders & Notifications
+    B --> I[Payment Notifications]
+    I --> I1[Due Date Reminders]
+    I --> I2[Payment Confirmations]
+    I --> I3[Payment Failure Alerts]
+    
+    %% Payment Support
+    B --> J[Payment Support]
+    J --> J1[Payment Issues]
+    J --> J2[Billing Inquiries]
+    J --> J3[Chat with School Admin]
+    J --> J4[Contact Support]

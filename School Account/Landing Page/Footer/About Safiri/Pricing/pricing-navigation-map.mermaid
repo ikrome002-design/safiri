@@ -1,0 +1,72 @@
+flowchart TB
+    LP[Landing Page] --> PP[Pricing Page]
+    
+    PP --> Overview[Pricing Overview]
+    Overview --> ValueProp[Value-Based Pricing]
+    Overview --> Transparency[Pricing Transparency]
+    
+    PP --> PricingModel[Pricing Model]
+    PricingModel --> ServiceFee[10% Service Fee]
+    ServiceFee --> DirectPayment[Direct Payment Model]
+    DirectPayment --> DP_Explanation[Parents pay via platform with 10% service fee]
+    
+    ServiceFee --> IndirectPayment[Indirect Payment Model]
+    IndirectPayment --> IP_Explanation[Schools pay 10% subscription fee for external payments]
+    
+    PricingModel --> SMSCosts[SMS Communication Costs]
+    SMSCosts --> SMS_Explanation[SMS costs billed to parents when offline]
+    
+    PP --> PaymentOptions[Payment Options]
+    PaymentOptions --> PO_Parents[For Parents]
+    PO_Parents --> PP_Platform[Platform Payments]
+    PP_Platform --> PP_MPesa[M-Pesa Integration]
+    PP_Platform --> PP_Card[Card Payments]
+    PP_Platform --> PP_Bank[Bank Transfers]
+    
+    PO_Parents --> PP_External[External Payments]
+    PP_External --> PP_Manual[Manual Payment to School]
+    PP_External --> PP_Confirmation[Invoice Confirmation]
+    
+    PaymentOptions --> PO_Schools[For Schools]
+    PO_Schools --> PS_Collection[Revenue Collection]
+    PO_Schools --> PS_Subscription[Subscription Fee Handling]
+    PS_Subscription --> PS_Monthly[Monthly Invoicing]
+    PS_Subscription --> PS_Quarterly[Quarterly Invoicing]
+    
+    PO_Schools --> PS_Integration[Payment Integration]
+    PS_Integration --> PS_MPesa[M-Pesa Till Number]
+    PS_Integration --> PS_Bank[Bank Account Integration]
+    
+    PP --> SubscriptionPlans[Subscription Plans]
+    SubscriptionPlans --> SP_Parents[For Parents]
+    SP_Parents --> SPP_FullTerm[Full Term Payment]
+    SP_Parents --> SPP_Monthly[Monthly Payment]
+    
+    SubscriptionPlans --> SP_Schools[For Schools]
+    SP_Schools --> SPS_Tiers[Subscription Tiers]
+    SPS_Tiers --> SPS_Size[Based on School Size]
+    SPS_Tiers --> SPS_Volume[Based on Transport Volume]
+    
+    PP --> Invoicing[Invoicing System]
+    Invoicing --> I_Parents[Parent Invoicing]
+    I_Parents --> IP_Breakdown[Fee Breakdown]
+    I_Parents --> IP_Confirmation[Real-time Payment Confirmation]
+    I_Parents --> IP_History[Transaction History]
+    
+    Invoicing --> I_Schools[School Invoicing]
+    I_Schools --> IS_Generate[Auto-Generated Invoices]
+    I_Schools --> IS_Reminders[Payment Reminders]
+    I_Schools --> IS_Reports[Financial Reports]
+    
+    PP --> PricingFeatures[Pricing-Related Features]
+    PricingFeatures --> PF_Dashboard[Financial Dashboard]
+    PricingFeatures --> PF_Analytics[Payment Analytics]
+    PricingFeatures --> PF_Export[Data Export]
+    
+    PP --> CustomPricing[Custom Pricing Options]
+    CustomPricing --> CP_Routes[Different Rates for Routes]
+    CustomPricing --> CP_Contact[Contact for Custom Solutions]
+    
+    PP --> FAQ[Pricing FAQ]
+    PP --> Demo[Request Pricing Demo]
+    PP --> Register[Register Now]

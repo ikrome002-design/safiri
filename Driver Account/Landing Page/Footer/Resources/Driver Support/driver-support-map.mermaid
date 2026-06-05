@@ -1,0 +1,148 @@
+flowchart TD
+    Start[Landing Page] --> Resources[Resources]
+    Resources --> DriverSupport[Driver Support]
+    
+    %% Main Support Categories
+    DriverSupport --> TechnicalSupport[Technical Support]
+    DriverSupport --> OperationalGuidance[Operational Guidance]
+    DriverSupport --> SafetyProtocols[Safety Protocols]
+    DriverSupport --> CommunicationSupport[Communication Support]
+    DriverSupport --> EarningsSupport[Earnings & Payment Support]
+    DriverSupport --> Training[Training Resources]
+    
+    %% Technical Support Details
+    TechnicalSupport --> AppTroubleshooting[App Troubleshooting]
+    TechnicalSupport --> AccountHelp[Account Help]
+    TechnicalSupport --> DeviceSupport[Device-specific Support]
+    
+    AppTroubleshooting --> LoginIssues[Login Issues]
+    AppTroubleshooting --> NavigationProblems[GPS & Navigation Problems]
+    AppTroubleshooting --> VerificationIssues[Student Verification Issues]
+    AppTroubleshooting --> NotificationProblems[Notification Problems]
+    
+    AccountHelp --> PasswordReset[Password Reset]
+    AccountHelp --> ProfileUpdates[Profile Updates Help]
+    AccountHelp --> 2FAAssistance[Two-Factor Authentication Help]
+    
+    DeviceSupport --> AndroidSupport[Android Support]
+    DeviceSupport --> iOSSupport[iOS Support]
+    DeviceSupport --> BatteryOptimization[Battery Optimization Tips]
+    DeviceSupport --> ConnectivityHelp[Connectivity Issues]
+    
+    %% Operational Guidance Details
+    OperationalGuidance --> RouteManagement[Route Management]
+    OperationalGuidance --> StudentHandling[Student Handling]
+    OperationalGuidance --> TimeManagement[Time Management]
+    OperationalGuidance --> VehicleReporting[Vehicle Reporting]
+    
+    RouteManagement --> OptimalRoutes[Optimal Route Selection]
+    RouteManagement --> TrafficNavigation[Traffic Navigation Tips]
+    RouteManagement --> RouteDeviations[Handling Route Deviations]
+    
+    StudentHandling --> BoardingProcess[Student Boarding Process]
+    StudentHandling --> ArrivalProcedures[Arrival Procedures]
+    StudentHandling --> AbsenceHandling[Absence Handling]
+    
+    TimeManagement --> PunctualityTips[Punctuality Tips]
+    TimeManagement --> ScheduleAdherence[Schedule Adherence]
+    TimeManagement --> DelayProcedures[Delay Notification Procedures]
+    
+    VehicleReporting --> DailyChecklist[Daily Vehicle Checklist]
+    VehicleReporting --> MaintenanceReporting[Maintenance Reporting Guide]
+    VehicleReporting --> FuelTracking[Fuel Tracking Guide]
+    
+    %% Safety Protocols Details
+    SafetyProtocols --> EmergencyProcedures[Emergency Procedures]
+    SafetyProtocols --> IncidentReporting[Incident Reporting]
+    SafetyProtocols --> SafeDriving[Safe Driving Guidelines]
+    SafetyProtocols --> StudentSafety[Student Safety Measures]
+    
+    EmergencyProcedures --> AccidentResponse[Accident Response]
+    EmergencyProcedures --> MedicalEmergencies[Medical Emergencies]
+    EmergencyProcedures --> VehicleBreakdowns[Vehicle Breakdowns]
+    EmergencyProcedures --> WeatherEmergencies[Weather Emergencies]
+    
+    IncidentReporting --> BehavioralIncidents[Behavioral Incident Reporting]
+    IncidentReporting --> TrafficIncidents[Traffic Incident Reporting]
+    IncidentReporting --> VehicleIncidents[Vehicle Incident Reporting]
+    
+    SafeDriving --> DefensiveDriving[Defensive Driving Tips]
+    SafeDriving --> SpeedManagement[Speed Management]
+    SafeDriving --> DistractionPrevention[Distraction Prevention]
+    
+    StudentSafety --> LoadingUnloading[Safe Loading/Unloading]
+    StudentSafety --> SecurityVerification[Security Verification Process]
+    StudentSafety --> BullyingPrevention[Bullying Prevention]
+    
+    %% Communication Support Details
+    CommunicationSupport --> ParentComms[Parent Communication]
+    CommunicationSupport --> SchoolComms[School Communication]
+    CommunicationSupport --> PlatformComms[Platform Support Communication]
+    
+    ParentComms --> PickupCommunication[Pickup Communication Guide]
+    ParentComms --> DelayNotifications[Delay Notification Best Practices]
+    ParentComms --> HandlingQueries[Handling Parent Queries]
+    
+    SchoolComms --> RouteIssues[Reporting Route Issues]
+    SchoolComms --> StudentIssues[Reporting Student Issues]
+    SchoolComms --> ScheduleChanges[Requesting Schedule Changes]
+    
+    PlatformComms --> SupportTickets[Creating Support Tickets]
+    PlatformComms --> LiveChatGuide[Live Chat Guide]
+    PlatformComms --> EscalationProcess[Issue Escalation Process]
+    
+    %% Earnings & Payment Support Details
+    EarningsSupport --> PaymentTracking[Payment Tracking]
+    EarningsSupport --> ExpenseSubmission[Expense Submission]
+    EarningsSupport --> PaymentIssues[Payment Issues Resolution]
+    
+    PaymentTracking --> EarningsCalculation[Earnings Calculation Guide]
+    PaymentTracking --> PaymentSchedule[Payment Schedule Information]
+    PaymentTracking --> TaxGuidance[Tax Guidance]
+    
+    ExpenseSubmission --> ReimbursementRequests[Reimbursement Request Process]
+    ExpenseSubmission --> ExpenseCategories[Allowable Expense Categories]
+    ExpenseSubmission --> ReceiptRequirements[Receipt Requirements]
+    
+    PaymentIssues --> MissingPayments[Missing Payment Resolution]
+    PaymentIssues --> WrongAmount[Wrong Amount Resolution]
+    PaymentIssues --> PaymentDisputes[Payment Dispute Process]
+    
+    %% Training Resources Details
+    Training --> OnboardingTraining[Onboarding Training]
+    Training --> AppUsage[App Usage Tutorials]
+    Training --> SafetyTraining[Safety Training Materials]
+    Training --> PerformanceImprovement[Performance Improvement Resources]
+    
+    OnboardingTraining --> GettingStarted[Getting Started Guide]
+    OnboardingTraining --> FirstTrip[First Trip Tutorial]
+    OnboardingTraining --> PlatformOverview[Platform Overview]
+    
+    AppUsage --> BasicFeatures[Basic Features Guide]
+    AppUsage --> AdvancedFeatures[Advanced Features Tutorial]
+    AppUsage --> TroubleshootingGuide[Troubleshooting Guide]
+    
+    SafetyTraining --> SafeDrivingCourse[Safe Driving Course]
+    SafetyTraining --> StudentManagement[Student Management Safety]
+    SafetyTraining --> EmergencyResponse[Emergency Response Training]
+    
+    PerformanceImprovement --> RatingImprovement[Rating Improvement Tips]
+    PerformanceImprovement --> EfficiencyTips[Efficiency Tips]
+    PerformanceImprovement --> CommunicationSkills[Communication Skills Training]
+    
+    %% Contact Methods Section
+    DriverSupport --> ContactMethods[Contact Methods]
+    ContactMethods --> SupportEmail[Support Email]
+    ContactMethods --> SupportPhone[Support Phone]
+    ContactMethods --> InAppSupport[In-App Support]
+    ContactMethods --> EmergencyHotline[Emergency Hotline]
+    
+    %% Styling
+    classDef section fill:#f9f,stroke:#333,stroke-width:2px
+    classDef subsection fill:#bbf,stroke:#333,stroke-width:1px
+    classDef topic fill:#dfd,stroke:#333,stroke-width:1px
+    classDef detail fill:#ffe,stroke:#333,stroke-width:1px
+    
+    class TechnicalSupport,OperationalGuidance,SafetyProtocols,CommunicationSupport,EarningsSupport,Training,ContactMethods section
+    class AppTroubleshooting,AccountHelp,DeviceSupport,RouteManagement,StudentHandling,TimeManagement,VehicleReporting,EmergencyProcedures,IncidentReporting,SafeDriving,StudentSafety,ParentComms,SchoolComms,PlatformComms,PaymentTracking,ExpenseSubmission,PaymentIssues,OnboardingTraining,AppUsage,SafetyTraining,PerformanceImprovement subsection
+    class LoginIssues,NavigationProblems,VerificationIssues,NotificationProblems,PasswordReset,ProfileUpdates,2FAAssistance,AndroidSupport,iOSSupport,BatteryOptimization,ConnectivityHelp,OptimalRoutes,TrafficNavigation,RouteDeviations,BoardingProcess,ArrivalProcedures,AbsenceHandling,PunctualityTips,ScheduleAdherence,DelayProcedures,DailyChecklist,MaintenanceReporting,FuelTracking,AccidentResponse,MedicalEmergencies,VehicleBreakdowns,WeatherEmergencies,BehavioralIncidents,TrafficIncidents,VehicleIncidents,DefensiveDriving,SpeedManagement,DistractionPrevention,LoadingUnloading,SecurityVerification,BullyingPrevention,PickupCommunication,DelayNotifications,HandlingQueries,RouteIssues,StudentIssues,ScheduleChanges,SupportTickets,LiveChatGuide,EscalationProcess,EarningsCalculation,PaymentSchedule,TaxGuidance,ReimbursementRequests,ExpenseCategories,ReceiptRequirements,MissingPayments,WrongAmount,PaymentDisputes,GettingStarted,FirstTrip,PlatformOverview,BasicFeatures,AdvancedFeatures,TroubleshootingGuide,SafeDrivingCourse,StudentManagement,EmergencyResponse,RatingImprovement,EfficiencyTips,CommunicationSkills,SupportEmail,SupportPhone,InAppSupport,EmergencyHotline topic

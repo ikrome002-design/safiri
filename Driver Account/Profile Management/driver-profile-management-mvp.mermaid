@@ -1,0 +1,58 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Profile Management]
+
+    C --> D[View Profile]
+    D --> D1[Profile Summary]
+    D1 --> D1a[Name & ID]
+    D1 --> D1b[Contact Information]
+    D1 --> D1c[Emergency Contact Details]
+    D1 --> D1d[Current Profile Picture]
+    D1 --> D1e[School Assignment]
+    
+    C --> E[Edit Profile]
+    E --> E1[Update Contact Information]
+    E1 --> E1a[Update Phone Number]
+    E1 --> E1b[Update Email]
+    E1 --> E1c[Update Address]
+    
+    E --> E2[Update Profile Picture]
+    E2 --> E2a[Take Photo]
+    E2 --> E2b[Upload Photo]
+    E2 --> E2c[Remove Current Photo]
+    
+    E --> E3[Update Emergency Details]
+    E3 --> E3a[Add Emergency Contact]
+    E3 --> E3b[Edit Emergency Contact]
+    E3 --> E3c[Remove Emergency Contact]
+    
+    C --> F[Security Settings]
+    F --> F1[Change Password]
+    F --> F2[Set Up Identity Verification]
+    
+    C --> G[Profile Status]
+    G --> G1[Verification Status]
+    G --> G2[Employment Status]
+    
+    C --> H[Permissions View]
+    H --> H1[View Assigned Routes]
+    H --> H2[View Vehicle Assignment]
+    
+    subgraph "Key MVP Features"
+        D1a
+        D1b
+        D1c
+        E1a
+        E1b
+        E2b
+        E3a
+        E3b
+        F1
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1a,D1b,D1c,E1a,E1b,E2b,E3a,E3b,F1 mvpFeature;
+    
+    classDef readOnly fill:#F0F0F0,stroke:#A0A0A0,stroke-width:1px;
+    class G1,G2,H1,H2 readOnly;

@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Subscription - Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="transport_subscription.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo-container">
+            <a
+                href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                    alt="Safiri by Citrus Logo" class="logo">
+            </a>
+
+            <div class="header-right">
+                <!-- Notification Icon -->
+                <div class="notification-icon" id="notificationIcon">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+
+                <!-- User Profile -->
+                <div class="user-profile" id="userProfile">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Profile" class="profile-image">
+                    <span class="profile-name">Jane Doe</span>
+                </div>
+            </div>
+    </header>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="notifications-header">
+            <h3>Notifications</h3>
+            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Notifications\notifications.html"
+                class="view-all">View All</a>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Your subscription renewal is due in 3 days.</p>
+                    <span class="notification-time">10 minutes ago</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-receipt"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Payment receipt for John's monthly subscription is now available.</p>
+                    <span class="notification-time">1 hour ago</span>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-route"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Route change notice: Starting next week, pickup time will be 7:15 AM.</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Popup -->
+    <div class="profile-popup" id="profilePopup">
+        <div class="profile-popup-header">
+            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                alt="User Profile" class="popup-profile-image">
+            <div>
+                <h3>Jane Doe</h3>
+                <p>jane.doe@example.com</p>
+            </div>
+        </div>
+        <ul class="profile-popup-menu">
+            <li><a href="#"><i class="fa-regular fa-user"></i> My Profile</a></li>
+            <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            <li><a href="#"><i class="fa-solid fa-clock-rotate-left"></i> Activity History</a></li>
+            <li><a href="#"><i class="fa-regular fa-circle-question"></i> Help & Support</a></li>
+            <li><a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html"><i
+                        class="fa-solid fa-right-from-bracket"></i> Log Out</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Dashboard\parent_dashboard.html"><i
+                                class="fa-solid fa-gauge-high"></i> <span>Dashboard</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Account Management\account_management.html"><i
+                                class="fa-solid fa-user-gear"></i> <span>Account Management</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Student Management\student_management.html"><i
+                                class="fa-solid fa-graduation-cap"></i> <span>Student Management</span></a></li>
+                    <li class="active"><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Transport Subscription\transport_subscription.html"><i
+                                class="fa-solid fa-bus"></i> <span>Transport Subscription</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Payments & Billing\payments_&_billing.html"><i
+                                class="fa-solid fa-credit-card"></i> <span>Payments & Billing</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Transport Tracking\transport_tracking.html"><i
+                                class="fa-solid fa-location-dot"></i> <span>Transport Tracking</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Attendance Management\attendance_management.html"><i
+                                class="fa-solid fa-clipboard-check"></i> <span>Attendance Management</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Communication Center\communication_center.html"><i
+                                class="fa-solid fa-comments"></i> <span>Communication Center</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Ride Verification\ride_verification.html"><i
+                                class="fa-solid fa-check-circle"></i> <span>Ride Verification</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Reports & Analytics\reports_&_analytics.html"><i
+                                class="fa-solid fa-chart-line"></i> <span>Reports & Analytics</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Language & Accessibility\language_&_accessibility.html"><i
+                                class="fa-solid fa-globe"></i> <span>Language & Accessibility</span></a></li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Support & Help\support_&_help.html"><i
+                                class="fa-solid fa-question-circle"></i> <span>Support & Help</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Header -->
+            <section class="dashboard-header">
+                <h1>Transport Subscription</h1>
+                <p class="date-time" id="currentDateTime">Friday, March 13, 2025 | 10:30 AM</p>
+            </section>
+
+            <!-- Quick Actions -->
+            <section>
+                <h2 class="section-title">Quick Actions</h2>
+                <div class="actions-grid">
+                    <div class="action-card" id="viewFeeStructure">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <h3>View Fee Structure</h3>
+                        <p>Check detailed pricing information</p>
+                    </div>
+                    <div class="action-card" id="subscriptionPlans">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <h3>Subscription Plans</h3>
+                        <p>Select or modify your plan</p>
+                    </div>
+                    <div class="action-card" id="viewServiceDetails">
+                        <i class="fa-solid fa-info-circle"></i>
+                        <h3>Service Details</h3>
+                        <p>View transport service information</p>
+                    </div>
+                    <div class="action-card" id="subscriptionManagement">
+                        <i class="fa-solid fa-sliders"></i>
+                        <h3>Manage Subscription</h3>
+                        <p>Change or cancel your subscription</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Current Subscriptions -->
+            <section id="currentSubscriptions">
+                <h2 class="section-title">Current Subscriptions</h2>
+                <div class="status-cards">
+                    <div class="status-card">
+                        <div class="status-header">
+                            <h3>John Doe - Grade 8</h3>
+                            <span class="status-badge active">Active</span>
+                        </div>
+                        <div class="status-info">
+                            <div class="status-item">
+                                <span class="label">Subscription Type</span>
+                                <span class="value">Full Term</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Valid Until</span>
+                                <span class="value">April 15, 2025</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Route</span>
+                                <span class="value">Westlands - Kileleshwa</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Amount Paid</span>
+                                <span class="value">KES 12,500</span>
+                            </div>
+                        </div>
+                        <div class="status-actions">
+                            <button class="btn btn-outline">View Details</button>
+                            <button class="btn btn-primary">Renew</button>
+                        </div>
+                    </div>
+
+                    <div class="status-card">
+                        <div class="status-header">
+                            <h3>Sarah Doe - Grade 5</h3>
+                            <span class="status-badge pending">Renewal Due</span>
+                        </div>
+                        <div class="status-info">
+                            <div class="status-item">
+                                <span class="label">Subscription Type</span>
+                                <span class="value">Monthly</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Valid Until</span>
+                                <span class="value">March 18, 2025</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Route</span>
+                                <span class="value">Westlands - Kileleshwa</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="label">Monthly Fee</span>
+                                <span class="value">KES 4,500</span>
+                            </div>
+                        </div>
+                        <div class="status-actions">
+                            <button class="btn btn-outline">View Details</button>
+                            <button class="btn btn-primary">Renew Now</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content Sections -->
+            <section id="tabContentContainer" class="tab-content-container">
+                <!-- Fee Structure Tab Content -->
+                <div id="feeStructureContent" class="tab-content">
+                    <h2 class="section-title">Fee Structure</h2>
+
+                    <div class="content-card">
+                        <h3>School Transport Fees</h3>
+                        <table class="fee-table">
+                            <thead>
+                                <tr>
+                                    <th>Distance (km)</th>
+                                    <th>Term Fee (KES)</th>
+                                    <th>Monthly Fee (KES)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>0 - 5</td>
+                                    <td>8,000</td>
+                                    <td>3,000</td>
+                                </tr>
+                                <tr>
+                                    <td>5 - 10</td>
+                                    <td>12,500</td>
+                                    <td>4,500</td>
+                                </tr>
+                                <tr>
+                                    <td>10 - 15</td>
+                                    <td>15,000</td>
+                                    <td>5,500</td>
+                                </tr>
+                                <tr>
+                                    <td>15 - 20</td>
+                                    <td>18,000</td>
+                                    <td>6,500</td>
+                                </tr>
+                                <tr>
+                                    <td>20+</td>
+                                    <td>22,000</td>
+                                    <td>8,000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Service Fee Details</h3>
+                        <div class="fee-details">
+                            <div class="fee-item">
+                                <span class="fee-label">Base Transport Fee</span>
+                                <span class="fee-value">90%</span>
+                            </div>
+                            <div class="fee-item">
+                                <span class="fee-label">Platform Fee</span>
+                                <span class="fee-value">10%</span>
+                                <p class="fee-description">This helps us maintain and improve our service, including
+                                    24/7 customer support, safety monitoring, and real-time tracking features.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Route-based Pricing</h3>
+                        <div class="route-map" id="routeMap">
+                            <!-- Route map placeholder -->
+                            <img src="/api/placeholder/800/400" alt="Route Map" class="route-map-image">
+                        </div>
+                        <p class="route-description">Pricing is determined based on the distance from your location to
+                            the school. Select your area on the map to see the applicable rates.</p>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Compare Fee Options</h3>
+                        <div class="compare-table-wrapper">
+                            <table class="compare-table">
+                                <thead>
+                                    <tr>
+                                        <th>Feature</th>
+                                        <th>Full Term</th>
+                                        <th>Monthly</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Payment Frequency</td>
+                                        <td>Once per term</td>
+                                        <td>Monthly</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cost Efficiency</td>
+                                        <td>Save up to 10%</td>
+                                        <td>Standard rate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Flexibility</td>
+                                        <td>Fixed for term</td>
+                                        <td>Cancel anytime</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Discount Options</td>
+                                        <td>Available</td>
+                                        <td>Limited</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subscription Plans Tab Content -->
+                <div id="subscriptionPlansContent" class="tab-content">
+                    <h2 class="section-title">Subscription Plans</h2>
+
+                    <div class="subscription-plans">
+                        <div class="plan-card">
+                            <div class="plan-header">
+                                <h3>Full-term Payment</h3>
+                                <span class="recommended-badge">Recommended</span>
+                            </div>
+                            <div class="plan-price">
+                                <span class="amount">KES 12,500</span>
+                                <span class="period">per term</span>
+                            </div>
+                            <div class="plan-features">
+                                <p>Save up to 10% compared to monthly</p>
+                                <p>No additional payment processing fees</p>
+                                <p>Priority customer support</p>
+                                <p>Eligible for multi-child discounts</p>
+                            </div>
+                            <div class="plan-action">
+                                <button class="btn btn-primary plan-select-btn" data-plan="full-term">Select
+                                    Plan</button>
+                            </div>
+                        </div>
+
+                        <div class="plan-card">
+                            <div class="plan-header">
+                                <h3>Monthly Payment</h3>
+                            </div>
+                            <div class="plan-price">
+                                <span class="amount">KES 4,500</span>
+                                <span class="period">per month</span>
+                            </div>
+                            <div class="plan-features">
+                                <p>Flexible payment schedule</p>
+                                <p>Cancel anytime with 7-day notice</p>
+                                <p>Automatic renewal option</p>
+                                <p>Standard customer support</p>
+                            </div>
+                            <div class="plan-action">
+                                <button class="btn btn-outline plan-select-btn" data-plan="monthly">Select Plan</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="planDetails" class="plan-details-container">
+                        <!-- Full-term Plan Details -->
+                        <div id="fullTermDetails" class="plan-details">
+                            <h3>Full-term Plan Details</h3>
+
+                            <div class="terms-details">
+                                <h4>Term Information</h4>
+                                <div class="term-item">
+                                    <span class="term-label">Current Term:</span>
+                                    <span class="term-value">January - April 2025</span>
+                                </div>
+                                <div class="term-item">
+                                    <span class="term-label">Term Duration:</span>
+                                    <span class="term-value">14 weeks</span>
+                                </div>
+                                <div class="term-item">
+                                    <span class="term-label">School Holidays:</span>
+                                    <span class="term-value">2 weeks (included in term fee)</span>
+                                </div>
+                            </div>
+
+                            <div class="fee-calculation">
+                                <h4>Fee Calculation</h4>
+                                <table class="calculation-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Base Term Fee (5-10km route)</td>
+                                            <td>KES 12,500</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Family Discount (2 children)</td>
+                                            <td>- KES 1,250</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fee</td>
+                                            <td>KES 11,250</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="discount-options">
+                                <h4>Available Discounts</h4>
+                                <div class="discount-item">
+                                    <input type="checkbox" id="familyDiscount" name="familyDiscount" checked>
+                                    <label for="familyDiscount">Family Discount (10% for 2+ children)</label>
+                                </div>
+                                <div class="discount-item">
+                                    <input type="checkbox" id="earlyPayment" name="earlyPayment">
+                                    <label for="earlyPayment">Early Payment Discount (5% if paid 2 weeks before
+                                        term)</label>
+                                </div>
+                                <div class="discount-item">
+                                    <input type="checkbox" id="loyaltyDiscount" name="loyaltyDiscount">
+                                    <label for="loyaltyDiscount">Loyalty Discount (5% for 3+ consecutive terms)</label>
+                                </div>
+                            </div>
+
+                            <div class="payment-confirmation">
+                                <h4>Payment Confirmation</h4>
+                                <p>By proceeding with payment, you agree to the full-term transport subscription for the
+                                    period January to April 2025.</p>
+                                <button class="btn btn-primary">Proceed to Payment</button>
+                            </div>
+                        </div>
+
+                        <!-- Monthly Plan Details -->
+                        <div id="monthlyDetails" class="plan-details">
+                            <h3>Monthly Plan Details</h3>
+
+                            <div class="monthly-breakdown">
+                                <h4>Monthly Fee Breakdown</h4>
+                                <table class="calculation-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Base Monthly Fee (5-10km route)</td>
+                                            <td>KES 4,500</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Payment Processing Fee</td>
+                                            <td>KES 100</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Monthly Fee</td>
+                                            <td>KES 4,600</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="monthly-fee-calculation">
+                                <h4>Payment Schedule</h4>
+                                <table class="schedule-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Payment Date</th>
+                                            <th>Coverage Period</th>
+                                            <th>Amount</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>March 15, 2025</td>
+                                            <td>March 19 - April 18, 2025</td>
+                                            <td>KES 4,600</td>
+                                        </tr>
+                                        <tr>
+                                            <td>April 15, 2025</td>
+                                            <td>April 19 - May 18, 2025</td>
+                                            <td>KES 4,600</td>
+                                        </tr>
+                                        <tr>
+                                            <td>May 15, 2025</td>
+                                            <td>May 19 - June 18, 2025</td>
+                                            <td>KES 4,600</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="renewal-options">
+                                <h4>Automatic Renewal Options</h4>
+                                <div class="renewal-item">
+                                    <input type="radio" id="autoRenewal" name="renewalOption" checked>
+                                    <label for="autoRenewal">Enable Automatic Renewal (Recommended)</label>
+                                    <p class="renewal-description">We'll automatically process your payment on the 15th
+                                        of each month.</p>
+                                </div>
+                                <div class="renewal-item">
+                                    <input type="radio" id="manualRenewal" name="renewalOption">
+                                    <label for="manualRenewal">Manual Renewal</label>
+                                    <p class="renewal-description">You'll need to manually renew your subscription each
+                                        month.</p>
+                                </div>
+                            </div>
+
+                            <div class="payment-confirmation">
+                                <h4>Payment Confirmation</h4>
+                                <p>By proceeding with payment, you agree to the monthly transport subscription starting
+                                    from March 19, 2025.</p>
+                                <button class="btn btn-primary">Proceed to Payment</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Details Tab Content -->
+                <div id="serviceDetailsContent" class="tab-content">
+                    <h2 class="section-title">Service Details</h2>
+
+                    <div class="service-details-grid">
+                        <div class="content-card">
+                            <h3>Transport Schedule</h3>
+                            <div class="schedule-details">
+                                <div class="schedule-item">
+                                    <h4>Pickup Times</h4>
+                                    <table class="schedule-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Day</th>
+                                                <th>Time</th>
+                                                <th>Location</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Monday - Friday</td>
+                                                <td>6:45 AM</td>
+                                                <td>Kileleshwa, Gatina Road</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Saturday (Activity Days)</td>
+                                                <td>7:30 AM</td>
+                                                <td>Kileleshwa, Gatina Road</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="schedule-item">
+                                    <h4>Drop-off Times</h4>
+                                    <table class="schedule-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Day</th>
+                                                <th>Time</th>
+                                                <th>Location</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Monday - Thursday</td>
+                                                <td>4:15 PM</td>
+                                                <td>Kileleshwa, Gatina Road</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Friday</td>
+                                                <td>3:30 PM</td>
+                                                <td>Kileleshwa, Gatina Road</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Saturday (Activity Days)</td>
+                                                <td>12:30 PM</td>
+                                                <td>Kileleshwa, Gatina Road</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="calendar-integration">
+                                    <h4>School Calendar Integration</h4>
+                                    <p>Transport service follows the school calendar. No service on school holidays and
+                                        official closures.</p>
+                                    <button class="btn btn-outline">View School Calendar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Route Information</h3>
+                            <div class="route-info">
+                                <div class="route-map-container">
+                                    <div class="route-map-detail" id="routeMapDetail">
+                                        <!-- Route map placeholder -->
+                                        <img src="/api/placeholder/500/300" alt="Detailed Route Map"
+                                            class="route-map-detail-image">
+                                    </div>
+                                </div>
+
+                                <div class="stops-timings">
+                                    <h4>Stops & Timings</h4>
+                                    <table class="stops-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Stop</th>
+                                                <th>Morning Pickup</th>
+                                                <th>Afternoon Drop-off</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Kileleshwa Mall</td>
+                                                <td>6:40 AM</td>
+                                                <td>4:25 PM</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Gatina Road Junction</td>
+                                                <td>6:45 AM</td>
+                                                <td>4:15 PM</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Riverside Drive</td>
+                                                <td>6:55 AM</td>
+                                                <td>4:05 PM</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="distance-duration">
+                                    <h4>Distance & Duration</h4>
+                                    <div class="detail-item">
+                                        <span class="label">Total Distance</span>
+                                        <span class="value">7.5 km</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Estimated Travel Time</span>
+                                        <span class="value">25-35 minutes</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Route Type</span>
+                                        <span class="value">Main roads, moderate traffic</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Vehicle Information</h3>
+                            <div class="vehicle-info">
+                                <div class="vehicle-image">
+                                    <img src="/api/placeholder/300/200" alt="School Bus" class="bus-image">
+                                </div>
+                                <div class="vehicle-details">
+                                    <div class="detail-item">
+                                        <span class="label">Vehicle Type</span>
+                                        <span class="value">33-Seater School Bus</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Year of Manufacture</span>
+                                        <span class="value">2022</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Capacity</span>
+                                        <span class="value">33 Students</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Vehicle ID</span>
+                                        <span class="value">SFC-2023-045</span>
+                                    </div>
+                                </div>
+
+                                <div class="safety-features">
+                                    <h4>Safety Features</h4>
+                                    <ul class="features-list">
+                                        <li><i class="fa-solid fa-check"></i> GPS Tracking System</li>
+                                        <li><i class="fa-solid fa-check"></i> Speed Governor (80 km/h max)</li>
+                                        <li><i class="fa-solid fa-check"></i> CCTV Cameras</li>
+                                        <li><i class="fa-solid fa-check"></i> First Aid Kit</li>
+                                        <li><i class="fa-solid fa-check"></i> Seat Belts for All Seats</li>
+                                        <li><i class="fa-solid fa-check"></i> Fire Extinguishers</li>
+                                        <li><i class="fa-solid fa-check"></i> Emergency Exit</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Driver Information</h3>
+                            <div class="driver-info">
+                                <div class="driver-profile">
+                                    <img src="/api/placeholder/150/150" alt="Driver Profile" class="driver-image">
+                                    <div class="driver-details">
+                                        <h4>David Kamau</h4>
+                                        <p class="driver-id">Driver ID: DRV-2021-089</p>
+                                        <div class="driver-rating">
+                                            <span class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-alt"></i>
+                                            </span>
+                                            <span class="rating-value">4.5/5</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="driver-info-details">
+                                    <div class="info-item">
+                                        <span class="info-label">Experience</span>
+                                        <span class="info-value">8+ years in school transport</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Certification</span>
+                                        <span class="info-value">Professional PSV License, First Aid Trained</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Contact</span>
+                                        <span class="info-value">Available via in-app communication only</span>
+                                    </div>
+                                </div>
+
+                                <div class="driver-reviews">
+                                    <h4>Recent Reviews</h4>
+                                    <div class="review-item">
+                                        <p class="review-text">"Always punctual and very professional with the
+                                            children."</p>
+                                        <p class="reviewer">- Parent, February 2025</p>
+                                    </div>
+                                    <div class="review-item">
+                                        <p class="review-text">"Great driver, very careful and patient."</p>
+                                        <p class="reviewer">- Parent, January 2025</p>
+                                    </div>
+                                    <button class="btn btn-outline">View All Reviews</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subscription Management Tab Content -->
+                <div id="subscriptionManagementContent" class="tab-content">
+                    <h2 class="section-title">Subscription Management</h2>
+
+                    <div class="management-cards">
+                        <div class="content-card">
+                            <h3>Current Subscription Status</h3>
+                            <div class="subscription-status">
+                                <div class="student-subscriptions">
+                                    <div class="student-subscription-item">
+                                        <div class="student-info">
+                                            <h4>John Doe - Grade 8</h4>
+                                            <span class="status-badge active">Active</span>
+                                        </div>
+                                        <div class="subscription-details">
+                                            <div class="detail-row">
+                                                <span class="detail-label">Subscription Type</span>
+                                                <span class="detail-value">Full Term</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Start Date</span>
+                                                <span class="detail-value">January 10, 2025</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">End Date</span>
+                                                <span class="detail-value">April 15, 2025</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Remaining Days</span>
+                                                <span class="detail-value">33 days</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Next Renewal</span>
+                                                <span class="detail-value">April 16, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="student-subscription-item">
+                                        <div class="student-info">
+                                            <h4>Sarah Doe - Grade 5</h4>
+                                            <span class="status-badge pending">Renewal Due</span>
+                                        </div>
+                                        <div class="subscription-details">
+                                            <div class="detail-row">
+                                                <span class="detail-label">Subscription Type</span>
+                                                <span class="detail-value">Monthly</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Start Date</span>
+                                                <span class="detail-value">February 19, 2025</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">End Date</span>
+                                                <span class="detail-value">March 18, 2025</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Remaining Days</span>
+                                                <span class="detail-value">5 days</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Renewal Due</span>
+                                                <span class="detail-value highlight">March 15, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Change Subscription Plan</h3>
+                            <div class="change-plan">
+                                <p class="change-description">You can change your subscription plan at any time. Changes
+                                    will take effect at the start of the next billing cycle.</p>
+
+                                <div class="student-selector">
+                                    <label for="studentSelect">Select Student:</label>
+                                    <select id="studentSelect" class="student-select">
+                                        <option value="john">John Doe - Grade 8</option>
+                                        <option value="sarah">Sarah Doe - Grade 5</option>
+                                    </select>
+                                </div>
+
+                                <div class="plan-selector">
+                                    <h4>Select New Plan</h4>
+                                    <div class="plan-option">
+                                        <input type="radio" id="changeTerm" name="changePlanOption" checked>
+                                        <label for="changeTerm">Full Term (KES 12,500 per term)</label>
+                                    </div>
+                                    <div class="plan-option">
+                                        <input type="radio" id="changeMonthly" name="changePlanOption">
+                                        <label for="changeMonthly">Monthly (KES 4,500 per month)</label>
+                                    </div>
+                                </div>
+
+                                <div class="change-summary">
+                                    <h4>Change Summary</h4>
+                                    <div class="summary-item">
+                                        <span class="summary-label">Current Plan</span>
+                                        <span class="summary-value">Full Term</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="summary-label">New Plan</span>
+                                        <span class="summary-value">Full Term</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="summary-label">Effective Date</span>
+                                        <span class="summary-value">April 16, 2025</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="summary-label">Prorated Amount</span>
+                                        <span class="summary-value">KES 0</span>
+                                    </div>
+                                </div>
+
+                                <div class="change-actions">
+                                    <button class="btn btn-primary">Confirm Change</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Cancel Subscription</h3>
+                            <div class="cancel-subscription">
+                                <p class="cancel-description">If you wish to cancel your subscription, please note the
+                                    following:</p>
+                                <ul class="cancel-notes">
+                                    <li>Monthly subscriptions require a 7-day notice before the next billing date.</li>
+                                    <li>Term subscriptions can be cancelled with a prorated refund, less a 10%
+                                        administrative fee.</li>
+                                    <li>Cancellations due to relocation or medical reasons may qualify for a full
+                                        refund.</li>
+                                </ul>
+
+                                <div class="student-selector">
+                                    <label for="cancelStudentSelect">Select Student:</label>
+                                    <select id="cancelStudentSelect" class="student-select">
+                                        <option value="john">John Doe - Grade 8</option>
+                                        <option value="sarah">Sarah Doe - Grade 5</option>
+                                    </select>
+                                </div>
+
+                                <div class="cancel-reason">
+                                    <h4>Reason for Cancellation</h4>
+                                    <div class="reason-option">
+                                        <input type="radio" id="reasonRelocation" name="cancellationReason">
+                                        <label for="reasonRelocation">Relocation</label>
+                                    </div>
+                                    <div class="reason-option">
+                                        <input type="radio" id="reasonService" name="cancellationReason">
+                                        <label for="reasonService">Service Issues</label>
+                                    </div>
+                                    <div class="reason-option">
+                                        <input type="radio" id="reasonCost" name="cancellationReason">
+                                        <label for="reasonCost">Cost Considerations</label>
+                                    </div>
+                                    <div class="reason-option">
+                                        <input type="radio" id="reasonOther" name="cancellationReason">
+                                        <label for="reasonOther">Other</label>
+                                    </div>
+                                    <textarea id="cancellationDetails" class="cancellation-details"
+                                        placeholder="Please provide more details about your reason for cancellation..."></textarea>
+                                </div>
+
+                                <div class="cancel-actions">
+                                    <button class="btn btn-outline">Request Cancellation</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Payment History</h3>
+                            <div class="payment-history">
+                                <table class="payment-history-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date</th>
+                                            <th>Student</th>
+                                            <th>Description</th>
+                                            <th>Amount</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Jan 5, 2025</td>
+                                            <td>John Doe</td>
+                                            <td>Term 1 Transport Subscription</td>
+                                            <td>KES 12,500</td>
+                                            <td><span class="status-badge completed">Paid</span></td>
+                                            <td><button class="btn-link">Receipt</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Feb 15, 2025</td>
+                                            <td>Sarah Doe</td>
+                                            <td>Monthly Transport Subscription</td>
+                                            <td>KES 4,500</td>
+                                            <td><span class="status-badge completed">Paid</span></td>
+                                            <td><button class="btn-link">Receipt</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mar 15, 2025</td>
+                                            <td>Sarah Doe</td>
+                                            <td>Monthly Transport Subscription</td>
+                                            <td>KES 4,500</td>
+                                            <td><span class="status-badge pending">Due</span></td>
+                                            <td><button class="btn-link">Pay Now</button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Multi-student Subscription Section -->
+                <div id="multiStudentSubscription" class="tab-content">
+                    <h2 class="section-title">Multi-student Subscription</h2>
+
+                    <div class="content-card">
+                        <h3>Family Subscriptions</h3>
+                        <p class="family-description">Manage transport subscriptions for multiple students and take
+                            advantage of family discounts.</p>
+
+                        <div class="student-list">
+                            <div class="student-list-header">
+                                <h4>Your Students</h4>
+                                <button class="btn btn-outline btn-sm">Add Student</button>
+                            </div>
+
+                            <table class="students-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>Grade</th>
+                                        <th>Subscription</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>John Doe</td>
+                                        <td>Grade 8</td>
+                                        <td>Full Term</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td><button class="btn-link">Manage</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sarah Doe</td>
+                                        <td>Grade 5</td>
+                                        <td>Monthly</td>
+                                        <td><span class="status-badge pending">Renewal Due</span></td>
+                                        <td><button class="btn-link">Manage</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="family-discount">
+                            <h4>Family Discount</h4>
+                            <p>Families with multiple students enrolled in the transport service are eligible for
+                                discounts:</p>
+                            <ul class="discount-list">
+                                <li>2 students: 10% discount on the lower-priced subscription</li>
+                                <li>3+ students: 15% discount on the lower-priced subscriptions</li>
+                            </ul>
+
+                            <div class="discount-calculation">
+                                <h5>Your Family Discount</h5>
+                                <div class="discount-item">
+                                    <span class="discount-label">Eligible Students</span>
+                                    <span class="discount-value">2</span>
+                                </div>
+                                <div class="discount-item">
+                                    <span class="discount-label">Discount Rate</span>
+                                    <span class="discount-value">10%</span>
+                                </div>
+                                <div class="discount-item">
+                                    <span class="discount-label">Total Savings (Current Term)</span>
+                                    <span class="discount-value">KES 1,250</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Options Tab Content -->
+                <div id="paymentOptionsContent" class="tab-content">
+                    <h2 class="section-title">Payment Options</h2>
+
+                    <div class="payment-methods-grid">
+                        <div class="content-card">
+                            <h3>Platform Payment</h3>
+                            <p class="payment-description">Pay securely through our integrated payment system.</p>
+
+                            <div class="payment-methods">
+                                <div class="payment-method">
+                                    <input type="radio" id="mpesa" name="paymentMethod" checked>
+                                    <label for="mpesa" class="method-label">
+                                        <i class="fa-solid fa-mobile-alt"></i>
+                                        <span>M-Pesa</span>
+                                    </label>
+                                    <div class="method-details">
+                                        <p>Pay instantly using your M-Pesa mobile money.</p>
+                                        <button class="btn btn-primary">Pay with M-Pesa</button>
+                                    </div>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="card" name="paymentMethod">
+                                    <label for="card" class="method-label">
+                                        <i class="fa-regular fa-credit-card"></i>
+                                        <span>Card Payment</span>
+                                    </label>
+                                    <div class="method-details">
+                                        <p>Pay using your debit or credit card.</p>
+                                        <div class="card-icons">
+                                            <i class="fa-brands fa-cc-visa"></i>
+                                            <i class="fa-brands fa-cc-mastercard"></i>
+                                            <i class="fa-brands fa-cc-amex"></i>
+                                        </div>
+                                        <button class="btn btn-primary">Pay with Card</button>
+                                    </div>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="bank" name="paymentMethod">
+                                    <label for="bank" class="method-label">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                        <span>Bank Transfer</span>
+                                    </label>
+                                    <div class="method-details">
+                                        <p>Make a direct transfer to our bank account.</p>
+                                        <div class="bank-details">
+                                            <div class="detail-row">
+                                                <span class="detail-label">Bank</span>
+                                                <span class="detail-value">Kenya Commercial Bank</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Account Name</span>
+                                                <span class="detail-value">Citrus Labs Ltd</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Account Number</span>
+                                                <span class="detail-value">1234567890</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-label">Branch</span>
+                                                <span class="detail-value">Westlands</span>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary">I've Made the Transfer</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>External Payment</h3>
+                            <p class="payment-description">If you've made a payment outside our platform, please
+                                register it here.</p>
+
+                            <div class="external-payment">
+                                <div class="external-payment-form">
+                                    <div class="form-group">
+                                        <label for="paymentDate">Payment Date</label>
+                                        <input type="date" id="paymentDate" class="form-control">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="paymentAmount">Amount Paid</label>
+                                        <input type="number" id="paymentAmount" class="form-control" placeholder="KES">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="paymentMethod">Payment Method</label>
+                                        <select id="paymentMethod" class="form-control">
+                                            <option value="">Select Method</option>
+                                            <option value="mpesa">M-Pesa</option>
+                                            <option value="bank">Bank Transfer</option>
+                                            <option value="cash">Cash</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="referenceNumber">Reference/Transaction Number</label>
+                                        <input type="text" id="referenceNumber" class="form-control"
+                                            placeholder="e.g., MPESA confirmation code">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="paymentProof">Upload Payment Proof</label>
+                                        <input type="file" id="paymentProof" class="form-control-file">
+                                        <small class="form-text">Upload a screenshot or photo of your payment
+                                            receipt/confirmation</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="paymentNotes">Additional Notes</label>
+                                        <textarea id="paymentNotes" class="form-control" rows="3"></textarea>
+                                    </div>
+                                    <button class="btn btn-primary">Submit Payment Proof</button>
+                                </div>
+
+                                <div class="verification-status">
+                                    <h4>Verification Status</h4>
+                                    <table class="verification-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date Submitted</th>
+                                                <th>Amount</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Mar 2, 2025</td>
+                                                <td>KES 4,500</td>
+                                                <td><span class="status-badge completed">Verified</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Feb 1, 2025</td>
+                                                <td>KES 4,500</td>
+                                                <td><span class="status-badge completed">Verified</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank">citruslabs.co.ke</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="transport_subscription.js"></script>
+</body>
+
+</html>

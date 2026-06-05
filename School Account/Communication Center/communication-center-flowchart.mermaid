@@ -1,0 +1,95 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> J[Communication Center]
+    
+    %% Message Parents Section
+    J --> J1[Message Parents]
+    J1 --> J1a[Individual Messaging]
+    J1a --> J1a1[Search & Select Parent]
+    J1a --> J1a2[View Message History]
+    J1a --> J1a3[Send New Message]
+    
+    J1 --> J1b[Bulk Parent Messaging]
+    J1b --> J1b1[Select Multiple Parents]
+    J1b --> J1b2[Select by Route]
+    J1b --> J1b3[Select All Parents]
+    
+    J1 --> J1c[Message Templates]
+    J1c --> J1c1[Create Templates]
+    J1c --> J1c2[Save Frequent Messages]
+    J1c --> J1c3[Use Preset Templates]
+    
+    %% Message Drivers Section
+    J --> J2[Message Drivers]
+    J2 --> J2a[Individual Driver Chat]
+    J2a --> J2a1[Search & Select Driver]
+    J2a --> J2a2[View Driver Details]
+    J2a --> J2a3[View Message History]
+    
+    J2 --> J2b[Operational Updates]
+    J2b --> J2b1[Schedule Changes]
+    J2b --> J2b2[Route Adjustments]
+    J2b --> J2b3[Vehicle Assignments]
+    
+    J2 --> J2c[Emergency Communication]
+    J2c --> J2c1[Urgent Alerts]
+    J2c --> J2c2[Weather Advisories]
+    J2c --> J2c3[Road Condition Updates]
+    
+    %% Create Group Chats Section
+    J --> J3[Create Group Chats]
+    J3 --> J3a[Route-Based Groups]
+    J3a --> J3a1[Select Route]
+    J3a --> J3a2[Add Drivers & Parents]
+    J3a --> J3a3[Group Settings]
+    
+    J3 --> J3b[Custom Groups]
+    J3b --> J3b1[Select Participants]
+    J3b --> J3b2[Name Group]
+    J3b --> J3b3[Set Purpose]
+    
+    J3 --> J3c[Group Management]
+    J3c --> J3c1[Add/Remove Members]
+    J3c --> J3c2[Mute/Archive Groups]
+    J3c --> J3c3[View All Groups]
+    
+    %% Send Route Updates Section
+    J --> J4[Send Route Updates]
+    J4 --> J4a[Scheduled Updates]
+    J4a --> J4a1[Daily Notifications]
+    J4a --> J4a2[Weekly Schedule]
+    J4a --> J4a3[Special Events]
+    
+    J4 --> J4b[Real-time Updates]
+    J4b --> J4b1[Delay Notifications]
+    J4b --> J4b2[Route Changes]
+    J4b --> J4b3[ETA Updates]
+    
+    J4 --> J4c[Delivery Options]
+    J4c --> J4c1[In-app Messages]
+    J4c --> J4c2[SMS Notifications]
+    J4c --> J4c3[Email Updates]
+    
+    %% Communication Analytics Section
+    J --> J5[Communication Analytics]
+    J5 --> J5a[Message Statistics]
+    J5a --> J5a1[Message Volume]
+    J5a --> J5a2[Response Rates]
+    J5a --> J5a3[Reading Status]
+    
+    J5 --> J5b[SMS Cost Tracking]
+    J5b --> J5b1[SMS Usage]
+    J5b --> J5b2[Cost per Parent]
+    J5b --> J5b3[Monthly Summary]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class J subNode;
+    class J1,J2,J3,J4,J5 actionNode;
+    class J1a,J1b,J1c,J2a,J2b,J2c,J3a,J3b,J3c,J4a,J4b,J4c,J5a,J5b optionNode;

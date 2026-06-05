@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security & Compliance | Safiri by Citrus</title>
+    
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="security_&_compliance.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo Container -->
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Random Logo/logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Dashboard/master_admin_dashboard.html" class="nav-link">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Platform Administration/platform_administration.html" class="nav-link">
+                            <i class="fas fa-cogs"></i>
+                            <span>Administration</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Revenue Management/revenue_management.html" class="nav-link">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Revenue</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Analytics & Monitoring/analytics_&_monitoring.html" class="nav-link">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Analytics</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Communication Management/communication_management.html" class="nav-link">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Customer Support/customer_support.html" class="nav-link">
+                            <i class="fas fa-headset"></i>
+                            <span>Support</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Security & Compliance/security_&_compliance.html" class="nav-link active">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Controls (Notifications and User Profile) -->
+            <div class="controls">
+                <!-- Notifications -->
+                <div class="notifications-container">
+                    <button class="notifications-btn" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    <span class="notification-badge">4</span>
+                    
+                    <!-- Notifications Popup -->
+                    <div class="notifications-popup" id="notificationsPopup">
+                        <div class="popup-header">
+                            <h3>Notifications</h3>
+                            <button class="close-btn" id="closeNotificationsBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="notifications-list">
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--status-danger);">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Security alert: Multiple failed login attempts detected from IP 192.168.1.45</div>
+                                    <div class="notification-time">10 minutes ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--status-warning);">
+                                    <i class="fas fa-user-shield"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Admin user John Doe changed user permissions for 3 accounts</div>
+                                    <div class="notification-time">1 hour ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--status-info);">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Monthly security audit report is now available</div>
+                                    <div class="notification-time">3 hours ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--accent-green);">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">System security patch successfully installed</div>
+                                    <div class="notification-time">5 hours ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-icon" style="background-color: var(--primary-blue);">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">New administrator account created for Sarah Kamau</div>
+                                    <div class="notification-time">Yesterday at 2:30 PM</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-footer">
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Notifications/notifications.html" class="view-all-btn">View All Notifications</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- User Profile -->
+                <div class="user-profile-container">
+                    <button class="user-profile-btn" id="userProfileBtn">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Avatar" class="user-avatar">
+                    </button>
+                    
+                    <!-- User Profile Popup -->
+                    <div class="user-profile-popup" id="userProfilePopup">
+                        <div class="popup-header">
+                            <h3>User Profile</h3>
+                            <button class="close-btn" id="closeProfileBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="profile-content">
+                            <div class="profile-info">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-64.png" alt="Profile Picture" class="profile-picture">
+                                <div class="profile-details">
+                                    <h4>Jane Muthoni</h4>
+                                    <p>Security Administrator</p>
+                                    <p>jane.muthoni@safiri.citrus.co.ke</p>
+                                </div>
+                            </div>
+                            <div class="profile-menu">
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-user"></i>
+                                        My Profile
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-cog"></i>
+                                        Settings
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-history"></i>
+                                        Activity History
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-question-circle"></i>
+                                        Help or Support
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Landing Page/landing_page.html" class="profile-menu-link">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        Log Out
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1 class="page-title">Security & Compliance</h1>
+            <div class="breadcrumb">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account/Dashboard/master_admin_dashboard.html">Dashboard</a>
+                <span class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current-page">Security & Compliance</span>
+            </div>
+        </div>
+
+        <!-- Security Overview Section -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2 class="panel-title"><i class="fas fa-shield-alt"></i> Security Overview</h2>
+            </div>
+            <div class="panel-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-danger);">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>Security Alerts (Last 24h)</p>
+                        </div>
+                        <div class="stat-badge increasing">
+                            <i class="fas fa-arrow-up"></i> 2
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--primary-blue);">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>42</h3>
+                            <p>Admin Actions (Last 24h)</p>
+                        </div>
+                        <div class="stat-badge decreasing">
+                            <i class="fas fa-arrow-down"></i> 8
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-success);">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>98.5%</h3>
+                            <p>Security Score</p>
+                        </div>
+                        <div class="stat-badge increasing">
+                            <i class="fas fa-arrow-up"></i> 0.7%
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-warning);">
+                            <i class="fas fa-sign-in-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Failed Login Attempts</p>
+                        </div>
+                        <div class="stat-badge decreasing">
+                            <i class="fas fa-arrow-down"></i> 3
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Activity Logs Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-clipboard-list"></i> Activity Logs</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tab Navigation -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="user-login">User Login History</button>
+                        <button class="tab-btn" data-tab="admin-actions">Admin Actions Log</button>
+                        <button class="tab-btn" data-tab="system-changes">System Changes Log</button>
+                    </div>
+                    
+                    <!-- User Login History Tab -->
+                    <div class="tab-content active" id="user-login">
+                        <div class="tab-header">
+                            <h3>User Login History</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 7 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search by user...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Log
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>User</th>
+                                        <th>Role</th>
+                                        <th>Login Time</th>
+                                        <th>Logout Time</th>
+                                        <th>IP Address</th>
+                                        <th>Device</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>Jane Muthoni</span>
+                                            </div>
+                                        </td>
+                                        <td>Security Administrator</td>
+                                        <td>Today, 09:23 AM</td>
+                                        <td>Active Session</td>
+                                        <td>192.168.1.105</td>
+                                        <td>Chrome / Windows</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn terminate-btn" title="Terminate Session">
+                                                    <i class="fas fa-times-circle"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>David Kamau</span>
+                                            </div>
+                                        </td>
+                                        <td>System Administrator</td>
+                                        <td>Today, 08:47 AM</td>
+                                        <td>Today, 11:32 AM</td>
+                                        <td>192.168.1.78</td>
+                                        <td>Firefox / MacOS</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>Sarah Wanjiku</span>
+                                            </div>
+                                        </td>
+                                        <td>Support Administrator</td>
+                                        <td>Today, 08:15 AM</td>
+                                        <td>Active Session</td>
+                                        <td>192.168.1.92</td>
+                                        <td>Chrome / Android</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn terminate-btn" title="Terminate Session">
+                                                    <i class="fas fa-times-circle"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>John Otieno</span>
+                                            </div>
+                                        </td>
+                                        <td>Revenue Administrator</td>
+                                        <td>Yesterday, 17:22 PM</td>
+                                        <td>Yesterday, 18:45 PM</td>
+                                        <td>192.168.1.45</td>
+                                        <td>Safari / iOS</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>Unknown User</span>
+                                            </div>
+                                        </td>
+                                        <td>N/A</td>
+                                        <td>Yesterday, 16:43 PM</td>
+                                        <td>N/A</td>
+                                        <td>203.45.67.89</td>
+                                        <td>Chrome / Windows</td>
+                                        <td><span class="status-badge danger">Failed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn block-btn" title="Block IP">
+                                                    <i class="fas fa-ban"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn" disabled>
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Admin Actions Log Tab -->
+                    <div class="tab-content" id="admin-actions">
+                        <div class="tab-header">
+                            <h3>Admin Actions Log</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 7 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search by action...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Log
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Admin User</th>
+                                        <th>Action</th>
+                                        <th>Description</th>
+                                        <th>Target User/System</th>
+                                        <th>Time</th>
+                                        <th>IP Address</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>Jane Muthoni</span>
+                                            </div>
+                                        </td>
+                                        <td>Account Update</td>
+                                        <td>Modified user account permissions</td>
+                                        <td>Eric Omondi</td>
+                                        <td>Today, 10:15 AM</td>
+                                        <td>192.168.1.105</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn revert-btn" title="Revert Change">
+                                                    <i class="fas fa-undo"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>David Kamau</span>
+                                            </div>
+                                        </td>
+                                        <td>Account Creation</td>
+                                        <td>Created new administrator account</td>
+                                        <td>Sarah Wanjiku</td>
+                                        <td>Yesterday, 14:22 PM</td>
+                                        <td>192.168.1.78</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>John Otieno</span>
+                                            </div>
+                                        </td>
+                                        <td>Data Export</td>
+                                        <td>Exported user payment data</td>
+                                        <td>System</td>
+                                        <td>Yesterday, 16:47 PM</td>
+                                        <td>192.168.1.45</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>Sarah Wanjiku</span>
+                                            </div>
+                                        </td>
+                                        <td>Security Setting</td>
+                                        <td>Modified 2FA requirements</td>
+                                        <td>System</td>
+                                        <td>Mar 14, 2025</td>
+                                        <td>192.168.1.92</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                <span>David Kamau</span>
+                                            </div>
+                                        </td>
+                                        <td>System Backup</td>
+                                        <td>Initiated manual database backup</td>
+                                        <td>System</td>
+                                        <td>Mar 13, 2025</td>
+                                        <td>192.168.1.78</td>
+                                        <td><span class="status-badge success">Completed</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn" disabled>
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- System Changes Log Tab -->
+                    <div class="tab-content" id="system-changes">
+                        <div class="tab-header">
+                            <h3>System Changes Log</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search by change type...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Log
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Change ID</th>
+                                        <th>Change Type</th>
+                                        <th>Component</th>
+                                        <th>Description</th>
+                                        <th>Applied By</th>
+                                        <th>Time</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>SYS-2543</td>
+                                        <td>Security Patch</td>
+                                        <td>Authentication System</td>
+                                        <td>Applied security patches for JWT token handling</td>
+                                        <td>Automated System</td>
+                                        <td>Today, 03:15 AM</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn rollback-btn" title="Rollback Change">
+                                                    <i class="fas fa-undo-alt"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>SYS-2542</td>
+                                        <td>Configuration Change</td>
+                                        <td>Email System</td>
+                                        <td>Updated SMTP server configuration</td>
+                                        <td>David Kamau</td>
+                                        <td>Yesterday, 11:42 AM</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn rollback-btn" title="Rollback Change">
+                                                    <i class="fas fa-undo-alt"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>SYS-2541</td>
+                                        <td>Database Update</td>
+                                        <td>User Database</td>
+                                        <td>Added new columns for 2FA verification</td>
+                                        <td>System Admin</td>
+                                        <td>Mar 14, 2025</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>SYS-2540</td>
+                                        <td>API Change</td>
+                                        <td>Payment Gateway</td>
+                                        <td>Updated API endpoints for M-Pesa integration</td>
+                                        <td>John Otieno</td>
+                                        <td>Mar 13, 2025</td>
+                                        <td><span class="status-badge warning">Partial</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn fix-btn" title="Fix Issues">
+                                                    <i class="fas fa-wrench"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>SYS-2539</td>
+                                        <td>System Update</td>
+                                        <td>Core System</td>
+                                        <td>Applied system-wide security updates</td>
+                                        <td>Automated System</td>
+                                        <td>Mar 12, 2025</td>
+                                        <td><span class="status-badge success">Successful</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn" disabled>
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Alerts Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-exclamation-triangle"></i> Security Alerts</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tab Navigation -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="suspicious-logins">Suspicious Login Attempts</button>
+                        <button class="tab-btn" data-tab="unusual-activity">Unusual Activity Detection</button>
+                        <button class="tab-btn" data-tab="alert-settings">Real-time Alert Settings</button>
+                    </div>
+                    
+                    <!-- Suspicious Login Attempts Tab -->
+                    <div class="tab-content active" id="suspicious-logins">
+                        <div class="tab-header">
+                            <h3>Suspicious Login Attempts</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 7 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Data
+                                </button>
+                            </div>
+                        </div>
+                        <div class="alerts-container">
+                            <div class="alert-card high">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">High Risk</span>
+                                    </div>
+                                    <div class="alert-time">Today, 16:43 PM</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Multiple Failed Login Attempts</h4>
+                                    <p>5 failed login attempts detected from IP: 203.45.67.89</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Target Account:</span>
+                                            <span class="detail-value">admin@safiri.citrus.co.ke</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Location:</span>
+                                            <span class="detail-value">Moscow, Russia (Unusual location)</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Device:</span>
+                                            <span class="detail-value">Chrome / Windows</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-warning" title="Block IP">
+                                        <i class="fas fa-ban"></i> Block IP
+                                    </button>
+                                    <button class="btn-sm btn-primary" title="Investigate">
+                                        <i class="fas fa-search"></i> Investigate
+                                    </button>
+                                    <button class="btn-sm btn-success" title="Mark as Resolved">
+                                        <i class="fas fa-check"></i> Resolve
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="alert-card medium">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">Medium Risk</span>
+                                    </div>
+                                    <div class="alert-time">Yesterday, 09:22 AM</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Login from New Location</h4>
+                                    <p>Login detected from a new location for user: sarah.wanjiku@safiri.citrus.co.ke</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">IP Address:</span>
+                                            <span class="detail-value">41.72.198.56</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Location:</span>
+                                            <span class="detail-value">Mombasa, Kenya (User usually logs in from Nairobi)</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Device:</span>
+                                            <span class="detail-value">Chrome / Android</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-warning" title="Lock Account">
+                                        <i class="fas fa-lock"></i> Lock Account
+                                    </button>
+                                    <button class="btn-sm btn-primary" title="Contact User">
+                                        <i class="fas fa-envelope"></i> Contact User
+                                    </button>
+                                    <button class="btn-sm btn-success" title="Mark as Resolved">
+                                        <i class="fas fa-check"></i> Resolve
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="alert-card low">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">Low Risk</span>
+                                    </div>
+                                    <div class="alert-time">Mar 14, 2025</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Login Outside Business Hours</h4>
+                                    <p>Login detected at 02:17 AM for user: john.otieno@safiri.citrus.co.ke</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">IP Address:</span>
+                                            <span class="detail-value">41.80.113.25</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Location:</span>
+                                            <span class="detail-value">Nairobi, Kenya (Usual location)</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Device:</span>
+                                            <span class="detail-value">Safari / iOS (Known device)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-primary" title="Investigate">
+                                        <i class="fas fa-search"></i> Investigate
+                                    </button>
+                                    <button class="btn-sm btn-success" title="Mark as Resolved">
+                                        <i class="fas fa-check"></i> Resolve
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Unusual Activity Detection Tab -->
+                    <div class="tab-content" id="unusual-activity">
+                        <div class="tab-header">
+                            <h3>Unusual Activity Detection</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 7 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Data
+                                </button>
+                            </div>
+                        </div>
+                        <div class="alerts-container">
+                            <div class="alert-card high">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">High Risk</span>
+                                    </div>
+                                    <div class="alert-time">Today, 11:28 AM</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Bulk User Data Export</h4>
+                                    <p>Large data export operation detected for user: david.kamau@safiri.citrus.co.ke</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">Data Type:</span>
+                                            <span class="detail-value">User Personal Information (5000+ records)</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">IP Address:</span>
+                                            <span class="detail-value">192.168.1.78</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Notes:</span>
+                                            <span class="detail-value">User has admin privileges but rarely performs bulk exports</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-danger" title="Terminate Session">
+                                        <i class="fas fa-times-circle"></i> Terminate Session
+                                    </button>
+                                    <button class="btn-sm btn-warning" title="Lock Account">
+                                        <i class="fas fa-lock"></i> Lock Account
+                                    </button>
+                                    <button class="btn-sm btn-primary" title="Investigate">
+                                        <i class="fas fa-search"></i> Investigate
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="alert-card medium">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">Medium Risk</span>
+                                    </div>
+                                    <div class="alert-time">Yesterday, 15:43 PM</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Multiple Permission Changes</h4>
+                                    <p>User modified permissions for 12 accounts in a short period</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">User:</span>
+                                            <span class="detail-value">jane.muthoni@safiri.citrus.co.ke</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Time Period:</span>
+                                            <span class="detail-value">15 minutes</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Affected Roles:</span>
+                                            <span class="detail-value">School Administrators, Driver Accounts</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-warning" title="Revert Changes">
+                                        <i class="fas fa-undo"></i> Revert Changes
+                                    </button>
+                                    <button class="btn-sm btn-primary" title="Investigate">
+                                        <i class="fas fa-search"></i> Investigate
+                                    </button>
+                                    <button class="btn-sm btn-success" title="Mark as Resolved">
+                                        <i class="fas fa-check"></i> Resolve
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="alert-card low">
+                                <div class="alert-header">
+                                    <div class="alert-severity">
+                                        <span class="severity-indicator"></span>
+                                        <span class="severity-text">Low Risk</span>
+                                    </div>
+                                    <div class="alert-time">Mar 13, 2025</div>
+                                </div>
+                                <div class="alert-content">
+                                    <h4>Unusual Access Pattern</h4>
+                                    <p>User accessed system configuration pages not typically visited</p>
+                                    <div class="alert-details">
+                                        <div class="detail-item">
+                                            <span class="detail-label">User:</span>
+                                            <span class="detail-value">sarah.wanjiku@safiri.citrus.co.ke</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Pages Accessed:</span>
+                                            <span class="detail-value">System Backup Configuration, Email Templates</span>
+                                        </div>
+                                        <div class="detail-item">
+                                            <span class="detail-label">Notes:</span>
+                                            <span class="detail-value">User has legitimate access rights to these pages</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="alert-actions">
+                                    <button class="btn-sm btn-primary" title="Contact User">
+                                        <i class="fas fa-envelope"></i> Contact User
+                                    </button>
+                                    <button class="btn-sm btn-success" title="Mark as Resolved">
+                                        <i class="fas fa-check"></i> Resolve
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Real-time Alert Settings Tab -->
+                    <div class="tab-content" id="alert-settings">
+                        <div class="tab-header">
+                            <h3>Real-time Alert Settings</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-save"></i> Save Changes
+                                </button>
+                            </div>
+                        </div>
+                        <div class="settings-container">
+                            <div class="settings-section">
+                                <h4>Login Alerts</h4>
+                                <div class="settings-group">
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Failed Login Attempts</label>
+                                            <span class="setting-desc">Alert when multiple failed login attempts are detected</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="failed-login-alert" class="toggle-input" checked>
+                                                <label for="failed-login-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Failed Login Threshold</label>
+                                            <span class="setting-desc">Number of failed attempts before triggering an alert</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <select class="setting-select">
+                                                <option value="3">3 attempts</option>
+                                                <option value="5" selected>5 attempts</option>
+                                                <option value="10">10 attempts</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">New Location Logins</label>
+                                            <span class="setting-desc">Alert when users log in from a new geographical location</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="new-location-alert" class="toggle-input" checked>
+                                                <label for="new-location-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">After-Hours Logins</label>
+                                            <span class="setting-desc">Alert when users log in outside of normal business hours</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="after-hours-alert" class="toggle-input" checked>
+                                                <label for="after-hours-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="settings-section">
+                                <h4>Activity Alerts</h4>
+                                <div class="settings-group">
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Bulk Data Operations</label>
+                                            <span class="setting-desc">Alert when large data exports or operations are performed</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="bulk-data-alert" class="toggle-input" checked>
+                                                <label for="bulk-data-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Permission Changes</label>
+                                            <span class="setting-desc">Alert when user permissions are modified</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="permission-alert" class="toggle-input" checked>
+                                                <label for="permission-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">System Configuration Changes</label>
+                                            <span class="setting-desc">Alert when system configurations are changed</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="config-alert" class="toggle-input" checked>
+                                                <label for="config-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Unusual Access Patterns</label>
+                                            <span class="setting-desc">Alert when users access pages they don't normally visit</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="unusual-access-alert" class="toggle-input" checked>
+                                                <label for="unusual-access-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="settings-section">
+                                <h4>Notification Settings</h4>
+                                <div class="settings-group">
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Email Alerts</label>
+                                            <span class="setting-desc">Send email notifications for high-priority alerts</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="email-alert" class="toggle-input" checked>
+                                                <label for="email-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">SMS Alerts</label>
+                                            <span class="setting-desc">Send SMS notifications for critical security alerts</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="sms-alert" class="toggle-input" checked>
+                                                <label for="sms-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">In-App Notifications</label>
+                                            <span class="setting-desc">Show alerts in the platform notification system</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <div class="toggle-switch">
+                                                <input type="checkbox" id="in-app-alert" class="toggle-input" checked>
+                                                <label for="in-app-alert" class="toggle-label"></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="setting-item">
+                                        <div class="setting-info">
+                                            <label class="setting-label">Alert Recipients</label>
+                                            <span class="setting-desc">Select staff members who receive security alerts</span>
+                                        </div>
+                                        <div class="setting-control">
+                                            <button class="edit-btn">
+                                                <i class="fas fa-user-plus"></i> Manage Recipients
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Audit Reports Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-file-alt"></i> Audit Reports</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tab Navigation -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="security-incidents">Security Incident Reports</button>
+                        <button class="tab-btn" data-tab="activity-summary">Activity Summary</button>
+                    </div>
+                    
+                    <!-- Security Incident Reports Tab -->
+                    <div class="tab-content active" id="security-incidents">
+                        <div class="tab-header">
+                            <h3>Security Incident Reports</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Create Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="reports-grid">
+                            <div class="report-card">
+                                <div class="report-header">
+                                    <div class="report-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="report-status resolved">Resolved</div>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Unauthorized Access Attempt</h4>
+                                    <p>Multiple login attempts from unrecognized IP addresses targeting administrator accounts</p>
+                                    <div class="report-meta">
+                                        <div class="meta-item">
+                                            <i class="fas fa-calendar"></i>
+                                            <span>Mar 12, 2025</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-user"></i>
+                                            <span>Jane Muthoni</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-exclamation-circle"></i>
+                                            <span>High Severity</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-download"></i> Download
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="report-card">
+                                <div class="report-header">
+                                    <div class="report-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="report-status in-progress">In Progress</div>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Suspicious Data Export</h4>
+                                    <p>Large volume of user data exported during non-business hours by administrative user</p>
+                                    <div class="report-meta">
+                                        <div class="meta-item">
+                                            <i class="fas fa-calendar"></i>
+                                            <span>Mar 10, 2025</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-user"></i>
+                                            <span>David Kamau</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-exclamation-circle"></i>
+                                            <span>Medium Severity</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-download"></i> Download
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="report-card">
+                                <div class="report-header">
+                                    <div class="report-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="report-status resolved">Resolved</div>
+                                </div>
+                                <div class="report-details">
+                                    <h4>API Integration Vulnerability</h4>
+                                    <p>Security vulnerability identified in payment gateway API integration</p>
+                                    <div class="report-meta">
+                                        <div class="meta-item">
+                                            <i class="fas fa-calendar"></i>
+                                            <span>Mar 5, 2025</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-user"></i>
+                                            <span>John Otieno</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-exclamation-circle"></i>
+                                            <span>High Severity</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-download"></i> Download
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="report-card">
+                                <div class="report-header">
+                                    <div class="report-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="report-status resolved">Resolved</div>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Unusual Account Activity</h4>
+                                    <p>Multiple permission changes detected across user accounts in short time period</p>
+                                    <div class="report-meta">
+                                        <div class="meta-item">
+                                            <i class="fas fa-calendar"></i>
+                                            <span>Feb 28, 2025</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-user"></i>
+                                            <span>Sarah Wanjiku</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <i class="fas fa-exclamation-circle"></i>
+                                            <span>Medium Severity</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="action-btn-sm">
+                                        <i class="fas fa-download"></i> Download
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Activity Summary Tab -->
+                    <div class="tab-content" id="activity-summary">
+                        <div class="tab-header">
+                            <h3>Activity Summary</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Summary
+                                </button>
+                            </div>
+                        </div>
+                        <div class="summary-grid">
+                            <div class="summary-card">
+                                <h4>Login Activity</h4>
+                                <div class="summary-chart" id="loginActivityChart">
+                                    <!-- Chart will be rendered here via JavaScript -->
+                                </div>
+                                <div class="summary-stats">
+                                    <div class="stat-item">
+                                        <div class="stat-label">Total Logins</div>
+                                        <div class="stat-value">1,248</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">Failed Attempts</div>
+                                        <div class="stat-value">37</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">Unique Users</div>
+                                        <div class="stat-value">86</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-card">
+                                <h4>Administrative Actions</h4>
+                                <div class="summary-chart" id="adminActionsChart">
+                                    <!-- Chart will be rendered here via JavaScript -->
+                                </div>
+                                <div class="summary-stats">
+                                    <div class="stat-item">
+                                        <div class="stat-label">User Management</div>
+                                        <div class="stat-value">143</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">System Changes</div>
+                                        <div class="stat-value">58</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">Data Operations</div>
+                                        <div class="stat-value">92</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-card">
+                                <h4>Security Incidents</h4>
+                                <div class="summary-chart" id="securityIncidentsChart">
+                                    <!-- Chart will be rendered here via JavaScript -->
+                                </div>
+                                <div class="summary-stats">
+                                    <div class="stat-item">
+                                        <div class="stat-label">High Priority</div>
+                                        <div class="stat-value">8</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">Medium Priority</div>
+                                        <div class="stat-value">14</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-label">Low Priority</div>
+                                        <div class="stat-value">23</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-card full-width">
+                                <h4>User Activity Breakdown</h4>
+                                <div class="user-activity-table-container">
+                                    <table class="data-table">
+                                        <thead>
+                                            <tr>
+                                                <th>User</th>
+                                                <th>Role</th>
+                                                <th>Logins</th>
+                                                <th>Admin Actions</th>
+                                                <th>Data Operations</th>
+                                                <th>Alerts Triggered</th>
+                                                <th>Last Activity</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                        <span>Jane Muthoni</span>
+                                                    </div>
+                                                </td>
+                                                <td>Security Administrator</td>
+                                                <td>48</td>
+                                                <td>37</td>
+                                                <td>12</td>
+                                                <td>2</td>
+                                                <td>Today, 11:32 AM</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                        <span>David Kamau</span>
+                                                    </div>
+                                                </td>
+                                                <td>System Administrator</td>
+                                                <td>56</td>
+                                                <td>42</td>
+                                                <td>28</td>
+                                                <td>1</td>
+                                                <td>Today, 10:15 AM</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                        <span>Sarah Wanjiku</span>
+                                                    </div>
+                                                </td>
+                                                <td>Support Administrator</td>
+                                                <td>63</td>
+                                                <td>25</td>
+                                                <td>19</td>
+                                                <td>0</td>
+                                                <td>Today, 09:47 AM</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings/Images/Icons/icons8-profile-picture-30.png" alt="User Icon" class="user-icon">
+                                                        <span>John Otieno</span>
+                                                    </div>
+                                                </td>
+                                                <td>Revenue Administrator</td>
+                                                <td>42</td>
+                                                <td>18</td>
+                                                <td>32</td>
+                                                <td>1</td>
+                                                <td>Yesterday, 17:22 PM</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" class="social-icon" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" class="social-icon" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" class="social-icon" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" class="social-icon" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" class="footer-link" target="_blank">Corporate Website</a>
+
+            </div>
+            <div class="footer-copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="security_&_compliance.js"></script>
+</body>
+</html>

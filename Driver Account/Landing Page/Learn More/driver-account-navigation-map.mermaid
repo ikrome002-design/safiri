@@ -1,0 +1,166 @@
+flowchart TD
+    Start[Landing Page] --> DriverLearnMore[Driver Account - Learn More]
+    
+    %% Main Sections
+    DriverLearnMore --> AccountCreation[1. Account Creation & Onboarding]
+    DriverLearnMore --> TripManagement[2. Daily Trip Management]
+    DriverLearnMore --> StudentAttendance[3. Student Attendance & Safety Checks]
+    DriverLearnMore --> Communication[4. Communication & Messaging]
+    DriverLearnMore --> Payment[5. Payment & Earnings Dashboard]
+    DriverLearnMore --> Tracking[6. Live Ride Tracking & Notifications]
+    DriverLearnMore --> RouteManagement[7. Vehicle & Route Management]
+    DriverLearnMore --> Security[8. Security & Compliance]
+    DriverLearnMore --> AdminDashboard[9. Admin Dashboard for Drivers]
+    
+    %% Section 1 Details
+    AccountCreation --> Reg[Registration & Login]
+    AccountCreation --> Profile[Profile Management]
+    AccountCreation --> Assignment[Vehicle & Route Assignment]
+    
+    Reg --> SchoolAddDrivers[School Adds Driver]
+    Reg --> ReceiveCredentials[Receive Login Credentials]
+    Reg --> FirstTimeSetup[First-time Password Setup]
+    
+    Profile --> UpdateContact[Update Contact Info]
+    Profile --> UpdateEmergency[Update Emergency Details]
+    Profile --> ProfilePicture[Upload Profile Picture]
+    
+    Assignment --> ViewSchedule[View Assigned Schedule]
+    Assignment --> ViewStudents[View Student Lists]
+    
+    %% Section 2 Details
+    TripManagement --> RouteOverview[Route & Schedule Overview]
+    TripManagement --> TripTracking[Trip Start & Completion Tracking]
+    TripManagement --> GpsNav[Live GPS Navigation]
+    TripManagement --> VerifyStudents[Student Pickup & Drop-off Verification]
+    
+    RouteOverview --> UpcomingTrips[View Upcoming Trips]
+    RouteOverview --> RouteUpdates[Receive Route Updates]
+    
+    TripTracking --> StartTrip[Start Trip with Single Tap]
+    TripTracking --> AutomaticLogs[Automatic Time Logging]
+    TripTracking --> CompleteTrip[Mark Trip Complete]
+    
+    GpsNav --> TurnByTurn[Turn-by-Turn Navigation]
+    GpsNav --> TrafficUpdates[Live Traffic Updates]
+    
+    VerifyStudents --> QRCode[QR Code Scanning]
+    VerifyStudents --> PINEntry[PIN Entry]
+    VerifyStudents --> RealTimeNotifications[Send Boarding Notifications]
+    
+    %% Section 3 Details
+    StudentAttendance --> AttendanceMarking[Attendance Marking]
+    StudentAttendance --> Incidents[Incident Reporting]
+    StudentAttendance --> Emergency[Emergency Contact & Support]
+    
+    AttendanceMarking --> ConfirmPresence[Confirm Student Presence]
+    AttendanceMarking --> AbsenteeAlerts[Send Absentee Alerts]
+    
+    Incidents --> ReportSafety[Report Safety Concerns]
+    Incidents --> ReportDelays[Report Delays]
+    Incidents --> ReportVehicle[Report Vehicle Issues]
+    
+    Emergency --> QuickAccess[Quick Access to Contacts]
+    Emergency --> SOSButton[SOS Button]
+    
+    %% Section 4 Details
+    Communication --> OneOnOne[One-on-One Chat]
+    Communication --> GroupChat[Group Chat]
+    Communication --> ReadReceipts[Read Receipts & Typing Indicators]
+    Communication --> OfflineMessaging[Offline Messaging via SMS]
+    
+    OneOnOne --> MessageSchool[Message School Admin]
+    OneOnOne --> MessageParents[Message Parents]
+    
+    GroupChat --> RouteSpecific[Route-Specific Updates]
+    GroupChat --> ThreadedMessages[Threaded Messages]
+    
+    ReadReceipts --> SentTick[Single Tick for Sent]
+    ReadReceipts --> DeliveredTick[Double Tick for Delivered]
+    ReadReceipts --> ReadTick[Blue Tick for Read]
+    
+    %% Section 5 Details
+    Payment --> ViewEarnings[View Earnings]
+    Payment --> Reimbursement[Reimbursement Requests]
+    Payment --> ExpenseTracking[Expense Tracking]
+    
+    ViewEarnings --> TripHistory[View Trip History]
+    ViewEarnings --> TotalEarnings[View Total Earnings]
+    ViewEarnings --> PendingPayments[View Pending Payments]
+    
+    Reimbursement --> SubmitRequest[Submit Request to School]
+    
+    ExpenseTracking --> LogFuel[Log Fuel Usage]
+    ExpenseTracking --> LogMaintenance[Log Maintenance]
+    ExpenseTracking --> LogDeviations[Log Route Deviations]
+    
+    %% Section 6 Details
+    Tracking --> GPSTracking[GPS Tracking for Schools & Parents]
+    Tracking --> PickupAlerts[Pickup/Drop-off Alerts]
+    Tracking --> ETAUpdates[ETA Updates]
+    Tracking --> DelayNotifications[Trip Delay Notifications]
+    
+    GPSTracking --> RealTimeLocation[Share Real-Time Location]
+    GPSTracking --> MonitorMovement[Monitor Bus Movement]
+    
+    PickupAlerts --> PickupPoint[Alert at Pickup Point]
+    PickupAlerts --> SchoolArrival[Alert at School]
+    PickupAlerts --> DropoffLocation[Alert at Drop-off]
+    
+    ETAUpdates --> AutoCalculate[Auto-Calculate ETA]
+    ETAUpdates --> TrafficAdjustment[Adjust for Traffic]
+    
+    DelayNotifications --> QuickAlert[Send Quick Delay Alerts]
+    
+    %% Section 7 Details
+    RouteManagement --> RouteOptimization[Route Optimization]
+    RouteManagement --> VehicleReports[Vehicle Condition Reports]
+    RouteManagement --> Reminders[Refueling & Maintenance Reminders]
+    
+    RouteOptimization --> AIRoutes[AI-Based Route Suggestions]
+    RouteOptimization --> AlternativeRoutes[Alternative Routes]
+    
+    VehicleReports --> DailyChecklist[Submit Daily Vehicle Checklist]
+    VehicleReports --> ReportIssues[Report Vehicle Issues]
+    
+    Reminders --> ServiceAlerts[Service Alerts]
+    Reminders --> RefuelingAlerts[Refueling Alerts]
+    
+    %% Section 8 Details
+    Security --> IdentityVerification[Identity Verification]
+    Security --> SafetyConfirmation[Student Safety Confirmation]
+    Security --> SecurityIncident[Incident Reporting & Support]
+    
+    IdentityVerification --> FacialRecognition[Facial Recognition]
+    IdentityVerification --> PINLogin[PIN Login]
+    
+    SafetyConfirmation --> SecurityCode[Parent Security Code]
+    
+    SecurityIncident --> UnsafeBehavior[Report Unsafe Behavior]
+    SecurityIncident --> Accidents[Report Road Accidents]
+    SecurityIncident --> LatePickups[Report Late Pickups]
+    SecurityIncident --> UncollectedStudents[Report Uncollected Students]
+    
+    %% Section 9 Details
+    AdminDashboard --> TripHistoryPerf[Trip History & Performance Reports]
+    AdminDashboard --> DriverScore[Driver Score & Feedback System]
+    AdminDashboard --> SupportCenter[Real-Time Support Center]
+    
+    TripHistoryPerf --> ReviewTrips[Review Past Trips]
+    TripHistoryPerf --> ReviewFeedback[Review Feedback]
+    TripHistoryPerf --> PunctualityRatings[Punctuality Ratings]
+    
+    DriverScore --> SchoolRatings[School Ratings]
+    DriverScore --> ParentRatings[Parent Ratings]
+    
+    SupportCenter --> LiveChat[Live Chat with Admins]
+    SupportCenter --> FAQs[Access FAQs & Tutorials]
+    
+    %% Styling
+    classDef section fill:#f9f,stroke:#333,stroke-width:2px
+    classDef subsection fill:#bbf,stroke:#333,stroke-width:1px
+    classDef feature fill:#dfd,stroke:#333,stroke-width:1px
+    
+    class AccountCreation,TripManagement,StudentAttendance,Communication,Payment,Tracking,RouteManagement,Security,AdminDashboard section
+    class Reg,Profile,Assignment,RouteOverview,TripTracking,GpsNav,VerifyStudents,AttendanceMarking,Incidents,Emergency,OneOnOne,GroupChat,ReadReceipts,OfflineMessaging,ViewEarnings,Reimbursement,ExpenseTracking,GPSTracking,PickupAlerts,ETAUpdates,DelayNotifications,RouteOptimization,VehicleReports,Reminders,IdentityVerification,SafetyConfirmation,SecurityIncident,TripHistoryPerf,DriverScore,SupportCenter subsection
+    class SchoolAddDrivers,ReceiveCredentials,FirstTimeSetup,UpdateContact,UpdateEmergency,ProfilePicture,ViewSchedule,ViewStudents,UpcomingTrips,RouteUpdates,StartTrip,AutomaticLogs,CompleteTrip,TurnByTurn,TrafficUpdates,QRCode,PINEntry,RealTimeNotifications,ConfirmPresence,AbsenteeAlerts,ReportSafety,ReportDelays,ReportVehicle,QuickAccess,SOSButton,MessageSchool,MessageParents,RouteSpecific,ThreadedMessages,SentTick,DeliveredTick,ReadTick,TripHistory,TotalEarnings,PendingPayments,SubmitRequest,LogFuel,LogMaintenance,LogDeviations,RealTimeLocation,MonitorMovement,PickupPoint,SchoolArrival,DropoffLocation,AutoCalculate,TrafficAdjustment,QuickAlert,AIRoutes,AlternativeRoutes,DailyChecklist,ReportIssues,ServiceAlerts,RefuelingAlerts,FacialRecognition,PINLogin,SecurityCode,UnsafeBehavior,Accidents,LatePickups,UncollectedStudents,ReviewTrips,ReviewFeedback,PunctualityRatings,SchoolRatings,ParentRatings,LiveChat,FAQs feature

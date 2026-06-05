@@ -1,0 +1,198 @@
+flowchart TD
+    Start[Landing Page] --> Resources[Resources]
+    Resources --> Blog[Blog]
+    
+    %% Main Blog Categories
+    Blog --> DriverTips[Driver Tips & Best Practices]
+    Blog --> SafetyResources[Safety Resources]
+    Blog --> AppUpdates[App Updates & Features]
+    Blog --> DriverStories[Driver Success Stories]
+    Blog --> IndustryNews[School Transport Industry News]
+    Blog --> CompanyUpdates[Safiri by Citrus Updates]
+    
+    %% Blog Navigation & Filters
+    Blog --> BlogNavigation[Blog Navigation]
+    BlogNavigation --> SearchFunction[Search Articles]
+    BlogNavigation --> CategoryFilter[Filter by Category]
+    BlogNavigation --> DateFilter[Filter by Date]
+    BlogNavigation --> PopularPosts[Popular Posts]
+    BlogNavigation --> RecentPosts[Recent Posts]
+    
+    %% Driver Tips & Best Practices Details
+    DriverTips --> RouteOptimization[Route Optimization Tips]
+    DriverTips --> TimeManagement[Time Management for Drivers]
+    DriverTips --> StudentEngagement[Student Engagement Strategies]
+    DriverTips --> CommunicationSkills[Effective Communication Skills]
+    DriverTips --> AppEfficiency[App Efficiency Techniques]
+    
+    RouteOptimization --> TrafficManagement[Traffic Management Strategies]
+    RouteOptimization --> AlternateRoutes[Finding Alternate Routes]
+    RouteOptimization --> PeakHourNavigation[Peak Hour Navigation]
+    
+    TimeManagement --> MorningRoutines[Morning Preparation Routines]
+    TimeManagement --> ScheduleAdherence[Schedule Adherence Tips]
+    TimeManagement --> PunctualityStrategies[Punctuality Strategies]
+    
+    StudentEngagement --> PositiveEnvironment[Creating Positive Environment]
+    StudentEngagement --> BehaviorManagement[Behavior Management Tips]
+    StudentEngagement --> AgeAppropriate[Age-Appropriate Interaction]
+    
+    CommunicationSkills --> ParentInteraction[Parent Interaction Best Practices]
+    CommunicationSkills --> SchoolCommunication[School Communication Tips]
+    CommunicationSkills --> EmergencyCommunication[Emergency Communication]
+    
+    AppEfficiency --> QuickCheckin[Quick Check-in Techniques]
+    AppEfficiency --> NavigationShortcuts[Navigation Shortcuts]
+    AppEfficiency --> OfflineMode[Using Offline Mode Effectively]
+    
+    %% Safety Resources Details
+    SafetyResources --> DrivingSafety[Driving Safety Articles]
+    SafetyResources --> StudentSafety[Student Safety Articles]
+    SafetyResources --> WeatherSafety[Weather-Related Safety]
+    SafetyResources --> EmergencyPreparedness[Emergency Preparedness]
+    SafetyResources --> HealthSafety[Health & Wellness for Drivers]
+    
+    DrivingSafety --> DefensiveDriving[Defensive Driving Techniques]
+    DrivingSafety --> SchoolZoneSafety[School Zone Safety Tips]
+    DrivingSafety --> VehicleChecks[Vehicle Safety Checks]
+    
+    StudentSafety --> BoardingProcedures[Safe Boarding Procedures]
+    StudentSafety --> DisembarkingSafety[Disembarking Safety Tips]
+    StudentSafety --> SecurityProtocols[Student Security Protocols]
+    
+    WeatherSafety --> RainDriving[Driving in Rain]
+    WeatherSafety --> FogGuidelines[Fog Navigation Guidelines]
+    WeatherSafety --> HotWeatherTips[Hot Weather Driving Tips]
+    
+    EmergencyPreparedness --> AccidentResponse[Accident Response Procedures]
+    EmergencyPreparedness --> FirstAidBasics[First Aid Basics]
+    EmergencyPreparedness --> EvacuationPlans[Vehicle Evacuation Plans]
+    
+    HealthSafety --> DriverWellness[Driver Wellness Tips]
+    HealthSafety --> StressManagement[Stress Management]
+    HealthSafety --> HealthyHabits[Healthy Habits for Drivers]
+    
+    %% App Updates & Features Details
+    AppUpdates --> NewFeatures[New App Features]
+    AppUpdates --> FeatureTutorials[Feature Tutorials]
+    AppUpdates --> UpcomingImprovements[Upcoming Improvements]
+    AppUpdates --> BugFixes[Bug Fixes & Resolutions]
+    AppUpdates --> UserFeedback[User Feedback Implementation]
+    
+    NewFeatures --> GPSImprovements[GPS Navigation Improvements]
+    NewFeatures --> QRUpdates[QR Code System Updates]
+    NewFeatures --> MessagingFeatures[New Messaging Features]
+    
+    FeatureTutorials --> RouteManagement[Route Management Tutorials]
+    FeatureTutorials --> StudentVerification[Student Verification Guides]
+    FeatureTutorials --> ExpenseTracking[Expense Tracking How-To's]
+    
+    UpcomingImprovements --> PlannedFeatures[Planned Feature Releases]
+    UpcomingImprovements --> BetaTesting[Beta Testing Opportunities]
+    UpcomingImprovements --> DriverWishlist[Driver Feature Wishlist]
+    
+    BugFixes --> KnownIssues[Known Issues & Workarounds]
+    BugFixes --> RecentFixes[Recently Fixed Issues]
+    BugFixes --> ReportingGuide[Issue Reporting Guide]
+    
+    UserFeedback --> FeedbackImplemented[Implemented Feedback]
+    UserFeedback --> SuggestionBox[Driver Suggestion Box]
+    UserFeedback --> SurveyResults[Driver Survey Results]
+    
+    %% Driver Success Stories Details
+    DriverStories --> HighPerformers[High-Performing Drivers]
+    DriverStories --> SafetyChampions[Safety Champions]
+    DriverStories --> LongTermDrivers[Long-Term Driver Experiences]
+    DriverStories --> SpecialChallenges[Overcoming Special Challenges]
+    DriverStories --> CommunityImpact[Community Impact Stories]
+    
+    HighPerformers --> EfficiencyStories[Efficiency Success Stories]
+    HighPerformers --> RatingStars[5-Star Rating Achievers]
+    HighPerformers --> RecognitionSpotlight[Driver Recognition Spotlight]
+    
+    SafetyChampions --> AccidentFree[Accident-Free Records]
+    SafetyChampions --> SafetyInnovators[Safety Innovation Stories]
+    SafetyChampions --> EmergencyResponse[Emergency Response Heroes]
+    
+    LongTermDrivers --> CareerJourneys[Driver Career Journeys]
+    LongTermDrivers --> LoyaltyStories[Driver Loyalty Stories]
+    LongTermDrivers --> GrowthStories[Professional Growth Stories]
+    
+    SpecialChallenges --> WeatherChallenges[Navigating Weather Challenges]
+    SpecialChallenges --> RouteDifficulties[Difficult Route Success Stories]
+    SpecialChallenges --> SpecialNeedsSuccess[Special Needs Transport Success]
+    
+    CommunityImpact --> SchoolRelationships[School Community Relationships]
+    CommunityImpact --> ParentTestimonials[Parent Testimonials about Drivers]
+    CommunityImpact --> LocalHeroes[Local Community Heroes]
+    
+    %% Industry News Details
+    IndustryNews --> TransportRegulations[Transport Regulations Updates]
+    IndustryNews --> SchoolTransportTrends[School Transport Trends]
+    IndustryNews --> SafetyStandards[Safety Standards Updates]
+    IndustryNews --> TechnologyAdvances[Transportation Technology Advances]
+    IndustryNews --> DriverLicensing[Driver Licensing Updates]
+    
+    TransportRegulations --> LocalRegulations[Local Transport Regulations]
+    TransportRegulations --> NationalPolicies[National Transport Policies]
+    TransportRegulations --> ComplianceGuidelines[Compliance Guidelines]
+    
+    SchoolTransportTrends --> GlobalTrends[Global School Transport Trends]
+    SchoolTransportTrends --> InnovativeSolutions[Innovative Transport Solutions]
+    SchoolTransportTrends --> CaseStudies[School Transport Case Studies]
+    
+    SafetyStandards --> IndustryStandards[Industry Safety Standards]
+    SafetyStandards --> BestPractices[International Best Practices]
+    SafetyStandards --> CertificationUpdates[Safety Certification Updates]
+    
+    TechnologyAdvances --> VehicleTech[Vehicle Technology Innovations]
+    TechnologyAdvances --> RoutingInnovations[Routing & Navigation Innovations]
+    TechnologyAdvances --> StudentTrackingTech[Student Tracking Technology]
+    
+    DriverLicensing --> LicenseRequirements[License Requirement Updates]
+    DriverLicensing --> RenewalInformation[License Renewal Information]
+    DriverLicensing --> CertificationOpportunities[Additional Certification Opportunities]
+    
+    %% Company Updates Details
+    CompanyUpdates --> PlatformGrowth[Platform Growth & Milestones]
+    CompanyUpdates --> NewSchoolPartners[New School Partners]
+    CompanyUpdates --> TeamExpansion[Team Expansion News]
+    CompanyUpdates --> EventsAnnouncements[Events & Announcements]
+    CompanyUpdates --> CommunityInitiatives[Community Initiatives]
+    
+    PlatformGrowth --> UserMilestones[User Milestone Celebrations]
+    PlatformGrowth --> RegionalExpansion[Regional Expansion Updates]
+    PlatformGrowth --> SuccessMetrics[Platform Success Metrics]
+    
+    NewSchoolPartners --> PartnershipAnnouncements[Partnership Announcements]
+    NewSchoolPartners --> SchoolSpotlights[Partner School Spotlights]
+    NewSchoolPartners --> SuccessStories[Partnership Success Stories]
+    
+    TeamExpansion --> NewTeamMembers[New Team Member Introductions]
+    TeamExpansion --> DepartmentGrowth[Department Growth Updates]
+    TeamExpansion --> LeadershipNews[Leadership News]
+    
+    EventsAnnouncements --> UpcomingWebinars[Upcoming Webinars]
+    EventsAnnouncements --> DriverMeetups[Driver Meetup Announcements]
+    EventsAnnouncements --> TrainingSessions[Training Session Schedules]
+    
+    CommunityInitiatives --> CSRProjects[Corporate Social Responsibility Projects]
+    CommunityInitiatives --> SafetyPrograms[Safety Awareness Programs]
+    CommunityInitiatives --> EducationalOutreach[Educational Outreach Programs]
+    
+    %% Blog Subscription & Sharing
+    Blog --> BlogEngagement[Blog Engagement]
+    BlogEngagement --> SubscribeOption[Subscribe to Blog Updates]
+    BlogEngagement --> ShareArticles[Share Articles]
+    BlogEngagement --> CommentSystem[Comment on Articles]
+    BlogEngagement --> DownloadResources[Download Related Resources]
+    
+    %% Styling
+    classDef section fill:#f9f,stroke:#333,stroke-width:2px
+    classDef subsection fill:#bbf,stroke:#333,stroke-width:1px
+    classDef topic fill:#dfd,stroke:#333,stroke-width:1px
+    classDef detail fill:#ffe,stroke:#333,stroke-width:1px
+    
+    class DriverTips,SafetyResources,AppUpdates,DriverStories,IndustryNews,CompanyUpdates,BlogNavigation,BlogEngagement section
+    class RouteOptimization,TimeManagement,StudentEngagement,CommunicationSkills,AppEfficiency,DrivingSafety,StudentSafety,WeatherSafety,EmergencyPreparedness,HealthSafety,NewFeatures,FeatureTutorials,UpcomingImprovements,BugFixes,UserFeedback,HighPerformers,SafetyChampions,LongTermDrivers,SpecialChallenges,CommunityImpact,TransportRegulations,SchoolTransportTrends,SafetyStandards,TechnologyAdvances,DriverLicensing,PlatformGrowth,NewSchoolPartners,TeamExpansion,EventsAnnouncements,CommunityInitiatives,SearchFunction,CategoryFilter,DateFilter,PopularPosts,RecentPosts,SubscribeOption,ShareArticles,CommentSystem,DownloadResources subsection
+    class TrafficManagement,AlternateRoutes,PeakHourNavigation,MorningRoutines,ScheduleAdherence,PunctualityStrategies,PositiveEnvironment,BehaviorManagement,AgeAppropriate,ParentInteraction,SchoolCommunication,EmergencyCommunication,QuickCheckin,NavigationShortcuts,OfflineMode,DefensiveDriving,SchoolZoneSafety,VehicleChecks,BoardingProcedures,DisembarkingSafety,SecurityProtocols,RainDriving,FogGuidelines,HotWeatherTips,AccidentResponse,FirstAidBasics,EvacuationPlans,DriverWellness,StressManagement,HealthyHabits,GPSImprovements,QRUpdates,MessagingFeatures,RouteManagement,StudentVerification,ExpenseTracking,PlannedFeatures,BetaTesting,DriverWishlist,KnownIssues,RecentFixes,ReportingGuide,FeedbackImplemented,SuggestionBox,SurveyResults,EfficiencyStories,RatingStars,RecognitionSpotlight,AccidentFree,SafetyInnovators,EmergencyResponse,CareerJourneys,LoyaltyStories,GrowthStories,WeatherChallenges,RouteDifficulties,SpecialNeedsSuccess,SchoolRelationships,ParentTestimonials,LocalHeroes,LocalRegulations,NationalPolicies,ComplianceGuidelines,GlobalTrends,InnovativeSolutions,CaseStudies,IndustryStandards,BestPractices,CertificationUpdates,VehicleTech,RoutingInnovations,StudentTrackingTech,LicenseRequirements,RenewalInformation,CertificationOpportunities,UserMilestones,RegionalExpansion,SuccessMetrics,PartnershipAnnouncements,SchoolSpotlights,SuccessStories,NewTeamMembers,DepartmentGrowth,LeadershipNews,UpcomingWebinars,DriverMeetups,TrainingSessions,CSRProjects,SafetyPrograms,EducationalOutreach topic

@@ -1,0 +1,109 @@
+flowchart TD
+    A[Data Policy\nPlatform Administrator Account] --> B[1. Introduction & Scope]
+    A --> C[2. Definitions]
+    A --> D[3. Types of Data Collected]
+    A --> E[4. Legal Basis for Data Processing]
+    A --> F[5. Purpose of Data Collection and Processing]
+    A --> G[6. Data Storage and Security Measures]
+    A --> H[7. Data Sharing and Third-Party Disclosures]
+    A --> I[8. User Rights and Access]
+    A --> J[9. Data Retention and Deletion]
+    A --> K[10. Data Breach Notification and Response]
+    A --> L[11. Cookies and Tracking Technologies]
+    A --> M[12. Policy Updates and Amendments]
+    A --> N[13. Contact Information and Complaints]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[Transparency & compliance with\nKenyan Data Protection laws]
+    B --> B2[Applies to Platform Administrators\nmanaging school transport system]
+    
+    C --> C1[Personal Data]
+    C --> C2[Processing]
+    C --> C3[Data Subject]
+    C --> C4[Data Controller]
+    C --> C5[Data Processor]
+    C --> C6[Sensitive Data]
+    
+    D --> D1[Personal Information]
+    D --> D2[Usage Data]
+    D --> D3[Device Information]
+    D --> D4[Cookies and Tracking Data]
+    D --> D5[Sensitive Data]
+    
+    E --> E1[Consent]
+    E --> E2[Contractual Necessity]
+    E --> E3[Legal Obligation]
+    E --> E4[Legitimate Interest]
+    
+    F --> F1[Service Delivery]
+    F --> F2[System Administration]
+    F --> F3[Customer Support]
+    F --> F4[Security and Compliance]
+    F --> F5[Marketing and Communication]
+    
+    G --> G1[Data Storage]
+    G --> G2[Security Protocols]
+    G2 --> G2a[Encryption]
+    G2 --> G2b[Access controls & MFA]
+    G2 --> G2c[Security audits]
+    G2 --> G2d[Firewalls & backup procedures]
+    
+    H --> H1[Third-Party Service Providers]
+    H --> H2[Legal Disclosures]
+    H --> H3[Cross-Border Transfers]
+    
+    I --> I1[Right to Access]
+    I --> I2[Right to Rectification]
+    I --> I3[Right to Erasure]
+    I --> I4[Right to Restrict Processing]
+    I --> I5[Right to Data Portability]
+    I --> I6[Right to Object]
+    
+    J --> J1[Retention]
+    J --> J2[Deletion]
+    
+    K --> K1[Breach Detection]
+    K --> K2[Notification Procedures]
+    K --> K3[Response Plan]
+    
+    L --> L1[Usage]
+    L --> L2[Management]
+    
+    M --> M1[Updates]
+    M --> M2[User Acceptance]
+    
+    N --> N1[Contact Details]
+    N --> N2[Escalation Process]
+    
+    %% Document metadata
+    O[Document Metadata] --> O1[Effective Date: January 11th, 2025]
+    O --> O2[Last Updated: March 17th, 2025]
+    O --> O3[Contact Information]
+    O3 --> O3a[Email: legal@citruslabs.co.ke]
+    O3 --> O3b[Mailing Address: P.O. Box 23983 - 00100]
+    O3 --> O3c[Phone: +254 712 400 000]
+    
+    %% Administrator Data Controls & Responsibilities
+    P[Administrator Data\nControls & Responsibilities] --> P1[System-wide Data Access]
+    P1 --> P2[School Registration Management]
+    P2 --> P3[Revenue Settings Control]
+    P3 --> P4[Security Protocol Enforcement]
+    P4 --> P5[System Performance Monitoring]
+    P5 --> P6[User Account Management]
+    
+    %% Connect metadata and admin responsibilities to main flow
+    A --- O
+    A --- P
+    
+    %% Styling
+    classDef mainSection fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subSection fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef detailPoint fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef metaData fill:#F5EEF8,stroke:#8E44AD,stroke-width:2px;
+    classDef adminResponsibilities fill:#FADBD8,stroke:#E74C3C,stroke-width:2px;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N mainSection;
+    class B1,B2,C1,C2,C3,C4,C5,C6,D1,D2,D3,D4,D5,E1,E2,E3,E4,F1,F2,F3,F4,F5,G1,G2,H1,H2,H3,I1,I2,I3,I4,I5,I6,J1,J2,K1,K2,K3,L1,L2,M1,M2,N1,N2 subSection;
+    class G2a,G2b,G2c,G2d detailPoint;
+    class O,O1,O2,O3,O3a,O3b,O3c metaData;
+    class P,P1,P2,P3,P4,P5,P6 adminResponsibilities;

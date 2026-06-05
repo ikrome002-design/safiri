@@ -1,0 +1,45 @@
+flowchart TD
+    Start([Start]) --> LandingPage[Landing Page]
+    LandingPage --> CreateAccount[Create Account Button]
+    
+    CreateAccount --> AccountType{Select Account Type}
+    AccountType --> |Parent| ParentInfo[Parent Information Form]
+    AccountType --> |Student| StudentInfo[Student Information Form]
+    
+    ParentInfo --> |Input| ParentName[Full Name]
+    ParentInfo --> |Input| ParentMobile[Mobile Number]
+    ParentInfo --> |Input| ParentEmail[Email Address]
+    
+    StudentInfo --> |Input| StudentName[Student Name]
+    StudentInfo --> |Input| AdmissionNumber[Admission Number]
+    StudentInfo --> |Input| SchoolID[School ID]
+    StudentInfo --> |Input| Grade[Grade/Class]
+    
+    ParentName & ParentMobile & ParentEmail --> StudentDetailsForm[Student Details Form]
+    StudentDetailsForm --> StudentName & AdmissionNumber & SchoolID & Grade
+    
+    StudentName & AdmissionNumber & SchoolID & Grade --> ValidateCredentials{Validate Student Credentials}
+    
+    ValidateCredentials --> |Invalid Details| ValidationError[Show Error Message]
+    ValidationError --> StudentDetailsForm
+    
+    ValidateCredentials --> |Valid Details| DisplaySchoolInfo[Display School Information]
+    DisplaySchoolInfo --> |Show| SchoolName[School Name]
+    DisplaySchoolInfo --> |Show| SchoolLogo[School Profile Picture]
+    DisplaySchoolInfo --> |Show| SchoolContact[School Contact Details]
+    
+    SchoolName & SchoolLogo & SchoolContact --> ConfirmAssociation[Confirm and Proceed Button]
+    
+    ConfirmAssociation --> |Click| VerificationStep[Verification Process]
+    VerificationStep --> |Send| EmailVerification[Email Verification Code]
+    VerificationStep --> |Send| PhoneVerification[SMS Verification Code]
+    
+    EmailVerification & PhoneVerification --> AccountSetup[Account Setup]
+    AccountSetup --> |Input| Password[Set Password]
+    AccountSetup --> |Input| ConfirmPassword[Confirm Password]
+    AccountSetup --> |Check| AcceptTerms[Accept Terms & Conditions]
+    
+    Password & ConfirmPassword & AcceptTerms --> |Valid| CompleteRegistration[Complete Registration Button]
+    
+    CompleteRegistration --> |Click| AccountCreated[Account Created Successfully]
+    AccountCreated --> ParentDashboard([Parent Dashboard])

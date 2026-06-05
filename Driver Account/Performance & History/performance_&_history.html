@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance & History | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="performance_&_history.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                    <h2>Safiri by Citrus</h2>
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>You received a new 5-star rating from a parent</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Congratulations! You've maintained 100% on-time performance this week</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-comment-alt"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New feedback from Sunshine International School: "Excellent service!"</p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-thumbs-up"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Your safety score has improved to 4.9/5.0 this month</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Performance & History Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Performance & History</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Performance Overview Cards -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Overall Rating</h3>
+                            <div class="stat-number">4.9/5.0</div>
+                            <span>Based on 245 ratings</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Punctuality Score</h3>
+                            <div class="stat-number">98%</div>
+                            <span>On-time arrival rate</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Safety Score</h3>
+                            <div class="stat-number">97%</div>
+                            <span>Incident-free trips</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Attendance Accuracy</h3>
+                            <div class="stat-number">99.5%</div>
+                            <span>Student verification rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Tabs -->
+                <div class="performance-tabs">
+                    <button class="tab-btn active" data-tab="trip-history">Trip History</button>
+                    <button class="tab-btn" data-tab="ratings-feedback">Ratings & Feedback</button>
+                    <button class="tab-btn" data-tab="performance-metrics">Performance Metrics</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Trip History Tab -->
+                    <div class="tab-pane active" id="trip-history">
+                        <div class="history-section">
+                            <!-- Search & Filter Section -->
+                            <div class="filter-section">
+                                <div class="filter-header">
+                                    <h2>Trip Records</h2>
+                                    <div class="filter-actions">
+                                        <div class="filter-item">
+                                            <label for="trip-date-filter">Date Range:</label>
+                                            <select id="trip-date-filter">
+                                                <option value="today">Today</option>
+                                                <option value="yesterday">Yesterday</option>
+                                                <option value="last7days" selected>Last 7 Days</option>
+                                                <option value="last30days">Last 30 Days</option>
+                                                <option value="custom">Custom Range</option>
+                                            </select>
+                                        </div>
+                                        <div class="filter-item">
+                                            <label for="trip-route-filter">Route:</label>
+                                            <select id="trip-route-filter">
+                                                <option value="all" selected>All Routes</option>
+                                                <option value="route1">Morning Route 1</option>
+                                                <option value="route2">Morning Route 2</option>
+                                                <option value="route3">Afternoon Route 1</option>
+                                                <option value="route4">Afternoon Route 2</option>
+                                            </select>
+                                        </div>
+                                        <button class="action-btn" id="exportTripsBtn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Custom Date Range (hidden by default) -->
+                                <div class="custom-date-range" id="customDateRange">
+                                    <div class="date-inputs">
+                                        <div class="date-input-group">
+                                            <label>From:</label>
+                                            <input type="date" id="dateFrom">
+                                        </div>
+                                        <div class="date-input-group">
+                                            <label>To:</label>
+                                            <input type="date" id="dateTo">
+                                        </div>
+                                        <button class="primary-btn" id="applyDateFilter">
+                                            <i class="fas fa-check"></i> Apply
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Weekly Trip Summary -->
+                            <div class="weekly-summary">
+                                <h3>Weekly Trip Summary</h3>
+                                <div class="summary-cards">
+                                    <div class="summary-card">
+                                        <div class="summary-icon">
+                                            <i class="fas fa-route"></i>
+                                        </div>
+                                        <div class="summary-info">
+                                            <span class="summary-label">Total Trips</span>
+                                            <span class="summary-value">20</span>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon">
+                                            <i class="fas fa-road"></i>
+                                        </div>
+                                        <div class="summary-info">
+                                            <span class="summary-label">Distance Covered</span>
+                                            <span class="summary-value">342 km</span>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon">
+                                            <i class="fas fa-user-graduate"></i>
+                                        </div>
+                                        <div class="summary-info">
+                                            <span class="summary-label">Students Transported</span>
+                                            <span class="summary-value">580</span>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon">
+                                            <i class="fas fa-hourglass-half"></i>
+                                        </div>
+                                        <div class="summary-info">
+                                            <span class="summary-label">Average Trip Time</span>
+                                            <span class="summary-value">45 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Trip Records Tabs -->
+                            <div class="trip-records-tabs">
+                                <button class="trip-tab active" data-trip-tab="morning-trips">Morning Trips</button>
+                                <button class="trip-tab" data-trip-tab="afternoon-trips">Afternoon Trips</button>
+                            </div>
+
+                            <!-- Morning Trips -->
+                            <div class="trip-tab-content active" id="morning-trips">
+                                <div class="trip-list">
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="M202503121">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Wednesday, March 12, 2025</h4>
+                                                <span class="trip-route">Morning Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>6:45 AM - 8:15 AM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>28 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>18.5 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="M202503111">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Tuesday, March 11, 2025</h4>
+                                                <span class="trip-route">Morning Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>6:45 AM - 8:15 AM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>30 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>18.2 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="M202503101">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Monday, March 10, 2025</h4>
+                                                <span class="trip-route">Morning Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge delay">Delay (10 min)</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>6:45 AM - 8:25 AM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>29 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>18.7 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="M202503071">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Friday, March 7, 2025</h4>
+                                                <span class="trip-route">Morning Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>6:45 AM - 8:10 AM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>26 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>18.3 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Afternoon Trips -->
+                            <div class="trip-tab-content" id="afternoon-trips">
+                                <div class="trip-list">
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="A202503121">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Wednesday, March 12, 2025</h4>
+                                                <span class="trip-route">Afternoon Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge active">In Progress</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>3:30 PM - 5:00 PM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>30 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>19.2 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="A202503111">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Tuesday, March 11, 2025</h4>
+                                                <span class="trip-route">Afternoon Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>3:30 PM - 5:10 PM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>29 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>19.5 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="A202503101">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Monday, March 10, 2025</h4>
+                                                <span class="trip-route">Afternoon Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>3:30 PM - 5:05 PM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>30 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>30 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>19.3 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Trip Card -->
+                                    <div class="trip-card" data-trip-id="A202503071">
+                                        <div class="trip-header">
+                                            <div class="trip-date-route">
+                                                <h4>Friday, March 7, 2025</h4>
+                                                <span class="trip-route">Afternoon Route 1</span>
+                                            </div>
+                                            <div class="trip-status">
+                                                <span class="status-badge completed">Completed</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-details">
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-clock"></i>
+                                                <span>3:30 PM - 5:00 PM</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-user-graduate"></i>
+                                                <span>27 Students</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-road"></i>
+                                                <span>19.0 km</span>
+                                            </div>
+                                            <div class="trip-detail-item">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>6 Stops</span>
+                                            </div>
+                                        </div>
+                                        <div class="trip-actions">
+                                            <button class="view-trip-btn">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ratings & Feedback Tab -->
+                    <div class="tab-pane" id="ratings-feedback">
+                        <div class="ratings-section">
+                            <!-- Overall Rating Card -->
+                            <div class="overall-rating-card">
+                                <div class="rating-header">
+                                    <h2>Overall Rating</h2>
+                                </div>
+                                <div class="rating-content">
+                                    <div class="rating-score">
+                                        <div class="large-rating">4.9</div>
+                                        <div class="rating-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                        <div class="rating-count">Based on 245 ratings</div>
+                                    </div>
+                                    <div class="rating-breakdown">
+                                        <div class="breakdown-item">
+                                            <span class="breakdown-label">5 Star</span>
+                                            <div class="breakdown-bar">
+                                                <div class="breakdown-fill" style="width: 82%;"></div>
+                                            </div>
+                                            <span class="breakdown-percent">82%</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <span class="breakdown-label">4 Star</span>
+                                            <div class="breakdown-bar">
+                                                <div class="breakdown-fill" style="width: 16%;"></div>
+                                            </div>
+                                            <span class="breakdown-percent">16%</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <span class="breakdown-label">3 Star</span>
+                                            <div class="breakdown-bar">
+                                                <div class="breakdown-fill" style="width: 2%;"></div>
+                                            </div>
+                                            <span class="breakdown-percent">2%</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <span class="breakdown-label">2 Star</span>
+                                            <div class="breakdown-bar">
+                                                <div class="breakdown-fill" style="width: 0%;"></div>
+                                            </div>
+                                            <span class="breakdown-percent">0%</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <span class="breakdown-label">1 Star</span>
+                                            <div class="breakdown-bar">
+                                                <div class="breakdown-fill" style="width: 0%;"></div>
+                                            </div>
+                                            <span class="breakdown-percent">0%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="rating-chart">
+                                    <h3>Rating History</h3>
+                                    <div class="chart-container">
+                                        <canvas id="ratingHistoryChart"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Feedback Tabs -->
+                            <div class="feedback-tabs">
+                                <button class="feedback-tab active" data-feedback-tab="parent-ratings">Parent
+                                    Ratings</button>
+                                <button class="feedback-tab" data-feedback-tab="school-admin-feedback">School Admin
+                                    Feedback</button>
+                            </div>
+
+                            <!-- Parent Ratings -->
+                            <div class="feedback-tab-content active" id="parent-ratings">
+                                <div class="feedback-header">
+                                    <h3>Parent Ratings & Comments</h3>
+                                    <div class="feedback-filter">
+                                        <label for="rating-filter">Show:</label>
+                                        <select id="rating-filter">
+                                            <option value="all" selected>All Ratings</option>
+                                            <option value="5">5 Star Only</option>
+                                            <option value="4">4 Star Only</option>
+                                            <option value="3">3 Star Only</option>
+                                            <option value="2">2 Star Only</option>
+                                            <option value="1">1 Star Only</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="feedback-list">
+                                    <!-- Parent Feedback Item -->
+                                    <div class="feedback-item">
+                                        <div class="feedback-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="feedback-content">
+                                            <div class="feedback-header">
+                                                <div class="feedback-name-date">
+                                                    <h4>Sarah Johnson</h4>
+                                                    <span class="feedback-date">March 12, 2025</span>
+                                                </div>
+                                                <div class="feedback-rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="feedback-text">
+                                                <p>John is an excellent driver. Always punctual, friendly, and makes my
+                                                    daughter feel safe during her commute. I appreciate his
+                                                    professionalism and attention to safety.</p>
+                                            </div>
+                                            <div class="feedback-trip">
+                                                <span>Morning Route 1 | March 12, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Parent Feedback Item -->
+                                    <div class="feedback-item">
+                                        <div class="feedback-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="feedback-content">
+                                            <div class="feedback-header">
+                                                <div class="feedback-name-date">
+                                                    <h4>David Brown</h4>
+                                                    <span class="feedback-date">March 10, 2025</span>
+                                                </div>
+                                                <div class="feedback-rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="feedback-text">
+                                                <p>Very reliable driver. My son always arrives at school on time. It's
+                                                    reassuring to know he's in good hands during the commute.</p>
+                                            </div>
+                                            <div class="feedback-trip">
+                                                <span>Morning Route 1 | March 10, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Parent Feedback Item -->
+                                    <div class="feedback-item">
+                                        <div class="feedback-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="feedback-content">
+                                            <div class="feedback-header">
+                                                <div class="feedback-name-date">
+                                                    <h4>Mary Smith</h4>
+                                                    <span class="feedback-date">March 7, 2025</span>
+                                                </div>
+                                                <div class="feedback-rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="far fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="feedback-text">
+                                                <p>John is a safe driver who takes good care of the children. The app
+                                                    makes it easy to track when my daughter has been picked up and
+                                                    dropped off.</p>
+                                            </div>
+                                            <div class="feedback-trip">
+                                                <span>Afternoon Route 1 | March 7, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Parent Feedback Item -->
+                                    <div class="feedback-item">
+                                        <div class="feedback-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="feedback-content">
+                                            <div class="feedback-header">
+                                                <div class="feedback-name-date">
+                                                    <h4>Michael Wanjiku</h4>
+                                                    <span class="feedback-date">March 5, 2025</span>
+                                                </div>
+                                                <div class="feedback-rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <div class="feedback-text">
+                                                <p>We are very happy with John as our son's bus driver. He's always
+                                                    friendly and ensures all safety protocols are followed. Great
+                                                    service!</p>
+                                            </div>
+                                            <div class="feedback-trip">
+                                                <span>Morning Route 1 | March 5, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- School Admin Feedback -->
+                            <div class="feedback-tab-content" id="school-admin-feedback">
+                                <div class="feedback-header">
+                                    <h3>School Administrator Feedback</h3>
+                                </div>
+
+                                <div class="admin-feedback-list">
+                                    <!-- Admin Feedback Item -->
+                                    <div class="admin-feedback-item">
+                                        <div class="admin-feedback-header">
+                                            <div class="admin-info">
+                                                <img src="https://via.placeholder.com/50" alt="Admin Avatar"
+                                                    class="admin-avatar">
+                                                <div class="admin-details">
+                                                    <h4>Mrs. Jane Muthoni</h4>
+                                                    <span class="admin-role">Transport Coordinator, Sunshine
+                                                        International School</span>
+                                                </div>
+                                            </div>
+                                            <div class="review-date">
+                                                <span>Quarterly Review: January - March 2025</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="review-categories">
+                                            <div class="review-category">
+                                                <div class="category-header">
+                                                    <h5>Punctuality</h5>
+                                                    <div class="category-rating">
+                                                        <span class="rating-value">4.9/5.0</span>
+                                                        <div class="rating-indicator excellent"></div>
+                                                    </div>
+                                                </div>
+                                                <p>Consistently punctual for both morning and afternoon routes.
+                                                    Maintains excellent time management across the quarter.</p>
+                                            </div>
+                                            <div class="review-category">
+                                                <div class="category-header">
+                                                    <h5>Safety & Compliance</h5>
+                                                    <div class="category-rating">
+                                                        <span class="rating-value">5.0/5.0</span>
+                                                        <div class="rating-indicator excellent"></div>
+                                                    </div>
+                                                </div>
+                                                <p>Exemplary adherence to all safety protocols. Vehicle inspections are
+                                                    thorough and consistent. No safety incidents reported.</p>
+                                            </div>
+                                            <div class="review-category">
+                                                <div class="category-header">
+                                                    <h5>Student Management</h5>
+                                                    <div class="category-rating">
+                                                        <span class="rating-value">4.8/5.0</span>
+                                                        <div class="rating-indicator excellent"></div>
+                                                    </div>
+                                                </div>
+                                                <p>Excellent rapport with students. Maintains a positive atmosphere
+                                                    while ensuring proper behavior on the bus.</p>
+                                            </div>
+                                            <div class="review-category">
+                                                <div class="category-header">
+                                                    <h5>Communication</h5>
+                                                    <div class="category-rating">
+                                                        <span class="rating-value">4.7/5.0</span>
+                                                        <div class="rating-indicator excellent"></div>
+                                                    </div>
+                                                </div>
+                                                <p>Proactive in reporting any issues or changes needed in routes.
+                                                    Consistently provides clear and timely updates.</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="improvement-suggestions">
+                                            <h5>Improvement Suggestions</h5>
+                                            <p>Consider providing more detailed feedback on student behavior patterns to
+                                                help us address any recurring issues. Overall excellent performance this
+                                                quarter.</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Admin Feedback Item -->
+                                    <div class="admin-feedback-item">
+                                        <div class="admin-feedback-header">
+                                            <div class="admin-info">
+                                                <img src="https://via.placeholder.com/50" alt="Admin Avatar"
+                                                    class="admin-avatar">
+                                                <div class="admin-details">
+                                                    <h4>Mr. David Kamau</h4>
+                                                    <span class="admin-role">Head of Operations, Sunshine International
+                                                        School</span>
+                                                </div>
+                                            </div>
+                                            <div class="review-date">
+                                                <span>Monthly Review: February 2025</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="review-text">
+                                            <p>John continues to demonstrate exceptional reliability and
+                                                professionalism. Parents have provided consistently positive feedback
+                                                about his service. His attention to safety protocols and punctuality is
+                                                commendable.</p>
+                                            <p>I'm particularly impressed with how he handled the temporary route change
+                                                due to road construction last month. He adapted quickly and still
+                                                managed to maintain the schedule with minimal disruption.</p>
+                                            <p>Looking forward to continued excellent service in the coming months.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Performance Metrics Tab -->
+                    <div class="tab-pane" id="performance-metrics">
+                        <div class="metrics-section">
+                            <!-- Performance Metrics Cards -->
+                            <div class="metrics-cards">
+                                <div class="metric-card">
+                                    <div class="metric-header">
+                                        <h3>Punctuality Score</h3>
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="metric-content">
+                                        <div class="metric-chart-container">
+                                            <canvas id="punctualityChart"></canvas>
+                                        </div>
+                                        <div class="metric-stats">
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">On-Time Arrivals</span>
+                                                <span class="stat-value">98%</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Average Delay Time</span>
+                                                <span class="stat-value">3 min</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Delayed Trips</span>
+                                                <span class="stat-value">2%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="metric-card">
+                                    <div class="metric-header">
+                                        <h3>Safety Score</h3>
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="metric-content">
+                                        <div class="metric-chart-container">
+                                            <canvas id="safetyChart"></canvas>
+                                        </div>
+                                        <div class="metric-stats">
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Incident-Free Trips</span>
+                                                <span class="stat-value">97%</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Reported Incidents</span>
+                                                <span class="stat-value">1</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Safety Protocols Followed</span>
+                                                <span class="stat-value">100%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="metric-card">
+                                    <div class="metric-header">
+                                        <h3>Attendance Accuracy</h3>
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="metric-content">
+                                        <div class="metric-chart-container">
+                                            <canvas id="attendanceChart"></canvas>
+                                        </div>
+                                        <div class="metric-stats">
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Student Verification Rate</span>
+                                                <span class="stat-value">99.5%</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Attendance Discrepancies</span>
+                                                <span class="stat-value">2</span>
+                                            </div>
+                                            <div class="metric-stat-item">
+                                                <span class="stat-label">Average Verification Time</span>
+                                                <span class="stat-value">8 sec</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Performance Comparison -->
+                            <div class="performance-comparison">
+                                <div class="comparison-header">
+                                    <h3>Performance Comparison</h3>
+                                    <div class="comparison-filter">
+                                        <label for="comparison-period">Period:</label>
+                                        <select id="comparison-period">
+                                            <option value="month" selected>This Month</option>
+                                            <option value="quarter">This Quarter</option>
+                                            <option value="year">This Year</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="comparison-chart-container">
+                                    <canvas id="comparisonChart"></canvas>
+                                </div>
+                                <div class="comparison-legend">
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: #1A73E8;"></div>
+                                        <span>Your Score</span>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: #9E9E9E;"></div>
+                                        <span>School Average</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Personal Improvement -->
+                            <div class="improvement-section">
+                                <div class="section-header">
+                                    <h3>Personal Improvement Chart</h3>
+                                </div>
+                                <div class="improvement-chart-container">
+                                    <canvas id="improvementChart"></canvas>
+                                </div>
+                                <div class="improvement-insights">
+                                    <div class="insight-card">
+                                        <div class="insight-icon">
+                                            <i class="fas fa-arrow-up"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h4>Most Improved</h4>
+                                            <p>Safety score has improved by 5% over the last 3 months</p>
+                                        </div>
+                                    </div>
+                                    <div class="insight-card">
+                                        <div class="insight-icon">
+                                            <i class="fas fa-medal"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h4>Strongest Area</h4>
+                                            <p>Punctuality has consistently been your highest-rated metric</p>
+                                        </div>
+                                    </div>
+                                    <div class="insight-card">
+                                        <div class="insight-icon">
+                                            <i class="fas fa-bullseye"></i>
+                                        </div>
+                                        <div class="insight-content">
+                                            <h4>Area of Focus</h4>
+                                            <p>Consider improving attendance reporting accuracy for better performance
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trip Details Modal -->
+            <div class="modal" id="tripDetailsModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Trip Details</h3>
+                        <button class="close-modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="trip-info">
+                            <div class="trip-id">Trip ID: M202503121</div>
+                            <div class="trip-date-time">March 12, 2025 | 6:45 AM - 8:15 AM</div>
+                            <div class="trip-route-status">
+                                <span class="trip-route">Morning Route 1</span>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Route Information</h4>
+                            <div class="route-map">
+                                <!-- Placeholder for a route map -->
+                                <div class="map-placeholder">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <p>Route Map</p>
+                                </div>
+                            </div>
+                            <div class="route-stats">
+                                <div class="route-stat-item">
+                                    <span class="stat-label">Total Distance</span>
+                                    <span class="stat-value">18.5 km</span>
+                                </div>
+                                <div class="route-stat-item">
+                                    <span class="stat-label">Total Time</span>
+                                    <span class="stat-value">1 hr 30 min</span>
+                                </div>
+                                <div class="route-stat-item">
+                                    <span class="stat-label">Number of Stops</span>
+                                    <span class="stat-value">6</span>
+                                </div>
+                                <div class="route-stat-item">
+                                    <span class="stat-label">Number of Students</span>
+                                    <span class="stat-value">28</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Student List</h4>
+                            <div class="student-list-container">
+                                <table class="student-list-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Student Name</th>
+                                            <th>Grade</th>
+                                            <th>Stop</th>
+                                            <th>Pick-up Time</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Emily Johnson</td>
+                                            <td>5</td>
+                                            <td>Stop 1 - Westlands</td>
+                                            <td>6:50 AM</td>
+                                            <td><span class="status-badge completed">Picked Up</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Michael Brown</td>
+                                            <td>3</td>
+                                            <td>Stop 1 - Westlands</td>
+                                            <td>6:50 AM</td>
+                                            <td><span class="status-badge completed">Picked Up</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Jane Smith</td>
+                                            <td>4</td>
+                                            <td>Stop 2 - Kilimani</td>
+                                            <td>7:05 AM</td>
+                                            <td><span class="status-badge completed">Picked Up</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Daniel Wanjiku</td>
+                                            <td>6</td>
+                                            <td>Stop 3 - Lavington</td>
+                                            <td>7:20 AM</td>
+                                            <td><span class="status-badge completed">Picked Up</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sophia Kamau</td>
+                                            <td>2</td>
+                                            <td>Stop 4 - Karen</td>
+                                            <td>7:35 AM</td>
+                                            <td><span class="status-badge absent">Absent</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Pickup/Drop-off Timeline</h4>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">6:45 AM</div>
+                                        <div class="timeline-title">Trip Started</div>
+                                        <div class="timeline-desc">Bus departed from depot</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">6:50 AM</div>
+                                        <div class="timeline-title">Stop 1 - Westlands</div>
+                                        <div class="timeline-desc">Picked up 6 students</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">7:05 AM</div>
+                                        <div class="timeline-title">Stop 2 - Kilimani</div>
+                                        <div class="timeline-desc">Picked up 8 students</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">7:20 AM</div>
+                                        <div class="timeline-title">Stop 3 - Lavington</div>
+                                        <div class="timeline-desc">Picked up 5 students</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">7:35 AM</div>
+                                        <div class="timeline-title">Stop 4 - Karen</div>
+                                        <div class="timeline-desc">Picked up 4 students (1 absent)</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">7:50 AM</div>
+                                        <div class="timeline-title">Stop 5 - Langata</div>
+                                        <div class="timeline-desc">Picked up 3 students</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">8:05 AM</div>
+                                        <div class="timeline-title">Stop 6 - South B</div>
+                                        <div class="timeline-desc">Picked up 2 students</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-time">8:15 AM</div>
+                                        <div class="timeline-title">Arrived at School</div>
+                                        <div class="timeline-desc">All students safely dropped off</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h4>Incidents During Trip</h4>
+                            <div class="incidents-container">
+                                <div class="no-incidents">
+                                    <i class="fas fa-check-circle"></i>
+                                    <p>No incidents reported during this trip</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-actions">
+                            <button class="secondary-btn">
+                                <i class="fas fa-download"></i> Download Report
+                            </button>
+                            <button class="primary-btn">
+                                <i class="fas fa-print"></i> Print Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                                alt="Safiri by Citrus Logo" class="footer-logo-img">
+                        </a>
+                        <p>Smart. Safe. Seamless.</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <p>Connect with us</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                    <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                        Website</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="performance_&_history.js"></script>
+</body>
+
+</html>

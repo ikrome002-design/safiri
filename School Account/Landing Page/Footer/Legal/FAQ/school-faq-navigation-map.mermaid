@@ -1,0 +1,126 @@
+flowchart TD
+    A[FAQ\nSchool Account] --> B[1. What is the Safiri by Citrus School account?]
+    A --> C[2. How do I register for a School account?]
+    A --> D[3. Who is eligible to create a School account?]
+    A --> E[4. What functionalities are available through the School account dashboard?]
+    A --> F[5. How is data secured within the School account?]
+    A --> G[6. Can I manage multiple student profiles under one School account?]
+    A --> H[7. How does fee management work on the School account?]
+    A --> I[8. What kind of support is available for School account users?]
+    A --> J[9. How are updates and changes to the platform communicated?]
+    A --> K[10. How can I manage communication with parents and drivers?]
+    A --> L[11. What happens if I encounter technical issues or system downtime?]
+    A --> M[12. Is training provided for using the School account?]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[School transport management platform]
+    B --> B2[Profile management]
+    B --> B3[Route & schedule configuration]
+    B --> B4[Real-time monitoring]
+    B --> B5[Fee management]
+    B --> B6[Secure communication]
+    B --> B7[Safety tracking]
+    
+    C --> C1[Visit School account registration page]
+    C --> C2[Provide school name]
+    C --> C3[Provide contact information]
+    C --> C4[Provide accreditation details]
+    C --> C5[Provide administrator information]
+    C --> C6[Email verification & activation]
+    
+    E --> E1[User Management]
+    E1 --> E1a[Create, edit profiles]
+    E1 --> E1b[Manage students]
+    E1 --> E1c[Manage parents]
+    E1 --> E1d[Manage drivers]
+    
+    E --> E2[Route and Schedule Configuration]
+    E2 --> E2a[Set up transport routes]
+    E2 --> E2b[Modify schedules]
+    E2 --> E2c[Configure fee structures]
+    
+    E --> E3[Real-Time Monitoring]
+    E3 --> E3a[Track vehicle locations]
+    E3 --> E3b[Receive transport notifications]
+    
+    E --> E4[Fee Management]
+    E4 --> E4a[Configure transport fees]
+    E4 --> E4b[Generate invoices]
+    E4 --> E4c[Monitor payment status]
+    
+    E --> E5[Communication Tools]
+    E5 --> E5a[Secure messaging]
+    E5 --> E5b[Between administrators, parents, drivers]
+    
+    E --> E6[Safety and Verification]
+    E6 --> E6a[Oversee pick-up/drop-off]
+    E6 --> E6b[Manage incident reports]
+    
+    E --> E7[Reporting & Analytics]
+    E7 --> E7a[System performance reports]
+    E7 --> E7b[User activity tracking]
+    E7 --> E7c[Financial data analysis]
+    
+    F --> F1[Encryption]
+    F --> F2[Secure cloud storage]
+    F --> F3[Role-based access controls]
+    F --> F4[Regular security audits]
+    F --> F5[Kenyan data protection compliance]
+    
+    H --> H1[Set transport fee structures]
+    H --> H2[Generate invoices]
+    H --> H3[Track payments]
+    H --> H4[Automated payment reminders]
+    
+    I --> I1[Live Chat Support]
+    I --> I2[Help Center & FAQs]
+    I --> I3[Support Ticket System]
+    I --> I4[Email: support@citruslabs.co.ke]
+    I --> I5[Phone: +254 712 400 000]
+    
+    M --> M1[Onboarding sessions]
+    M --> M2[Training resources]
+    M --> M3[Tutorials]
+    M --> M4[User guides]
+    M --> M5[Live demonstrations]
+    
+    %% Key Categories
+    subgraph Account Setup & Eligibility
+    C
+    D
+    end
+    
+    subgraph Platform Features
+    E
+    G
+    H
+    K
+    end
+    
+    subgraph Security & Data
+    F
+    end
+    
+    subgraph Support & Training
+    I
+    J
+    L
+    M
+    end
+    
+    %% Styling
+    classDef mainFAQ fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subDetail fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef feature fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef categorySetup fill:#FADBD8,stroke:#E74C3C,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categoryFeatures fill:#D5F5E3,stroke:#27AE60,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categorySecurity fill:#F5EEF8,stroke:#8E44AD,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categorySupport fill:#F8F9F9,stroke:#85929E,stroke-width:1px,stroke-dasharray: 5 5;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M mainFAQ;
+    class B1,B2,B3,B4,B5,B6,B7,C1,C2,C3,C4,C5,C6,F1,F2,F3,F4,F5,H1,H2,H3,H4,I1,I2,I3,I4,I5,M1,M2,M3,M4,M5 subDetail;
+    class E1,E2,E3,E4,E5,E6,E7,E1a,E1b,E1c,E1d,E2a,E2b,E2c,E3a,E3b,E4a,E4b,E4c,E5a,E5b,E6a,E6b,E7a,E7b,E7c feature;
+    class Account Setup & Eligibility categorySetup;
+    class Platform Features categoryFeatures;
+    class Security & Data categorySecurity;
+    class Support & Training categorySupport;

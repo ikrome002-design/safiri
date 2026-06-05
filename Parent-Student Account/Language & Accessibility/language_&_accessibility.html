@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language & Accessibility | Safiri by Citrus</title>
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon" href="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="language_&_accessibility.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png" alt="Safiri by Citrus Logo" class="logo">
+        </div>
+        
+        <div class="header-right">
+            <!-- Notification Icon -->
+            <div class="notification-icon" id="notificationIcon">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+            
+            <!-- User Profile -->
+            <div class="user-profile" id="userProfile">
+                <img src="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Profile" class="profile-image">
+                <span class="profile-name">John Doe</span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Profile Popup -->
+    <div class="profile-popup" id="profilePopup">
+        <div class="profile-popup-header">
+            <img src="/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png" alt="User Profile" class="popup-profile-image">
+            <div>
+                <h3>John Doe</h3>
+                <p>johndoe@email.com</p>
+            </div>
+        </div>
+        <ul class="profile-popup-menu">
+            <li><a href="#"><i class="fa-regular fa-user"></i> My Profile</a></li>
+            <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            <li><a href="#"><i class="fa-solid fa-clock-rotate-left"></i> Activity History</a></li>
+            <li><a href="#"><i class="fa-regular fa-circle-question"></i> Help & Support</a></li>
+            <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Landing Page/landing_page.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a></li>
+        </ul>
+    </div>
+    
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="notifications-header">
+            <h3>Notifications</h3>
+            <a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Notifications/notifications.html" class="view-all">View All</a>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Bus #123 is arriving in 5 minutes to your stop.</p>
+                    <span class="notification-time">5 minutes ago</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Payment reminder: March transport fee due in 3 days.</p>
+                    <span class="notification-time">2 hours ago</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <div class="notification-content">
+                    <p>New language options available! Check the accessibility settings.</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Alex has been safely dropped at school.</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html"><i class="fa-solid fa-gauge-high"></i> <span>Dashboard</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html"><i class="fa-solid fa-user-gear"></i> <span>Account Management</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Student Management/student_management.html"><i class="fa-solid fa-graduation-cap"></i> <span>Student Management</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Subscription/transport_subscription.html"><i class="fa-solid fa-bus"></i> <span>Transport Subscription</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Payments & Billing/payments_&_billing.html"><i class="fa-solid fa-credit-card"></i> <span>Payments & Billing</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Tracking/transport_tracking.html"><i class="fa-solid fa-location-dot"></i> <span>Transport Tracking</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Attendance Management/attendance_management.html"><i class="fa-solid fa-calendar-check"></i> <span>Attendance Management</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Communication Center/communication_center.html"><i class="fa-solid fa-comments"></i> <span>Communication Center</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Ride Verification/ride_verification.html"><i class="fa-solid fa-check-to-slot"></i> <span>Ride Verification</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Reports & Analytics/reports_&_analytics.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a></li>
+                    <li class="active"><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Language & Accessibility/language_&_accessibility.html"><i class="fa-solid fa-universal-access"></i> <span>Language & Accessibility</span></a></li>
+                    <li><a href="/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Support & Help/support_&_help.html"><i class="fa-solid fa-circle-question"></i> <span>Support & Help</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Language & Accessibility</h1>
+                <p class="date-time" id="currentDateTime">Saturday, March 15, 2025 | 10:30 AM</p>
+            </div>
+            
+            <!-- Language & Accessibility Content -->
+            <section class="language-accessibility-container">
+                <!-- Language Settings Section -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-language"></i> Change Language</h2>
+                    </div>
+                    <div class="settings-content">
+                        <!-- Language Selection -->
+                        <div class="setting-group">
+                            <h3>Language Selection</h3>
+                            <div class="setting-item">
+                                <label for="appLanguage">Application Language</label>
+                                <select id="appLanguage" class="settings-select">
+                                    <option value="en">English</option>
+                                    <option value="sw">Swahili</option>
+                                    <option value="fr">French</option>
+                                    <option value="ar">Arabic</option>
+                                    <option value="es">Spanish</option>
+                                    <option value="de">German</option>
+                                    <option value="zh">Chinese</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Language Preferences -->
+                        <div class="setting-group">
+                            <h3>Language Preferences</h3>
+                            <div class="setting-item">
+                                <span>App Interface</span>
+                                <select class="settings-select">
+                                    <option value="en">English</option>
+                                    <option value="sw">Swahili</option>
+                                    <option value="fr">French</option>
+                                    <option value="ar">Arabic</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>Notifications</span>
+                                <select class="settings-select">
+                                    <option value="en">English</option>
+                                    <option value="sw">Swahili</option>
+                                    <option value="fr">French</option>
+                                    <option value="ar">Arabic</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>SMS Messages</span>
+                                <select class="settings-select">
+                                    <option value="en">English</option>
+                                    <option value="sw">Swahili</option>
+                                    <option value="fr">French</option>
+                                    <option value="ar">Arabic</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>Email Communication</span>
+                                <select class="settings-select">
+                                    <option value="en">English</option>
+                                    <option value="sw">Swahili</option>
+                                    <option value="fr">French</option>
+                                    <option value="ar">Arabic</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Regional Settings -->
+                        <div class="setting-group">
+                            <h3>Regional Settings</h3>
+                            <div class="setting-item">
+                                <span>Date Format</span>
+                                <select class="settings-select">
+                                    <option value="mdy">MM/DD/YYYY</option>
+                                    <option value="dmy">DD/MM/YYYY</option>
+                                    <option value="ymd">YYYY/MM/DD</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>Time Format</span>
+                                <select class="settings-select">
+                                    <option value="12h">12-hour (AM/PM)</option>
+                                    <option value="24h">24-hour</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>Currency Format</span>
+                                <select class="settings-select">
+                                    <option value="kes">KES (Kenyan Shilling)</option>
+                                    <option value="usd">USD (US Dollar)</option>
+                                    <option value="eur">EUR (Euro)</option>
+                                    <option value="gbp">GBP (British Pound)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Translation Quality -->
+                        <div class="setting-group">
+                            <h3>Translation Quality</h3>
+                            <div class="setting-item">
+                                <a href="#" class="settings-link">Report Translation Issue</a>
+                            </div>
+                            <div class="setting-item">
+                                <a href="#" class="settings-link">Suggest Translation</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accessibility Settings Section -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-universal-access"></i> Accessibility Settings</h2>
+                    </div>
+                    <div class="settings-content">
+                        <!-- Visual Accessibility -->
+                        <div class="setting-group">
+                            <h3>Visual Accessibility</h3>
+                            
+                            <!-- Text Size -->
+                            <div class="setting-item">
+                                <span>Text Size</span>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="textSize" value="small">
+                                        <span>Small</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="textSize" value="medium" checked>
+                                        <span>Medium</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="textSize" value="large">
+                                        <span>Large</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="textSize" value="xlarge">
+                                        <span>Extra Large</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Contrast Settings -->
+                            <div class="setting-item">
+                                <span>Contrast Settings</span>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="contrast" value="standard" checked>
+                                        <span>Standard</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="contrast" value="high">
+                                        <span>High Contrast</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="contrast" value="custom">
+                                        <span>Custom</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Color Blindness Support -->
+                            <div class="setting-item">
+                                <span>Color Blindness Support</span>
+                                <select class="settings-select" id="colorBlindnessSelect">
+                                    <option value="none">None</option>
+                                    <option value="deuteranopia">Deuteranopia</option>
+                                    <option value="protanopia">Protanopia</option>
+                                    <option value="tritanopia">Tritanopia</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Reduce Animations -->
+                            <div class="setting-item">
+                                <span>Reduce Animations</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="reduceAnimations">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Hearing & Motor Accessibility -->
+                        <div class="setting-group">
+                            <h3>Hearing & Motor Accessibility</h3>
+                            
+                            <!-- Screen Reader Support -->
+                            <div class="setting-item">
+                                <span>Screen Reader Support</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="screenReader">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            
+                            <!-- Voice Commands -->
+                            <div class="setting-item">
+                                <span>Voice Commands</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="voiceCommands">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            
+                            <!-- Alternative Navigation -->
+                            <div class="setting-item">
+                                <span>Alternative Navigation</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="altNavigation">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Cognitive Accessibility -->
+                        <div class="setting-group">
+                            <h3>Cognitive Accessibility</h3>
+                            
+                            <!-- Simplified Interface -->
+                            <div class="setting-item">
+                                <span>Simplified Interface</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="simplifiedInterface">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            
+                            <!-- Reading Level -->
+                            <div class="setting-item">
+                                <span>Reading Level</span>
+                                <select class="settings-select">
+                                    <option value="standard">Standard</option>
+                                    <option value="simplified">Simplified</option>
+                                    <option value="basic">Basic</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Extra Time Settings -->
+                            <div class="setting-item">
+                                <span>Extra Time Settings</span>
+                                <select class="settings-select">
+                                    <option value="none">Standard</option>
+                                    <option value="x1.5">1.5x More Time</option>
+                                    <option value="x2">2x More Time</option>
+                                    <option value="unlimited">No Time Limits</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Application Appearance -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-palette"></i> Application Appearance</h2>
+                    </div>
+                    <div class="settings-content">
+                        <!-- Theme Selection -->
+                        <div class="setting-group">
+                            <h3>Theme Selection</h3>
+                            <div class="theme-options">
+                                <div class="theme-option" data-theme="light">
+                                    <div class="theme-preview light-theme"></div>
+                                    <span>Light Mode</span>
+                                </div>
+                                <div class="theme-option" data-theme="dark">
+                                    <div class="theme-preview dark-theme"></div>
+                                    <span>Dark Mode</span>
+                                </div>
+                                <div class="theme-option" data-theme="system">
+                                    <div class="theme-preview system-theme"></div>
+                                    <span>System Default</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Font Settings -->
+                        <div class="setting-group">
+                            <h3>Font Settings</h3>
+                            <div class="setting-item">
+                                <span>Font Family</span>
+                                <select class="settings-select" id="fontFamily">
+                                    <option value="inter">Inter</option>
+                                    <option value="montserrat">Montserrat</option>
+                                    <option value="poppins">Poppins</option>
+                                    <option value="opensans">Open Sans</option>
+                                </select>
+                            </div>
+                            <div class="setting-item">
+                                <span>Font Weight</span>
+                                <select class="settings-select" id="fontWeight">
+                                    <option value="normal">Normal</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="semibold">Semi-Bold</option>
+                                    <option value="bold">Bold</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Layout Options -->
+                        <div class="setting-group">
+                            <h3>Layout Options</h3>
+                            <div class="setting-item">
+                                <span>View Mode</span>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="layoutView" value="compact">
+                                        <span>Compact View</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="layoutView" value="standard" checked>
+                                        <span>Standard View</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="layoutView" value="expanded">
+                                        <span>Expanded View</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Device-specific Settings -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-mobile-screen"></i> Device-specific Settings</h2>
+                    </div>
+                    <div class="settings-content">
+                        <div class="setting-group">
+                            <div class="setting-item">
+                                <span>Mobile Optimization</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="mobileOptimization" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <span>Tablet Layout</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="tabletLayout" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <span>Desktop Experience</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="desktopExperience" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Family Settings -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-users"></i> Family Settings</h2>
+                    </div>
+                    <div class="settings-content">
+                        <div class="setting-group">
+                            <div class="setting-item">
+                                <span>Apply to All Family Members</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="applyToAll">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <span>Individual Settings</span>
+                                <button class="btn btn-outline">Manage Individual Settings</button>
+                            </div>
+                            <div class="setting-item">
+                                <span>Sync Preferences</span>
+                                <label class="toggle">
+                                    <input type="checkbox" id="syncPreferences">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accessibility Help -->
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <h2><i class="fa-solid fa-circle-question"></i> Accessibility Help</h2>
+                    </div>
+                    <div class="settings-content">
+                        <div class="setting-group">
+                            <div class="help-item">
+                                <h3>Accessibility Guide</h3>
+                                <p>Learn how to customize Safiri by Citrus to meet your accessibility needs.</p>
+                                <a href="#" class="btn btn-primary">View Guide</a>
+                            </div>
+                            <div class="help-item">
+                                <h3>Request Assistance</h3>
+                                <p>Get personalized help setting up accessibility features.</p>
+                                <a href="#" class="btn btn-outline">Contact Support</a>
+                            </div>
+                            <div class="help-item">
+                                <h3>Feedback on Accessibility</h3>
+                                <p>Share your thoughts on how we can improve our accessibility features.</p>
+                                <a href="#" class="btn btn-outline">Provide Feedback</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Save Settings Section -->
+                <div class="save-settings">
+                    <button class="btn btn-primary" id="saveSettings">Save All Settings</button>
+                    <button class="btn btn-outline" id="resetSettings">Reset to Defaults</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank">citruslabs.co.ke</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Custom JavaScript -->
+    <script src="language_&_accessibility.js"></script>
+</body>
+</html>

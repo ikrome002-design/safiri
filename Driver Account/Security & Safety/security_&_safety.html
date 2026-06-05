@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security & Safety | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="security_&_safety.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                    <h2>Safiri by Citrus</h2>
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Security verification update: Facial recognition has been enabled</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Incident report #IR2345 has been reviewed by the safety team</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New safety protocol update: Review required before next trip</p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Security verification complete for today's morning trip</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Security & Safety Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Security & Safety</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Identity Status</h3>
+                            <div class="stat-number">Verified</div>
+                            <span>Last verified: Today</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Security Codes</h3>
+                            <div class="stat-number">15</div>
+                            <span>Verified today</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Incident Reports</h3>
+                            <div class="stat-number">2</div>
+                            <span>Pending review</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Safety Rating</h3>
+                            <div class="stat-number">4.9/5.0</div>
+                            <span>Excellent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Tabs -->
+                <div class="security-tabs">
+                    <button class="tab-btn active" data-tab="identity-verification">Identity Verification</button>
+                    <button class="tab-btn" data-tab="security-codes">Security Code Confirmation</button>
+                    <button class="tab-btn" data-tab="incident-reporting">Incident Reporting</button>
+                    <button class="tab-btn" data-tab="safety-guidelines">Safety Guidelines</button>
+                    <button class="tab-btn" data-tab="safety-reports">Safety Reports</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Identity Verification Tab -->
+                    <div class="tab-pane active" id="identity-verification">
+                        <div class="verification-section">
+                            <div class="section-header">
+                                <h2>Pre-Trip Verification</h2>
+                                <div class="verification-status">
+                                    <span class="status-badge verified">Verified for Today</span>
+                                </div>
+                            </div>
+
+                            <div class="verification-methods">
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Facial Recognition</h3>
+                                        <p>Verify your identity with facial recognition for secure trip authorization.
+                                        </p>
+                                        <button class="primary-btn" id="facialRecognitionBtn">
+                                            <i class="fas fa-camera"></i> Start Facial Verification
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-key"></i>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>PIN Verification</h3>
+                                        <p>Use your secure 6-digit PIN for trip authorization.</p>
+                                        <button class="primary-btn" id="pinVerificationBtn">
+                                            <i class="fas fa-key"></i> Verify with PIN
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-fingerprint"></i>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Biometric Verification</h3>
+                                        <p>Use fingerprint or other biometric authentication for secure trip
+                                            authorization.</p>
+                                        <button class="primary-btn" id="biometricVerificationBtn">
+                                            <i class="fas fa-fingerprint"></i> Verify with Biometrics
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="verification-management">
+                                <div class="section-header">
+                                    <h2>Identity Management</h2>
+                                </div>
+
+                                <div class="management-options">
+                                    <div class="option-card">
+                                        <div class="option-header">
+                                            <h3>Set Up Verification Method</h3>
+                                            <i class="fas fa-cog"></i>
+                                        </div>
+                                        <p>Configure your preferred verification methods for daily trip authorization.
+                                        </p>
+                                        <button class="secondary-btn" id="setupVerificationBtn">
+                                            <i class="fas fa-sliders-h"></i> Configure Methods
+                                        </button>
+                                    </div>
+
+                                    <div class="option-card">
+                                        <div class="option-header">
+                                            <h3>Update PIN</h3>
+                                            <i class="fas fa-key"></i>
+                                        </div>
+                                        <p>Change your 6-digit PIN for enhanced security. We recommend updating it
+                                            regularly.</p>
+                                        <button class="secondary-btn" id="updatePinBtn">
+                                            <i class="fas fa-edit"></i> Update PIN
+                                        </button>
+                                    </div>
+
+                                    <div class="option-card">
+                                        <div class="option-header">
+                                            <h3>Update Biometric Data</h3>
+                                            <i class="fas fa-fingerprint"></i>
+                                        </div>
+                                        <p>Refresh your biometric data for more accurate verification.</p>
+                                        <button class="secondary-btn" id="updateBiometricBtn">
+                                            <i class="fas fa-sync-alt"></i> Update Biometric Data
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Verification History -->
+                            <div class="verification-history">
+                                <div class="section-header">
+                                    <h2>Verification History</h2>
+                                    <button class="action-btn" id="exportVerificationHistoryBtn">
+                                        <i class="fas fa-download"></i> Export History
+                                    </button>
+                                </div>
+
+                                <div class="history-table-container">
+                                    <table class="history-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date & Time</th>
+                                                <th>Method</th>
+                                                <th>Status</th>
+                                                <th>Trip ID</th>
+                                                <th>Device</th>
+                                                <th>Location</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Mar 12, 2025 - 06:45 AM</td>
+                                                <td>Facial Recognition</td>
+                                                <td><span class="status-badge verified">Verified</span></td>
+                                                <td>T22345</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>Bus Terminal</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 11, 2025 - 03:50 PM</td>
+                                                <td>Facial Recognition</td>
+                                                <td><span class="status-badge verified">Verified</span></td>
+                                                <td>T22340</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>School Parking</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 11, 2025 - 06:40 AM</td>
+                                                <td>PIN Verification</td>
+                                                <td><span class="status-badge verified">Verified</span></td>
+                                                <td>T22335</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>Bus Terminal</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 10, 2025 - 03:45 PM</td>
+                                                <td>PIN Verification</td>
+                                                <td><span class="status-badge verified">Verified</span></td>
+                                                <td>T22330</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>School Parking</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 10, 2025 - 06:50 AM</td>
+                                                <td>Facial Recognition</td>
+                                                <td><span class="status-badge failed">Failed</span></td>
+                                                <td>T22325</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>Bus Terminal</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 10, 2025 - 06:52 AM</td>
+                                                <td>Biometric Verification</td>
+                                                <td><span class="status-badge verified">Verified</span></td>
+                                                <td>T22325</td>
+                                                <td>Safiri App (Android)</td>
+                                                <td>Bus Terminal</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security Code Confirmation Tab -->
+                    <div class="tab-pane" id="security-codes">
+                        <div class="security-codes-section">
+                            <div class="section-header">
+                                <h2>Student Pickup Verification</h2>
+                                <div class="security-status">
+                                    <span class="status-badge success">15 Successful Verifications Today</span>
+                                </div>
+                            </div>
+
+                            <div class="verification-methods">
+                                <div class="method-card">
+                                    <div class="method-icon large">
+                                        <i class="fas fa-qrcode"></i>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Scan Parent's Security Code</h3>
+                                        <p>Use the camera to scan QR codes shown by parents or guardians for secure
+                                            student pickup verification.</p>
+                                        <button class="primary-btn" id="scanQRCodeBtn">
+                                            <i class="fas fa-qrcode"></i> Scan QR Code
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="method-card">
+                                    <div class="method-icon large">
+                                        <i class="fas fa-keyboard"></i>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Enter Security Code Manually</h3>
+                                        <p>Enter the 6-digit security code provided by parents or guardians for student
+                                            pickup verification.</p>
+                                        <div class="code-input-container">
+                                            <input type="text" class="code-input" maxlength="6"
+                                                placeholder="Enter 6-digit code" id="securityCodeInput">
+                                            <button class="primary-btn" id="verifyCodeBtn">
+                                                <i class="fas fa-check"></i> Verify
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Security Code History -->
+                            <div class="code-history">
+                                <div class="tabs-container">
+                                    <button class="history-tab active" data-history-tab="recent-verifications">Recent
+                                        Verifications</button>
+                                    <button class="history-tab" data-history-tab="failed-attempts">Failed
+                                        Attempts</button>
+                                </div>
+
+                                <!-- Recent Verifications Tab -->
+                                <div class="history-tab-content active" id="recent-verifications">
+                                    <div class="section-header">
+                                        <h3>Recent Security Code Verifications</h3>
+                                        <button class="action-btn" id="exportVerificationsBtn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+
+                                    <div class="history-table-container">
+                                        <table class="history-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Date & Time</th>
+                                                    <th>Student</th>
+                                                    <th>Parent/Guardian</th>
+                                                    <th>Verification Method</th>
+                                                    <th>Code/QR ID</th>
+                                                    <th>Location</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Mar 12, 2025 - 03:45 PM</td>
+                                                    <td>Emily Johnson</td>
+                                                    <td>Sarah Johnson</td>
+                                                    <td>QR Code</td>
+                                                    <td>QR-23456</td>
+                                                    <td>Stop #3 - Westlands</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 12, 2025 - 03:42 PM</td>
+                                                    <td>Michael Brown</td>
+                                                    <td>David Brown</td>
+                                                    <td>Manual Code</td>
+                                                    <td>458921</td>
+                                                    <td>Stop #3 - Westlands</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 12, 2025 - 03:40 PM</td>
+                                                    <td>Jane Smith</td>
+                                                    <td>Mary Smith</td>
+                                                    <td>QR Code</td>
+                                                    <td>QR-23455</td>
+                                                    <td>Stop #3 - Westlands</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 12, 2025 - 03:38 PM</td>
+                                                    <td>Daniel Wanjiku</td>
+                                                    <td>Grace Wanjiku</td>
+                                                    <td>Manual Code</td>
+                                                    <td>325781</td>
+                                                    <td>Stop #2 - Kilimani</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 12, 2025 - 03:35 PM</td>
+                                                    <td>Sophia Kamau</td>
+                                                    <td>Joseph Kamau</td>
+                                                    <td>QR Code</td>
+                                                    <td>QR-23454</td>
+                                                    <td>Stop #2 - Kilimani</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="pagination">
+                                        <button class="page-btn prev-btn" disabled>
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <button class="page-btn active">1</button>
+                                        <button class="page-btn">2</button>
+                                        <button class="page-btn">3</button>
+                                        <button class="page-btn next-btn">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Failed Attempts Tab -->
+                                <div class="history-tab-content" id="failed-attempts">
+                                    <div class="section-header">
+                                        <h3>Failed Verification Attempts</h3>
+                                        <button class="action-btn" id="exportFailedBtn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+
+                                    <div class="history-table-container">
+                                        <table class="history-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Date & Time</th>
+                                                    <th>Student</th>
+                                                    <th>Attempted By</th>
+                                                    <th>Verification Method</th>
+                                                    <th>Failure Reason</th>
+                                                    <th>Actions Taken</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Mar 11, 2025 - 03:50 PM</td>
+                                                    <td>David Maina</td>
+                                                    <td>Unknown Person</td>
+                                                    <td>Manual Code</td>
+                                                    <td>Invalid Code</td>
+                                                    <td>Called Parent & School</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 10, 2025 - 03:45 PM</td>
+                                                    <td>Olivia Njeri</td>
+                                                    <td>John Njeri (Uncle)</td>
+                                                    <td>QR Code</td>
+                                                    <td>Not Authorized</td>
+                                                    <td>Contacted Parent</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Mar 8, 2025 - 03:40 PM</td>
+                                                    <td>Ryan Otieno</td>
+                                                    <td>Susan Otieno</td>
+                                                    <td>Manual Code</td>
+                                                    <td>Expired Code</td>
+                                                    <td>New Code Generated</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="pagination">
+                                        <button class="page-btn prev-btn" disabled>
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <button class="page-btn active">1</button>
+                                        <button class="page-btn">2</button>
+                                        <button class="page-btn">3</button>
+                                        <button class="page-btn next-btn">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Incident Reporting Tab -->
+                    <div class="tab-pane" id="incident-reporting">
+                        <div class="incident-section">
+                            <div class="section-header">
+                                <h2>Incident Reporting</h2>
+                                <button class="primary-btn" id="newIncidentBtn">
+                                    <i class="fas fa-plus"></i> Report New Incident
+                                </button>
+                            </div>
+
+                            <!-- Incident Categories -->
+                            <div class="incident-categories">
+                                <div class="category-card" data-category="student">
+                                    <div class="category-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <h3>Student-Related</h3>
+                                    <p>Behavioral issues, unauthorized pickup attempts, student conflicts</p>
+                                </div>
+
+                                <div class="category-card" data-category="road">
+                                    <div class="category-icon">
+                                        <i class="fas fa-road"></i>
+                                    </div>
+                                    <h3>Road & Traffic</h3>
+                                    <p>Accidents, traffic violations, road hazards</p>
+                                </div>
+
+                                <div class="category-card" data-category="vehicle">
+                                    <div class="category-icon">
+                                        <i class="fas fa-bus"></i>
+                                    </div>
+                                    <h3>Vehicle-Related</h3>
+                                    <p>Mechanical failures, safety equipment issues</p>
+                                </div>
+
+                                <div class="category-card" data-category="other">
+                                    <div class="category-icon">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <h3>Other Safety Concerns</h3>
+                                    <p>Weather-related issues, route safety concerns</p>
+                                </div>
+                            </div>
+
+                            <!-- Incident Report Form -->
+                            <div class="incident-form" id="incidentForm">
+                                <div class="form-header">
+                                    <h3>Report New Incident</h3>
+                                    <p>Please provide detailed information about the incident</p>
+                                </div>
+
+                                <form id="submitIncidentForm">
+                                    <div class="form-columns">
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>Incident Category</label>
+                                                <select name="incident-category" id="incidentCategory" required>
+                                                    <option value="">Select category</option>
+                                                    <option value="student">Student-Related</option>
+                                                    <option value="road">Road & Traffic</option>
+                                                    <option value="vehicle">Vehicle-Related</option>
+                                                    <option value="other">Other Safety Concerns</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group" id="studentIncidentGroup">
+                                                <label>Student Incident Type</label>
+                                                <select name="student-incident-type">
+                                                    <option value="">Select type</option>
+                                                    <option value="behavioral">Behavioral Issues</option>
+                                                    <option value="unauthorized">Unauthorized Pickup Attempts</option>
+                                                    <option value="conflict">Student Conflicts</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group" id="roadIncidentGroup">
+                                                <label>Road Incident Type</label>
+                                                <select name="road-incident-type">
+                                                    <option value="">Select type</option>
+                                                    <option value="accident">Accident</option>
+                                                    <option value="violation">Traffic Violation</option>
+                                                    <option value="hazard">Road Hazard</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group" id="vehicleIncidentGroup">
+                                                <label>Vehicle Incident Type</label>
+                                                <select name="vehicle-incident-type">
+                                                    <option value="">Select type</option>
+                                                    <option value="mechanical">Mechanical Failure</option>
+                                                    <option value="safety">Safety Equipment Issue</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group" id="otherIncidentGroup">
+                                                <label>Other Incident Type</label>
+                                                <select name="other-incident-type">
+                                                    <option value="">Select type</option>
+                                                    <option value="weather">Weather-Related Issue</option>
+                                                    <option value="route">Route Safety Concern</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Incident Date</label>
+                                                <input type="date" name="incident-date" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Incident Time</label>
+                                                <input type="time" name="incident-time" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-column">
+                                            <div class="form-group">
+                                                <label>Incident Location</label>
+                                                <input type="text" name="incident-location"
+                                                    placeholder="e.g., Bus Stop #3, Westlands" required>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Trip ID (if applicable)</label>
+                                                <input type="text" name="trip-id" placeholder="e.g., T22345">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Severity Level</label>
+                                                <select name="severity" required>
+                                                    <option value="">Select severity</option>
+                                                    <option value="low">Low - Minor issue, no immediate action required
+                                                    </option>
+                                                    <option value="medium">Medium - Needs attention but not urgent
+                                                    </option>
+                                                    <option value="high">High - Requires prompt attention</option>
+                                                    <option value="critical">Critical - Immediate action required
+                                                    </option>
+                                                </select>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>People Involved</label>
+                                                <input type="text" name="people-involved"
+                                                    placeholder="Names of students, parents or others involved">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <label>Upload Photos/Evidence (optional)</label>
+                                                <input type="file" name="incident-photos" accept="image/*" multiple>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Incident Description</label>
+                                        <textarea name="incident-description" rows="5"
+                                            placeholder="Please describe the incident in detail..." required></textarea>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Actions Already Taken</label>
+                                        <textarea name="actions-taken" rows="3"
+                                            placeholder="Describe any actions you've already taken to address the incident..."></textarea>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button type="button" class="secondary-btn" id="cancelIncidentBtn">
+                                            <i class="fas fa-times"></i> Cancel
+                                        </button>
+                                        <button type="submit" class="primary-btn">
+                                            <i class="fas fa-paper-plane"></i> Submit Report
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+
+                            <!-- Recent Reports -->
+                            <div class="recent-reports">
+                                <div class="section-header">
+                                    <h3>Recent Incident Reports</h3>
+                                    <div class="filter-actions">
+                                        <select id="reportStatusFilter">
+                                            <option value="all">All Reports</option>
+                                            <option value="pending">Pending Review</option>
+                                            <option value="investigating">Under Investigation</option>
+                                            <option value="resolved">Resolved</option>
+                                            <option value="closed">Closed</option>
+                                        </select>
+                                        <button class="action-btn" id="exportReportsBtn">
+                                            <i class="fas fa-download"></i> Export
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="history-table-container">
+                                    <table class="history-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Report ID</th>
+                                                <th>Date & Time</th>
+                                                <th>Category</th>
+                                                <th>Type</th>
+                                                <th>Severity</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>IR2345</td>
+                                                <td>Mar 11, 2025 - 03:20 PM</td>
+                                                <td>Student-Related</td>
+                                                <td>Unauthorized Pickup</td>
+                                                <td><span class="severity high">High</span></td>
+                                                <td><span class="status-badge investigating">Investigating</span></td>
+                                                <td>
+                                                    <button class="icon-btn view-report" data-id="IR2345">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>IR2344</td>
+                                                <td>Mar 10, 2025 - 04:15 PM</td>
+                                                <td>Vehicle-Related</td>
+                                                <td>Safety Equipment</td>
+                                                <td><span class="severity medium">Medium</span></td>
+                                                <td><span class="status-badge pending">Pending</span></td>
+                                                <td>
+                                                    <button class="icon-btn view-report" data-id="IR2344">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>IR2340</td>
+                                                <td>Mar 9, 2025 - 07:30 AM</td>
+                                                <td>Road & Traffic</td>
+                                                <td>Road Hazard</td>
+                                                <td><span class="severity medium">Medium</span></td>
+                                                <td><span class="status-badge resolved">Resolved</span></td>
+                                                <td>
+                                                    <button class="icon-btn view-report" data-id="IR2340">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>IR2338</td>
+                                                <td>Mar 8, 2025 - 03:50 PM</td>
+                                                <td>Student-Related</td>
+                                                <td>Student Conflict</td>
+                                                <td><span class="severity low">Low</span></td>
+                                                <td><span class="status-badge closed">Closed</span></td>
+                                                <td>
+                                                    <button class="icon-btn view-report" data-id="IR2338">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>IR2336</td>
+                                                <td>Mar 7, 2025</td>
+                                                <td>Other</td>
+                                                <td>Heavy rain causing poor visibility</td>
+                                                <td><span class="status-badge closed">Closed</span></td>
+                                                <td>6 hours</td>
+                                                <td>
+                                                    <button class="icon-btn view-report" data-id="IR2336">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="page-btn prev-btn" disabled>
+                                        <i class="fas fa-chevron-left"></i>
+                                    </button>
+                                    <button class="page-btn active">1</button>
+                                    <button class="page-btn">2</button>
+                                    <button class="page-btn">3</button>
+                                    <button class="page-btn next-btn">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Report Status Summary -->
+                            <div class="report-status-summary">
+                                <div class="section-header">
+                                    <h3>Report Status Summary</h3>
+                                </div>
+                                <div class="status-summary-cards">
+                                    <div class="status-card">
+                                        <div class="status-number">2</div>
+                                        <div class="status-label">Pending Review</div>
+                                        <div class="status-icon pending">
+                                            <i class="fas fa-clock"></i>
+                                        </div>
+                                    </div>
+                                    <div class="status-card">
+                                        <div class="status-number">1</div>
+                                        <div class="status-label">Under Investigation</div>
+                                        <div class="status-icon investigating">
+                                            <i class="fas fa-search"></i>
+                                        </div>
+                                    </div>
+                                    <div class="status-card">
+                                        <div class="status-number">3</div>
+                                        <div class="status-label">Resolved</div>
+                                        <div class="status-icon resolved">
+                                            <i class="fas fa-check-circle"></i>
+                                        </div>
+                                    </div>
+                                    <div class="status-card">
+                                        <div class="status-number">12</div>
+                                        <div class="status-label">Closed</div>
+                                        <div class="status-icon closed">
+                                            <i class="fas fa-folder-open"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pagination">
+                <button class="page-btn prev-btn" disabled>
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- Safety Guidelines Tab -->
+    <div class="tab-pane" id="safety-guidelines">
+        <div class="guidelines-section">
+            <div class="section-header">
+                <h2>Safety Protocols & Guidelines</h2>
+                <div class="guidelines-actions">
+                    <button class="action-btn" id="printGuidelinesBtn">
+                        <i class="fas fa-print"></i> Print Guidelines
+                    </button>
+                    <button class="action-btn" id="downloadGuidelinesBtn">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+            </div>
+
+            <!-- Safety Guidelines Categories -->
+            <div class="guidelines-accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Pre-Trip & Post-Trip Safety Procedures</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <ul class="guideline-list">
+                            <li>Complete thorough pre-trip vehicle inspection before every trip</li>
+                            <li>Verify identity through authorized verification methods</li>
+                            <li>Check all safety equipment functionality</li>
+                            <li>Ensure seatbelts are in working condition</li>
+                            <li>Verify emergency exit functionality</li>
+                            <li>Check first aid kit completeness</li>
+                            <li>Inspect fire extinguisher pressure gauge</li>
+                            <li>After trip, inspect vehicle interior for forgotten items</li>
+                            <li>Document and report any issues discovered</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Student Safety & Supervision</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <ul class="guideline-list">
+                            <li>Verify all students are properly seated with seatbelts fastened</li>
+                            <li>Maintain order and discipline during transit</li>
+                            <li>Never leave students unattended in the vehicle</li>
+                            <li>Enforce "no standing while vehicle is moving" rule</li>
+                            <li>Monitor for and address any bullying or harassment</li>
+                            <li>Release students only to authorized persons with valid security codes</li>
+                            <li>Contact school administration immediately for any unusual pickup situations</li>
+                            <li>Take attendance at pickup and drop-off points</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Traffic Safety & Driving Procedures</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <ul class="guideline-list">
+                            <li>Obey all traffic laws and speed limits at all times</li>
+                            <li>Use turn signals well in advance of turns</li>
+                            <li>Come to a complete stop at all stop signs and red lights</li>
+                            <li>Avoid using mobile devices while driving</li>
+                            <li>Use proper child loading/unloading procedures</li>
+                            <li>Activate warning lights when picking up or dropping off students</li>
+                            <li>Ensure the road is safe before allowing students to exit</li>
+                            <li>Maintain safe following distance from other vehicles</li>
+                            <li>Adjust driving for weather conditions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header highlight">
+                        <h3>Emergency Procedures</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <ul class="guideline-list">
+                            <li>For vehicle breakdown: Activate hazard lights, move to safe location if possible, notify
+                                dispatch</li>
+                            <li>For medical emergency: Stop safely, assess situation, call emergency services, notify
+                                school
+                                and parents</li>
+                            <li>For accidents: Check for injuries, move to safe location if possible, contact emergency
+                                services, document incident</li>
+                            <li>For unauthorized pickup attempts: Keep student on bus, contact school administration and
+                                police if necessary</li>
+                            <li>For severe weather: Seek shelter in safe location, maintain communication with dispatch
+                            </li>
+                            <li>For fire: Evacuate immediately, ensure all students are accounted for, call emergency
+                                services</li>
+                        </ul>
+                        <div class="emergency-contacts">
+                            <h4>Emergency Contact Numbers</h4>
+                            <div class="contact-list">
+                                <div class="contact-item">
+                                    <span class="contact-name">Dispatch Center:</span>
+                                    <span class="contact-number">+254 711 222 333</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-name">Safety Supervisor:</span>
+                                    <span class="contact-number">+254 722 333 444</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-name">School Transport Office:</span>
+                                    <span class="contact-number">+254 733 444 555</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-name">Emergency Services:</span>
+                                    <span class="contact-number">999 / 112</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Safety Training -->
+            <div class="safety-training">
+                <div class="section-header">
+                    <h2>Safety Training & Certifications</h2>
+                </div>
+
+                <div class="training-cards">
+                    <div class="training-card">
+                        <div class="training-icon">
+                            <i class="fas fa-first-aid"></i>
+                        </div>
+                        <div class="training-info">
+                            <h3>First Aid & CPR</h3>
+                            <p>Basic first aid and CPR training for emergency situations</p>
+                            <div class="training-status">
+                                <span class="status-badge valid">Valid until: Dec 15, 2025</span>
+                            </div>
+                            <button class="secondary-btn">
+                                <i class="fas fa-play-circle"></i> Refresher Course
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <div class="training-icon">
+                            <i class="fas fa-fire-extinguisher"></i>
+                        </div>
+                        <div class="training-info">
+                            <h3>Fire Safety</h3>
+                            <p>Fire prevention and emergency response procedures</p>
+                            <div class="training-status">
+                                <span class="status-badge valid">Valid until: Oct 30, 2025</span>
+                            </div>
+                            <button class="secondary-btn">
+                                <i class="fas fa-play-circle"></i> Refresher Course
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <div class="training-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div class="training-info">
+                            <h3>Child Safety & Management</h3>
+                            <p>Techniques for ensuring safety and managing student behavior</p>
+                            <div class="training-status">
+                                <span class="status-badge expiring">Expires in 30 days</span>
+                            </div>
+                            <button class="primary-btn">
+                                <i class="fas fa-sync-alt"></i> Renew Certification
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <div class="training-icon">
+                            <i class="fas fa-car-crash"></i>
+                        </div>
+                        <div class="training-info">
+                            <h3>Defensive Driving</h3>
+                            <p>Advanced techniques for anticipating and avoiding road hazards</p>
+                            <div class="training-status">
+                                <span class="status-badge valid">Valid until: Nov 20, 2025</span>
+                            </div>
+                            <button class="secondary-btn">
+                                <i class="fas fa-play-circle"></i> Refresher Course
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Safety Reports Tab -->
+    <div class="tab-pane" id="safety-reports">
+        <div class="reports-section">
+            <div class="section-header">
+                <h2>Safety Reports & Analytics</h2>
+                <div class="report-period">
+                    <label>Period:</label>
+                    <select id="reportPeriodFilter">
+                        <option value="month">This Month</option>
+                        <option value="quarter">Last 3 Months</option>
+                        <option value="year">This Year</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Safety Statistics -->
+            <div class="safety-stats">
+                <div class="stats-card-large">
+                    <div class="card-header">
+                        <h3>Safety Incidents by Category</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="incidentsByCategory"></canvas>
+                    </div>
+                </div>
+
+                <div class="stats-card-large">
+                    <div class="card-header">
+                        <h3>Safety Performance Trend</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="safetyTrend"></canvas>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stats-card-small">
+                        <div class="small-stat-value">
+                            <span class="number">23</span>
+                            <span class="label">Total Days</span>
+                        </div>
+                        <div class="small-stat-label">Without Safety Incidents</div>
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                    </div>
+
+                    <div class="stats-card-small">
+                        <div class="small-stat-value">
+                            <span class="number">98%</span>
+                            <span class="label">Compliance</span>
+                        </div>
+                        <div class="small-stat-label">Safety Protocol Adherence</div>
+                        <div class="stat-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                    </div>
+
+                    <div class="stats-card-small">
+                        <div class="small-stat-value">
+                            <span class="number">100%</span>
+                            <span class="label">Resolution</span>
+                        </div>
+                        <div class="small-stat-label">Reported Issues Addressed</div>
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Incident History Table -->
+            <div class="incident-history">
+                <div class="section-header">
+                    <h3>Incident History</h3>
+                    <button class="action-btn" id="exportHistoryBtn">
+                        <i class="fas fa-download"></i> Export Data
+                    </button>
+                </div>
+
+                <div class="history-table-container">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Report ID</th>
+                                <th>Date</th>
+                                <th>Category</th>
+                                <th>Description</th>
+                                <th>Status</th>
+                                <th>Resolution Time</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>IR2345</td>
+                                <td>Mar 11, 2025</td>
+                                <td>Student-Related</td>
+                                <td>Unauthorized pickup attempt</td>
+                                <td><span class="status-badge investigating">Investigating</span></td>
+                                <td>In progress</td>
+                                <td>
+                                    <button class="icon-btn view-report" data-id="IR2345">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>IR2344</td>
+                                <td>Mar 10, 2025</td>
+                                <td>Vehicle-Related</td>
+                                <td>Seatbelt malfunction</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>Awaiting review</td>
+                                <td>
+                                    <button class="icon-btn view-report" data-id="IR2344">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>IR2340</td>
+                                <td>Mar 9, 2025</td>
+                                <td>Road & Traffic</td>
+                                <td>Road construction hazard</td>
+                                <td><span class="status-badge resolved">Resolved</span></td>
+                                <td>24 hours</td>
+                                <td>
+                                    <button class="icon-btn view-report" data-id="IR2340">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>IR2338</td>
+                                <td>Mar 8, 2025</td>
+                                <td>Student-Related</td>
+                                <td>Minor altercation between students</td>
+                                <td><span class="status-badge closed">Closed</span></td>
+                                <td>10 hours</td>
+                                <td>
+                                    <button class="icon-btn view-report" data-id="IR2338">
+                                        <i class="fas fa-eye"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>IR2336</td>
+                                <td>Mar 7, 2025 - 04:10 PM</td>
+                                <td>Other</td>
+                                <td>Weather-Related</td>
+                                <td><span class="severity low">Low</span></td>
+                                <td><span class="status-badge closed">Closed</span></td>
+                                <td>
+                                    <button class="icon-btn view-report" data-id="IR2336">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Modal for Incident Details -->
+                <div class="modal" id="incidentDetailsModal">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Incident Report Details</h3>
+                            <button class="close-modal">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="incident-info">
+                                <div class="incident-id">Report ID: IR2345</div>
+                                <div class="incident-date">March 11, 2025 - 03:20 PM</div>
+                                <div class="incident-status">
+                                    <span class="status-badge investigating">Investigating</span>
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4>Incident Details</h4>
+                                <div class="detail-row">
+                                    <span class="detail-label">Category:</span>
+                                    <span class="detail-value">Student-Related</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Type:</span>
+                                    <span class="detail-value">Unauthorized Pickup Attempt</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Severity:</span>
+                                    <span class="detail-value high">High</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Location:</span>
+                                    <span class="detail-value">Bus Stop #4 - Kilimani</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Trip ID:</span>
+                                    <span class="detail-value">T22345</span>
+                                </div>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4>Description</h4>
+                                <p>An unknown individual attempted to pick up Emily Johnson (Grade 3) without proper
+                                    authorization or security code. The person claimed to be a family friend but wasn't
+                                    on the approved pickup list. As per protocol, I refused to release the student and
+                                    contacted the school administration immediately. The individual left the scene
+                                    before school security arrived.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4>People Involved</h4>
+                                <p>Emily Johnson (Student, Grade 3), Unknown individual (male, approximately 40-45 years
+                                    old, claimed to be family friend)</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4>Actions Taken</h4>
+                                <p>Refused to release student, contacted school administration, documented the incident,
+                                    contacted student's parents who confirmed no one was authorized to pick up their
+                                    child.</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h4>Safety Team Response</h4>
+                                <p>Investigation underway. School security reviewing CCTV footage. Additional security
+                                    precautions implemented at this bus stop. Parents notified of increased vigilance
+                                    required.</p>
+                            </div>
+
+                            <div class="detail-actions">
+                                <button class="secondary-btn">
+                                    <i class="fas fa-comment-alt"></i> Add Comment
+                                </button>
+                                <button class="primary-btn">
+                                    <i class="fas fa-print"></i> Print Report
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal for PIN Verification -->
+                <div class="modal" id="pinVerificationModal">
+                    <div class="modal-content small-modal">
+                        <div class="modal-header">
+                            <h3>PIN Verification</h3>
+                            <button class="close-modal">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="modal-description">Please enter your 6-digit security PIN to verify your identity.
+                            </p>
+
+                            <div class="pin-input-container">
+                                <input type="password" class="pin-input" maxlength="6" placeholder="Enter 6-digit PIN"
+                                    id="pinInput">
+                            </div>
+
+                            <div class="modal-actions">
+                                <button class="secondary-btn" id="cancelPinBtn">
+                                    <i class="fas fa-times"></i> Cancel
+                                </button>
+                                <button class="primary-btn" id="submitPinBtn">
+                                    <i class="fas fa-check"></i> Verify
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="footer">
+                    <div class="footer-content">
+                        <div class="footer-logo">
+                            <a
+                                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                                    alt="Safiri by Citrus Logo" class="footer-logo-img">
+                            </a>
+                            <p>Smart. Safe. Seamless.</p>
+                        </div>
+
+                        <div class="footer-social">
+                            <p>Connect with us</p>
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                        class="fab fa-facebook-f"></i></a>
+                                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                        class="fab fa-youtube"></i></a>
+                                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                        <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                            Website</a>
+                    </div>
+                </footer>
+                </main>
+            </div>
+
+            <!-- External JavaScript -->
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="security_&_safety.js"></script>
+</body>
+
+</html>

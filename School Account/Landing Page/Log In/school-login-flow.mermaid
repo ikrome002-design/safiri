@@ -1,0 +1,50 @@
+flowchart TD
+    A[Start] --> B[School Account Login Page]
+    B --> C{Email Field Input}
+    C --> |Valid Email| D[Request Verification Code]
+    C --> |Invalid Email| E[Show Error Message]
+    E --> C
+    
+    D --> F[Verification Code Sent to Work Email]
+    F --> G{Verification Code Input}
+    G --> |Valid Code| H[Authentication Successful]
+    G --> |Invalid Code| I[Show Error Message]
+    I --> G
+    G --> |Request New Code| F
+    
+    H --> J[Check Admin Role]
+    J --> |Primary Admin| K[School Admin Dashboard]
+    J --> |Finance Admin| L[Finance Management Dashboard]
+    J --> |Transport Admin| M[Transport Management Dashboard]
+    J --> |Sub-Admin| N[Limited Access Dashboard]
+    
+    subgraph "Security Features"
+    O[Role-Based Access Control]
+    P[Session Management]
+    Q[Audit Logging]
+    end
+    
+    subgraph "Admin Functions"
+    R[Manage Sub-Admins]
+    S[Configure Transport Services]
+    T[Manage Students & Parents]
+    U[Monitor Driver Performance]
+    end
+    
+    subgraph "Error Handling"
+    V[Network Error]
+    W[Account Lockout]
+    X[Support Contact Option]
+    end
+    
+    K --> R
+    K --> S
+    K --> T
+    K --> U
+    
+    H -.-> O
+    H -.-> P
+    H -.-> Q
+    D -.-> V
+    G -.-> W
+    W -.-> X

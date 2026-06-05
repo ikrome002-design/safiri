@@ -1,0 +1,30 @@
+flowchart TD
+    A[Start] --> B[Driver Login Page]
+    B --> C{Email Field Input}
+    C --> |Valid Email| D[Request Verification Code]
+    C --> |Invalid Email| E[Show Error Message]
+    E --> C
+    D --> F[SMS Verification Code Sent to Phone]
+    F --> G{Verification Code Input}
+    G --> |Valid Code| H[Authentication Successful]
+    G --> |Invalid Code| I[Show Error Message]
+    I --> G
+    G --> |Request New Code| F
+    H --> J[Navigate to Driver Dashboard]
+    
+    subgraph "Login Security Features"
+    K[Two-Factor Authentication]
+    L[Session Management]
+    end
+    
+    subgraph "Error Handling"
+    M[Network Error]
+    N[Account Locked]
+    O[Account Not Found]
+    end
+    
+    C -.-> O
+    G -.-> N
+    D -.-> M
+    H -.-> L
+    F -.-> K

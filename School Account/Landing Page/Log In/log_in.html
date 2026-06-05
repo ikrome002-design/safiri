@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - Safiri by Citrus School Account</title>
+    
+    <!-- Favicon Links -->
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="shortcut icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="manifest" href="site.webmanifest">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="log_in.css">
+    
+    <!-- Google Fonts (Montserrat and Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+        </header>
+        
+        <main>
+            <div class="login-container">
+                <h1>School Account Login</h1>
+                <p class="tagline">Smart. Safe. Seamless.</p>
+                
+                <!-- Step 1: Email Input -->
+                <div class="login-step" id="step-email">
+                    <h2>Enter your work email</h2>
+                    <form id="email-form">
+                        <div class="form-group">
+                            <input type="email" id="email-input" placeholder="your@school.edu" required>
+                            <p class="error-message" id="email-error"></p>
+                        </div>
+                        <button type="submit" class="primary-btn">Request Verification Code</button>
+                    </form>
+                </div>
+                
+                <!-- Step 2: Verification Code Input -->
+                <div class="login-step" id="step-verification" style="display: none;">
+                    <h2>Enter verification code</h2>
+                    <p class="info-text">A verification code has been sent to your email address.</p>
+                    <form id="verification-form">
+                        <div class="form-group verification-group">
+                            <input type="text" maxlength="6" id="verification-input" placeholder="6-digit code" required>
+                            <p class="error-message" id="verification-error"></p>
+                        </div>
+                        <button type="submit" class="primary-btn">Verify Code</button>
+                        <button type="button" class="secondary-btn" id="resend-code">Resend Code</button>
+                    </form>
+                </div>
+                
+                <!-- Authentication Loading State -->
+                <div class="login-step" id="step-loading" style="display: none;">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">Authenticating...</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 Safiri by Citrus. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#" id="support-link">Contact Support</a>
+                </div>
+            </div>
+        </footer>
+        
+        <!-- Support Modal -->
+        <div class="modal" id="support-modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2>Contact Support</h2>
+                <p>Experiencing issues with login? Our support team is here to help.</p>
+                <p><strong>Email:</strong> support@safiribycitrus.com</p>
+                <p><strong>Phone:</strong> +1-800-SAFIRI-HELP</p>
+                <p><strong>Hours:</strong> Monday - Friday, 8am - 6pm EST</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- JavaScript Link -->
+    <script src="log_in.js"></script>
+</body>
+</html>

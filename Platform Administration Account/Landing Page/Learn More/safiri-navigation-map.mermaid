@@ -1,0 +1,38 @@
+flowchart TD
+    Landing[Landing Page] --> LearnMore[Learn More Page]
+    
+    LearnMore --> Overview[Platform Overview]
+    Overview --> ProjectScope[Project Scope]
+    Overview --> KeyFeatures[Key Features]
+    
+    LearnMore --> UserRoles[User Roles Section]
+    UserRoles --> PlatformAdmin[Platform Administrator]
+    UserRoles --> SchoolAdmin[School Administrator]
+    UserRoles --> Parent[Parent/Student]
+    UserRoles --> Driver[Driver]
+    
+    PlatformAdmin --> AdminFeatures[Admin Features]
+    AdminFeatures --> PlatformManagement[Platform Management]
+    AdminFeatures --> RevenueManagement[Revenue & Billing]
+    AdminFeatures --> PerformanceMonitoring[Performance Monitoring]
+    AdminFeatures --> SecurityCompliance[Security & Compliance]
+    
+    PlatformManagement --> SchoolOnboarding[School Onboarding]
+    PlatformManagement --> UserManagement[User Management]
+    
+    RevenueManagement --> ServiceFees[Service Fee Collection]
+    RevenueManagement --> SubscriptionManagement[Subscription Management]
+    RevenueManagement --> PaymentIntegration[Payment Integration]
+    
+    SecurityCompliance --> DataPrivacy[Data Privacy]
+    SecurityCompliance --> UserActivity[User Activity Monitoring]
+    SecurityCompliance --> AccessControl[Role-Based Access]
+    
+    LearnMore --> Support[Support Center]
+    Support --> ContactForm[Contact Form]
+    Support --> FAQ[FAQ Section]
+    Support --> DemoRequest[Request Demo]
+    
+    LearnMore --> CallToAction[Call to Action]
+    CallToAction --> SignUp[Sign Up]
+    CallToAction --> PricingPlans[Pricing Plans]

@@ -1,0 +1,84 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> I[Notifications]
+    
+    I --> I1[Custom Alerts]
+    I1 --> I1a[Alert Templates]
+    I1a --> I1a1[Create Alert Templates]
+    I1a --> I1a2[Edit Existing Templates]
+    I1a --> I1a3[Template Categories]
+    I1 --> I1b[Alert Rules]
+    I1b --> I1b1[Configure Trigger Conditions]
+    I1b --> I1b2[Target User Groups]
+    I1b --> I1b3[Priority Settings]
+    I1 --> I1c[Emergency Alerts]
+    I1c --> I1c1[System-Wide Alerts]
+    I1c --> I1c2[School-Specific Emergencies]
+    I1c --> I1c3[Transport Incident Alerts]
+    
+    I --> I2[Push Notifications]
+    I2 --> I2a[Notification Management]
+    I2a --> I2a1[Schedule Notifications]
+    I2a --> I2a2[View Sent Notifications]
+    I2a --> I2a3[Delivery Reports]
+    I2 --> I2b[User Targeting]
+    I2b --> I2b1[School Admin Notifications]
+    I2b --> I2b2[Parent Notifications]
+    I2b --> I2b3[Driver Notifications]
+    I2 --> I2c[Campaign Management]
+    I2c --> I2c1[Feature Announcements]
+    I2c --> I2c2[Maintenance Alerts]
+    I2c --> I2c3[Payment Reminders]
+    
+    I --> I3[SMS Alerts]
+    I3 --> I3a[SMS Configuration]
+    I3a --> I3a1[SMS Provider Settings]
+    I3a --> I3a2[SMS Templates]
+    I3a --> I3a3[Character Limits]
+    I3 --> I3b[SMS Campaigns]
+    I3b --> I3b1[Bulk SMS Sending]
+    I3b --> I3b2[Target Groups]
+    I3b --> I3b3[Schedule SMS]
+    I3 --> I3c[SMS Analytics]
+    I3c --> I3c1[Delivery Status]
+    I3c --> I3c2[Cost Tracking]
+    I3c --> I3c3[Response Rates]
+    
+    I --> I4[System Notifications]
+    I4 --> I4a[Service Status Alerts]
+    I4a --> I4a1[Downtime Notifications]
+    I4a --> I4a2[Performance Degradation]
+    I4a --> I4a3[Service Recovery]
+    I4 --> I4b[Security Notifications]
+    I4b --> I4b1[Suspicious Activity]
+    I4b --> I4b2[Login Attempts]
+    I4b --> I4b3[Data Access Alerts]
+    I4 --> I4c[Admin Notifications]
+    I4c --> I4c1[New School Applications]
+    I4c --> I4c2[Support Ticket Escalations]
+    I4c --> I4c3[Payment Issues]
+    
+    I --> I5[Notification Settings]
+    I5 --> I5a[Default Preferences]
+    I5a --> I5a1[Global Settings]
+    I5a --> I5a2[User Type Defaults]
+    I5a --> I5a3[Priority Levels]
+    I5 --> I5b[Notification Limits]
+    I5b --> I5b1[Rate Limiting]
+    I5b --> I5b2[Quiet Hours]
+    I5b --> I5b3[Frequency Caps]
+    I5 --> I5c[Analytics Dashboard]
+    I5c --> I5c1[Delivery Success Rates]
+    I5c --> I5c2[Notification Engagement]
+    I5c --> I5c3[User Notification Preferences]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    classDef detailSection fill:#eef,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class I,I1,I2,I3,I4,I5 mainSection;
+    class I1a,I1b,I1c,I2a,I2b,I2c,I3a,I3b,I3c,I4a,I4b,I4c,I5a,I5b,I5c subSection;
+    class I1a1,I1a2,I1a3,I1b1,I1b2,I1b3,I1c1,I1c2,I1c3,I2a1,I2a2,I2a3,I2b1,I2b2,I2b3,I2c1,I2c2,I2c3,I3a1,I3a2,I3a3,I3b1,I3b2,I3b3,I3c1,I3c2,I3c3,I4a1,I4a2,I4a3,I4b1,I4b2,I4b3,I4c1,I4c2,I4c3,I5a1,I5a2,I5a3,I5b1,I5b2,I5b3,I5c1,I5c2,I5c3 detailSection;

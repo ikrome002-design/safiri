@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Administrator Account | Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="shortcut icon" type="image/x-icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Google Fonts - Montserrat, Inter, and Poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="create_account.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo">
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\About\about_safiri.html">About</a>
+                    </li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Features\key_features.html">Features</a>
+                    </li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Contact Support\contact_support.html">Contact</a>
+                    </li>
+                    <li><a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Log In\log_in.html">Login</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="create-account">
+                <!-- Steps Indicator -->
+                <div class="steps-indicator">
+                    <div class="step active">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Account Type</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Information</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Verification</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Setup</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <div class="step-label">Complete</div>
+                    </div>
+                </div>
+
+                <!-- Form Sections -->
+                <!-- Step 1: Account Type Selection -->
+                <div class="form-section active" id="account-type">
+                    <h2 class="form-title">Create an Account</h2>
+                    <p class="form-subtitle">Please select your account type to get started.</p>
+
+                    <div class="form-group">
+                        <label class="form-label">Account Type</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="accountType" value="parent" checked>
+                                <div class="radio-content">
+                                    <span class="radio-title">Parent</span>
+                                    <span class="radio-description">For parents and guardians managing student
+                                        transportation</span>
+                                </div>
+                                <span class="radio-checkmark"></span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="accountType" value="student">
+                                <div class="radio-content">
+                                    <span class="radio-title">Student</span>
+                                    <span class="radio-description">For students needing access to transport
+                                        information</span>
+                                </div>
+                                <span class="radio-checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" disabled>Back</button>
+                        <button type="button" class="btn btn-primary" id="next-to-information">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Parent/Student Information -->
+                <div class="form-section" id="parent-information">
+                    <h2 class="form-title">Parent Information</h2>
+                    <p class="form-subtitle">Please provide your contact details.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="parent-name">Full Name</label>
+                        <input type="text" id="parent-name" class="form-input" placeholder="Enter your full name">
+                        <div class="error-message" id="parent-name-error">Please enter your full name</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="parent-mobile">Mobile Number</label>
+                        <input type="tel" id="parent-mobile" class="form-input" placeholder="Enter your mobile number">
+                        <div class="error-message" id="parent-mobile-error">Please enter a valid mobile number</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="parent-email">Email Address</label>
+                        <input type="email" id="parent-email" class="form-input" placeholder="Enter your email address">
+                        <div class="error-message" id="parent-email-error">Please enter a valid email address</div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="back-to-account-type">Back</button>
+                        <button type="button" class="btn btn-primary" id="next-to-student-details">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 2b: Student Information Form -->
+                <div class="form-section" id="student-information">
+                    <h2 class="form-title">Student Information</h2>
+                    <p class="form-subtitle">Please provide your student details.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="student-name">Full Name</label>
+                        <input type="text" id="student-name" class="form-input" placeholder="Enter your full name">
+                        <div class="error-message" id="student-name-error">Please enter your full name</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="admission-number">Admission Number</label>
+                        <input type="text" id="admission-number" class="form-input"
+                            placeholder="Enter your admission number">
+                        <div class="error-message" id="admission-number-error">Please enter a valid admission number
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="school-id">School ID</label>
+                        <input type="text" id="school-id" class="form-input" placeholder="Enter your school ID">
+                        <div class="error-message" id="school-id-error">Please enter a valid school ID</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="grade">Grade/Class</label>
+                        <input type="text" id="grade" class="form-input" placeholder="Enter your grade or class">
+                        <div class="error-message" id="grade-error">Please enter a valid grade/class</div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline"
+                            id="back-to-account-type-from-student">Back</button>
+                        <button type="button" class="btn btn-primary"
+                            id="validate-student-credentials">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Student Details Form (For Parent Account) -->
+                <div class="form-section" id="student-details">
+                    <h2 class="form-title">Student Details</h2>
+                    <p class="form-subtitle">Please provide your student's school information.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="student-details-name">Student Name</label>
+                        <input type="text" id="student-details-name" class="form-input"
+                            placeholder="Enter student's full name">
+                        <div class="error-message" id="student-details-name-error">Please enter student's full name
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="student-admission-number">Admission Number</label>
+                        <input type="text" id="student-admission-number" class="form-input"
+                            placeholder="Enter student's admission number">
+                        <div class="error-message" id="student-admission-number-error">Please enter a valid admission
+                            number</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="student-school-id">School ID</label>
+                        <input type="text" id="student-school-id" class="form-input"
+                            placeholder="Enter student's school ID">
+                        <div class="error-message" id="student-school-id-error">Please enter a valid school ID</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="student-grade">Grade/Class</label>
+                        <input type="text" id="student-grade" class="form-input"
+                            placeholder="Enter student's grade or class">
+                        <div class="error-message" id="student-grade-error">Please enter a valid grade/class</div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="back-to-parent-information">Back</button>
+                        <button type="button" class="btn btn-primary" id="validate-credentials">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 3b: School Information Display -->
+                <div class="form-section" id="school-information">
+                    <h2 class="form-title">School Information</h2>
+                    <p class="form-subtitle">Please confirm the school details.</p>
+
+                    <div class="school-info">
+                        <div class="school-logo">
+                            <img src="/placeholder-school-logo.png" alt="School Logo" id="school-logo-img">
+                        </div>
+                        <div class="school-details">
+                            <h3 class="school-name" id="school-name-display">School Name</h3>
+                            <p class="school-contact" id="school-contact-display">
+                                <i class="fas fa-phone-alt"></i> Phone: <span id="school-phone">+254 XXX XXX
+                                    XXX</span><br>
+                                <i class="fas fa-envelope"></i> Email: <span id="school-email">school@example.com</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <p>Is this the correct school? Please verify the information above before proceeding.</p>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="back-to-student-details">Back</button>
+                        <button type="button" class="btn btn-primary" id="confirm-association">Confirm and
+                            Proceed</button>
+                    </div>
+                </div>
+
+                <div class="form-section" id="verification">
+                    <h2 class="form-title">Verification</h2>
+                    <p class="form-subtitle">We've sent verification codes to your email and phone.</p>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Verification Code</label>
+                        <p>Please enter the 6-digit code sent to <strong id="email-display">example@mail.com</strong>
+                        </p>
+                        <div class="verification-inputs">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="0">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="1">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="2">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="3">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="4">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="email"
+                                data-index="5">
+                        </div>
+                        <a href="#" class="resend-code" id="resend-email">Resend code</a>
+                        <div class="error-message" id="email-verification-error">Please enter a valid verification code
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">SMS Verification Code</label>
+                        <p>Please enter the 6-digit code sent to <strong id="phone-display">+254 XXX XXX XXX</strong>
+                        </p>
+                        <div class="verification-inputs">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="0">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="1">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="2">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="3">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="4">
+                            <input type="text" class="verification-input" maxlength="1" data-verification="sms"
+                                data-index="5">
+                        </div>
+                        <a href="#" class="resend-code" id="resend-sms">Resend code</a>
+                        <div class="error-message" id="sms-verification-error">Please enter a valid verification code
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="back-to-school-information">Back</button>
+                        <button type="button" class="btn btn-primary" id="next-to-account-setup">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Account Setup -->
+                <div class="form-section" id="account-setup">
+                    <h2 class="form-title">Account Setup</h2>
+                    <p class="form-subtitle">Set up your password to secure your account.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="password">Password</label>
+                        <input type="password" id="password" class="form-input" placeholder="Enter your password">
+                        <div class="error-message" id="password-error">Password must be at least 8 characters with
+                            letters, numbers and special characters</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" class="form-input"
+                            placeholder="Confirm your password">
+                        <div class="error-message" id="confirm-password-error">Passwords do not match</div>
+                    </div>
+
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="accept-terms">
+                        <label for="accept-terms" class="checkbox-label">
+                            I agree to the <a
+                                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms
+                                of Service</a>, <a
+                                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data
+                                Policy</a> and <a
+                                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy
+                                Policy</a>
+                        </label>
+                    </div>
+                    <div class="error-message" id="terms-error">You must accept the terms and conditions</div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="back-to-verification">Back</button>
+                        <button type="button" class="btn btn-primary" id="complete-registration">Complete
+                            Registration</button>
+                    </div>
+                </div>
+
+                <!-- Step 6: Account Created Successfully -->
+                <div class="form-section" id="account-created">
+                    <div class="success-message">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h2 class="success-title">Account Created Successfully!</h2>
+                        <p class="success-text">Your administrator account has been created successfully. You can now
+                            access the dashboard.</p>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Dashboard\parent_dashboard.html"
+                            class="btn btn-primary">Go to Dashboard</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Safiri by Citrus. All rights reserved. | <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data
+                    Policy</a> | <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms
+                    | <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy
+                        Policy</a>
+                    of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="create_account.js"></script>
+
+</body>
+
+</html>

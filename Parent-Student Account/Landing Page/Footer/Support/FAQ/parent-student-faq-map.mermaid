@@ -1,0 +1,105 @@
+flowchart TD
+    A[FAQ\nParent/Student Account] --> B[1. What is the Safiri by Citrus Parent/Student account?]
+    A --> C[2. How do I register for a Parent/Student account?]
+    A --> D[3. How does live bus tracking work?]
+    A --> E[4. What kind of notifications will I receive?]
+    A --> F[5. How can I communicate with school administrators and drivers?]
+    A --> G[6. Can I manage multiple student profiles under one account?]
+    A --> H[7. How do I update my account information?]
+    A --> I[8. What should I do if I forget my password?]
+    A --> J[9. How is my data protected on the platform?]
+    A --> K[10. Which devices and browsers are supported?]
+    A --> L[11. How do I change my notification preferences?]
+    A --> M[12. What happens if there is a disruption in the transport service?]
+    A --> N[13. Who can I contact for additional support or questions?]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[Real-time visibility and control\nover school transport]
+    B --> B2[Live bus tracking]
+    B --> B3[Transport schedule notifications]
+    B --> B4[Secure communication]
+    B --> B5[Safe and convenient management]
+    
+    C --> C1[Visit registration page]
+    C --> C2[Fill in personal details]
+    C --> C3[Fill in student details]
+    C --> C4[Follow on-screen instructions]
+    C --> C5[Receive email verification link]
+    C --> C6[Activate account]
+    
+    D --> D1[View real-time bus location]
+    D --> D2[GPS integration]
+    D --> D3[Monitor bus route]
+    D --> D4[Check estimated arrival times]
+    
+    E --> E1[Transport schedule alerts]
+    E --> E2[Delay notifications]
+    E --> E3[Route change updates]
+    E --> E4[Pick-up/drop-off notifications]
+    E --> E5[Platform & SMS delivery options]
+    
+    F --> F1[Secure messaging feature]
+    F --> F2[Direct communication with administrators]
+    F --> F3[Direct communication with drivers]
+    F --> F4[Quick resolution of queries]
+    
+    J --> J1[Industry-standard security]
+    J --> J2[Encryption]
+    J --> J3[Secure cloud storage]
+    J --> J4[Access controls]
+    J --> J5[Kenyan data protection compliance]
+    
+    K --> K1[Desktop optimization]
+    K --> K2[Mobile optimization]
+    K --> K3[Supported browsers]
+    K3 --> K3a[Google Chrome]
+    K3 --> K3b[Mozilla Firefox]
+    K3 --> K3c[Safari]
+    K3 --> K3d[Microsoft Edge]
+    
+    N --> N1[Help Center access]
+    N --> N2[Email: support@citruslabs.co.ke]
+    N --> N3[Phone: +254 712 400 000]
+    N --> N4[Business hours availability]
+    
+    %% Key Categories
+    subgraph Account Setup & Management
+    C
+    G
+    H
+    I
+    L
+    end
+    
+    subgraph Tracking & Notifications
+    D
+    E
+    M
+    end
+    
+    subgraph Communication & Support
+    F
+    N
+    end
+    
+    subgraph Security & Access
+    J
+    K
+    end
+    
+    %% Styling
+    classDef mainFAQ fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subDetail fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef feature fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef categoryAccount fill:#FADBD8,stroke:#E74C3C,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categoryTracking fill:#D5F5E3,stroke:#27AE60,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categoryComm fill:#F5EEF8,stroke:#8E44AD,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categorySecurity fill:#F8F9F9,stroke:#85929E,stroke-width:1px,stroke-dasharray: 5 5;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N mainFAQ;
+    class B1,B2,B3,B4,B5,C1,C2,C3,C4,C5,C6,D1,D2,D3,D4,E1,E2,E3,E4,E5,F1,F2,F3,F4,J1,J2,J3,J4,J5,N1,N2,N3,N4 subDetail;
+    class K1,K2,K3,K3a,K3b,K3c,K3d feature;
+    class Account Setup & Management categoryAccount;
+    class Tracking & Notifications categoryTracking;
+    class Communication & Support categoryComm;
+    class Security & Access categorySecurity;

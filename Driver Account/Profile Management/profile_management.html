@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Management | Safiri by Citrus</title>
+
+    <!-- Favicon links -->
+    <link rel="icon" type="image/x-icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="profile_management.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Driver Account/Dashboard/driver_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+                <h2>Safiri by Citrus</h2>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-wallet"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Logout Button -->
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <header class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <!-- Notifications Icon -->
+                    <div class="notifications" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <!-- User Profile -->
+                    <div class="user-profile" id="userProfileBtn">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Profile" class="user-avatar">
+                        <span class="user-name">John Doe</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Profile" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Doe</h4>
+                        <p>johndoe@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-headset"></i> Help or Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-user-edit"></i></div>
+                        <div class="notification-content">
+                            <p>Your profile was updated successfully</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="notification-content">
+                            <p>Security verification complete - Thank you!</p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-exclamation-circle"></i></div>
+                        <div class="notification-content">
+                            <p>Please update your emergency contact information</p>
+                            <span class="notification-time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon"><i class="fas fa-id-card"></i></div>
+                        <div class="notification-content">
+                            <p>Your driver ID has been renewed for the new school year</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon"><i class="fas fa-check-circle"></i></div>
+                        <div class="notification-content">
+                            <p>Background check completed successfully</p>
+                            <span class="notification-time">2 days ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Management Content -->
+            <div class="profile-content">
+                <div class="page-header">
+                    <h1>Profile Management</h1>
+                    <p class="last-updated">Last updated: <span id="lastUpdated">March 10, 2025</span></p>
+                </div>
+
+                <!-- Profile Navigation Tabs -->
+                <div class="profile-tabs">
+                    <button class="tab-btn active" data-tab="profile-summary">Profile Summary</button>
+                    <button class="tab-btn" data-tab="edit-profile">Edit Profile</button>
+                    <button class="tab-btn" data-tab="security-settings">Security Settings</button>
+                    <button class="tab-btn" data-tab="profile-status">Profile Status</button>
+                    <button class="tab-btn" data-tab="permissions">Permissions</button>
+                </div>
+
+                <!-- Profile Tab Content -->
+                <div class="tab-content">
+                    <!-- Profile Summary Tab -->
+                    <div class="tab-pane active" id="profile-summary">
+                        <div class="profile-header">
+                            <div class="profile-picture-container">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                                    alt="Profile Picture" class="large-profile-picture">
+                            </div>
+                            <div class="profile-header-info">
+                                <h2>John Doe</h2>
+                                <p class="driver-id">Driver ID: <span>CIT-5437</span></p>
+                                <p class="driver-since">Driver since: <span>January 2023</span></p>
+                                <div class="verification-badge">
+                                    <i class="fas fa-check-circle"></i> Verified Driver
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-sections">
+                            <!-- Personal Information Section -->
+                            <div class="info-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-user"></i> Personal Information</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="info-row">
+                                        <div class="info-label">Full Name</div>
+                                        <div class="info-value">John William Doe</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Date of Birth</div>
+                                        <div class="info-value">May 15, 1985</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">National ID</div>
+                                        <div class="info-value">2398754X</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Gender</div>
+                                        <div class="info-value">Male</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contact Information Section -->
+                            <div class="info-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-address-card"></i> Contact Information</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="info-row">
+                                        <div class="info-label">Phone Number</div>
+                                        <div class="info-value">+254 712 345 678</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Email Address</div>
+                                        <div class="info-value">johndoe@example.com</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Residential Address</div>
+                                        <div class="info-value">123 Mombasa Road, Nairobi</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Postal Address</div>
+                                        <div class="info-value">P.O. Box 45678-00100, Nairobi</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Emergency Contact Information -->
+                            <div class="info-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-ambulance"></i> Emergency Contact Information</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="emergency-contact">
+                                        <h4>Primary Contact</h4>
+                                        <div class="info-row">
+                                            <div class="info-label">Name</div>
+                                            <div class="info-value">Jane Doe</div>
+                                        </div>
+                                        <div class="info-row">
+                                            <div class="info-label">Relationship</div>
+                                            <div class="info-value">Spouse</div>
+                                        </div>
+                                        <div class="info-row">
+                                            <div class="info-label">Phone Number</div>
+                                            <div class="info-value">+254 723 456 789</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="emergency-contact">
+                                        <h4>Secondary Contact</h4>
+                                        <div class="info-row">
+                                            <div class="info-label">Name</div>
+                                            <div class="info-value">Michael Doe</div>
+                                        </div>
+                                        <div class="info-row">
+                                            <div class="info-label">Relationship</div>
+                                            <div class="info-value">Brother</div>
+                                        </div>
+                                        <div class="info-row">
+                                            <div class="info-label">Phone Number</div>
+                                            <div class="info-value">+254 734 567 890</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- School Assignment -->
+                            <div class="info-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-school"></i> School Assignment</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="info-row">
+                                        <div class="info-label">Assigned School</div>
+                                        <div class="info-value">Greenfield Academy</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">School Address</div>
+                                        <div class="info-value">456 Waiyaki Way, Nairobi</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">School Contact</div>
+                                        <div class="info-value">+254 712 876 543</div>
+                                    </div>
+                                    <div class="info-row">
+                                        <div class="info-label">Assignment Start Date</div>
+                                        <div class="info-value">January 15, 2023</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edit Profile Tab -->
+                    <div class="tab-pane" id="edit-profile">
+                        <div class="edit-profile-sections">
+                            <!-- Update Contact Information Section -->
+                            <div class="edit-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-address-card"></i> Update Contact Information</h3>
+                                </div>
+                                <div class="section-content">
+                                    <form id="contactForm" class="edit-form">
+                                        <div class="form-group">
+                                            <label for="phoneNumber">Phone Number</label>
+                                            <input type="tel" id="phoneNumber" name="phoneNumber"
+                                                value="+254 712 345 678" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email Address</label>
+                                            <input type="email" id="email" name="email" value="johndoe@example.com"
+                                                required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="address">Residential Address</label>
+                                            <textarea id="address" name="address" rows="2"
+                                                required>123 Mombasa Road, Nairobi</textarea>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="postalAddress">Postal Address</label>
+                                            <input type="text" id="postalAddress" name="postalAddress"
+                                                value="P.O. Box 45678-00100, Nairobi">
+                                        </div>
+                                        <div class="form-actions">
+                                            <button type="submit" class="btn primary-btn">Save Changes</button>
+                                            <button type="reset" class="btn secondary-btn">Cancel</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <!-- Update Profile Picture Section -->
+                            <div class="edit-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-camera"></i> Update Profile Picture</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="profile-picture-edit">
+                                        <div class="current-picture">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                                                alt="Current Profile Picture">
+                                            <p>Current Picture</p>
+                                        </div>
+                                        <div class="picture-options">
+                                            <button class="btn picture-btn" id="takePhotoBtn" disabled>
+                                                <i class="fas fa-camera"></i> Take Photo
+                                            </button>
+                                            <label for="uploadPhoto" class="btn picture-btn">
+                                                <i class="fas fa-upload"></i> Upload Photo
+                                            </label>
+                                            <input type="file" id="uploadPhoto" accept="image/*" style="display: none;">
+                                            <button class="btn picture-btn remove-btn" id="removePhotoBtn">
+                                                <i class="fas fa-trash-alt"></i> Remove Photo
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="upload-preview" id="photoPreview" style="display: none;">
+                                        <h4>Preview</h4>
+                                        <img id="previewImage" src="" alt="Photo Preview">
+                                        <div class="preview-actions">
+                                            <button class="btn primary-btn" id="savePhotoBtn">Save Photo</button>
+                                            <button class="btn secondary-btn" id="cancelPhotoBtn">Cancel</button>
+                                        </div>
+                                    </div>
+                                    <div class="photo-guidelines">
+                                        <h4>Photo Guidelines</h4>
+                                        <ul>
+                                            <li>Photo should clearly show your face</li>
+                                            <li>Use a neutral background</li>
+                                            <li>Maximum file size: 5MB</li>
+                                            <li>Acceptable formats: JPG, PNG</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Update Emergency Details Section -->
+                            <div class="edit-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-ambulance"></i> Update Emergency Details</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="emergency-contacts-list">
+                                        <!-- Primary Contact -->
+                                        <div class="emergency-contact-item">
+                                            <div class="contact-info">
+                                                <h4>Primary Contact</h4>
+                                                <p><strong>Name:</strong> Jane Doe</p>
+                                                <p><strong>Relationship:</strong> Spouse</p>
+                                                <p><strong>Phone:</strong> +254 723 456 789</p>
+                                            </div>
+                                            <div class="contact-actions">
+                                                <button class="btn edit-contact-btn" data-id="1">
+                                                    <i class="fas fa-edit"></i> Edit
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Secondary Contact -->
+                                        <div class="emergency-contact-item">
+                                            <div class="contact-info">
+                                                <h4>Secondary Contact</h4>
+                                                <p><strong>Name:</strong> Michael Doe</p>
+                                                <p><strong>Relationship:</strong> Brother</p>
+                                                <p><strong>Phone:</strong> +254 734 567 890</p>
+                                            </div>
+                                            <div class="contact-actions">
+                                                <button class="btn edit-contact-btn" data-id="2">
+                                                    <i class="fas fa-edit"></i> Edit
+                                                </button>
+                                                <button class="btn remove-contact-btn" data-id="2">
+                                                    <i class="fas fa-trash-alt"></i> Remove
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button class="btn primary-btn add-contact-btn" id="addContactBtn">
+                                        <i class="fas fa-plus"></i> Add Emergency Contact
+                                    </button>
+
+                                    <!-- Emergency Contact Form (Hidden by default) -->
+                                    <form id="emergencyContactForm" class="edit-form" style="display: none;">
+                                        <input type="hidden" id="contactId" name="contactId">
+                                        <div class="form-group">
+                                            <label for="contactName">Full Name</label>
+                                            <input type="text" id="contactName" name="contactName" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="contactRelationship">Relationship</label>
+                                            <select id="contactRelationship" name="contactRelationship" required>
+                                                <option value="">Select relationship</option>
+                                                <option value="Spouse">Spouse</option>
+                                                <option value="Parent">Parent</option>
+                                                <option value="Child">Child</option>
+                                                <option value="Sibling">Sibling</option>
+                                                <option value="Friend">Friend</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="contactPhone">Phone Number</label>
+                                            <input type="tel" id="contactPhone" name="contactPhone" required>
+                                        </div>
+                                        <div class="form-actions">
+                                            <button type="submit" class="btn primary-btn">Save Contact</button>
+                                            <button type="button" class="btn secondary-btn"
+                                                id="cancelContactBtn">Cancel</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security Settings Tab -->
+                    <div class="tab-pane" id="security-settings">
+                        <div class="security-sections">
+                            <!-- Change Password Section -->
+                            <div class="security-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-lock"></i> Change Password</h3>
+                                </div>
+                                <div class="section-content">
+                                    <form id="passwordForm" class="edit-form">
+                                        <div class="form-group">
+                                            <label for="currentPassword">Current Password</label>
+                                            <div class="password-input">
+                                                <input type="password" id="currentPassword" name="currentPassword"
+                                                    required>
+                                                <button type="button" class="toggle-password">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="newPassword">New Password</label>
+                                            <div class="password-input">
+                                                <input type="password" id="newPassword" name="newPassword" required>
+                                                <button type="button" class="toggle-password">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="confirmPassword">Confirm New Password</label>
+                                            <div class="password-input">
+                                                <input type="password" id="confirmPassword" name="confirmPassword"
+                                                    required>
+                                                <button type="button" class="toggle-password">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="password-strength">
+                                            <span>Password Strength:</span>
+                                            <div class="strength-meter">
+                                                <div class="strength-bar" id="strengthBar"></div>
+                                            </div>
+                                            <span id="strengthText">Weak</span>
+                                        </div>
+
+                                        <div class="password-rules">
+                                            <h4>Password Requirements:</h4>
+                                            <ul>
+                                                <li id="rule1" class="rule">At least 8 characters long</li>
+                                                <li id="rule2" class="rule">Contains uppercase letter</li>
+                                                <li id="rule3" class="rule">Contains lowercase letter</li>
+                                                <li id="rule4" class="rule">Contains number</li>
+                                                <li id="rule5" class="rule">Contains special character</li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="form-actions">
+                                            <button type="submit" class="btn primary-btn">Change Password</button>
+                                            <button type="reset" class="btn secondary-btn">Cancel</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <!-- Identity Verification Section -->
+                            <div class="security-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-id-card"></i> Identity Verification</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="verification-status">
+                                        <div class="status-icon verified">
+                                            <i class="fas fa-check-circle"></i>
+                                        </div>
+                                        <div class="status-details">
+                                            <h4>Your identity has been verified</h4>
+                                            <p>Verification completed on January 10, 2023</p>
+                                            <p>All documents have been validated and approved by the Safiri by Citrus
+                                                team.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="verified-documents">
+                                        <h4>Verified Documents</h4>
+                                        <div class="document-list">
+                                            <div class="document-item">
+                                                <i class="fas fa-id-card"></i>
+                                                <span>National ID Card</span>
+                                            </div>
+                                            <div class="document-item">
+                                                <i class="fas fa-car"></i>
+                                                <span>Driver's License</span>
+                                            </div>
+                                            <div class="document-item">
+                                                <i class="fas fa-file-contract"></i>
+                                                <span>Employment Contract</span>
+                                            </div>
+                                            <div class="document-item">
+                                                <i class="fas fa-check-double"></i>
+                                                <span>Background Check</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button class="btn secondary-btn" id="reVerifyBtn">
+                                        <i class="fas fa-sync-alt"></i> Re-verify Identity
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Two-Factor Authentication Section -->
+                            <div class="security-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-shield-alt"></i> Two-Factor Authentication</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="toggle-switch">
+                                        <label class="switch">
+                                            <input type="checkbox" id="twoFactorToggle" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                        <div class="toggle-label">
+                                            <span>Two-Factor Authentication is Enabled</span>
+                                            <p>Add an extra layer of security to your account by requiring a
+                                                verification code in addition to your password.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="recovery-options">
+                                        <h4>Recovery Options</h4>
+                                        <p>If you lose access to your authentication device, you can use one of these
+                                            methods to regain access:</p>
+                                        <div class="recovery-method">
+                                            <div class="method-icon">
+                                                <i class="fas fa-mobile-alt"></i>
+                                            </div>
+                                            <div class="method-details">
+                                                <h5>SMS Recovery</h5>
+                                                <p>Phone: +254 712 *** ***</p>
+                                                <button class="btn text-btn">Update</button>
+                                            </div>
+                                        </div>
+                                        <div class="recovery-method">
+                                            <div class="method-icon">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <div class="method-details">
+                                                <h5>Email Recovery</h5>
+                                                <p>Email: j***e@example.com</p>
+                                                <button class="btn text-btn">Update</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Status Tab -->
+                    <div class="tab-pane" id="profile-status">
+                        <div class="status-sections">
+                            <!-- Verification Status -->
+                            <div class="status-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-check-circle"></i> Verification Status</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="status-card verified">
+                                        <div class="status-icon">
+                                            <i class="fas fa-check-circle"></i>
+                                        </div>
+                                        <div class="status-details">
+                                            <h4>Verified Driver</h4>
+                                            <p>Your profile has been fully verified and approved by Safiri by Citrus.
+                                            </p>
+                                            <div class="verification-date">
+                                                <span>Verified on: January 15, 2023</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="verification-checklist">
+                                        <h4>Verification Checklist</h4>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Personal Information</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Contact Information</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Identity Documents</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Background Check</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Driver's License Verification</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Profile Picture</span>
+                                        </div>
+                                        <div class="checklist-item completed">
+                                            <i class="fas fa-check"></i>
+                                            <span>Emergency Contacts</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Employment Status -->
+                            <div class="status-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-briefcase"></i> Employment Status</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="status-card active">
+                                        <div class="status-icon">
+                                            <i class="fas fa-briefcase"></i>
+                                        </div>
+                                        <div class="status-details">
+                                            <h4>Active Driver</h4>
+                                            <p>You are currently an active driver with Safiri by Citrus.</p>
+                                            <div class="employment-info">
+                                                <div class="info-item">
+                                                    <span class="label">Joined:</span>
+                                                    <span class="value">January 15, 2023</span>
+                                                </div>
+                                                <div class="info-item">
+                                                    <span class="label">Contract Type:</span>
+                                                    <span class="value">Full-time</span>
+                                                </div>
+                                                <div class="info-item">
+                                                    <span class="label">Contract Renewal:</span>
+                                                    <span class="value">January 15, 2026</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="employment-history">
+                                        <h4>Employment History</h4>
+                                        <div class="timeline">
+                                            <div class="timeline-item">
+                                                <div class="timeline-dot"></div>
+                                                <div class="timeline-content">
+                                                    <h5>Contract Renewal</h5>
+                                                    <p>Your contract was renewed for 3 years</p>
+                                                    <span class="timeline-date">January 15, 2023</span>
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item">
+                                                <div class="timeline-dot"></div>
+                                                <div class="timeline-content">
+                                                    <h5>School Reassignment</h5>
+                                                    <p>Assigned to Greenfield Academy</p>
+                                                    <span class="timeline-date">January 10, 2023</span>
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item">
+                                                <div class="timeline-dot"></div>
+                                                <div class="timeline-content">
+                                                    <h5>Initial Employment</h5>
+                                                    <p>Joined Safiri by Citrus as a school bus driver</p>
+                                                    <span class="timeline-date">January 15, 2020</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Permissions Tab -->
+                    <div class="tab-pane" id="permissions">
+                        <div class="permissions-sections">
+                            <!-- Assigned Routes -->
+                            <div class="permissions-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-route"></i> Assigned Routes</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="permissions-note">
+                                        <i class="fas fa-info-circle"></i>
+                                        <p>This information is managed by the school administrator and cannot be edited
+                                            by drivers.</p>
+                                    </div>
+
+                                    <div class="assigned-routes">
+                                        <div class="route-item">
+                                            <div class="route-header">
+                                                <h4>Morning Pickup Route</h4>
+                                                <span class="route-id">Route ID: MR-2547</span>
+                                            </div>
+                                            <div class="route-details">
+                                                <div class="route-info">
+                                                    <div class="info-row">
+                                                        <span class="label">Schedule:</span>
+                                                        <span class="value">Monday - Friday, 6:30 AM - 8:00 AM</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Starting Point:</span>
+                                                        <span class="value">Karen Shopping Center</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Destination:</span>
+                                                        <span class="value">Greenfield Academy</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Students:</span>
+                                                        <span class="value">15 students</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Total Stops:</span>
+                                                        <span class="value">8 stops</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="route-item">
+                                            <div class="route-header">
+                                                <h4>Afternoon Dropoff Route</h4>
+                                                <span class="route-id">Route ID: AR-2548</span>
+                                            </div>
+                                            <div class="route-details">
+                                                <div class="route-info">
+                                                    <div class="info-row">
+                                                        <span class="label">Schedule:</span>
+                                                        <span class="value">Monday - Friday, 3:30 PM - 5:00 PM</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Starting Point:</span>
+                                                        <span class="value">Greenfield Academy</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Destination:</span>
+                                                        <span class="value">Karen Shopping Center</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Students:</span>
+                                                        <span class="value">15 students</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Total Stops:</span>
+                                                        <span class="value">8 stops</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Vehicle Assignment -->
+                            <div class="permissions-section">
+                                <div class="section-header">
+                                    <h3><i class="fas fa-bus"></i> Vehicle Assignment</h3>
+                                </div>
+                                <div class="section-content">
+                                    <div class="permissions-note">
+                                        <i class="fas fa-info-circle"></i>
+                                        <p>This information is managed by the fleet manager and cannot be edited by
+                                            drivers.</p>
+                                    </div>
+
+                                    <div class="vehicle-assignment">
+                                        <div class="vehicle-card">
+                                            <div class="vehicle-image">
+                                                <i class="fas fa-bus"></i>
+                                            </div>
+                                            <div class="vehicle-info">
+                                                <h4>Toyota Hiace 2022</h4>
+                                                <div class="vehicle-details">
+                                                    <div class="info-row">
+                                                        <span class="label">License Plate:</span>
+                                                        <span class="value">KDA 235X</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Vehicle ID:</span>
+                                                        <span class="value">VEH-10045</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Capacity:</span>
+                                                        <span class="value">16 passengers</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Assigned Since:</span>
+                                                        <span class="value">January 15, 2023</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Last Maintenance:</span>
+                                                        <span class="value">February 28, 2025</span>
+                                                    </div>
+                                                    <div class="info-row">
+                                                        <span class="label">Next Maintenance:</span>
+                                                        <span class="value">April 30, 2025</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html"
+                                            class="btn secondary-btn">
+                                            <i class="fas fa-external-link-alt"></i> View Vehicle Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                    alt="Safiri by Citrus Logo" class="footer-logo-img">
+                <p>Smart. Safe. Seamless.</p>
+            </div>
+
+            <div class="footer-social">
+                <p>Connect with us:</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Citrus Labs. All Rights Reserved.</p>
+            <a href="https://citruslabs.co.ke/" target="_blank" class="corporate-link">Visit Citrus Labs Website</a>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="profile_management.js"></script>
+</body>
+
+</html>

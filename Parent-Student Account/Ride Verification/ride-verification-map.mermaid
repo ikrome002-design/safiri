@@ -1,0 +1,105 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Ride Verification]
+    
+    %% QR Code/PIN Verification Section
+    B --> C[QR Code/PIN Verification]
+    C --> C1[Student Selection]
+    C1 --> C1a[Select Child]
+    C1 --> C1b[View Student Details]
+    
+    C --> C2[Verification Methods]
+    C2 --> C2a[Generate QR Code]
+    C2a --> C2a1[Daily QR Code]
+    C2a --> C2a2[Weekly QR Code]
+    C2a --> C2a3[Display QR Code]
+    
+    C2 --> C2b[PIN Management]
+    C2b --> C2b1[View Current PIN]
+    C2b --> C2b2[Generate New PIN]
+    C2b --> C2b3[PIN History]
+    
+    C --> C3[Verification Status]
+    C3 --> C3a[Successful Verification]
+    C3 --> C3b[Failed Verification]
+    C3 --> C3c[Verification History]
+    
+    %% Boarding/Alighting Notifications Section
+    B --> D[Boarding/Alighting Notifications]
+    D --> D1[Notification Preferences]
+    D1 --> D1a[Push Notifications]
+    D1 --> D1b[SMS Alerts]
+    D1 --> D1c[Email Notifications]
+    
+    D --> D2[Boarding Alerts]
+    D2 --> D2a[Pre-Boarding Notification]
+    D2 --> D2b[Boarding Confirmation]
+    D2 --> D2c[Missed Boarding Alert]
+    
+    D --> D3[Alighting Alerts]
+    D3 --> D3a[Approaching Destination]
+    D3 --> D3b[Alighting Confirmation]
+    D3 --> D3c[Post-Alighting Safety Check]
+    
+    D --> D4[Notification History]
+    D4 --> D4a[Today's Notifications]
+    D4 --> D4b[Weekly Summary]
+    D4 --> D4c[Monthly Report]
+    
+    %% Incident Reporting Section
+    B --> E[Incident Reporting]
+    E --> E1[Report Categories]
+    
+    E1 --> E1a[Driver Issues]
+    E1a --> E1a1[Unprofessional Behavior]
+    E1a --> E1a2[Unsafe Driving]
+    E1a --> E1a3[Driver Absence]
+    
+    E1 --> E1b[Bus Delays]
+    E1b --> E1b1[Morning Pickup Delay]
+    E1b --> E1b2[Afternoon Dropoff Delay]
+    E1b --> E1b3[Unexpected Stoppage]
+    
+    E1 --> E1c[Safety Concerns]
+    E1c --> E1c1[Vehicle Condition]
+    E1c --> E1c2[Route Safety]
+    E1c --> E1c3[Student Behavior]
+    
+    E --> E2[Report Submission]
+    E2 --> E2a[Incident Details]
+    E2 --> E2b[Attach Evidence]
+    E2 --> E2c[Submit Report]
+    
+    E --> E3[Report Tracking]
+    E3 --> E3a[Pending Reports]
+    E3 --> E3b[School Response]
+    E3 --> E3c[Resolved Issues]
+    
+    %% Guardian Authorization Section
+    B --> F[Guardian Authorization]
+    F --> F1[Authorized Guardians List]
+    F --> F2[Add Authorized Guardian]
+    F2 --> F2a[Guardian Details]
+    F2 --> F2b[Verification Method]
+    F2 --> F2c[Pickup Permissions]
+    
+    F --> F3[Unauthorized Pickup Alerts]
+    F --> F4[Pickup History]
+    
+    %% Security Settings
+    B --> G[Security Settings]
+    G --> G1[Verification Frequency]
+    G --> G2[PIN Complexity Settings]
+    G --> G3[Multi-factor Authentication]
+    
+    %% Ride Verification History
+    B --> H[Verification History]
+    H --> H1[Daily Records]
+    H --> H2[Weekly Summary]
+    H --> H3[Monthly Report]
+    H --> H4[Export Data]
+    
+    %% Multi-Student Management
+    B --> I[Multi-Student Management]
+    I --> I1[All Students Overview]
+    I --> I2[Batch Verification Settings]
+    I --> I3[Family Verification Policy]

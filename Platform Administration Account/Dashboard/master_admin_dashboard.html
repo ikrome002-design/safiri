@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Safiri by Citrus</title>
+    
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="shortcut icon" href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts - Montserrat and Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js for dashboard analytics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="master_admin_dashboard.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Platform Administration/platform_administration.html">
+                            <i class="fas fa-cogs"></i> Administration
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Revenue Management/revenue_management.html">
+                            <i class="fas fa-money-bill-wave"></i> Revenue
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Analytics & Monitoring/analytics_&_monitoring.html">
+                            <i class="fas fa-chart-line"></i> Analytics
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Communication Management/communication_management.html">
+                            <i class="fas fa-comments"></i> Communication
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Customer Support/customer_support.html">
+                            <i class="fas fa-headset"></i> Support
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Security & Compliance/security_&_compliance.html">
+                            <i class="fas fa-shield-alt"></i> Security
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- User Controls -->
+            <div class="user-controls">
+                <!-- Notifications -->
+                <div class="notifications" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">5</span>
+                </div>
+                
+                <!-- User Profile -->
+                <div class="user-profile" id="userProfileBtn">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Profile" class="profile-picture">
+                    <span class="user-name">Admin User</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Title -->
+        <div class="page-header">
+            <h1>Platform Administrator Dashboard</h1>
+            <p>Welcome back, Admin User! Here's an overview of your platform.</p>
+        </div>
+        
+        <!-- Dashboard Overview Cards -->
+        <section class="dashboard-overview">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Schools Onboarded</h3>
+                    <p class="stat-number">152</p>
+                    <p class="stat-change positive"><i class="fas fa-arrow-up"></i> 12% this month</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Active Users</h3>
+                    <p class="stat-number">8,437</p>
+                    <p class="stat-change positive"><i class="fas fa-arrow-up"></i> 7.5% this month</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Trips</h3>
+                    <p class="stat-number">35,692</p>
+                    <p class="stat-change positive"><i class="fas fa-arrow-up"></i> 15.2% this month</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Revenue</h3>
+                    <p class="stat-number">KES. 4.2M</p>
+                    <p class="stat-change positive"><i class="fas fa-arrow-up"></i> 9.3% this month</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Two Column Layout for Charts and Content -->
+        <section class="dashboard-charts">
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3>Revenue Overview</h3>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3>User Growth</h3>
+                    <canvas id="userGrowthChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3>Trip Completion Rates</h3>
+                    <canvas id="tripCompletionChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3>School Distribution</h3>
+                    <canvas id="schoolDistributionChart"></canvas>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Recent Activities Section -->
+        <section class="recent-activities">
+            <div class="section-header">
+                <h2>Recent Activities</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            
+            <div class="activity-list">
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="activity-details">
+                        <h4>New School Registration</h4>
+                        <p>St. Mary's Academy completed registration process</p>
+                        <span class="activity-time">Today, 10:45 AM</span>
+                    </div>
+                    <div class="activity-action">
+                        <a href="#">Review</a>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="activity-details">
+                        <h4>Payment Verification Failed</h4>
+                        <p>Greenfield High School payment verification failed</p>
+                        <span class="activity-time">Today, 09:30 AM</span>
+                    </div>
+                    <div class="activity-action">
+                        <a href="#">Check</a>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="activity-details">
+                        <h4>New Support Ticket</h4>
+                        <p>Sunshine Elementary School raised a billing dispute</p>
+                        <span class="activity-time">Yesterday, 04:15 PM</span>
+                    </div>
+                    <div class="activity-action">
+                        <a href="#">Resolve</a>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <div class="activity-details">
+                        <h4>School Account Approved</h4>
+                        <p>Victoria International School documentation verified</p>
+                        <span class="activity-time">Yesterday, 01:20 PM</span>
+                    </div>
+                    <div class="activity-action">
+                        <a href="#">View</a>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <div class="activity-details">
+                        <h4>Invoice Generated</h4>
+                        <p>Monthly invoice generated for Westgate School</p>
+                        <span class="activity-time">March 15, 2025</span>
+                    </div>
+                    <div class="activity-action">
+                        <a href="#">Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Pending Approvals Section -->
+        <section class="pending-approvals">
+            <div class="section-header">
+                <h2>Pending Approvals</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            
+            <div class="approval-list">
+                <div class="approval-item">
+                    <div class="approval-info">
+                        <div class="school-logo">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="school-details">
+                            <h4>Nairobi Academy</h4>
+                            <p>Waiting for document verification</p>
+                            <span class="pending-time">Submitted: March 14, 2025</span>
+                        </div>
+                    </div>
+                    <div class="approval-actions">
+                        <button class="btn approve-btn">Approve</button>
+                        <button class="btn reject-btn">Reject</button>
+                        <button class="btn details-btn">Details</button>
+                    </div>
+                </div>
+                
+                <div class="approval-item">
+                    <div class="approval-info">
+                        <div class="school-logo">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="school-details">
+                            <h4>Mombasa International School</h4>
+                            <p>Waiting for document verification</p>
+                            <span class="pending-time">Submitted: March 13, 2025</span>
+                        </div>
+                    </div>
+                    <div class="approval-actions">
+                        <button class="btn approve-btn">Approve</button>
+                        <button class="btn reject-btn">Reject</button>
+                        <button class="btn details-btn">Details</button>
+                    </div>
+                </div>
+                
+                <div class="approval-item">
+                    <div class="approval-info">
+                        <div class="school-logo">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="school-details">
+                            <h4>Kisumu Primary School</h4>
+                            <p>Waiting for document verification</p>
+                            <span class="pending-time">Submitted: March 12, 2025</span>
+                        </div>
+                    </div>
+                    <div class="approval-actions">
+                        <button class="btn approve-btn">Approve</button>
+                        <button class="btn reject-btn">Reject</button>
+                        <button class="btn details-btn">Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-btn" id="closeNotificationsBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-content">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <div class="notification-info">
+                    <p class="notification-text">New invoice generated for Hillcrest School</p>
+                    <span class="notification-time">10 minutes ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-info">
+                    <p class="notification-text">New school registration: Green Valley International</p>
+                    <span class="notification-time">45 minutes ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div class="notification-info">
+                    <p class="notification-text">Failed payment alert: Sunshine Academy</p>
+                    <span class="notification-time">1 hour ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-ticket-alt"></i>
+                </div>
+                <div class="notification-info">
+                    <p class="notification-text">New support ticket from Elite School</p>
+                    <span class="notification-time">3 hours ago</span>
+                </div>
+                <div class="notification-action">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="notification-info">
+                    <p class="notification-text">Weekly analytics report is ready</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+                <div class="notification-action">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="popup-footer">
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Notifications/notifications.html" class="view-all-btn">View All Notifications</a>
+            <button class="mark-all-read-btn">Mark All as Read</button>
+        </div>
+    </div>
+    
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-btn" id="closeProfileBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-content">
+            <div class="profile-info">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png" alt="User Profile" class="profile-picture-large">
+                <h4>Admin User</h4>
+                <p>Platform Administrator</p>
+                <p>admin@safiri.citruslabs.co.ke</p>
+            </div>
+            <div class="profile-menu">
+                <a href="#" class="profile-menu-item">
+                    <i class="fas fa-user"></i> My Profile
+                </a>
+                <a href="#" class="profile-menu-item">
+                    <i class="fas fa-cog"></i> Settings
+                </a>
+                <a href="#" class="profile-menu-item">
+                    <i class="fas fa-history"></i> Activity History
+                </a>
+                <a href="#" class="profile-menu-item">
+                    <i class="fas fa-question-circle"></i> Help & Support
+                </a>
+                <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Landing Page/landing_page.html" class="profile-menu-item logout">
+                    <i class="fas fa-sign-out-alt"></i> Log Out
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+            </div>
+            <div class="copyright-text">
+                &copy; 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Overlay for popups -->
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- Custom JavaScript -->
+    <script src="master_admin_dashboard.js"></script>
+</body>
+</html>

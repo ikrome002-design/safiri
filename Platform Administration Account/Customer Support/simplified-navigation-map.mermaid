@@ -1,0 +1,49 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> G[Customer Support]
+    
+    G --> G1[Ticketing System]
+    G1 --> G1a[Manage Support Tickets]
+    G1a --> G1a1[View All Tickets]
+    G1a --> G1a2[Filter by User Type]
+    G1a --> G1a3[Filter by Priority]
+    G1a --> G1a4[Assign Tickets to Support Staff]
+    G1 --> G1b[Track Resolution]
+    G1b --> G1b1[Resolution Timeline]
+    G1b --> G1b3[Escalation Management]
+    G1 --> G1c[Ticket Analytics]
+    G1c --> G1c1[Common Issues Report]
+    G1c --> G1c2[Resolution Time Metrics]
+    G1c --> G1c3[Support Staff Performance]
+    
+    G --> G2[Knowledge Base]
+    G2 --> G2a[Maintain FAQs]
+    G2a --> G2a1[Create FAQ Categories]
+    G2a --> G2a2[Add New FAQs]
+    G2a --> G2a3[Update Existing FAQs]
+    G2 --> G2b[Create Basic Tutorials]
+    G2b --> G2b1[Video Tutorials]
+    G2b --> G2b2[Step-by-Step Guides]
+    G2b --> G2b3[User Manuals]
+    G2 --> G2c[Knowledge Analytics]
+    G2c --> G2c1[Most Viewed Articles]
+    G2c --> G2c2[Search Term Analysis]
+    G2c --> G2c3[Feedback on Help Content]
+    
+    G --> G5[Support Staff Management]
+    G5 --> G5a[Staff Assignment]
+    G5a --> G5a1[Assign Support Roles]
+    G5 --> G5b[Performance Monitoring]
+    G5b --> G5b1[Ticket Resolution Rate]
+    G5b --> G5b3[Response Time Tracking]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    classDef detailSection fill:#eef,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class G,G1,G2,G5 mainSection;
+    class G1a,G1b,G1c,G2a,G2b,G2c,G5a,G5b subSection;
+    class G1a1,G1a2,G1a3,G1a4,G1b1,G1b3,G1c1,G1c2,G1c3,G2a1,G2a2,G2a3,G2b1,G2b2,G2b3,G2c1,G2c2,G2c3,G5a1,G5b1,G5b3 detailSection;

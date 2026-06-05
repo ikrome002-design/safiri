@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration | Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon"
+        type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="platform_administration.css">
+</head>
+
+<body>
+    <!-- Header Section with Navigation Menu -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html"
+                            class="nav-link">
+                            <i class="fas fa-tachometer-alt"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Platform Administration/platform_administration.html"
+                            class="nav-link active">
+                            <i class="fas fa-cogs"></i> Administration
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Revenue Management/revenue_management.html"
+                            class="nav-link">
+                            <i class="fas fa-money-bill-wave"></i> Revenue
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Analytics & Monitoring/analytics_&_monitoring.html"
+                            class="nav-link">
+                            <i class="fas fa-chart-line"></i> Analytics
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Communication Management/communication_management.html"
+                            class="nav-link">
+                            <i class="fas fa-comments"></i> Communication
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Customer Support/customer_support.html"
+                            class="nav-link">
+                            <i class="fas fa-headset"></i> Support
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Security & Compliance/security_&_compliance.html"
+                            class="nav-link">
+                            <i class="fas fa-shield-alt"></i> Security
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Right Side Controls -->
+            <div class="controls">
+                <!-- Notifications -->
+                <div class="notifications-container">
+                    <button class="notifications-btn" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+
+                <!-- User Profile -->
+                <div class="user-profile-container">
+                    <button class="user-profile-btn" id="userProfileBtn">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                            alt="User Profile" class="user-avatar">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-btn" id="closeNotificationsBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New school onboarding request from Sunshine Academy</p>
+                    <p class="notification-time">2 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Security alert: 5 failed login attempts detected</p>
+                    <p class="notification-time">4 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Monthly invoice generated for Brookside School</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-cog"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">System update scheduled for March 20, 2025</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="popup-footer">
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Notifications/notifications.html"
+                class="view-all-btn">View All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-btn" id="closeProfileBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-content">
+            <div class="profile-info">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                    alt="User Profile" class="profile-picture">
+                <div class="profile-details">
+                    <h4>John Doe</h4>
+                    <p>Super Administrator</p>
+                    <p>john.doe@citruscorp.com</p>
+                </div>
+            </div>
+            <ul class="profile-menu">
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-user"></i> My Profile
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-cog"></i> Settings
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-history"></i> Activity History
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-question-circle"></i> Help & Support
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Landing Page/landing_page.html"
+                        class="profile-menu-link">
+                        <i class="fas fa-sign-out-alt"></i> Log Out
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">Platform Administration</h1>
+            <div class="breadcrumb">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">Dashboard</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="current-page">Administration</span>
+            </div>
+        </div>
+
+        <!-- Administration Section -->
+        <div class="administration-section">
+            <!-- Access Control Section -->
+            <section class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <i class="fas fa-users-cog"></i> Authentication & Access Control
+                    </h2>
+                </div>
+                <div class="panel-content">
+                    <div class="panel-controls">
+                        <button class="action-btn">
+                            <i class="fas fa-plus"></i> Add New Admin
+                        </button>
+                        <div class="search-container">
+                            <input type="text" class="search-input" placeholder="Search administrators...">
+                            <button class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="admin-roles-container">
+                        <div class="role-card">
+                            <div class="role-header">
+                                <h3>Super Admin</h3>
+                                <span class="role-count">3 users</span>
+                            </div>
+                            <div class="role-description">
+                                <p>Full access to all platform functionalities and management capabilities.</p>
+                            </div>
+                            <div class="role-actions">
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i> Edit Permissions
+                                </button>
+                            </div>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-header">
+                                <h3>Finance Admin</h3>
+                                <span class="role-count">5 users</span>
+                            </div>
+                            <div class="role-description">
+                                <p>Access to revenue management, invoicing, and financial reporting.</p>
+                            </div>
+                            <div class="role-actions">
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i> Edit Permissions
+                                </button>
+                            </div>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-header">
+                                <h3>Support Admin</h3>
+                                <span class="role-count">8 users</span>
+                            </div>
+                            <div class="role-description">
+                                <p>Access to customer support, ticketing, and knowledge base management.</p>
+                            </div>
+                            <div class="role-actions">
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i> Edit Permissions
+                                </button>
+                            </div>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-header">
+                                <h3>Marketing Admin</h3>
+                                <span class="role-count">4 users</span>
+                            </div>
+                            <div class="role-description">
+                                <p>Access to communication, marketing campaigns, and growth initiatives.</p>
+                            </div>
+                            <div class="role-actions">
+                                <button class="action-btn view-btn">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                                <button class="action-btn edit-btn">
+                                    <i class="fas fa-edit"></i> Edit Permissions
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- School Management Section -->
+            <section class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <i class="fas fa-school"></i> School Management
+                    </h2>
+                </div>
+                <div class="panel-content">
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="onboarding">Onboarding</button>
+                        <button class="tab-btn" data-tab="active-schools">Active Schools</button>
+                        <button class="tab-btn" data-tab="account-actions">Account Actions</button>
+                        <button class="tab-btn" data-tab="resources">Resources</button>
+                    </div>
+
+                    <!-- Onboarding Tab -->
+                    <div class="tab-content active" id="onboarding">
+                        <div class="tab-header">
+                            <h3>School Onboarding</h3>
+                            <div class="tab-actions">
+                                <div class="filter-dropdown">
+                                    <button class="filter-btn">
+                                        <i class="fas fa-filter"></i> Filter
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                    <div class="filter-dropdown-content">
+                                        <label class="filter-option">
+                                            <input type="checkbox" checked> New Applications
+                                        </label>
+                                        <label class="filter-option">
+                                            <input type="checkbox" checked> Under Review
+                                        </label>
+                                        <label class="filter-option">
+                                            <input type="checkbox"> Rejected
+                                        </label>
+                                    </div>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-download"></i> Export
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>School Name</th>
+                                        <th>Application Date</th>
+                                        <th>Contact Person</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Sunshine Academy</td>
+                                        <td>Mar 14, 2025</td>
+                                        <td>Alice Johnson</td>
+                                        <td><span class="status-badge new">New</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Review Documents">
+                                                    <i class="fas fa-file-alt"></i>
+                                                </button>
+                                                <button class="icon-btn approve" title="Approve">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="icon-btn reject" title="Reject">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Global Learners Institute</td>
+                                        <td>Mar 12, 2025</td>
+                                        <td>Michael Smith</td>
+                                        <td><span class="status-badge review">Under Review</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Review Documents">
+                                                    <i class="fas fa-file-alt"></i>
+                                                </button>
+                                                <button class="icon-btn approve" title="Approve">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="icon-btn reject" title="Reject">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Bright Future School</td>
+                                        <td>Mar 10, 2025</td>
+                                        <td>Sarah Williams</td>
+                                        <td><span class="status-badge review">Under Review</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn" title="Review Documents">
+                                                    <i class="fas fa-file-alt"></i>
+                                                </button>
+                                                <button class="icon-btn approve" title="Approve">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="icon-btn reject" title="Reject">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn prev disabled">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn page-number active">1</button>
+                            <button class="pagination-btn page-number">2</button>
+                            <button class="pagination-btn next">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Active Schools Tab -->
+                    <div class="tab-content" id="active-schools">
+                        <div class="tab-header">
+                            <h3>Active Schools</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search schools...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-download"></i> Export
+                                </button>
+                            </div>
+                        </div>
+                        <div class="active-schools-grid">
+                            <div class="school-card">
+                                <div class="school-header">
+                                    <h4>Brookside School</h4>
+                                    <span class="status-badge active">Active</span>
+                                </div>
+                                <div class="school-info">
+                                    <div class="info-item">
+                                        <span class="info-label">Students:</span>
+                                        <span class="info-value">450</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Buses:</span>
+                                        <span class="info-value">12</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Subscription:</span>
+                                        <span class="info-value">Premium</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Status:</span>
+                                        <span class="info-value">Good Standing</span>
+                                    </div>
+                                </div>
+                                <div class="school-actions">
+                                    <button class="action-btn view-btn">
+                                        <i class="fas fa-eye"></i> View Details
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-cog"></i> Manage
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="school-card">
+                                <div class="school-header">
+                                    <h4>Highland Academy</h4>
+                                    <span class="status-badge active">Active</span>
+                                </div>
+                                <div class="school-info">
+                                    <div class="info-item">
+                                        <span class="info-label">Students:</span>
+                                        <span class="info-value">320</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Buses:</span>
+                                        <span class="info-value">8</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Subscription:</span>
+                                        <span class="info-value">Standard</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Status:</span>
+                                        <span class="info-value">Good Standing</span>
+                                    </div>
+                                </div>
+                                <div class="school-actions">
+                                    <button class="action-btn view-btn">
+                                        <i class="fas fa-eye"></i> View Details
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-cog"></i> Manage
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="school-card">
+                                <div class="school-header">
+                                    <h4>Victory Preparatory</h4>
+                                    <span class="status-badge active">Active</span>
+                                </div>
+                                <div class="school-info">
+                                    <div class="info-item">
+                                        <span class="info-label">Students:</span>
+                                        <span class="info-value">580</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Buses:</span>
+                                        <span class="info-value">15</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Subscription:</span>
+                                        <span class="info-value">Premium</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Status:</span>
+                                        <span class="info-value warning">Payment Due</span>
+                                    </div>
+                                </div>
+                                <div class="school-actions">
+                                    <button class="action-btn view-btn">
+                                        <i class="fas fa-eye"></i> View Details
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-cog"></i> Manage
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="school-card">
+                                <div class="school-header">
+                                    <h4>Greenfield Elementary</h4>
+                                    <span class="status-badge active">Active</span>
+                                </div>
+                                <div class="school-info">
+                                    <div class="info-item">
+                                        <span class="info-label">Students:</span>
+                                        <span class="info-value">280</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Buses:</span>
+                                        <span class="info-value">6</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Subscription:</span>
+                                        <span class="info-value">Standard</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Status:</span>
+                                        <span class="info-value">Good Standing</span>
+                                    </div>
+                                </div>
+                                <div class="school-actions">
+                                    <button class="action-btn view-btn">
+                                        <i class="fas fa-eye"></i> View Details
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-cog"></i> Manage
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn prev disabled">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn page-number active">1</button>
+                            <button class="pagination-btn page-number">2</button>
+                            <button class="pagination-btn page-number">3</button>
+                            <button class="pagination-btn next">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Account Actions Tab -->
+                    <div class="tab-content" id="account-actions">
+                        <div class="tab-header">
+                            <h3>Account Actions</h3>
+                        </div>
+                        <div class="actions-container">
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <i class="fas fa-pause-circle"></i>
+                                </div>
+                                <h4>Suspend School</h4>
+                                <p>Temporarily suspend a school's access to the platform while maintaining their data
+                                    and settings.</p>
+                                <button class="action-btn">
+                                    <i class="fas fa-arrow-right"></i> Proceed
+                                </button>
+                            </div>
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <i class="fas fa-power-off"></i>
+                                </div>
+                                <h4>Deactivate School</h4>
+                                <p>Deactivate a school account, preserving data for a limited time before permanent
+                                    removal.</p>
+                                <button class="action-btn">
+                                    <i class="fas fa-arrow-right"></i> Proceed
+                                </button>
+                            </div>
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <i class="fas fa-ban"></i>
+                                </div>
+                                <h4>Blacklist School</h4>
+                                <p>Permanently block a school from accessing the platform due to policy violations.</p>
+                                <button class="action-btn">
+                                    <i class="fas fa-arrow-right"></i> Proceed
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resources Tab -->
+                    <div class="tab-content" id="resources">
+                        <div class="tab-header">
+                            <h3>Onboarding Resources</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Add New Resource
+                                </button>
+                            </div>
+                        </div>
+                        <div class="resources-grid">
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-file-pdf"></i>
+                                </div>
+                                <div class="resource-info">
+                                    <h4>Platform Setup Guide</h4>
+                                    <p>Comprehensive guide for schools on setting up and configuring their Safiri
+                                        platform.</p>
+                                    <div class="resource-meta">
+                                        <span><i class="fas fa-clock"></i> Updated: Mar 10, 2025</span>
+                                        <span><i class="fas fa-download"></i> 245 downloads</span>
+                                    </div>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="icon-btn" title="View">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Edit">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Download">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-play-circle"></i>
+                                </div>
+                                <div class="resource-info">
+                                    <h4>Admin Dashboard Tutorial</h4>
+                                    <p>Video tutorial explaining all features of the school admin dashboard.</p>
+                                    <div class="resource-meta">
+                                        <span><i class="fas fa-clock"></i> Updated: Feb 28, 2025</span>
+                                        <span><i class="fas fa-eye"></i> 389 views</span>
+                                    </div>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="icon-btn" title="View">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Edit">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Download">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="resource-info">
+                                    <h4>Best Practices Guide</h4>
+                                    <p>Collection of best practices for optimizing transportation operations.</p>
+                                    <div class="resource-meta">
+                                        <span><i class="fas fa-clock"></i> Updated: Mar 5, 2025</span>
+                                        <span><i class="fas fa-download"></i> 178 downloads</span>
+                                    </div>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="icon-btn" title="View">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Edit">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn" title="Download">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- System Settings Section -->
+            <section class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <i class="fas fa-sliders-h"></i> System Settings
+                    </h2>
+                </div>
+                <div class="panel-content">
+                    <div class="settings-grid">
+                        <div class="settings-card">
+                            <div class="settings-header">
+                                <h3>General Settings</h3>
+                                <button class="icon-btn" title="Edit Settings">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="settings-list">
+                                <div class="settings-item">
+                                    <span class="settings-label">Platform Timezone</span>
+                                    <span class="settings-value">EAT (UTC+3)</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Date Format</span>
+                                    <span class="settings-value">DD/MM/YYYY</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Default Language</span>
+                                    <span class="settings-value">English</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Currency</span>
+                                    <span class="settings-value">KES (Kenyan Shilling)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-header">
+                                <h3>Notification Settings</h3>
+                                <button class="icon-btn" title="Edit Settings">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="settings-list">
+                                <div class="settings-item">
+                                    <span class="settings-label">Email Notifications</span>
+                                    <span class="settings-value status-active">Enabled</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">SMS Notifications</span>
+                                    <span class="settings-value status-active">Enabled</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Push Notifications</span>
+                                    <span class="settings-value status-active">Enabled</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">In-App Alerts</span>
+                                    <span class="settings-value status-active">Enabled</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-header">
+                                <h3>Integration Settings</h3>
+                                <button class="icon-btn" title="Edit Settings">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="settings-list">
+                                <div class="settings-item">
+                                    <span class="settings-label">M-Pesa Integration</span>
+                                    <span class="settings-value status-active">Connected</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">SMS Gateway</span>
+                                    <span class="settings-value status-active">Connected</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Maps API</span>
+                                    <span class="settings-value status-active">Connected</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Email Service</span>
+                                    <span class="settings-value status-active">Connected</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-header">
+                                <h3>Maintenance Settings</h3>
+                                <button class="icon-btn" title="Edit Settings">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="settings-list">
+                                <div class="settings-item">
+                                    <span class="settings-label">Maintenance Mode</span>
+                                    <span class="settings-value status-inactive">Disabled</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Next Scheduled Maintenance</span>
+                                    <span class="settings-value">Mar 20, 2025 (02:00-04:00 EAT)</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">System Version</span>
+                                    <span class="settings-value">v2.4.1</span>
+                                </div>
+                                <div class="settings-item">
+                                    <span class="settings-label">Last Backup</span>
+                                    <span class="settings-value">Mar 15, 2025 (01:30 EAT)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" target="_blank" class="social-icon">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank" class="footer-link">Corporate Website</a>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="platform_administration.js"></script>
+</body>
+
+</html>

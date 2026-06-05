@@ -1,0 +1,35 @@
+flowchart TD
+    A[Start] --> B[Parent/Student Login Page]
+    B --> C{Email Field Input}
+    C --> |Valid Email| D[Password Field Input]
+    C --> |Invalid Email| E[Show Email Error Message]
+    E --> C
+    
+    D --> |Valid Password| F{Account Type Check}
+    D --> |Invalid Password| G[Show Password Error Message]
+    G --> D
+    
+    F --> |Parent Account| H[Parent Dashboard]
+    F --> |Student Account| I[Student Dashboard with Limited Access]
+    
+    J[Forgot Password] --- B
+    J --> K[Password Reset Email]
+    K --> L[Set New Password]
+    L --> B
+    
+    subgraph "Security Features"
+    M[Two-Factor Authentication]
+    N[Biometric Login Option]
+    O[Account Lockout After Failed Attempts]
+    end
+    
+    subgraph "Alternative Login Methods"
+    P[Temporary Credentials]
+    Q[School-Generated Login]
+    end
+    
+    F -.-> M
+    D -.-> N
+    G -.-> O
+    B -.-> P
+    B -.-> Q

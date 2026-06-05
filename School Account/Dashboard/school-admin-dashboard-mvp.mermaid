@@ -1,0 +1,88 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    
+    B --> C[Account Administration]
+    C --> C1[School Profile Management]
+    C1 --> C1a[Update School Details]
+    C1 --> C1b[Configure Transport Services]
+    C1 --> C1c[Set Payment Preferences]
+    C --> C2[User Management]
+    C2 --> C2a[Add Sub-Admins]
+    C2 --> C2b[Assign Roles & Permissions]
+    
+    B --> D[Student Management]
+    D --> D1[Add Students]
+    D1 --> D1a[Manual Entry]
+    D1 --> D1b[Bulk Import]
+    D --> D2[Student Approval]
+    D2 --> D2a[Review Parent Requests]
+    D2 --> D2b[Approve/Reject Links]
+    D --> D4[Attendance Tracking]
+    
+    B --> E[Driver Management]
+    E --> E1[Add Drivers]
+    E --> E2[Manage Driver Details]
+    E --> E3[Driver Performance]
+    E3 --> E3a[View Trip History]
+    
+    B --> F[Vehicle & Route Management]
+    F --> F1[Register Vehicles]
+    F --> F2[Route Configuration]
+    F2 --> F2a[Set Pickup Points]
+    F2 --> F2b[Define Schedules]
+    F --> F3[Vehicle Assignment]
+    
+    B --> G[Transport Fee Management]
+    G --> G1[Set Transport Pricing]
+    G1 --> G1a[Standard Pricing]
+    G --> G2[Payment Collection]
+    G2 --> G2a[Platform Payments]
+    G2 --> G2b[External Payments]
+    G --> G3[Invoice Management]
+    
+    B --> H[Financial Reporting]
+    H --> H1[Transaction History]
+    H --> H2[Outstanding Balances]
+    
+    B --> I[Transport Tracking]
+    I --> I1[Live GPS Monitoring]
+    I --> I2[Arrival/Departure Logs]
+    I --> I4[Emergency Alerts]
+    
+    B --> J[Communication Center]
+    J --> J1[Message Parents]
+    J --> J2[Message Drivers]
+    J --> J3[Create Group Chats]
+    
+    B --> K[Safety & Security]
+    K --> K1[Check-in/Check-out System]
+    K --> K2[Unauthorized Pickup Alerts]
+    
+    B --> M[Support & Help]
+    M --> M1[Live Chat with Support]
+    M --> M2[Submit Support Tickets]
+    
+    subgraph "Key MVP Features"
+        C1a
+        C1b
+        C1c
+        D1a
+        D1b
+        D2a
+        D2b
+        E1
+        F2a
+        F2b
+        F3
+        G1a
+        G2a
+        G2b
+        G3
+        I1
+        J1
+        J2
+        K1
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class C1a,C1b,C1c,D1a,D1b,D2a,D2b,E1,F2a,F2b,F3,G1a,G2a,G2b,G3,I1,J1,J2,K1 mvpFeature;

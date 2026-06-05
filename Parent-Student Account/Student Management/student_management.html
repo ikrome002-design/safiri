@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management - Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="student_management.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo-container">
+            <a
+                href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                    alt="Safiri by Citrus Logo" class="logo">
+            </a>
+        </div>
+
+        <div class="header-right">
+            <!-- Notification Icon -->
+            <div class="notification-icon" id="notificationIcon">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+
+            <!-- User Profile -->
+            <div class="user-profile" id="userProfile">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                    alt="User Profile" class="profile-image">
+                <span class="profile-name">John Doe</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notification Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="notifications-header">
+            <h3>Notifications</h3>
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Notifications/notifications.html"
+                class="view-all">View All</a>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="notification-content">
+                    <p>James Doe's school linking request has been approved by Nairobi International School.</p>
+                    <span class="notification-time">Just Now</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Emily Doe's transport schedule has been updated for tomorrow.</p>
+                    <span class="notification-time">2 hours ago</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p>Reminder: Complete Emily's medical information to ensure proper care.</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p>New guardian "Sarah Johnson" has been added to your children's profiles.</p>
+                    <span class="notification-time">3 days ago</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Popup -->
+    <div class="profile-popup" id="profilePopup">
+        <div class="profile-popup-header">
+            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                alt="User Profile" class="popup-profile-image">
+            <div>
+                <h3>John Doe</h3>
+                <p>john.doe@example.com</p>
+            </div>
+        </div>
+        <ul class="profile-popup-menu">
+            <li>
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html#profile-section">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+            </li>
+            <li>
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html#preferences-section">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </li>
+            <li>
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html#account-history-section">
+                    <i class="fas fa-history"></i>
+                    <span>Activity History</span>
+                </a>
+            </li>
+            <li>
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Support & Help/support_&_help.html">
+                    <i class="fas fa-question-circle"></i>
+                    <span>Help or Support</span>
+                </a>
+            </li>
+            <li>
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Landing Page/landing_page.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Dashboard/parent_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Account Management/account_management.html">
+                            <i class="fas fa-user-cog"></i>
+                            <span>Account Management</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Student Management/student_management.html">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Student Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Subscription/transport_subscription.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Transport Subscription</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Payments & Billing/payments_&_billing.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Payments & Billing</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Transport Tracking/transport_tracking.html">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Transport Tracking</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Attendance Management/attendance_management.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Attendance Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Communication Center/communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Ride Verification/ride_verification.html">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ride Verification</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Reports & Analytics/reports_&_analytics.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Reports & Analytics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Language & Accessibility/language_&_accessibility.html">
+                            <i class="fas fa-globe"></i>
+                            <span>Language & Accessibility</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Parent-Student Account/Support & Help/support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Student Management</h1>
+                <p class="date-time" id="currentDateTime">Thursday, March 13, 2025 | 10:30 AM</p>
+            </div>
+
+            <!-- Student Management Tabs -->
+            <div class="student-tabs">
+                <div class="tab active" data-tab="student-list">Student List</div>
+                <div class="tab" data-tab="add-student">Add New Student</div>
+                <div class="tab" data-tab="link-student">Link Student to School</div>
+                <div class="tab" data-tab="guardians">Authorized Guardians</div>
+                <div class="tab" data-tab="transport">Transport Schedule</div>
+                <div class="tab" data-tab="attendance">Student Attendance</div>
+                <div class="tab" data-tab="security">Student Security</div>
+            </div>
+
+            <!-- Student List Section -->
+            <section id="student-list-section" class="tab-content active">
+                <div class="section-header">
+                    <h2>Manage Multiple Students</h2>
+                    <p>View and manage all your registered students in one place</p>
+                </div>
+
+                <div class="student-tools">
+                    <div class="student-search">
+                        <input type="text" placeholder="Search students..." id="studentSearch">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="student-filters">
+                        <select id="schoolFilter">
+                            <option value="">Filter by School</option>
+                            <option value="nairobi-international">Nairobi International School</option>
+                            <option value="aga-khan">Aga Khan Academy</option>
+                            <option value="braeburn">Braeburn School</option>
+                        </select>
+                        <select id="gradeFilter">
+                            <option value="">Filter by Grade</option>
+                            <option value="pre-school">Pre-School</option>
+                            <option value="1-3">Grade 1-3</option>
+                            <option value="4-6">Grade 4-6</option>
+                            <option value="7-8">Grade 7-8</option>
+                            <option value="9-12">Grade 9-12</option>
+                        </select>
+                    </div>
+                    <div class="bulk-actions">
+                        <button class="btn btn-secondary dropdown-toggle" id="bulkActionsBtn">
+                            <i class="fas fa-cog"></i> Bulk Actions
+                        </button>
+                        <div class="dropdown-menu" id="bulkActionsMenu">
+                            <a href="#" class="bulk-action" data-action="mark-absent">Mark Selected Absent</a>
+                            <a href="#" class="bulk-action" data-action="update-profiles">Update Selected Profiles</a>
+                            <a href="#" class="bulk-action" data-action="export-data">Export Selected Data</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="students-grid">
+                    <div class="student-card active">
+                        <div class="student-card-header">
+                            <div class="student-selection">
+                                <input type="checkbox" class="student-checkbox" id="student1">
+                                <label for="student1" class="checkbox-label"></label>
+                            </div>
+                            <div class="student-actions">
+                                <button class="btn-icon set-active" title="Currently Active" data-id="1">
+                                    <i class="fas fa-star"></i>
+                                </button>
+                                <button class="btn-icon edit-student" title="Edit Student" data-id="1">
+                                    <i class="fas fa-pencil-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="student-card-content">
+                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png"
+                                alt="Student Photo" class="student-photo">
+                            <h3>James Doe</h3>
+                            <p class="student-grade">Grade 7</p>
+                            <div class="student-details">
+                                <div class="detail-item">
+                                    <span class="label">School</span>
+                                    <span class="value">Nairobi International School</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Student ID</span>
+                                    <span class="value">NIS7845</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Transport Route</span>
+                                    <span class="value">Westlands - Morning & Evening</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Attendance</span>
+                                    <span class="value attendance-good">98% Present</span>
+                                </div>
+                            </div>
+                            <div class="quick-actions">
+                                <button class="btn btn-outline btn-sm view-profile-btn" data-id="1">
+                                    <i class="fas fa-eye"></i> View Profile
+                                </button>
+                                <button class="btn btn-outline btn-sm mark-absent-btn" data-id="1">
+                                    <i class="fas fa-calendar-times"></i> Mark Absent
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <div class="student-card-header">
+                            <div class="student-selection">
+                                <input type="checkbox" class="student-checkbox" id="student2">
+                                <label for="student2" class="checkbox-label"></label>
+                            </div>
+                            <div class="student-actions">
+                                <button class="btn-icon set-active-btn" title="Set as Active" data-id="2">
+                                    <i class="far fa-star"></i>
+                                </button>
+                                <button class="btn-icon edit-student" title="Edit Student" data-id="2">
+                                    <i class="fas fa-pencil-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="student-card-content">
+                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png"
+                                alt="Student Photo" class="student-photo">
+                            <h3>Emily Doe</h3>
+                            <p class="student-grade">Grade 4</p>
+                            <div class="student-details">
+                                <div class="detail-item">
+                                    <span class="label">School</span>
+                                    <span class="value">Nairobi International School</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Student ID</span>
+                                    <span class="value">NIS5632</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Transport Route</span>
+                                    <span class="value">Westlands - Morning & Evening</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Attendance</span>
+                                    <span class="value attendance-warning">92% Present</span>
+                                </div>
+                            </div>
+                            <div class="quick-actions">
+                                <button class="btn btn-outline btn-sm view-profile-btn" data-id="2">
+                                    <i class="fas fa-eye"></i> View Profile
+                                </button>
+                                <button class="btn btn-outline btn-sm mark-absent-btn" data-id="2">
+                                    <i class="fas fa-calendar-times"></i> Mark Absent
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="student-card pending">
+                        <div class="student-card-header">
+                            <div class="student-selection">
+                                <input type="checkbox" class="student-checkbox" id="student3">
+                                <label for="student3" class="checkbox-label"></label>
+                            </div>
+                            <div class="student-actions">
+                                <button class="btn-icon set-active-btn" title="Set as Active" data-id="3">
+                                    <i class="far fa-star"></i>
+                                </button>
+                                <button class="btn-icon edit-student" title="Edit Student" data-id="3">
+                                    <i class="fas fa-pencil-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="student-card-content">
+                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png"
+                                alt="Student Photo" class="student-photo">
+                            <h3>Thomas Doe</h3>
+                            <p class="student-grade">Grade 1</p>
+                            <div class="student-details">
+                                <div class="detail-item">
+                                    <span class="label">School</span>
+                                    <span class="value">Aga Khan Academy</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Student ID</span>
+                                    <span class="value">AKA1234</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Transport Route</span>
+                                    <span class="value">Not Assigned</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Status</span>
+                                    <span class="value status-pending">School Linking Pending</span>
+                                </div>
+                            </div>
+                            <div class="quick-actions">
+                                <button class="btn btn-outline btn-sm view-profile-btn" data-id="3">
+                                    <i class="fas fa-eye"></i> View Profile
+                                </button>
+                                <button class="btn btn-outline btn-sm view-linking-status-btn" data-id="3">
+                                    <i class="fas fa-link"></i> View Linking Status
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="add-student-card">
+                        <div class="add-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <h3>Add New Student</h3>
+                        <p>Register a new student to your account</p>
+                        <button class="btn btn-primary add-student-btn">Add Student</button>
+                    </div>
+                </div>
+
+                <div class="schedule-comparison-section">
+                    <div class="section-header">
+                        <h3>Compare Student Schedules</h3>
+                        <p>View and compare transport schedules for all your children</p>
+                    </div>
+                    <div class="schedule-comparison-content">
+                        <div class="student-selector">
+                            <p>Select students to compare:</p>
+                            <div class="student-checkbox-group">
+                                <div class="student-checkbox-item">
+                                    <input type="checkbox" id="compareStudent1" class="compare-student-checkbox"
+                                        checked>
+                                    <label for="compareStudent1">James Doe</label>
+                                </div>
+                                <div class="student-checkbox-item">
+                                    <input type="checkbox" id="compareStudent2" class="compare-student-checkbox"
+                                        checked>
+                                    <label for="compareStudent2">Emily Doe</label>
+                                </div>
+                                <div class="student-checkbox-item">
+                                    <input type="checkbox" id="compareStudent3" class="compare-student-checkbox"
+                                        disabled>
+                                    <label for="compareStudent3">Thomas Doe (No Schedule)</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule-table-container">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>Monday</th>
+                                        <th>Tuesday</th>
+                                        <th>Wednesday</th>
+                                        <th>Thursday</th>
+                                        <th>Friday</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="schedule-student">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-64.png"
+                                                    alt="James Doe" class="schedule-student-photo">
+                                                <span>James Doe</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">4:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">4:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">4:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">4:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:00 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="schedule-student">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-64.png"
+                                                    alt="Emily Doe" class="schedule-student-photo">
+                                                <span>Emily Doe</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:30 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="schedule-pickup">
+                                                <span class="schedule-time">7:15 AM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                            <div class="schedule-dropoff">
+                                                <span class="schedule-time">3:00 PM</span>
+                                                <span class="schedule-route">Westlands Route</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Add New Student Section -->
+            <section id="add-student-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Add New Student</h2>
+                    <p>Register a new student to your account</p>
+                </div>
+
+                <div class="add-student-form-container">
+                    <div class="form-progress">
+                        <div class="progress-step active" data-step="personal">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Personal Details</div>
+                        </div>
+                        <div class="progress-step" data-step="education">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Educational Information</div>
+                        </div>
+                        <div class="progress-step" data-step="medical">
+                            <div class="step-number">3</div>
+                            <div class="step-label">Medical Information</div>
+                        </div>
+                        <div class="progress-step" data-step="transport">
+                            <div class="step-number">4</div>
+                            <div class="step-label">Transport Requirements</div>
+                        </div>
+                    </div>
+
+                    <form id="addStudentForm" class="add-student-form">
+                        <!-- Personal Details Step -->
+                        <div class="form-step active" id="personal-step">
+                            <h3>Personal Details</h3>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="firstName">First Name <span class="required">*</span></label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name <span class="required">*</span></label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="gender">Gender <span class="required">*</span></label>
+                                    <select id="gender" name="gender" required>
+                                        <option value="">Select Gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                        <option value="prefer-not">Prefer not to say</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dateOfBirth">Date of Birth <span class="required">*</span></label>
+                                    <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nationality">Nationality</label>
+                                    <input type="text" id="nationality" name="nationality">
+                                </div>
+                                <div class="form-group">
+                                    <label for="idNumber">ID Number / Passport</label>
+                                    <input type="text" id="idNumber" name="idNumber">
+                                </div>
+                                <div class="form-group">
+                                    <label for="language">Primary Language</label>
+                                    <input type="text" id="language" name="language">
+                                </div>
+                                <div class="form-group">
+                                    <label for="residentialAddress">Residential Address <span
+                                            class="required">*</span></label>
+                                    <textarea id="residentialAddress" name="residentialAddress" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="studentPhoto">Student Photo</label>
+                                <div class="file-upload">
+                                    <input type="file" id="studentPhoto" name="studentPhoto" accept="image/*">
+                                    <label for="studentPhoto" class="file-upload-label">
+                                        <i class="fas fa-upload"></i> Choose File
+                                    </label>
+                                    <span class="file-name">No file chosen</span>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-primary next-step" data-next="education">Next:
+                                    Educational Information</button>
+                            </div>
+                        </div>
+
+                        <!-- Educational Information Step -->
+                        <div class="form-step" id="education-step">
+                            <h3>Educational Information</h3>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="schoolName">School Name <span class="required">*</span></label>
+                                    <select id="schoolName" name="schoolName" required>
+                                        <option value="">Select School</option>
+                                        <option value="nairobi-international">Nairobi International School</option>
+                                        <option value="aga-khan">Aga Khan Academy</option>
+                                        <option value="braeburn">Braeburn School</option>
+                                        <option value="other">Other (Specify)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group" id="otherSchoolGroup" style="display: none;">
+                                    <label for="otherSchool">Specify School <span class="required">*</span></label>
+                                    <input type="text" id="otherSchool" name="otherSchool">
+                                </div>
+                                <div class="form-group">
+                                    <label for="gradeLevel">Grade/Class Level <span class="required">*</span></label>
+                                    <select id="gradeLevel" name="gradeLevel" required>
+                                        <option value="">Select Grade Level</option>
+                                        <option value="pre-school">Pre-School</option>
+                                        <option value="kindergarten">Kindergarten</option>
+                                        <option value="grade-1">Grade 1</option>
+                                        <option value="grade-2">Grade 2</option>
+                                        <option value="grade-3">Grade 3</option>
+                                        <option value="grade-4">Grade 4</option>
+                                        <option value="grade-5">Grade 5</option>
+                                        <option value="grade-6">Grade 6</option>
+                                        <option value="grade-7">Grade 7</option>
+                                        <option value="grade-8">Grade 8</option>
+                                        <option value="grade-9">Grade 9</option>
+                                        <option value="grade-10">Grade 10</option>
+                                        <option value="grade-11">Grade 11</option>
+                                        <option value="grade-12">Grade 12</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="studentId">Student ID (if available)</label>
+                                    <input type="text" id="studentId" name="studentId">
+                                </div>
+                                <div class="form-group">
+                                    <label for="schoolAddress">School Address</label>
+                                    <textarea id="schoolAddress" name="schoolAddress"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="homeroom">Homeroom Teacher</label>
+                                    <input type="text" id="homeroom" name="homeroom">
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline prev-step" data-prev="personal">Previous:
+                                    Personal Details</button>
+                                <button type="button" class="btn btn-primary next-step" data-next="medical">Next:
+                                    Medical Information</button>
+                            </div>
+                        </div>
+
+                        <!-- Medical Information Step -->
+                        <div class="form-step" id="medical-step">
+                            <h3>Medical Information</h3>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="bloodType">Blood Type</label>
+                                    <select id="bloodType" name="bloodType">
+                                        <option value="">Select Blood Type</option>
+                                        <option value="A+">A+</option>
+                                        <option value="A-">A-</option>
+                                        <option value="B+">B+</option>
+                                        <option value="B-">B-</option>
+                                        <option value="AB+">AB+</option>
+                                        <option value="AB-">AB-</option>
+                                        <option value="O+">O+</option>
+                                        <option value="O-">O-</option>
+                                        <option value="unknown">Unknown</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="allergies">Allergies</label>
+                                    <textarea id="allergies" name="allergies"
+                                        placeholder="List any allergies your child has"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="medications">Current Medications</label>
+                                    <textarea id="medications" name="medications"
+                                        placeholder="List any medications your child takes regularly"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="conditions">Medical Conditions</label>
+                                    <textarea id="conditions" name="conditions"
+                                        placeholder="List any medical conditions your child has"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Emergency Contacts</label>
+                                <div class="emergency-contacts" id="emergencyContacts">
+                                    <div class="emergency-contact">
+                                        <div class="contact-header">
+                                            <h4>Primary Emergency Contact</h4>
+                                        </div>
+                                        <div class="contact-body">
+                                            <div class="form-grid">
+                                                <div class="form-group">
+                                                    <label for="emergencyName1">Name <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="emergencyName1" name="emergencyName1"
+                                                        required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="emergencyRelation1">Relationship <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="emergencyRelation1" name="emergencyRelation1"
+                                                        required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="emergencyPhone1">Phone Number <span
+                                                            class="required">*</span></label>
+                                                    <input type="tel" id="emergencyPhone1" name="emergencyPhone1"
+                                                        required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="emergencyAlt1">Alternative Phone</label>
+                                                    <input type="tel" id="emergencyAlt1" name="emergencyAlt1">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-outline add-emergency-contact">
+                                    <i class="fas fa-plus"></i> Add Another Emergency Contact
+                                </button>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline prev-step" data-prev="education">Previous:
+                                    Educational Information</button>
+                                <button type="button" class="btn btn-primary next-step" data-next="transport">Next:
+                                    Transport Requirements</button>
+                            </div>
+                        </div>
+
+                        <!-- Transport Requirements Step -->
+                        <div class="form-step" id="transport-step">
+                            <h3>Transport Requirements</h3>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="pickupAddress">Pickup Address <span class="required">*</span></label>
+                                    <textarea id="pickupAddress" name="pickupAddress" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dropoffAddress">Drop-off Address <span class="required">*</span></label>
+                                    <textarea id="dropoffAddress" name="dropoffAddress" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pickupTime">Preferred Pickup Time</label>
+                                    <input type="time" id="pickupTime" name="pickupTime">
+                                </div>
+                                <div class="form-group">
+                                    <label for="dropoffTime">Preferred Drop-off Time</label>
+                                    <input type="time" id="dropoffTime" name="dropoffTime">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Transport Schedule</label>
+                                <div class="schedule-checkboxes">
+                                    <div class="checkbox-row">
+                                        <div class="checkbox-header">Day</div>
+                                        <div class="checkbox-header">Morning Pickup</div>
+                                        <div class="checkbox-header">Afternoon Drop-off</div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Monday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="mondayPickup" name="mondayPickup" checked>
+                                            <label for="mondayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="mondayDropoff" name="mondayDropoff" checked>
+                                            <label for="mondayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Tuesday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="tuesdayPickup" name="tuesdayPickup" checked>
+                                            <label for="tuesdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="tuesdayDropoff" name="tuesdayDropoff" checked>
+                                            <label for="tuesdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Wednesday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="wednesdayPickup" name="wednesdayPickup" checked>
+                                            <label for="wednesdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="wednesdayDropoff" name="wednesdayDropoff"
+                                                checked>
+                                            <label for="wednesdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Thursday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="thursdayPickup" name="thursdayPickup" checked>
+                                            <label for="thursdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="thursdayDropoff" name="thursdayDropoff" checked>
+                                            <label for="thursdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Friday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="fridayPickup" name="fridayPickup" checked>
+                                            <label for="fridayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="fridayDropoff" name="fridayDropoff" checked>
+                                            <label for="fridayDropoff"></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="specialInstructions">Special Instructions</label>
+                                <textarea id="specialInstructions" name="specialInstructions"
+                                    placeholder="Any special requirements or information for the transport service"></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline prev-step" data-prev="medical">Previous:
+                                    Medical Information</button>
+                                <button type="submit" class="btn btn-primary">Submit Student Registration</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Link Student to School Section -->
+            <section id="link-student-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Link Student to School</h2>
+                    <p>Connect your student with their school for streamlined transport management</p>
+                </div>
+
+                <div class="link-student-container">
+                    <div class="link-steps">
+                        <div class="link-step">
+                            <div class="step-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="step-content">
+                                <h3>Step 1: Select Student</h3>
+                                <p>Choose which student you want to link to a school</p>
+                            </div>
+                        </div>
+                        <div class="link-step">
+                            <div class="step-icon">
+                                <i class="fas fa-school"></i>
+                            </div>
+                            <div class="step-content">
+                                <h3>Step 2: Select School</h3>
+                                <p>Choose the school your student attends</p>
+                            </div>
+                        </div>
+                        <div class="link-step">
+                            <div class="step-icon">
+                                <i class="fas fa-paper-plane"></i>
+                            </div>
+                            <div class="step-content">
+                                <h3>Step 3: Submit Request</h3>
+                                <p>Submit your linking request for approval</p>
+                            </div>
+                        </div>
+                        <div class="link-step">
+                            <div class="step-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="step-content">
+                                <h3>Step 4: Confirmation</h3>
+                                <p>School confirms the link, and you're ready to go</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="linkStudentForm" class="link-student-form">
+                        <div class="form-group">
+                            <label for="linkStudent">Select Student <span class="required">*</span></label>
+                            <select id="linkStudent" name="linkStudent" required>
+                                <option value="">Select Student</option>
+                                <option value="1">James Doe (Already Linked)</option>
+                                <option value="2">Emily Doe (Already Linked)</option>
+                                <option value="3">Thomas Doe (Pending Link)</option>
+                                <option value="4">Add New Student</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="linkSchool">Select School <span class="required">*</span></label>
+                            <select id="linkSchool" name="linkSchool" required>
+                                <option value="">Select School</option>
+                                <option value="nairobi-international">Nairobi International School</option>
+                                <option value="aga-khan">Aga Khan Academy</option>
+                                <option value="braeburn">Braeburn School</option>
+                                <option value="other">Other (Not in List)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" id="otherLinkSchoolGroup" style="display: none;">
+                            <label for="otherLinkSchool">School Name <span class="required">*</span></label>
+                            <input type="text" id="otherLinkSchool" name="otherLinkSchool">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentIdProof">Student ID or Proof of Enrollment <span
+                                    class="required">*</span></label>
+                            <div class="file-upload">
+                                <input type="file" id="studentIdProof" name="studentIdProof">
+                                <label for="studentIdProof" class="file-upload-label">
+                                    <i class="fas fa-upload"></i> Choose File
+                                </label>
+                                <span class="file-name">No file chosen</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="linkNotes">Additional Notes</label>
+                            <textarea id="linkNotes" name="linkNotes"
+                                placeholder="Any additional information to help with verification"></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Submit Linking Request</button>
+                        </div>
+                    </form>
+
+                    <div class="link-status-container">
+                        <div class="section-header">
+                            <h3>Linking Request Status</h3>
+                            <p>Check the status of your pending school linking requests</p>
+                        </div>
+
+                        <div class="link-status-table-container">
+                            <table class="link-status-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>School</th>
+                                        <th>Submission Date</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Thomas Doe</td>
+                                        <td>Aga Khan Academy</td>
+                                        <td>March 10, 2025</td>
+                                        <td><span class="status-badge pending">Pending</span></td>
+                                        <td>
+                                            <button class="btn-icon view-request" data-id="1">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                            <button class="btn-icon cancel-request" data-id="1">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>James Doe</td>
+                                        <td>Nairobi International School</td>
+                                        <td>January 5, 2025</td>
+                                        <td><span class="status-badge approved">Approved</span></td>
+                                        <td>
+                                            <button class="btn-icon view-request" data-id="2">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Emily Doe</td>
+                                        <td>Nairobi International School</td>
+                                        <td>January 5, 2025</td>
+                                        <td><span class="status-badge approved">Approved</span></td>
+                                        <td>
+                                            <button class="btn-icon view-request" data-id="3">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Authorized Guardians Section -->
+            <section id="guardians-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Authorized Guardians</h2>
+                    <p>Manage guardians who are authorized to pick up and drop off your children</p>
+                </div>
+
+                <div class="guardians-container">
+                    <div class="guardians-grid">
+                        <div class="guardian-card">
+                            <div class="guardian-card-header">
+                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png"
+                                    alt="Guardian Photo" class="guardian-photo">
+                                <div class="guardian-card-actions">
+                                    <button class="btn-icon edit-guardian" data-id="1">
+                                        <i class="fas fa-pencil-alt"></i>
+                                    </button>
+                                    <button class="btn-icon remove-guardian" data-id="1">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="guardian-card-content">
+                                <h3>Sarah Johnson</h3>
+                                <p class="guardian-relation">Aunt</p>
+                                <div class="guardian-details">
+                                    <div class="detail-item">
+                                        <span class="label">Phone</span>
+                                        <span class="value">+254 756 789 012</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Email</span>
+                                        <span class="value">sarah.j@example.com</span>
+                                    </div>
+                                </div>
+                                <div class="guardian-permissions">
+                                    <h4>Permissions</h4>
+                                    <div class="permission-item">
+                                        <i class="fas fa-check permission-check"></i>
+                                        <span>Pickup Authorization</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <i class="fas fa-check permission-check"></i>
+                                        <span>Drop-off Authorization</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <i class="fas fa-check permission-check"></i>
+                                        <span>Emergency Contact</span>
+                                    </div>
+                                </div>
+                                <div class="guardian-students">
+                                    <h4>Authorized For</h4>
+                                    <div class="student-tags">
+                                        <span class="student-tag">James Doe</span>
+                                        <span class="student-tag">Emily Doe</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="guardian-card">
+                            <div class="guardian-card-header">
+                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-80.png"
+                                    alt="Guardian Photo" class="guardian-photo">
+                                <div class="guardian-card-actions">
+                                    <button class="btn-icon edit-guardian" data-id="2">
+                                        <i class="fas fa-pencil-alt"></i>
+                                    </button>
+                                    <button class="btn-icon remove-guardian" data-id="2">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="guardian-card-content">
+                                <h3>David Wanjiku</h3>
+                                <p class="guardian-relation">Grandfather</p>
+                                <div class="guardian-details">
+                                    <div class="detail-item">
+                                        <span class="label">Phone</span>
+                                        <span class="value">+254 767 890 123</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Email</span>
+                                        <span class="value">david.w@example.com</span>
+                                    </div>
+                                </div>
+                                <div class="guardian-permissions">
+                                    <h4>Permissions</h4>
+                                    <div class="permission-item">
+                                        <i class="fas fa-check permission-check"></i>
+                                        <span>Pickup Authorization</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <i class="fas fa-times permission-times"></i>
+                                        <span>Drop-off Authorization</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <i class="fas fa-check permission-check"></i>
+                                        <span>Emergency Contact</span>
+                                    </div>
+                                </div>
+                                <div class="guardian-students">
+                                    <h4>Authorized For</h4>
+                                    <div class="student-tags">
+                                        <span class="student-tag">James Doe</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="add-guardian-card">
+                            <div class="add-icon">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <h3>Add Guardian</h3>
+                            <p>Add a new authorized guardian</p>
+                            <button class="btn btn-primary add-guardian-btn">Add Guardian</button>
+                        </div>
+                    </div>
+
+                    <!-- Add/Edit Guardian Form (Hidden by default) -->
+                    <div class="modal" id="guardianModal">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h3 id="guardianModalTitle">Add New Guardian</h3>
+                                <button class="close-modal" id="closeGuardianModal">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <form id="guardianForm">
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="guardianName">Full Name <span class="required">*</span></label>
+                                        <input type="text" id="guardianName" name="guardianName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="guardianRelation">Relationship <span
+                                                class="required">*</span></label>
+                                        <input type="text" id="guardianRelation" name="guardianRelation" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="guardianPhone">Phone Number <span class="required">*</span></label>
+                                        <input type="tel" id="guardianPhone" name="guardianPhone" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="guardianEmail">Email</label>
+                                        <input type="email" id="guardianEmail" name="guardianEmail">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="guardianAddress">Address</label>
+                                        <textarea id="guardianAddress" name="guardianAddress"></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="guardianPhoto">Guardian Photo</label>
+                                    <div class="file-upload">
+                                        <input type="file" id="guardianPhoto" name="guardianPhoto" accept="image/*">
+                                        <label for="guardianPhoto" class="file-upload-label">
+                                            <i class="fas fa-upload"></i> Choose File
+                                        </label>
+                                        <span class="file-name">No file chosen</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="guardianId">ID Verification</label>
+                                    <div class="file-upload">
+                                        <input type="file" id="guardianId" name="guardianId">
+                                        <label for="guardianId" class="file-upload-label">
+                                            <i class="fas fa-upload"></i> Upload ID Document
+                                        </label>
+                                        <span class="file-name">No file chosen</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Permissions</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="permissionPickup" name="permissionPickup"
+                                                checked>
+                                            <label for="permissionPickup">Pickup Authorization</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="permissionDropoff" name="permissionDropoff"
+                                                checked>
+                                            <label for="permissionDropoff">Drop-off Authorization</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="permissionEmergency" name="permissionEmergency"
+                                                checked>
+                                            <label for="permissionEmergency">Emergency Contact</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Authorized For</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="authorizedJames" name="authorizedJames" checked>
+                                            <label for="authorizedJames">James Doe</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="authorizedEmily" name="authorizedEmily" checked>
+                                            <label for="authorizedEmily">Emily Doe</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="authorizedThomas" name="authorizedThomas">
+                                            <label for="authorizedThomas">Thomas Doe</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary">Save Guardian</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transport Schedule Section -->
+            <section id="transport-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Transport Schedule</h2>
+                    <p>View and manage your children's transport schedule and preferences</p>
+                </div>
+
+                <div class="transport-schedule-container">
+                    <div class="student-selector">
+                        <label for="transportStudent">Select Student</label>
+                        <select id="transportStudent" name="transportStudent">
+                            <option value="1">James Doe</option>
+                            <option value="2">Emily Doe</option>
+                            <option value="3">Thomas Doe (No Schedule Yet)</option>
+                        </select>
+                    </div>
+
+                    <div class="schedule-view" id="scheduleView">
+                        <div class="weekly-schedule">
+                            <div class="day-column">
+                                <div class="day-header">Monday</div>
+                                <div class="schedule-item pickup">
+                                    <div class="schedule-time">7:15 AM</div>
+                                    <div class="schedule-type">Pickup</div>
+                                    <div class="schedule-detail">
+                                        <div>From: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item dropoff">
+                                    <div class="schedule-time">4:30 PM</div>
+                                    <div class="schedule-type">Drop-off</div>
+                                    <div class="schedule-detail">
+                                        <div>To: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="day-column">
+                                <div class="day-header">Tuesday</div>
+                                <div class="schedule-item pickup">
+                                    <div class="schedule-time">7:15 AM</div>
+                                    <div class="schedule-type">Pickup</div>
+                                    <div class="schedule-detail">
+                                        <div>From: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item dropoff">
+                                    <div class="schedule-time">4:30 PM</div>
+                                    <div class="schedule-type">Drop-off</div>
+                                    <div class="schedule-detail">
+                                        <div>To: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="day-column">
+                                <div class="day-header">Wednesday</div>
+                                <div class="schedule-item pickup">
+                                    <div class="schedule-time">7:15 AM</div>
+                                    <div class="schedule-type">Pickup</div>
+                                    <div class="schedule-detail">
+                                        <div>From: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item dropoff">
+                                    <div class="schedule-time">4:30 PM</div>
+                                    <div class="schedule-type">Drop-off</div>
+                                    <div class="schedule-detail">
+                                        <div>To: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="day-column">
+                                <div class="day-header">Thursday</div>
+                                <div class="schedule-item pickup">
+                                    <div class="schedule-time">7:15 AM</div>
+                                    <div class="schedule-type">Pickup</div>
+                                    <div class="schedule-detail">
+                                        <div>From: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item dropoff">
+                                    <div class="schedule-time">4:30 PM</div>
+                                    <div class="schedule-type">Drop-off</div>
+                                    <div class="schedule-detail">
+                                        <div>To: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="day-column">
+                                <div class="day-header">Friday</div>
+                                <div class="schedule-item pickup">
+                                    <div class="schedule-time">7:15 AM</div>
+                                    <div class="schedule-type">Pickup</div>
+                                    <div class="schedule-detail">
+                                        <div>From: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item dropoff">
+                                    <div class="schedule-time">3:00 PM</div>
+                                    <div class="schedule-type">Drop-off</div>
+                                    <div class="schedule-detail">
+                                        <div>To: 123 Mombasa Road</div>
+                                        <div>Route: Westlands Route</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="schedule-actions">
+                            <button class="btn btn-outline edit-preferences-btn">
+                                <i class="fas fa-pencil-alt"></i> Edit Pickup/Drop-off Preferences
+                            </button>
+                            <button class="btn btn-outline request-change-btn">
+                                <i class="fas fa-calendar-alt"></i> Request Schedule Change
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Edit Preferences Form (Hidden by default) -->
+                    <div class="preferences-form" id="preferencesForm" style="display: none;">
+                        <h3>Edit Pickup/Drop-off Preferences</h3>
+                        <form id="transportPreferencesForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="editPickupAddress">Pickup Address <span
+                                            class="required">*</span></label>
+                                    <textarea id="editPickupAddress" name="editPickupAddress"
+                                        required>123 Mombasa Road, Nairobi, Kenya</textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="editDropoffAddress">Drop-off Address <span
+                                            class="required">*</span></label>
+                                    <textarea id="editDropoffAddress" name="editDropoffAddress"
+                                        required>123 Mombasa Road, Nairobi, Kenya</textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="editPickupTime">Preferred Pickup Time</label>
+                                    <input type="time" id="editPickupTime" name="editPickupTime" value="07:15">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editDropoffTime">Preferred Drop-off Time</label>
+                                    <input type="time" id="editDropoffTime" name="editDropoffTime" value="16:30">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Transport Schedule</label>
+                                <div class="schedule-checkboxes">
+                                    <div class="checkbox-row">
+                                        <div class="checkbox-header">Day</div>
+                                        <div class="checkbox-header">Morning Pickup</div>
+                                        <div class="checkbox-header">Afternoon Drop-off</div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Monday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editMondayPickup" name="editMondayPickup"
+                                                checked>
+                                            <label for="editMondayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editMondayDropoff" name="editMondayDropoff"
+                                                checked>
+                                            <label for="editMondayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Tuesday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editTuesdayPickup" name="editTuesdayPickup"
+                                                checked>
+                                            <label for="editTuesdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editTuesdayDropoff" name="editTuesdayDropoff"
+                                                checked>
+                                            <label for="editTuesdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Wednesday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editWednesdayPickup" name="editWednesdayPickup"
+                                                checked>
+                                            <label for="editWednesdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editWednesdayDropoff" name="editWednesdayDropoff"
+                                                checked>
+                                            <label for="editWednesdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Thursday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editThursdayPickup" name="editThursdayPickup"
+                                                checked>
+                                            <label for="editThursdayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editThursdayDropoff" name="editThursdayDropoff"
+                                                checked>
+                                            <label for="editThursdayDropoff"></label>
+                                        </div>
+                                    </div>
+                                    <div class="checkbox-row">
+                                        <div class="day-label">Friday</div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editFridayPickup" name="editFridayPickup"
+                                                checked>
+                                            <label for="editFridayPickup"></label>
+                                        </div>
+                                        <div class="checkbox-cell">
+                                            <input type="checkbox" id="editFridayDropoff" name="editFridayDropoff"
+                                                checked>
+                                            <label for="editFridayDropoff"></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="editSpecialInstructions">Special Instructions</label>
+                                <textarea id="editSpecialInstructions"
+                                    name="editSpecialInstructions">Please wait at the gate for pickup and drop-off.</textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline cancel-preferences-btn">Cancel</button>
+                                <button type="submit" class="btn btn-primary">Save Preferences</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Student Attendance Section -->
+            <section id="attendance-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Student Attendance</h2>
+                    <p>Manage attendance and view history for your students</p>
+                </div>
+
+                <div class="attendance-container">
+                    <div class="mark-absent-form">
+                        <h3>Mark Student Absent</h3>
+                        <form id="markAbsentForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="absentStudent">Select Student <span class="required">*</span></label>
+                                    <select id="absentStudent" name="absentStudent" required>
+                                        <option value="">Select Student</option>
+                                        <option value="1">James Doe</option>
+                                        <option value="2">Emily Doe</option>
+                                        <option value="3">Thomas Doe</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="absentDate">Absent Date <span class="required">*</span></label>
+                                    <input type="date" id="absentDate" name="absentDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Absent For <span class="required">*</span></label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="absentMorning" name="absentMorning">
+                                            <label for="absentMorning">Morning Pickup</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="absentAfternoon" name="absentAfternoon">
+                                            <label for="absentAfternoon">Afternoon Drop-off</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="absentFullDay" name="absentFullDay" checked>
+                                            <label for="absentFullDay">Full Day (Both)</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="absentReason">Reason for Absence</label>
+                                    <textarea id="absentReason" name="absentReason"
+                                        placeholder="Optional reason for absence"></textarea>
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Mark Absent</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="attendance-history">
+                        <h3>Attendance History</h3>
+
+                        <div class="attendance-filters">
+                            <div class="filter-group">
+                                <label for="historyStudent">Student</label>
+                                <select id="historyStudent" name="historyStudent">
+                                    <option value="all">All Students</option>
+                                    <option value="1">James Doe</option>
+                                    <option value="2">Emily Doe</option>
+                                    <option value="3">Thomas Doe</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label for="historyMonth">Month</label>
+                                <select id="historyMonth" name="historyMonth">
+                                    <option value="3">March 2025</option>
+                                    <option value="2">February 2025</option>
+                                    <option value="1">January 2025</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label for="historyType">Type</label>
+                                <select id="historyType" name="historyType">
+                                    <option value="all">All Types</option>
+                                    <option value="present">Present</option>
+                                    <option value="absent">Absent</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="attendance-records">
+                            <table class="attendance-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Student</th>
+                                        <th>Morning Pickup</th>
+                                        <th>Afternoon Drop-off</th>
+                                        <th>Reason</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>March 12, 2025</td>
+                                        <td>James Doe</td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>March 11, 2025</td>
+                                        <td>James Doe</td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>March 10, 2025</td>
+                                        <td>James Doe</td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>March 12, 2025</td>
+                                        <td>Emily Doe</td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>March 11, 2025</td>
+                                        <td>Emily Doe</td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td><span class="attendance-present">Present</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>March 10, 2025</td>
+                                        <td>Emily Doe</td>
+                                        <td><span class="attendance-absent">Absent</span></td>
+                                        <td><span class="attendance-absent">Absent</span></td>
+                                        <td>Doctor's appointment</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Student Security Section -->
+            <section id="security-section" class="tab-content">
+                <div class="section-header">
+                    <h2>Student Security</h2>
+                    <p>Manage security features for student pickup and drop-off</p>
+                </div>
+
+                <div class="security-container">
+                    <div class="security-cards-grid">
+                        <div class="security-card">
+                            <div class="security-card-header">
+                                <h3>QR/PIN Management</h3>
+                                <i class="fas fa-qrcode security-icon"></i>
+                            </div>
+                            <div class="security-card-content">
+                                <p class="security-description">Manage QR codes and PINs for secure student verification
+                                    during pickup and drop-off.</p>
+
+                                <div class="student-selector">
+                                    <label for="securityStudent">Select Student</label>
+                                    <select id="securityStudent" name="securityStudent">
+                                        <option value="1">James Doe</option>
+                                        <option value="2">Emily Doe</option>
+                                        <option value="3">Thomas Doe</option>
+                                    </select>
+                                </div>
+
+                                <div class="qr-display">
+                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Website Images\safiri-512.png"
+                                        alt="QR Code" class="qr-code">
+                                    <div class="qr-info">
+                                        <p><strong>Student ID:</strong> NIS7845</p>
+                                        <p><strong>Verification PIN:</strong> 1234</p>
+                                        <p class="qr-expiry">QR Code expires in 24 hours</p>
+                                    </div>
+                                </div>
+
+                                <div class="security-actions">
+                                    <button class="btn btn-primary generate-qr-btn">
+                                        <i class="fas fa-sync-alt"></i> Generate New QR Code
+                                    </button>
+                                    <button class="btn btn-outline reset-pin-btn">
+                                        <i class="fas fa-key"></i> Reset PIN
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="security-card">
+                            <div class="security-card-header">
+                                <h3>Security Logs</h3>
+                                <i class="fas fa-shield-alt security-icon"></i>
+                            </div>
+                            <div class="security-card-content">
+                                <p class="security-description">View recent security events for your children.</p>
+
+                                <div class="security-logs">
+                                    <div class="security-log-item">
+                                        <div class="log-icon pickup-icon">
+                                            <i class="fas fa-sign-in-alt"></i>
+                                        </div>
+                                        <div class="log-details">
+                                            <div class="log-header">
+                                                <h4>James Doe - Picked Up</h4>
+                                                <span class="log-time">Today, 4:35 PM</span>
+                                            </div>
+                                            <p>Picked up by: Sarah Johnson (Authorized Guardian)</p>
+                                            <p>Verification Method: QR Code</p>
+                                        </div>
+                                    </div>
+                                    <div class="security-log-item">
+                                        <div class="log-icon dropoff-icon">
+                                            <i class="fas fa-sign-out-alt"></i>
+                                        </div>
+                                        <div class="log-details">
+                                            <div class="log-header">
+                                                <h4>James Doe - Dropped Off</h4>
+                                                <span class="log-time">Today, 7:20 AM</span>
+                                            </div>
+                                            <p>School: Nairobi International School</p>
+                                            <p>Verification Method: School Staff</p>
+                                        </div>
+                                    </div>
+                                    <div class="security-log-item">
+                                        <div class="log-icon pickup-icon">
+                                            <i class="fas fa-sign-in-alt"></i>
+                                        </div>
+                                        <div class="log-details">
+                                            <div class="log-header">
+                                                <h4>Emily Doe - Picked Up</h4>
+                                                <span class="log-time">Today, 3:42 PM</span>
+                                            </div>
+                                            <p>Picked up by: John Doe (Parent)</p>
+                                            <p>Verification Method: PIN</p>
+                                        </div>
+                                    </div>
+                                    <div class="security-log-item">
+                                        <div class="log-icon dropoff-icon">
+                                            <i class="fas fa-sign-out-alt"></i>
+                                        </div>
+                                        <div class="log-details">
+                                            <div class="log-header">
+                                                <h4>Emily Doe - Dropped Off</h4>
+                                                <span class="log-time">Today, 7:20 AM</span>
+                                            </div>
+                                            <p>School: Nairobi International School</p>
+                                            <p>Verification Method: School Staff</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="security-actions">
+                                    <button class="btn btn-outline view-all-logs-btn">
+                                        <i class="fas fa-history"></i> View All Security Logs
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="security-card">
+                            <div class="security-card-header">
+                                <h3>Security Notifications</h3>
+                                <i class="fas fa-bell security-icon"></i>
+                            </div>
+                            <div class="security-card-content">
+                                <p class="security-description">Manage real-time notifications for student pickup and
+                                    drop-off.</p>
+
+                                <div class="notification-preferences">
+                                    <div class="notification-option">
+                                        <div class="option-info">
+                                            <h4>Pickup Notifications</h4>
+                                            <p>Receive a notification when your child is picked up from school</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-option">
+                                        <div class="option-info">
+                                            <h4>Drop-off Notifications</h4>
+                                            <p>Receive a notification when your child is dropped off at school</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-option">
+                                        <div class="option-info">
+                                            <h4>Security Alert Notifications</h4>
+                                            <p>Receive notifications for unauthorized pickup attempts or security
+                                                concerns</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-option">
+                                        <div class="option-info">
+                                            <h4>Guardian Updates</h4>
+                                            <p>Receive notifications when authorized guardians pick up your child</p>
+                                        </div>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="notification-channels">
+                                    <h4>Notification Channels</h4>
+                                    <div class="channel-options">
+                                        <div class="channel-option">
+                                            <input type="checkbox" id="channelEmail" checked>
+                                            <label for="channelEmail">Email</label>
+                                        </div>
+                                        <div class="channel-option">
+                                            <input type="checkbox" id="channelSMS" checked>
+                                            <label for="channelSMS">SMS</label>
+                                        </div>
+                                        <div class="channel-option">
+                                            <input type="checkbox" id="channelPush" checked>
+                                            <label for="channelPush">Push Notification</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"
+                    rel="noopener noreferrer">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank" rel="noopener noreferrer">
+                    citruslabs.co.ke
+                </a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="student_management.js"></script>
+</body>
+
+</html>

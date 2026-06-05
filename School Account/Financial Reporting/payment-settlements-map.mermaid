@@ -1,0 +1,173 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> H[Financial Reporting]
+    
+    %% Transaction History Section
+    H --> H1[Transaction History]
+    H1 --> H1a[View All Transactions]
+    H1a --> H1a1[Platform Payments]
+    H1a --> H1a2[External Payments]
+    
+    H1 --> H1b[Filter Transactions]
+    H1b --> H1b1[By Date Range]
+    H1b --> H1b2[By Payment Method]
+    H1b --> H1b3[By Parent/Student]
+    
+    H1 --> H1c[Transaction Details]
+    H1c --> H1c1[Payment Information]
+    H1c --> H1c2[Service Fee Breakdown]
+    H1c --> H1c3[SMS Billing]
+    
+    %% Outstanding Balances Section
+    H --> H2[Outstanding Balances]
+    H2 --> H2a[View Due Payments]
+    H2a --> H2a1[Overdue Payments]
+    H2a --> H2a2[Upcoming Payments]
+    
+    H2 --> H2b[Parent Payment Status]
+    H2b --> H2b1[Fully Paid]
+    H2b --> H2b2[Partially Paid]
+    H2b --> H2b3[Unpaid]
+    
+    H2 --> H2c[Take Actions]
+    H2c --> H2c1[Send Payment Reminders]
+    H2c --> H2c2[Mark as Paid]
+    H2c --> H2c3[Apply Discounts]
+    
+    %% Payment Settlements Section
+    H --> H3[Payment Settlements]
+    
+    %% Process Payment Subsection (from Map 2)
+    H3 --> H3d[Process Payments]
+    
+    H3d --> H3d1[External Payment]
+    H3d1 --> H3d1a[Record Manual Payment]
+    H3d1 --> H3d1b[Enter Payment Details]
+    H3d1 --> H3d1c[Upload Payment Proof]
+    H3d1 --> H3d1d[Track Verification Status]
+    
+    H3d --> H3d2[Platform Payment]
+    
+    H3d2 --> H3d2a[M-Pesa]
+    H3d2a --> H3d2a1[Default M-Pesa Details]
+    H3d2a --> H3d2a2[Alternative Phone Number]
+    H3d2a --> H3d2a3[Confirm Transaction]
+    H3d2a --> H3d2a4[M-Pesa Transaction Confirmation]
+    H3d2a4 --> H3d2a4a[Download Receipt]
+    H3d2a4 --> H3d2a4b[Email Receipt]
+    H3d2a4 --> H3d2a4c[Done]
+    H3d2a4 --> H3d2a4d[Process Another Payment]
+    
+    H3d2 --> H3d2b[Card Payment]
+    H3d2b --> H3d2b1[Default Card Details]
+    H3d2b --> H3d2b2[Secondary Card Details]
+    H3d2b2 --> H3d2b2a[Enter Cardholder Name]
+    H3d2b2 --> H3d2b2b[Enter Card Number]
+    H3d2b2 --> H3d2b2c[Enter Expiry Date]
+    H3d2b2 --> H3d2b2d[Enter CVV/CVC]
+    H3d2b --> H3d2b3[Card Payment Confirmation]
+    H3d2b3 --> H3d2b3a[Download Receipt]
+    H3d2b3 --> H3d2b3b[Email Receipt]
+    H3d2b3 --> H3d2b3c[Done]
+    H3d2b3 --> H3d2b3d[Save Payment Details]
+    
+    %% Invoice Management Subsection (from Map 2)
+    H3 --> H3e[Invoice Management]
+    
+    H3e --> H3e1[Unpaid Invoices & Total Balance]
+    H3e1 --> H3e1a[Invoice Table]
+    H3e1a --> H3e1a1[Process Individual Invoice]
+    H3e1a --> H3e1a2[Process All Invoices]
+    H3e1a --> H3e1a3[Cancel]
+    
+    H3e --> H3e2[View Invoices]
+    H3e2 --> H3e2a[Current Invoices]
+    H3e2a --> H3e2a1[Process Now]
+    H3e2a1 --> H3e2a1a[Choose Payment Method]
+    H3e2a1a --> H3d2a
+    H3e2a1a --> H3d2b
+    
+    H3e2 --> H3e2b[Past Invoices]
+    
+    H3e --> H3e3[Invoice Actions]
+    H3e3 --> H3e3a[Download Invoice]
+    H3e3a --> H3e3a1[PDF Format]
+    H3e3 --> H3e3b[Email Invoice]
+    H3e3 --> H3e3c[Print Invoice]
+    
+    H3e --> H3e4[Fee Breakdown]
+    H3e4 --> H3e4a[Transport Cost]
+    H3e4 --> H3e4b[Service Fee (10%)]
+    H3e4 --> H3e4c[SMS Charges]
+    
+    %% Payment Status Subsection (from Map 2)
+    H3 --> H3f[Payment Status Tracking]
+    H3f --> H3f1[Successful Payments]
+    H3f --> H3f2[Pending Payments]
+    H3f --> H3f3[Failed Payments]
+    
+    %% Payment Methods Subsection (from Map 2)
+    H3 --> H3g[Payment Methods Management]
+    
+    H3g --> H3g1[Saved Payment Methods]
+    H3g1 --> H3g1a[Mobile Money]
+    H3g1a --> H3g1a1[M-Pesa]
+    H3g1a1 --> H3g1a1a[Enter Phone Number]
+    H3g1a1 --> H3g1a1b[Enter Registered Name]
+    H3g1a1 --> H3g1a1c[Set as Default]
+    
+    H3g1 --> H3g1b[Debit/Credit Card]
+    H3g1b --> H3g1b1[Select Card Option]
+    H3g1b1 --> H3g1b1a[Enter Card Number]
+    H3g1b1 --> H3g1b1b[Enter Expiry Date]
+    H3g1b1 --> H3g1b1c[Enter CVV]
+    H3g1b1 --> H3g1b1d[Enter Name on Card]
+    H3g1b1 --> H3g1b1e[Set as Default]
+    
+    H3g --> H3g2[Add Payment Method]
+    H3g --> H3g3[Remove Payment Method]
+    H3g --> H3g4[Set Default Payment Method]
+    
+    %% Original Payment Settlements Subsections
+    H3 --> H3a[Platform Fees Summary]
+    H3a --> H3a1[Service Fees Collected]
+    H3a --> H3a2[Subscription Fees Due]
+    
+    H3 --> H3b[Revenue Breakdown]
+    H3b --> H3b1[Total Transport Revenue]
+    H3b --> H3b2[Platform Fee Deductions]
+    H3b --> H3b3[Net School Earnings]
+    H3b --> H3b4[SMS Charges]
+    
+    H3 --> H3c[Settlement Schedule]
+    H3c --> H3c1[View Payment Cycle]
+    H3c --> H3c2[Upcoming Settlements]
+    H3c --> H3c3[Settlement History]
+    
+    %% SMS Billing Subsection (from Map 2)
+    H3 --> H3h[SMS Billing Management]
+    H3h --> H3h1[SMS Usage Summary]
+    H3h --> H3h2[Billing Details]
+    H3h --> H3h3[Manage SMS Preferences]
+    
+    %% Export Financial Data Section
+    H --> H4[Export Financial Data]
+    H4 --> H4a[Format Options]
+    H4a --> H4a1[Excel/CSV]
+    H4a --> H4a2[PDF]
+    
+    H4 --> H4b[Export Transaction History]
+    H4b --> H4b1[PDF Format]
+    H4b --> H4b2[CSV Format]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class H subNode;
+    class H1,H2,H3,H4 actionNode;
+    class H1a,H1b,H1c,H2a,H2b,H2c,H3a,H3b,H3c,H3d,H3e,H3f,H3g,H3h,H4a,H4b optionNode;

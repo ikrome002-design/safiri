@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partnered Schools - Safiri by Citrus</title>
+    <meta name="description" content="Explore our network of partnered schools offering smart, safe, and seamless transportation solutions with Safiri by Citrus.">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Font imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="partnered_schools.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-container">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">Home</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Learn More\learn_more.html">Learn More</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Log In\log_in.html">Log In</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Partnered Schools – Excellence in Safe Transportation</h1>
+                <p class="tagline">Smart. Safe. Seamless.</p>
+                <p class="hero-description">At Safiri by Citrus, we believe that exceptional education deserves an exceptional journey. Our robust network of partnered schools stands as a testament to our commitment to smart, safe, and seamless school transportation. Explore our comprehensive platform designed to connect you with schools that share our vision of a secure, efficient, and innovative transport solution.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schools Navigation -->
+    <section class="schools-navigation">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#school-directory" class="nav-item active">
+                    <div class="nav-icon"><i class="fas fa-search"></i></div>
+                    <div class="nav-title">School Directory</div>
+                </a>
+                <a href="#school-profiles" class="nav-item">
+                    <div class="nav-icon"><i class="fas fa-school"></i></div>
+                    <div class="nav-title">School Profiles</div>
+                </a>
+                <a href="#transport-services" class="nav-item">
+                    <div class="nav-icon"><i class="fas fa-bus"></i></div>
+                    <div class="nav-title">Transport Services</div>
+                </a>
+                <a href="#enrollment-process" class="nav-item">
+                    <div class="nav-icon"><i class="fas fa-user-plus"></i></div>
+                    <div class="nav-title">Enrollment Process</div>
+                </a>
+                <a href="#featured-schools" class="nav-item">
+                    <div class="nav-icon"><i class="fas fa-award"></i></div>
+                    <div class="nav-title">Featured Schools</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="main-content">
+        <div class="container">
+            <!-- 1. School Directory -->
+            <div id="school-directory" class="content-section">
+                <div class="section-header">
+                    <h2>Comprehensive School Directory</h2>
+                    <p class="section-intro">Easily navigate our extensive directory to find schools that align with your location and preferences. Use our advanced search tools to:</p>
+                </div>
+
+                <div class="directory-tools">
+                    <div class="search-section">
+                        <div class="search-container">
+                            <input type="text" id="school-search" placeholder="Search for schools...">
+                            <button class="search-btn" id="search-button">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <div class="filter-group">
+                            <label for="location-filter">Filter by Location:</label>
+                            <select id="location-filter">
+                                <option value="">All Locations</option>
+                                <option value="nairobi">Nairobi</option>
+                                <option value="mombasa">Mombasa</option>
+                                <option value="kisumu">Kisumu</option>
+                                <option value="nakuru">Nakuru</option>
+                                <option value="eldoret">Eldoret</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="school-type-filter">Filter by School Type:</label>
+                            <select id="school-type-filter">
+                                <option value="">All Types</option>
+                                <option value="primary">Primary</option>
+                                <option value="secondary">Secondary</option>
+                                <option value="international">International</option>
+                                <option value="boarding">Boarding</option>
+                                <option value="day">Day School</option>
+                            </select>
+                        </div>
+                        <button class="filter-reset-btn" id="reset-filters">Reset Filters</button>
+                    </div>
+                </div>
+
+                <div class="directory-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Search Schools</h3>
+                        <p>Locate institutions in your area with ease using our intelligent search system.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Filter by Location</h3>
+                        <p>Narrow down your options by choosing specific areas and neighborhoods.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Filter by School Type</h3>
+                        <p>Find the perfect match by selecting specific educational formats and curricula.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-list-ul"></i>
+                        </div>
+                        <h3>View All Schools</h3>
+                        <p>Browse our full list for a comprehensive look at all available options.</p>
+                    </div>
+                </div>
+
+                <div class="directory-action">
+                    <a href="#" class="btn-secondary view-all-btn">View All Schools</a>
+                </div>
+                
+                <div class="section-footer">
+                    <p class="feature-tagline">Experience clarity and convenience at every click.</p>
+                </div>
+            </div>
+
+            <!-- 2. School Profiles -->
+            <div id="school-profiles" class="content-section">
+                <div class="section-header">
+                    <h2>Detailed School Profiles</h2>
+                    <p class="section-intro">Every school in our network comes with an in-depth profile that highlights key information:</p>
+                </div>
+
+                <div class="profile-showcase">
+                    <div class="profile-demo">
+                        <div class="profile-card">
+                            <div class="profile-image">
+                                <img src="https://via.placeholder.com/600x400" alt="Sample School Profile" class="profile-img">
+                                <div class="profile-badge">
+                                    <i class="fas fa-shield-alt"></i> Verified Partner
+                                </div>
+                            </div>
+                            <div class="profile-content">
+                                <h3 class="profile-title">Sample International School</h3>
+                                <div class="profile-meta">
+                                    <span class="meta-item"><i class="fas fa-map-marker-alt"></i> Central Nairobi</span>
+                                    <span class="meta-item"><i class="fas fa-graduation-cap"></i> International Curriculum</span>
+                                </div>
+                                <div class="profile-details">
+                                    <div class="detail-section">
+                                        <h4><i class="fas fa-info-circle"></i> School Information</h4>
+                                        <p>A leading international school with a focus on holistic education and development of future leaders.</p>
+                                    </div>
+                                    <div class="detail-section">
+                                        <h4><i class="fas fa-route"></i> Transport Routes</h4>
+                                        <p>Serving central Nairobi with routes covering Westlands, Kilimani, and surrounding areas.</p>
+                                    </div>
+                                    <div class="detail-section">
+                                        <h4><i class="fas fa-money-bill-wave"></i> Fee Structure</h4>
+                                        <p>Transport fees vary by zone, starting from 15,000 KES per term with flexible payment options.</p>
+                                    </div>
+                                    <div class="detail-section">
+                                        <h4><i class="fas fa-phone"></i> Contact Details</h4>
+                                        <p>Call: +254 XXX XXX XXX<br>Email: info@sampleschool.co.ke</p>
+                                    </div>
+                                </div>
+                                <div class="profile-actions">
+                                    <a href="#" class="btn-primary">View Full Profile</a>
+                                    <a href="#" class="btn-secondary">Contact School</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <h3>School Information</h3>
+                        <p>Learn about each institution's academic excellence and values.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <h3>Transport Routes</h3>
+                        <p>Understand the travel plans and coverage areas for each school.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <h3>Fee Structure</h3>
+                        <p>Get clear information about associated transport costs and payment options.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Contact Details</h3>
+                        <p>Connect directly with schools for any queries or additional information.</p>
+                    </div>
+                </div>
+                
+                <div class="section-footer">
+                    <p class="feature-tagline">Empower your decision-making with transparent, comprehensive details.</p>
+                </div>
+            </div>
+
+            <!-- 3. Transport Services -->
+            <div id="transport-services" class="content-section">
+                <div class="section-header">
+                    <h2>Reliable School Transport Services</h2>
+                    <p class="section-intro">Our partnered schools offer a range of transport services designed with your child's safety and comfort in mind:</p>
+                </div>
+
+                <div class="services-container">
+                    <div class="service-group">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Transport Options</h3>
+                                <p>Choose from a variety of vehicle types and route options to suit your child's needs.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Regular daily routes</li>
+                                    <li><i class="fas fa-check-circle"></i> Express services</li>
+                                    <li><i class="fas fa-check-circle"></i> Special needs accommodation</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Vehicle Details</h3>
+                                <p>Our fleet consists of modern, well-maintained vehicles equipped with safety features.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Regular safety inspections</li>
+                                    <li><i class="fas fa-check-circle"></i> GPS tracking systems</li>
+                                    <li><i class="fas fa-check-circle"></i> Climate control for comfort</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-group">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Driver Information</h3>
+                                <p>All our drivers are carefully selected and thoroughly vetted for your peace of mind.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Background-checked professionals</li>
+                                    <li><i class="fas fa-check-circle"></i> Trained in child safety</li>
+                                    <li><i class="fas fa-check-circle"></i> First aid certified</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Safety Measures</h3>
+                                <p>Safety is our top priority, with comprehensive protocols and technology in place.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Real-time tracking and notifications</li>
+                                    <li><i class="fas fa-check-circle"></i> Student verification system</li>
+                                    <li><i class="fas fa-check-circle"></i> Emergency response protocols</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-illustration">
+                    <img src="https://via.placeholder.com/1200x600" alt="School Transport Services" class="illustration-image">
+                </div>
+                
+                <div class="section-footer">
+                    <p class="feature-tagline">Every ride is engineered for security and efficiency.</p>
+                </div>
+            </div>
+
+            <!-- 4. Enrollment Process -->
+            <div id="enrollment-process" class="content-section">
+                <div class="section-header">
+                    <h2>Streamlined Enrollment Process</h2>
+                    <p class="section-intro">Join our network effortlessly through a seamless enrollment process:</p>
+                </div>
+
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Account Linking Request</h3>
+                            <p>Connect your Safiri by Citrus account with your child's school in just a few simple steps.</p>
+                            <div class="step-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Create your parent account if you haven't already</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Select your child's school from our directory</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Submit linking request with student details</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Approval Process</h3>
+                            <p>Your request is reviewed and verified by the school administration.</p>
+                            <div class="step-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>School verifies student information</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>You receive notification of approval</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Your account is linked to the school transport system</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Transport Subscription</h3>
+                            <p>Choose from available transport options for your child's needs.</p>
+                            <div class="step-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Review available transport routes</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Select preferred pickup and drop-off points</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Choose subscription duration (term/year)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Payment Options</h3>
+                            <p>Complete your subscription with our secure and flexible payment system.</p>
+                            <div class="step-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Multiple payment methods available</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Option for installment payments</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Secure transaction processing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="enrollment-cta">
+                    <div class="cta-content">
+                        <h3>Ready to Get Started?</h3>
+                        <p>Begin the enrollment process today to secure safe, reliable transportation for your child.</p>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a>
+                    </div>
+                </div>
+                
+                <div class="section-footer">
+                    <p class="feature-tagline">We make enrollment as smooth as your child's journey.</p>
+                </div>
+            </div>
+
+            <!-- 5. Featured Schools -->
+            <div id="featured-schools" class="content-section">
+                <div class="section-header">
+                    <h2>Featured Schools</h2>
+                    <p class="section-intro">Discover our top-rated and newest partners, celebrated for their commitment to excellence. Here are some of our standout schools:</p>
+                </div>
+
+                <div class="featured-schools-grid">
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Makini Schools" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-star"></i> Top Rated
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Makini Schools</h3>
+                            <p>Streamlining transport operations with Safiri by Citrus, Makini ensures parents can track buses in real-time and receive timely notifications about their child's journey.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Riara Group of Schools" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-certificate"></i> Partner
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Riara Group of Schools</h3>
+                            <p>With Safiri by Citrus, Riara keeps parents informed and reassured through live bus tracking and seamless communication with drivers and school administrators.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Brookhouse Schools" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-award"></i> Premium
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Brookhouse Schools</h3>
+                            <p>Brookhouse has integrated Safiri by Citrus to offer unmatched transparency and safety in school transport, allowing parents and students to access schedules and updates at their fingertips.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Braeburn Schools" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-shield-alt"></i> Safety Leader
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Braeburn Schools</h3>
+                            <p>Utilizing Safiri by Citrus, Braeburn prioritizes safety and convenience by providing parents with real-time tracking and instant transport alerts.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Greenwood Grove Academy" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-leaf"></i> New Partner
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Greenwood Grove Academy</h3>
+                            <p>Greenwood leverages Safiri by Citrus to deliver peace of mind to parents with secure, real-time updates and a direct communication channel for transport-related concerns.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Light Academy" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-thumbs-up"></i> Recommended
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Light Academy</h3>
+                            <p>Through Safiri by Citrus, Light Academy enhances the transport experience by ensuring parents and students have complete visibility and efficient coordination of travel schedules.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="featured-school-card">
+                        <div class="school-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Global Horizons Academy" class="school-img">
+                            <div class="school-badge">
+                                <i class="fas fa-globe"></i> International
+                            </div>
+                        </div>
+                        <div class="school-content">
+                            <h3>Global Horizons Academy</h3>
+                            <p>The app transforms school transport by empowering parents with a seamless way to monitor and manage their children's commute daily.</p>
+                            <a href="#" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-more-container">
+                    <a href="#" class="btn-primary view-more-btn">View All Partner Schools</a>
+                </div>
+                
+                <div class="section-footer">
+                    <p class="feature-tagline">Each school is handpicked for its success story, dedication to student welfare, and adherence to top safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Started CTA -->
+    <section class="get-started">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Join the Safiri by Citrus community today</h2>
+                <p>Experience a partnership where safe transportation meets educational excellence, ensuring every journey is as inspiring as the destination.</p>
+                <p class="tagline">Smart. Safe. Seamless.</p>
+                <div class="cta-buttons">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Your Account</a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Learn More\learn_more.html" class="btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section quick-links">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\About\about_safiri.html">About Safiri</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Features\key_features.html">Key Features</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Partnered Schools\partnered_schools.html">Partnered Schools</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\How It Works\how_it_works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section support">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Contact Support\contact_support.html">Contact Support</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\FAQ\faq.html">FAQ</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Help Center\help_center.html">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section legal">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms of Service</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/@citruske" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/LabsCitrus" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@citrus-labs" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com/company/citrus-labs" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="website-link">
+                        <a href="https://citruslabs.co.ke/">Visit our corporate website</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="partnered_schools.js"></script>
+</body>
+</html>

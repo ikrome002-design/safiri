@@ -1,0 +1,91 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Transport Tracking]
+    
+    %% Live Bus Location Section
+    B --> C[Live Bus Location]
+    C --> C1[Real-time Map View]
+    C1 --> C1a[Current Location]
+    C1 --> C1b[Route Visualization]
+    C1 --> C1c[Traffic Conditions]
+    
+    C --> C2[Multiple Vehicle Tracking]
+    C2 --> C2a[Select Student]
+    C2 --> C2b[Select Vehicle]
+    
+    C --> C3[Location History]
+    C3 --> C3a[Today's Route]
+    C3 --> C3b[Previous Routes]
+    
+    C --> C4[Map Controls]
+    C4 --> C4a[Zoom In/Out]
+    C4 --> C4b[Refresh Location]
+    C4 --> C4c[Center Map]
+    
+    %% ETA Updates Section
+    B --> D[ETA Updates]
+    D --> D1[Pickup ETA]
+    D1 --> D1a[Time to Student Location]
+    D1 --> D1b[Distance Remaining]
+    
+    D --> D2[Drop-off ETA]
+    D2 --> D2a[Time to School/Home]
+    D2 --> D2b[Remaining Stops]
+    
+    D --> D3[ETA Adjustments]
+    D3 --> D3a[Traffic-based Updates]
+    D3 --> D3b[Weather-based Updates]
+    
+    %% Arrival/Departure Alerts Section
+    B --> E[Arrival/Departure Alerts]
+    E --> E1[Pickup Alerts]
+    E1 --> E1a[Bus Approaching]
+    E1 --> E1b[Bus Arrived]
+    E1 --> E1c[Student Boarded]
+    
+    E --> E2[Drop-off Alerts]
+    E2 --> E2a[Nearing Destination]
+    E2 --> E2b[Arrived at Destination]
+    E2 --> E2c[Student Alighted]
+    
+    E --> E3[Alert Preferences]
+    E3 --> E3a[Alert Timing]
+    E3 --> E3b[Alert Methods]
+    
+    %% Emergency Notifications Section
+    B --> F[Emergency Notifications]
+    F --> F1[Vehicle Issues]
+    F1 --> F1a[Breakdown Alerts]
+    F1 --> F1b[Maintenance Delays]
+    
+    F --> F2[Route Changes]
+    F2 --> F2a[Detour Notifications]
+    F2 --> F2b[Alternate Route Updates]
+    
+    F --> F3[Weather Alerts]
+    F --> F4[Safety Incidents]
+    
+    %% Student Status Section
+    B --> G[Student Status]
+    G --> G1[Attendance Confirmation]
+    G --> G2[Journey Status]
+    G2 --> G2a[Not Started]
+    G2 --> G2b[In Transit]
+    G2 --> G2c[Completed]
+    G --> G3[Student Check-in/Check-out]
+    
+    %% Communication Tools
+    B --> H[Quick Communication]
+    H --> H1[Contact Driver]
+    H --> H2[Contact School]
+    H --> H3[Emergency Contacts]
+    
+    %% Multi-Student View
+    B --> I[Multi-Student View]
+    I --> I1[All Students Status]
+    I --> I2[Combined Routes View]
+    
+    %% Trip History
+    B --> J[Trip History]
+    J --> J1[Today's Trips]
+    J --> J2[Weekly Report]
+    J --> J3[Monthly Summary]

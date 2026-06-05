@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporting & Analytics - Safiri by Citrus</title>
+    
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="shortcut icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon" type="image/x-icon">
+    
+    <!-- Google Fonts - Inter and Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="reporting_&_analytics.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Account Administration\account_administration.html">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Account Administration</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Student Management\student_management.html">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Student Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Driver Management\driver_management.html">
+                        <i class="fas fa-id-card"></i>
+                        <span>Driver Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Vehicle & Route Management\vehicle_&_route_management.html">
+                        <i class="fas fa-bus"></i>
+                        <span>Vehicle & Route Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Fee Management\transport_fee_management.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Transport Fee Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Financial Reporting\financial_reporting.html">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Financial Reporting</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Tracking\transport_tracking.html">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Transport Tracking</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Communication Center\communication_center.html">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication Center</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Safety & Security\safety_&_security.html">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safety & Security</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Reporting & Analytics\reporting_&_analytics.html">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Reporting & Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Support & Help\support_&_help.html">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Support & Help</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content" id="content">
+            <!-- Top Navigation Bar -->
+            <nav class="top-nav">
+                <div class="hamburger-menu" id="toggle-sidebar">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-right">
+                    <div class="notification-icon" id="notification-trigger">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-profile" id="profile-trigger">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png" alt="User Profile">
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h1>Reporting & Analytics</h1>
+                <p class="subtitle">Access comprehensive analytics and generate reports to optimize your school transport operations.</p>
+
+                <!-- Analytics Filters & Controls -->
+                <div class="analytics-controls">
+                    <div class="period-selector">
+                        <label for="period">Time Period:</label>
+                        <select id="period">
+                            <option value="week">Past Week</option>
+                            <option value="month" selected>Past Month</option>
+                            <option value="quarter">Past Quarter</option>
+                            <option value="year">Past Year</option>
+                            <option value="custom">Custom Range</option>
+                        </select>
+                    </div>
+                    <div class="date-range-picker" id="date-range-container">
+                        <div class="date-input">
+                            <label for="start-date">From:</label>
+                            <input type="date" id="start-date">
+                        </div>
+                        <div class="date-input">
+                            <label for="end-date">To:</label>
+                            <input type="date" id="end-date">
+                        </div>
+                    </div>
+                    <div class="report-actions">
+                        <button id="generate-report-btn" class="generate-btn">
+                            <i class="fas fa-sync-alt"></i> Generate Report
+                        </button>
+                        <button id="export-report-btn" class="export-btn">
+                            <i class="fas fa-download"></i> Export
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Key Performance Indicators -->
+                <div class="kpi-section">
+                    <h2>Key Performance Indicators</h2>
+                    <div class="kpi-grid">
+                        <div class="kpi-card">
+                            <div class="kpi-icon-container">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <div class="kpi-details">
+                                <h3>On-Time Performance</h3>
+                                <div class="kpi-value">92.7%</div>
+                                <div class="kpi-trend positive">
+                                    <i class="fas fa-arrow-up"></i> 1.8%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-icon-container">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <div class="kpi-details">
+                                <h3>Fuel Efficiency</h3>
+                                <div class="kpi-value">11.2 km/L</div>
+                                <div class="kpi-trend positive">
+                                    <i class="fas fa-arrow-up"></i> 0.3 km/L
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-icon-container">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="kpi-details">
+                                <h3>Safety Compliance</h3>
+                                <div class="kpi-value">98.5%</div>
+                                <div class="kpi-trend positive">
+                                    <i class="fas fa-arrow-up"></i> 0.5%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-icon-container">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <div class="kpi-details">
+                                <h3>Cost per Student</h3>
+                                <div class="kpi-value">KES 4,230</div>
+                                <div class="kpi-trend negative">
+                                    <i class="fas fa-arrow-up"></i> KES 120
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transport Efficiency Reports -->
+                <div class="analytics-section">
+                    <div class="section-header">
+                        <h2>Transport Efficiency Reports</h2>
+                        <select id="efficiency-metric">
+                            <option value="route">Route Performance</option>
+                            <option value="schedule">Schedule Adherence</option>
+                            <option value="resource">Fuel & Resource Usage</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Route Performance Charts -->
+                    <div class="chart-container" id="route-performance-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>Travel Time Analysis</h3>
+                                <canvas id="travel-time-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>Distance Optimization</h3>
+                                <canvas id="distance-optimization-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <div class="chart-card full-width">
+                                <h3>Capacity Utilization</h3>
+                                <canvas id="capacity-utilization-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Schedule Adherence Charts (initially hidden) -->
+                    <div class="chart-container hidden" id="schedule-adherence-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>On-time Departure</h3>
+                                <canvas id="departure-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>On-time Arrival</h3>
+                                <canvas id="arrival-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <div class="chart-card full-width">
+                                <h3>Delay Patterns</h3>
+                                <canvas id="delay-patterns-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Fuel & Resource Usage Charts (initially hidden) -->
+                    <div class="chart-container hidden" id="resource-usage-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>Fuel Consumption</h3>
+                                <canvas id="fuel-consumption-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>Maintenance Costs</h3>
+                                <canvas id="maintenance-costs-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <div class="chart-card full-width">
+                                <h3>Cost per Student</h3>
+                                <canvas id="cost-per-student-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Two Column Layout -->
+                <div class="two-column-section">
+                    <!-- Payment Analytics -->
+                    <div class="analytics-section">
+                        <div class="section-header">
+                            <h2>Payment Analytics</h2>
+                            <select id="payment-report-type">
+                                <option value="revenue">Revenue Overview</option>
+                                <option value="outstanding">Outstanding Balances</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Revenue Overview -->
+                        <div class="payment-chart-container" id="revenue-overview-container">
+                            <div class="chart-card full-width">
+                                <h3>Total Revenue</h3>
+                                <canvas id="revenue-chart"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Outstanding Balances (initially hidden) -->
+                        <div class="payment-chart-container hidden" id="outstanding-balances-container">
+                            <div class="chart-card full-width">
+                                <h3>Outstanding Balances</h3>
+                                <canvas id="outstanding-chart"></canvas>
+                            </div>
+                            <div class="overdue-summary">
+                                <div class="summary-item">
+                                    <span class="summary-label">Total Outstanding:</span>
+                                    <span class="summary-value">KES 285,420</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-label">30+ Days Overdue:</span>
+                                    <span class="summary-value">KES 118,750</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-label">60+ Days Overdue:</span>
+                                    <span class="summary-value">KES 67,320</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Safety Compliance Reports -->
+                    <div class="analytics-section">
+                        <div class="section-header">
+                            <h2>Safety Compliance Reports</h2>
+                            <select id="safety-report-type">
+                                <option value="incidents">Incident Analysis</option>
+                                <option value="checks">Safety Check Compliance</option>
+                                <option value="checkin">Check-in/Check-out Analysis</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Incident Analysis -->
+                        <div class="safety-chart-container" id="incidents-container">
+                            <div class="chart-card full-width">
+                                <h3>Incident Types</h3>
+                                <canvas id="incident-types-chart"></canvas>
+                            </div>
+                            <div class="chart-card full-width">
+                                <h3>Incident Frequency</h3>
+                                <canvas id="incident-frequency-chart"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Safety Check Compliance (initially hidden) -->
+                        <div class="safety-chart-container hidden" id="checks-container">
+                            <div class="chart-card full-width">
+                                <h3>Vehicle Inspections</h3>
+                                <canvas id="vehicle-inspections-chart"></canvas>
+                            </div>
+                            <div class="chart-card full-width">
+                                <h3>Driver Verification</h3>
+                                <canvas id="driver-verification-chart"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Check-in/Check-out Analysis (initially hidden) -->
+                        <div class="safety-chart-container hidden" id="checkin-container">
+                            <div class="chart-card full-width">
+                                <h3>System Usage</h3>
+                                <canvas id="system-usage-chart"></canvas>
+                            </div>
+                            <div class="chart-card full-width">
+                                <h3>Verification Success Rate</h3>
+                                <canvas id="verification-success-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Driver Performance Analysis -->
+                <div class="analytics-section">
+                    <div class="section-header">
+                        <h2>Driver Performance Analysis</h2>
+                        <select id="driver-performance-metric">
+                            <option value="ratings">Driver Ratings</option>
+                            <option value="punctuality">Punctuality & Reliability</option>
+                            <option value="safety">Safety Record</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Driver Ratings Charts -->
+                    <div class="chart-container" id="driver-ratings-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>Parent Feedback</h3>
+                                <canvas id="parent-feedback-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>Areas for Improvement</h3>
+                                <canvas id="improvement-areas-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="driver-ranking-table">
+                            <h3>Top Performing Drivers</h3>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Rank</th>
+                                        <th>Driver</th>
+                                        <th>Route</th>
+                                        <th>Average Rating</th>
+                                        <th>Positive Feedback</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>John Kamau</td>
+                                        <td>Route A (Morning)</td>
+                                        <td>4.9/5.0</td>
+                                        <td>98%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Grace Mwangi</td>
+                                        <td>Route C (Afternoon)</td>
+                                        <td>4.8/5.0</td>
+                                        <td>95%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Daniel Ochieng</td>
+                                        <td>Route B (Full Day)</td>
+                                        <td>4.7/5.0</td>
+                                        <td>92%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Sarah Otieno</td>
+                                        <td>Route D (Morning)</td>
+                                        <td>4.6/5.0</td>
+                                        <td>91%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Michael Wanyama</td>
+                                        <td>Route E (Afternoon)</td>
+                                        <td>4.5/5.0</td>
+                                        <td>89%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Punctuality & Reliability Charts (initially hidden) -->
+                    <div class="chart-container hidden" id="punctuality-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>On-time Performance</h3>
+                                <canvas id="ontime-performance-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>Attendance Records</h3>
+                                <canvas id="attendance-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <div class="chart-card full-width">
+                                <h3>Route Completion</h3>
+                                <canvas id="route-completion-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Safety Record Charts (initially hidden) -->
+                    <div class="chart-container hidden" id="safety-record-container">
+                        <div class="chart-row">
+                            <div class="chart-card">
+                                <h3>Incident Reports</h3>
+                                <canvas id="incident-reports-chart"></canvas>
+                            </div>
+                            <div class="chart-card">
+                                <h3>Traffic Violations</h3>
+                                <canvas id="traffic-violations-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="safety-record-table">
+                            <h3>Driver Safety Records (Last 12 Months)</h3>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Driver</th>
+                                        <th>Route</th>
+                                        <th>Incidents</th>
+                                        <th>Violations</th>
+                                        <th>Safety Score</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>John Kamau</td>
+                                        <td>Route A</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                        <td>100/100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Grace Mwangi</td>
+                                        <td>Route C</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                        <td>95/100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Daniel Ochieng</td>
+                                        <td>Route B</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                        <td>90/100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sarah Otieno</td>
+                                        <td>Route D</td>
+                                        <td>0</td>
+                                        <td>2</td>
+                                        <td>90/100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Michael Wanyama</td>
+                                        <td>Route E</td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                        <td>85/100</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Dashboard & Customization -->
+                <div class="analytics-section">
+                    <div class="section-header">
+                        <h2>Analytics Dashboard & Customization</h2>
+                    </div>
+                    <div class="dashboard-customization">
+                        <div class="report-generation">
+                            <h3>Report Generation</h3>
+                            <div class="option-grid">
+                                <div class="option-card">
+                                    <div class="option-icon">
+                                        <i class="fas fa-calendar-check"></i>
+                                    </div>
+                                    <h4>Scheduled Reports</h4>
+                                    <p>Set up automatic report delivery via email on your preferred schedule.</p>
+                                    <button class="action-btn">Configure</button>
+                                </div>
+                                <div class="option-card">
+                                    <div class="option-icon">
+                                        <i class="fas fa-sliders-h"></i>
+                                    </div>
+                                    <h4>Custom Reports</h4>
+                                    <p>Create custom reports with specific metrics that matter to your school.</p>
+                                    <button class="action-btn">Build Report</button>
+                                </div>
+                                <div class="option-card">
+                                    <div class="option-icon">
+                                        <i class="fas fa-file-export"></i>
+                                    </div>
+                                    <h4>Export Options</h4>
+                                    <p>Export reports in various formats (PDF, Excel, CSV) for offline analysis.</p>
+                                    <button class="action-btn">Export</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="data-visualization">
+                            <h3>Data Visualization</h3>
+                            <div class="option-grid">
+                                <div class="option-card">
+                                    <div class="option-icon">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <h4>Interactive Charts</h4>
+                                    <p>Create interactive dashboards with charts that update in real-time.</p>
+                                    <button class="action-btn">Customize</button>
+                                </div>
+                                <div class="option-card">
+                                    <div class="option-icon">
+                                        <i class="fas fa-map-marked-alt"></i>
+                                    </div>
+                                    <h4>Map Visualizations</h4>
+                                    <p>View routes, stops, and efficiency data on interactive maps.</p>
+                                    <button class="action-btn">Explore</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Overlay for popups -->
+            <div class="overlay" id="overlay"></div>
+            
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notifications-popup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <button class="close-popup" id="close-notifications">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p class="notification-text">Monthly Transport Efficiency Report is ready for review.</p>
+                            <p class="notification-time">2 hours ago</p>
+                        </div>
+                        <div class="notification-actions">
+                            <button class="mark-read">
+                                <i class="fas fa-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p class="notification-text">Route B has shown a 15% increase in travel time over the past week.</p>
+                            <p class="notification-time">5 hours ago</p>
+                        </div>
+                        <div class="notification-actions">
+                            <button class="mark-read">
+                                <i class="fas fa-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p class="notification-text">Payment analytics show a 5% increase in on-time payments this month.</p>
+                            <p class="notification-time">1 day ago</p>
+                        </div>
+                        <div class="notification-actions">
+                            <button class="mark-read">
+                                <i class="fas fa-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-gas-pump"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p class="notification-text">Fuel consumption report for February has been generated.</p>
+                            <p class="notification-time">2 days ago</p>
+                        </div>
+                        <div class="notification-actions">
+                            <button class="mark-read">
+                                <i class="fas fa-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p class="notification-text">Driver performance ratings have been updated for the previous month.</p>
+                            <p class="notification-time">3 days ago</p>
+                        </div>
+                        <div class="notification-actions">
+                            <button class="mark-read">
+                                <i class="fas fa-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="view-all-notifications">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Notifications\notifications.html">View All Notifications</a>
+                </div>
+            </div>
+            
+            <!-- User Profile Popup -->
+            <div class="user-profile-popup" id="user-profile-popup">
+                <div class="popup-header">
+                    <h3>User Profile</h3>
+                    <button class="close-popup" id="close-profile">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="user-profile-content">
+                    <div class="user-profile-info">
+                        <div class="user-avatar">
+                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png" alt="User Avatar">
+                        </div>
+                        <div class="user-details">
+                            <h4>Sarah Kamau</h4>
+                            <p>Transport Administrator</p>
+                        </div>
+                    </div>
+                    <ul class="profile-options">
+                        <li>
+                            <a href="#" id="my-profile-link">
+                                <i class="fas fa-user"></i> My Profile
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" id="settings-link">
+                                <i class="fas fa-cog"></i> Settings
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" id="activity-history-link">
+                                <i class="fas fa-history"></i> Activity History
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" id="subscriptions-link">
+                                <i class="fas fa-credit-card"></i> Subscriptions
+                            </a>
+                        </li>
+                        <li>
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                                <i class="fas fa-sign-out-alt"></i> Log Out
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- My Profile Section -->
+            <div class="profile-section" id="my-profile-section">
+                <div class="popup-header">
+                    <h3>My Profile</h3>
+                    <button class="close-popup" id="close-my-profile">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="profile-section-content">
+                    <div class="profile-image-section">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png" alt="Profile Image">
+                        <button class="change-image-btn">Change Image</button>
+                    </div>
+                    <form>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" value="Sarah Kamau">
+                        </div>
+                        <div class="form-group">
+                            <label for="job-title">Job Title</label>
+                            <input type="text" id="job-title" value="Transport Administrator">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" value="sarah.kamau@schooldomain.edu" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" value="+254 712 345 678">
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="cancel-btn">Cancel</button>
+                            <button type="button" class="save-btn">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Settings Section -->
+            <div class="profile-section" id="settings-section">
+                <div class="popup-header">
+                    <h3>Settings</h3>
+                    <button class="close-popup" id="close-settings">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="profile-section-content">
+                    <div class="settings-sections">
+                        <div class="settings-group">
+                            <h4>Account Settings</h4>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Password</span>
+                                    <button class="change-btn">Change</button>
+                                </div>
+                                <p class="settings-description">Last updated 2 months ago</p>
+                            </div>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Two-Factor Authentication</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="toggle-slider"></span>
+                                    </label>
+                                </div>
+                                <p class="settings-description">Secure your account with 2FA authentication</p>
+                            </div>
+                        </div>
+                        <div class="settings-group">
+                            <h4>Notification Preferences</h4>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Email Notifications</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="toggle-slider"></span>
+                                    </label>
+                                </div>
+                                <p class="settings-description">Receive notifications via email</p>
+                            </div>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>SMS Notifications</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox">
+                                        <span class="toggle-slider"></span>
+                                    </label>
+                                </div>
+                                <p class="settings-description">Receive notifications via SMS</p>
+                            </div>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Report Delivery</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="toggle-slider"></span>
+                                    </label>
+                                </div>
+                                <p class="settings-description">Receive automated reports via email</p>
+                            </div>
+                        </div>
+                        <div class="settings-group">
+                            <h4>Display Settings</h4>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Language</span>
+                                    <select class="language-select">
+                                        <option value="en">English</option>
+                                        <option value="sw">Swahili</option>
+                                    </select>
+                                </div>
+                                <p class="settings-description">Set your preferred language</p>
+                            </div>
+                            <div class="settings-item">
+                                <div class="settings-item-header">
+                                    <span>Theme</span>
+                                    <select class="language-select">
+                                        <option value="light">Light</option>
+                                        <option value="dark">Dark</option>
+                                        <option value="system">System Default</option>
+                                    </select>
+                                </div>
+                                <p class="settings-description">Choose your preferred display theme</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="button" class="cancel-btn">Cancel</button>
+                        <button type="button" class="save-btn">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Activity History Section -->
+            <div class="profile-section" id="activity-history-section">
+                <div class="popup-header">
+                    <h3>Activity History</h3>
+                    <button class="close-popup" id="close-activity-history">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="profile-section-content">
+                    <div class="filter-bar">
+                        <div class="filter-group">
+                            <label for="activity-type">Activity Type:</label>
+                            <select id="activity-type">
+                                <option value="all">All Activities</option>
+                                <option value="driver">Driver Related</option>
+                                <option value="student">Student Related</option>
+                                <option value="vehicle">Vehicle Related</option>
+                                <option value="payment">Payment Related</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="activity-period">Period:</label>
+                            <select id="activity-period">
+                                <option value="week">Last 7 Days</option>
+                                <option value="month" selected>Last 30 Days</option>
+                                <option value="quarter">Last 90 Days</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="activity-history-list">
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 18, 2025</span>
+                                <span class="time">11:23 AM</span>
+                            </div>
+                            <div class="activity-icon admin">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">You</div>
+                                <div class="activity-description">Generated monthly transport efficiency report</div>
+                            </div>
+                        </div>
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 17, 2025</span>
+                                <span class="time">2:45 PM</span>
+                            </div>
+                            <div class="activity-icon driver">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">John Kamau (Driver)</div>
+                                <div class="activity-description">Completed Route A with 100% on-time performance</div>
+                            </div>
+                        </div>
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 16, 2025</span>
+                                <span class="time">9:10 AM</span>
+                            </div>
+                            <div class="activity-icon admin">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">You</div>
+                                <div class="activity-description">Updated driver performance metrics visualization</div>
+                            </div>
+                        </div>
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 15, 2025</span>
+                                <span class="time">3:30 PM</span>
+                            </div>
+                            <div class="activity-icon vehicle">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">System</div>
+                                <div class="activity-description">Route optimization alert: Route B travel time increased by 15%</div>
+                            </div>
+                        </div>
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 14, 2025</span>
+                                <span class="time">10:15 AM</span>
+                            </div>
+                            <div class="activity-icon payment">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">System</div>
+                                <div class="activity-description">Payment analytics report generated automatically</div>
+                            </div>
+                        </div>
+                        <div class="activity-history-item">
+                            <div class="activity-time">
+                                <span class="date">Mar 13, 2025</span>
+                                <span class="time">2:20 PM</span>
+                            </div>
+                            <div class="activity-icon driver">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="activity-details">
+                                <div class="activity-user">Grace Mwangi (Driver)</div>
+                                <div class="activity-description">Received 5-star rating from 3 parents</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pagination">
+                        <button class="pagination-btn prev" disabled>
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <div class="pagination-info">Page 1 of 5</div>
+                        <button class="pagination-btn next">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Subscriptions Section -->
+            <div class="profile-section" id="subscriptions-section">
+                <div class="popup-header">
+                    <h3>Subscriptions</h3>
+                    <button class="close-popup" id="close-subscriptions">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="profile-section-content">
+                    <div class="current-plan">
+                        <div class="plan-header">
+                            <h4>Current Plan</h4>
+                            <span class="plan-badge premium">Premium</span>
+                        </div>
+                        <div class="plan-details">
+                            <div class="plan-info">
+                                <p><strong>Billing Cycle:</strong> Annual</p>
+                                <p><strong>Next Billing Date:</strong> Jan 15, 2026</p>
+                                <p><strong>Amount:</strong> KES 120,000 /year</p>
+                                <p><strong>Status:</strong> Active</p>
+                            </div>
+                            <div class="plan-features">
+                                <h5>Included Features</h5>
+                                <ul>
+                                    <li>Advanced Analytics & Reporting</li>
+                                    <li>Unlimited Data Export</li>
+                                    <li>Custom Report Builder</li>
+                                    <li>Real-time Route Tracking</li>
+                                    <li>API Access</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="plan-actions">
+                            <a href="#" class="change-plan-btn">Change Plan</a>
+                            <a href="#" class="manage-payment-btn">Manage Payment Methods</a>
+                        </div>
+                    </div>
+                    <div class="payment-history">
+                        <h4>Payment History</h4>
+                        <div class="payment-history-list">
+                            <div class="payment-history-item">
+                                <div class="payment-date">Jan 15, 2025</div>
+                                <div class="payment-description">Annual Subscription - Premium Plan</div>
+                                <div class="payment-amount">KES 120,000</div>
+                                <div class="payment-status success">Paid</div>
+                                <button class="download-invoice-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                            <div class="payment-history-item">
+                                <div class="payment-date">Jan 15, 2024</div>
+                                <div class="payment-description">Annual Subscription - Premium Plan</div>
+                                <div class="payment-amount">KES 110,000</div>
+                                <div class="payment-status success">Paid</div>
+                                <button class="download-invoice-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                            <div class="payment-history-item">
+                                <div class="payment-date">Jan 15, 2023</div>
+                                <div class="payment-description">Annual Subscription - Standard Plan</div>
+                                <div class="payment-amount">KES 85,000</div>
+                                <div class="payment-status success">Paid</div>
+                                <button class="download-invoice-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript Link -->
+    <script src="reporting_&_analytics.js"></script>
+</body>
+</html>

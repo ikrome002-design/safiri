@@ -1,0 +1,67 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Security & Safety]
+    
+    C --> D[Identity Verification]
+    D --> D1[Pre-Trip Verification]
+    D1 --> D1a[Facial Recognition]
+    D1 --> D1b[PIN Verification]
+    D1 --> D1c[Biometric Verification]
+    
+    D --> D2[Identity Management]
+    D2 --> D2a[Set Up Verification Method]
+    D2 --> D2b[Update PIN]
+    D2 --> D2c[Update Biometric Data]
+    
+    C --> E[Security Code Confirmation]
+    E --> E1[Student Pickup Verification]
+    E1 --> E1a[Scan Parent's Security Code]
+    E1 --> E1b[Enter Security Code Manually]
+    
+    E --> E2[Security Code History]
+    E2 --> E2a[View Recent Verifications]
+    E2 --> E2b[Failed Verification Attempts]
+    
+    C --> F[Incident Reporting]
+    F --> F1[Student-Related Incidents]
+    F1 --> F1a[Behavioral Issues]
+    F1 --> F1b[Unauthorized Pickup Attempts]
+    F1 --> F1c[Student Conflicts]
+    
+    F --> F2[Road & Traffic Incidents]
+    F2 --> F2a[Accidents]
+    F2 --> F2b[Traffic Violations]
+    F2 --> F2c[Road Hazards]
+    
+    F --> F3[Vehicle-Related Incidents]
+    F3 --> F3a[Mechanical Failures]
+    F3 --> F3b[Safety Equipment Issues]
+    
+    F --> F4[Other Safety Concerns]
+    F4 --> F4a[Weather-Related Issues]
+    F4 --> F4b[Route Safety Concerns]
+    
+    C --> G[Safety Guidelines]
+    G --> G1[View Safety Protocols]
+    G --> G2[Emergency Procedures]
+    
+    C --> H[Safety Reports]
+    H --> H1[View Incident History]
+    H --> H2[Report Status]
+    
+    subgraph "Key MVP Features"
+        D1
+        D1a
+        D1b
+        E1
+        E1a
+        E1b
+        F1b
+        F2a
+        F3a
+        G2
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D1a,D1b,E1,E1a,E1b,F1b,F2a,F3a,G2 mvpFeature;

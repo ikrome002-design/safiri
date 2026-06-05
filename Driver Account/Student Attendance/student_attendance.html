@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.ico">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="student_attendance.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                    alt="Safiri by Citrus Logo" class="logo">
+                <h2>Safiri by Citrus</h2>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New student Amina Hassan added to your afternoon route</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Ahmed Mohammed will be absent today due to a doctor's appointment</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Schedule change: Morning pickup time changed from 6:45 AM to 7:00 AM</p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>You received a 5-star rating from Sarah's parents</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Student Attendance Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Student Attendance</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Today's Attendance</h3>
+                            <div class="stat-number">26/30</div>
+                            <span>4 students absent</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Morning Route</h3>
+                            <div class="stat-number">15/15</div>
+                            <span>100% attendance</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Afternoon Route</h3>
+                            <div class="stat-number">11/15</div>
+                            <span>4 students absent</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Incidents Today</h3>
+                            <div class="stat-number">0</div>
+                            <span>No incidents reported</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Attendance Sections -->
+                <div class="attendance-tabs">
+                    <button class="tab-btn active" data-tab="today">Today's Attendance</button>
+                    <button class="tab-btn" data-tab="absentee">Absentee Management</button>
+                    <button class="tab-btn" data-tab="incident">Incident Reporting</button>
+                    <button class="tab-btn" data-tab="history">Attendance History</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Today's Attendance Tab -->
+                    <div class="tab-pane active" id="today">
+                        <div class="route-tabs">
+                            <button class="route-tab active" data-route="morning">Morning Route</button>
+                            <button class="route-tab" data-route="afternoon">Afternoon Route</button>
+                        </div>
+
+                        <!-- Morning Route List -->
+                        <div class="route-content active" id="morning-route">
+                            <div class="section-header">
+                                <h2>Morning Route Students</h2>
+                                <div class="route-actions">
+                                    <button class="action-btn" id="scanQRBtn">
+                                        <i class="fas fa-qrcode"></i> Scan QR
+                                    </button>
+                                    <button class="action-btn" id="enterPINBtn">
+                                        <i class="fas fa-keyboard"></i> Enter PIN
+                                    </button>
+                                    <button class="action-btn" id="markAllBtn">
+                                        <i class="fas fa-check-double"></i> Mark All Present
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="students-list">
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Ahmed Mohammed</h4>
+                                        <p>Grade 5 | Pickup: 7:10 AM | Stop: Riverside Apartments</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge present">Present</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Fatima Kamau</h4>
+                                        <p>Grade 3 | Pickup: 7:15 AM | Stop: Green View Estate</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge present">Present</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>David Ochieng</h4>
+                                        <p>Grade 6 | Pickup: 7:20 AM | Stop: Sunshine Apartments</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge present">Present</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Elizabeth Wanjiku</h4>
+                                        <p>Grade 4 | Pickup: 7:25 AM | Stop: Oak Drive</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge present">Present</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Samuel Mwangi</h4>
+                                        <p>Grade 5 | Pickup: 7:30 AM | Stop: Maple Heights</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge pending">Pending</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                            <div class="attendance-actions">
+                                                <button class="mark-present-btn">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="mark-absent-btn">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                                <button class="add-note-btn">
+                                                    <i class="fas fa-sticky-note"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Afternoon Route List -->
+                        <div class="route-content" id="afternoon-route">
+                            <div class="section-header">
+                                <h2>Afternoon Route Students</h2>
+                                <div class="route-actions">
+                                    <button class="action-btn" id="scanQRBtnAfternoon">
+                                        <i class="fas fa-qrcode"></i> Scan QR
+                                    </button>
+                                    <button class="action-btn" id="enterPINBtnAfternoon">
+                                        <i class="fas fa-keyboard"></i> Enter PIN
+                                    </button>
+                                    <button class="action-btn" id="markAllBtnAfternoon">
+                                        <i class="fas fa-check-double"></i> Mark All Present
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="students-list">
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Amina Hassan</h4>
+                                        <p>Grade 3 | Pickup: 3:15 PM | Drop-off: Riverside Apartments</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge absent">Absent</span>
+                                        <span class="absent-reason">Doctor's appointment</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn" disabled>
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn" disabled>
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>James Kiprotich</h4>
+                                        <p>Grade 6 | Pickup: 3:15 PM | Drop-off: Green View Estate</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge awaiting">Awaiting Pickup</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                            <div class="attendance-actions">
+                                                <button class="mark-present-btn">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="mark-absent-btn">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                                <button class="add-note-btn">
+                                                    <i class="fas fa-sticky-note"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="student-item">
+                                    <div class="student-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="student-info">
+                                        <h4>Sophia Njeri</h4>
+                                        <p>Grade 4 | Pickup: 3:15 PM | Drop-off: Sunshine Apartments</p>
+                                    </div>
+                                    <div class="student-status">
+                                        <span class="status-badge pending">Pending</span>
+                                        <div class="verification-buttons">
+                                            <button class="qr-scan-btn">
+                                                <i class="fas fa-qrcode"></i> QR
+                                            </button>
+                                            <button class="pin-entry-btn">
+                                                <i class="fas fa-keyboard"></i> PIN
+                                            </button>
+                                            <div class="attendance-actions">
+                                                <button class="mark-present-btn">
+                                                    <i class="fas fa-check"></i>
+                                                </button>
+                                                <button class="mark-absent-btn">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                                <button class="add-note-btn">
+                                                    <i class="fas fa-sticky-note"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Absentee Management Tab -->
+                    <div class="tab-pane" id="absentee">
+                        <div class="section-container">
+                            <div class="section-header">
+                                <h2>Absentee Management</h2>
+                            </div>
+                            <div class="absentee-tabs">
+                                <button class="absentee-tab active" data-absentee="today">Today's Absentees</button>
+                                <button class="absentee-tab" data-absentee="parent">Parent-reported Absences</button>
+                            </div>
+
+                            <!-- Today's Absentees -->
+                            <div class="absentee-content active" id="today-absentees">
+                                <div class="absentee-list">
+                                    <div class="absentee-item">
+                                        <div class="student-icon">
+                                            <i class="fas fa-user-graduate"></i>
+                                        </div>
+                                        <div class="student-info">
+                                            <h4>Amina Hassan</h4>
+                                            <p>Grade 3 | Afternoon Route</p>
+                                            <span class="absent-reason">Doctor's appointment</span>
+                                        </div>
+                                        <div class="absentee-actions">
+                                            <button class="confirm-btn">
+                                                <i class="fas fa-check"></i> Confirm
+                                            </button>
+                                            <button class="notify-btn">
+                                                <i class="fas fa-bell"></i> Notify School
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="absentee-item parent-reported">
+                                        <div class="student-icon">
+                                            <i class="fas fa-user-graduate"></i>
+                                        </div>
+                                        <div class="student-info">
+                                            <h4>Daniel Kiprop</h4>
+                                            <p>Grade 6 | Afternoon Route</p>
+                                            <span class="absent-reason">School club activities</span>
+                                            <span class="reported-time">Reported at 9:30 AM</span>
+                                        </div>
+                                        <div class="absentee-actions">
+                                            <button class="confirm-btn">
+                                                <i class="fas fa-check"></i> Confirm
+                                            </button>
+                                            <button class="notify-btn">
+                                                <i class="fas fa-bell"></i> Notify School
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Parent-reported Absences -->
+                    <div class="absentee-content" id="parent-absentees">
+                        <div class="absentee-list">
+                            <div class="absentee-item parent-reported">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Amina Hassan</h4>
+                                    <p>Grade 3 | Afternoon Route</p>
+                                    <span class="absent-reason">Doctor's appointment</span>
+                                    <span class="reported-time">Reported at 8:15 AM</span>
+                                </div>
+                                <div class="absentee-actions">
+                                    <button class="confirm-btn">
+                                        <i class="fas fa-check"></i> Confirm
+                                    </button>
+                                    <button class="notify-btn">
+                                        <i class="fas fa-bell"></i> Notify School
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="absentee-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Jacob Maina</h4>
+                                    <p>Grade 5 | Afternoon Route</p>
+                                    <span class="absent-reason pending">No reason provided</span>
+                                </div>
+                                <div class="absentee-actions">
+                                    <button class="confirm-btn">
+                                        <i class="fas fa-check"></i> Confirm
+                                    </button>
+                                    <button class="notify-btn warning">
+                                        <i class="fas fa-exclamation-circle"></i> Notify School
+                                    </button>
+                                    <button class="contact-btn">
+                                        <i class="fas fa-phone"></i> Contact Parent
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="absentee-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Catherine Wambui</h4>
+                                    <p>Grade 4 | Afternoon Route</p>
+                                    <span class="absent-reason">Early pickup by parent</span>
+                                </div>
+                                <div class="absentee-actions">
+                                    <button class="confirm-btn">
+                                        <i class="fas fa-check"></i> Confirm
+                                    </button>
+                                    <button class="notify-btn">
+                                        <i class="fas fa-bell"></i> Notify School
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="absentee-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Daniel Kiprop</h4>
+                                    <p>Grade 6 | Afternoon Route</p>
+                                    <span class="absent-reason">School club activities</span>
+                                </div>
+                                <div class="absentee-actions">
+                                    <button class="confirm-btn">
+                                        <i class="fas fa-check"></i> Confirm
+                                    </button>
+                                    <button class="notify-btn">
+                                        <i class="fas fa-bell"></i> Notify School
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Incident Reporting Tab -->
+                    <div class="tab-pane" id="incident">
+                        <div class="section-container">
+                            <div class="section-header">
+                                <h2>Incident Reporting</h2>
+                            </div>
+                            <div class="incident-categories">
+                                <button class="incident-category active" data-category="safety">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Safety Concerns</span>
+                                </button>
+                                <button class="incident-category" data-category="delays">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Delays</span>
+                                </button>
+                                <button class="incident-category" data-category="vehicle">
+                                    <i class="fas fa-bus"></i>
+                                    <span>Vehicle Issues</span>
+                                </button>
+                            </div>
+
+                            <div class="incident-content active" id="safety-content">
+                                <div class="incident-form">
+                                    <div class="form-group">
+                                        <label>Incident Type</label>
+                                        <select id="safetyIncidentType">
+                                            <option value="">Select incident type</option>
+                                            <option value="student-behavior">Student Behavior</option>
+                                            <option value="route-safety">Route Safety Issues</option>
+                                            <option value="unauthorized-pickup">Unauthorized Pickup</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Students Involved</label>
+                                        <select id="studentsInvolved" multiple>
+                                            <option value="student1">Ahmed Mohammed</option>
+                                            <option value="student2">Fatima Kamau</option>
+                                            <option value="student3">David Ochieng</option>
+                                            <option value="student4">Elizabeth Wanjiku</option>
+                                            <option value="student5">Samuel Mwangi</option>
+                                        </select>
+                                        <small>Hold Ctrl/Cmd to select multiple</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Description</label>
+                                        <textarea id="incidentDescription"
+                                            placeholder="Describe the incident in detail..."></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Location</label>
+                                        <input type="text" id="incidentLocation" placeholder="Location of incident">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Action Taken</label>
+                                        <textarea id="actionTaken"
+                                            placeholder="Describe any immediate actions taken..."></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Add Photos/Evidence</label>
+                                        <input type="file" id="incidentEvidence" multiple>
+                                    </div>
+                                    <div class="form-actions">
+                                        <button class="submit-incident">
+                                            <i class="fas fa-paper-plane"></i> Submit Report
+                                        </button>
+                                        <button class="save-draft">
+                                            <i class="fas fa-save"></i> Save as Draft
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="incident-content" id="delays-content">
+                                <div class="incident-form">
+                                    <div class="form-group">
+                                        <label>Delay Type</label>
+                                        <select id="delayType">
+                                            <option value="">Select delay type</option>
+                                            <option value="traffic">Traffic Delays</option>
+                                            <option value="weather">Weather Delays</option>
+                                            <option value="other">Other Delays</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Estimated Delay</label>
+                                        <select id="delayDuration">
+                                            <option value="5-15">5-15 minutes</option>
+                                            <option value="15-30">15-30 minutes</option>
+                                            <option value="30-60">30-60 minutes</option>
+                                            <option value="60+">Over 1 hour</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Current Location</label>
+                                        <input type="text" id="delayLocation" placeholder="Your current location">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Description</label>
+                                        <textarea id="delayDescription"
+                                            placeholder="Describe the cause of the delay..."></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="notifySchool">
+                                            <label for="notifySchool">Notify School</label>
+                                        </div>
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="notifyParents">
+                                            <label for="notifyParents">Notify Parents</label>
+                                        </div>
+                                    </div>
+                                    <div class="form-actions">
+                                        <button class="submit-incident">
+                                            <i class="fas fa-paper-plane"></i> Report Delay
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="incident-content" id="vehicle-content">
+                                <div class="incident-form">
+                                    <div class="form-group">
+                                        <label>Issue Type</label>
+                                        <select id="vehicleIssueType">
+                                            <option value="">Select issue type</option>
+                                            <option value="mechanical">Mechanical Problems</option>
+                                            <option value="fuel">Fuel Issues</option>
+                                            <option value="cleanliness">Cleanliness Issues</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Severity</label>
+                                        <select id="issueSeverity">
+                                            <option value="low">Low - Can complete route</option>
+                                            <option value="medium">Medium - Need assistance after route</option>
+                                            <option value="high">High - Need immediate assistance</option>
+                                            <option value="critical">Critical - Cannot continue</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Description</label>
+                                        <textarea id="vehicleIssueDescription"
+                                            placeholder="Describe the vehicle issue in detail..."></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Current Location</label>
+                                        <input type="text" id="vehicleLocation" placeholder="Your current location">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Add Photos/Evidence</label>
+                                        <input type="file" id="vehicleIssueEvidence" multiple>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="requestMaintenance">
+                                            <label for="requestMaintenance">Request Maintenance</label>
+                                        </div>
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="requestAlternateVehicle">
+                                            <label for="requestAlternateVehicle">Request Alternate Vehicle</label>
+                                        </div>
+                                    </div>
+                                    <div class="form-actions">
+                                        <button class="submit-incident">
+                                            <i class="fas fa-paper-plane"></i> Report Issue
+                                        </button>
+                                        <button class="emergency-btn" id="vehicleEmergencyBtn">
+                                            <i class="fas fa-exclamation-triangle"></i> Emergency Assistance
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Attendance History Tab -->
+                    <div class="tab-pane" id="history">
+                        <div class="section-container">
+                            <div class="section-header">
+                                <h2>Attendance History</h2>
+                                <div class="history-filter">
+                                    <select id="historyPeriod">
+                                        <option value="today">Today</option>
+                                        <option value="yesterday">Yesterday</option>
+                                        <option value="week">This Week</option>
+                                        <option value="month">This Month</option>
+                                    </select>
+                                    <button class="export-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="history-summary">
+                                <div class="summary-card">
+                                    <div class="summary-icon">
+                                        <i class="fas fa-user-check"></i>
+                                    </div>
+                                    <div class="summary-details">
+                                        <h4>Total Students</h4>
+                                        <span>30</span>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="summary-details">
+                                        <h4>Present</h4>
+                                        <span>26 (87%)</span>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">
+                                        <i class="fas fa-times-circle"></i>
+                                    </div>
+                                    <div class="summary-details">
+                                        <h4>Absent</h4>
+                                        <span>4 (13%)</span>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <div class="summary-details">
+                                        <h4>Incidents</h4>
+                                        <span>0</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="history-table-container">
+                                <table class="history-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date</th>
+                                            <th>Student</th>
+                                            <th>Route</th>
+                                            <th>Status</th>
+                                            <th>Verification</th>
+                                            <th>Time</th>
+                                            <th>Notes</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Mar 12, 2025</td>
+                                            <td>Ahmed Mohammed</td>
+                                            <td>Morning</td>
+                                            <td><span class="status-indicator present"></span> Present</td>
+                                            <td>QR Code</td>
+                                            <td>7:15 AM</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mar 12, 2025</td>
+                                            <td>Fatima Kamau</td>
+                                            <td>Morning</td>
+                                            <td><span class="status-indicator present"></span> Present</td>
+                                            <td>PIN Entry</td>
+                                            <td>7:18 AM</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mar 12, 2025</td>
+                                            <td>David Ochieng</td>
+                                            <td>Morning</td>
+                                            <td><span class="status-indicator present"></span> Present</td>
+                                            <td>QR Code</td>
+                                            <td>7:22 AM</td>
+                                            <td>-</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mar 12, 2025</td>
+                                            <td>Amina Hassan</td>
+                                            <td>Afternoon</td>
+                                            <td><span class="status-indicator absent"></span> Absent</td>
+                                            <td>-</td>
+                                            <td>-</td>
+                                            <td>Doctor's appointment</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mar 11, 2025</td>
+                                            <td>Ahmed Mohammed</td>
+                                            <td>Morning</td>
+                                            <td><span class="status-indicator present"></span> Present</td>
+                                            <td>QR Code</td>
+                                            <td>7:12 AM</td>
+                                            <td>-</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="pagination">
+                                <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+                                <button class="page-btn active">1</button>
+                                <button class="page-btn">2</button>
+                                <button class="page-btn">3</button>
+                                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Support -->
+                <div class="emergency-support">
+                    <div class="section-header">
+                        <h2>Emergency Support</h2>
+                    </div>
+                    <div class="emergency-actions">
+                        <button class="emergency-btn">
+                            <i class="fas fa-phone"></i> Call School
+                        </button>
+                        <button class="emergency-btn">
+                            <i class="fas fa-bell"></i> Alert School
+                        </button>
+                        <button class="emergency-btn">
+                            <i class="fas fa-phone-alt"></i> Contact Parent
+                        </button>
+                        <button class="emergency-btn sos">
+                            <i class="fas fa-exclamation-circle"></i> SOS
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- QR Code Scanner Modal -->
+            <div class="modal" id="qrScannerModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Scan Student QR Code</h3>
+                        <span class="close-modal">&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div class="scanner-container">
+                            <div class="scanner-placeholder">
+                                <i class="fas fa-qrcode"></i>
+                                <p>Camera access required for QR scanning</p>
+                            </div>
+                            <button class="primary-btn" id="startScanBtn">
+                                <i class="fas fa-camera"></i> Start Camera
+                            </button>
+                        </div>
+                        <div class="scanner-instructions">
+                            <p>1. Make sure the QR code is well-lit and clearly visible</p>
+                            <p>2. Hold the device steady and position the QR code within the frame</p>
+                            <p>3. The system will automatically detect and process the code</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PIN Entry Modal -->
+            <div class="modal" id="pinEntryModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Enter Student PIN</h3>
+                        <span class="close-modal">&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div class="pin-entry">
+                            <div class="form-group">
+                                <label>Select Student</label>
+                                <select id="pinStudentSelect">
+                                    <option value="">Choose a student</option>
+                                    <option value="student1">Ahmed Mohammed</option>
+                                    <option value="student2">Fatima Kamau</option>
+                                    <option value="student3">David Ochieng</option>
+                                    <option value="student4">Elizabeth Wanjiku</option>
+                                    <option value="student5">Samuel Mwangi</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Enter 4-digit PIN</label>
+                                <div class="pin-inputs">
+                                    <input type="password" maxlength="1" class="pin-digit">
+                                    <input type="password" maxlength="1" class="pin-digit">
+                                    <input type="password" maxlength="1" class="pin-digit">
+                                    <input type="password" maxlength="1" class="pin-digit">
+                                </div>
+                            </div>
+                            <button class="primary-btn" id="verifyPinBtn">
+                                <i class="fas fa-check-circle"></i> Verify PIN
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Note Modal -->
+            <div class="modal" id="noteModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Add Note</h3>
+                        <span class="close-modal">&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div class="form-group">
+                            <label>Student</label>
+                            <p class="student-name-display">Samuel Mwangi</p>
+                        </div>
+                        <div class="form-group">
+                            <label>Date</label>
+                            <p class="date-display">March 12, 2025</p>
+                        </div>
+                        <div class="form-group">
+                            <label>Note</label>
+                            <textarea id="studentNote"
+                                placeholder="Enter note about the student's attendance..."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button class="primary-btn" id="saveNoteBtn">
+                                <i class="fas fa-save"></i> Save Note
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                            alt="Safiri by Citrus Logo" class="footer-logo-img">
+                        <p>Smart. Safe. Seamless.</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <p>Connect with us</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                    <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                        Website</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="student_attendance.js"></script>
+</body>
+
+</html>

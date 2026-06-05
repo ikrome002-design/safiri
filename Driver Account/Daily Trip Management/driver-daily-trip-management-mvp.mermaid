@@ -1,0 +1,62 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Daily Trip Management]
+    
+    C --> D[Today's Schedule]
+    D --> D1[View Assigned Routes]
+    D1 --> D1a[Morning Routes]
+    D1 --> D1b[Afternoon Routes]
+    D --> D2[Assigned Students List]
+    D2 --> D2a[Student Details]
+    D2 --> D2b[Pickup/Drop-off Points]
+    D2 --> D2c[Special Instructions]
+    
+    C --> E[Active Trip Management]
+    E --> E1[Start Trip]
+    E1 --> E1a[Select Route]
+    E1 --> E1b[Vehicle Pre-check]
+    E1 --> E1c[Identity Verification]
+    
+    E --> E2[During Trip]
+    E2 --> E2a[Live GPS Navigation]
+    E2 --> E2b[Real-time Traffic Updates]
+    E2 --> E2c[Estimated Arrival Times]
+    
+    E --> E3[Student Verification]
+    E3 --> E3a[QR Code Scanning]
+    E3 --> E3b[PIN Entry]
+    E3 --> E3c[Attendance Marking]
+    
+    E --> E4[Delay Management]
+    E4 --> E4a[Report Delay]
+    E4 --> E4b[Send Quick Updates]
+    
+    E --> E5[Complete Trip]
+    E5 --> E5a[Confirm All Students Delivered]
+    E5 --> E5b[Trip Summary]
+    E5 --> E5c[Submit Trip Report]
+    
+    C --> F[Trip History]
+    F --> F1[Today's Completed Trips]
+    F --> F2[Previous Trips]
+    
+    C --> G[Emergency Features]
+    G --> G1[SOS Button]
+    G --> G2[Quick Call School Admin]
+    G --> G3[Report Incident]
+    
+    subgraph "Key MVP Features"
+        D1
+        D2
+        E1
+        E2a
+        E3a
+        E3b
+        E3c
+        E5
+        G1
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D2,E1,E2a,E3a,E3b,E3c,E5,G1 mvpFeature;

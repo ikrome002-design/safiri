@@ -1,0 +1,82 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> F[Vehicle & Route Management]
+    
+    %% Register Vehicles Section
+    F --> F1[Register Vehicles]
+    F1 --> F1a[Add New Vehicle]
+    F1a --> F1a1[Vehicle Details]
+    F1a --> F1a2[Capacity & Type]
+    F1a --> F1a3[License & Registration]
+    F1a --> F1a4[Maintenance Records]
+    
+    F1 --> F1b[View Vehicle Fleet]
+    F1b --> F1b1[Active Vehicles]
+    F1b --> F1b2[Under Maintenance]
+    F1b --> F1b3[Vehicle History]
+    
+    F1 --> F1c[Edit Vehicle Information]
+    F1c --> F1c1[Update Status]
+    F1c --> F1c2[Modify Details]
+    
+    %% Route Configuration Section
+    F --> F2[Route Configuration]
+    F2 --> F2a[Set Pickup Points]
+    F2a --> F2a1[Add New Location]
+    F2a --> F2a2[Geo-tagging]
+    F2a --> F2a3[Assign Students to Points]
+    
+    F2 --> F2b[Define Schedules]
+    F2b --> F2b1[Morning Pickup Times]
+    F2b --> F2b2[Afternoon Drop-off Times]
+    F2b --> F2b3[Special Schedules]
+    
+    F2 --> F2c[Route Mapping]
+    F2c --> F2c1[Draw Route Path]
+    F2c --> F2c2[Order Pickup Sequence]
+    F2c --> F2c3[Estimate Transit Times]
+    
+    %% Vehicle Assignment Section
+    F --> F3[Vehicle Assignment]
+    F3 --> F3a[Assign Vehicles to Routes]
+    F3a --> F3a1[Match Vehicle Capacity]
+    F3a --> F3a2[Set Primary Vehicle]
+    F3a --> F3a3[Set Backup Vehicle]
+    
+    F3 --> F3b[Assign Drivers to Vehicles]
+    F3b --> F3b1[Select Primary Driver]
+    F3b --> F3b2[Assign Backup Driver]
+    
+    F3 --> F3c[Schedule Assignment]
+    F3c --> F3c1[Daily Assignments]
+    F3c --> F3c2[Weekly Planning]
+    F3c --> F3c3[Special Event Transport]
+    
+    %% Route Optimization Section
+    F --> F4[Route Optimization]
+    F4 --> F4a[Analyze Current Routes]
+    F4a --> F4a1[Time Analysis]
+    F4a --> F4a2[Distance Calculation]
+    F4a --> F4a3[Capacity Utilization]
+    
+    F4 --> F4b[Optimize Routes]
+    F4b --> F4b1[Reorder Pickup Sequence]
+    F4b --> F4b2[Adjust Timings]
+    F4b --> F4b3[Merge/Split Routes]
+    
+    F4 --> F4c[Route Simulation]
+    F4c --> F4c1[Test Optimized Routes]
+    F4c --> F4c2[View Time Savings]
+    F4c --> F4c3[Implement Changes]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class F subNode;
+    class F1,F2,F3,F4 actionNode;
+    class F1a,F1b,F1c,F2a,F2b,F2c,F3a,F3b,F3c,F4a,F4b,F4c optionNode;

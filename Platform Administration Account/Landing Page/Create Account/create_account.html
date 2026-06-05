@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Administrator Account | Safiri by Citrus</title>
+    
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon" type="image/x-icon">
+    
+    <!-- Google Fonts - Montserrat, Inter, and Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS stylesheet link -->
+    <link rel="stylesheet" href="create_account.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Panel - Branding -->
+        <div class="brand-panel">
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <div class="brand-content">
+                <h1>Smart. Safe. Seamless.</h1>
+                <p>Platform Administrator Registration</p>
+                <div class="brand-features">
+                    <div class="feature">
+                        <div class="feature-icon">🔒</div>
+                        <div class="feature-text">Secure Account Creation</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">👤</div>
+                        <div class="feature-text">Role-Based Access Control</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🛡️</div>
+                        <div class="feature-text">Guided Onboarding Available</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Right Panel - Registration Form -->
+        <div class="registration-panel">
+            <div class="registration-container">
+                <div class="progress-tracker">
+                    <div class="progress-step" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Administrator Details</div>
+                    </div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Organization Details</div>
+                    </div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Security Credentials</div>
+                    </div>
+                    <div class="progress-step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Review & Submit</div>
+                    </div>
+                </div>
+                
+                <h2>Create Administrator Account</h2>
+                <p class="registration-description">All administrator accounts require approval before activation.</p>
+                
+                <form id="registration-form">
+                    <!-- Step 1: Administrator Details -->
+                    <div class="form-step" id="step-1">
+                        <h3>Administrator Details</h3>
+                        <p class="step-description">Please provide your personal information as a platform administrator.</p>
+                        
+                        <div class="form-group">
+                            <label for="full-name">Full Name*</label>
+                            <input type="text" id="full-name" name="full-name" required>
+                            <p class="error-message" id="full-name-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="position">Position/Title*</label>
+                            <input type="text" id="position" name="position" required>
+                            <p class="error-message" id="position-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="job-id">Unique Job ID*</label>
+                            <input type="text" id="job-id" name="job-id" required>
+                            <p class="error-message" id="job-id-error"></p>
+                            <p class="input-hint">Your unique employee identifier within your organization</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Work Email*</label>
+                            <input type="email" id="email" name="email" required>
+                            <p class="error-message" id="email-error"></p>
+                            <p class="input-hint">This email will be used for account verification and notifications</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number*</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <p class="error-message" id="phone-error"></p>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-button" id="step1-cancel-btn">Cancel</button>
+                            <button type="button" class="primary-button" id="step1-next-btn">Next: Organization Details</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Organization Details -->
+                    <div class="form-step" id="step-2">
+                        <h3>Organization Details</h3>
+                        <p class="step-description">Please provide details about your organization.</p>
+                        
+                        <div class="form-group">
+                            <label for="org-name">Organization Name*</label>
+                            <input type="text" id="org-name" name="org-name" required>
+                            <p class="error-message" id="org-name-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">Physical Address*</label>
+                            <input type="text" id="address" name="address" required>
+                            <p class="error-message" id="address-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="po-box">P.O. Box</label>
+                            <input type="text" id="po-box" name="po-box">
+                            <p class="error-message" id="po-box-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">City*</label>
+                            <input type="text" id="city" name="city" required>
+                            <p class="error-message" id="city-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="county">County*</label>
+                            <input type="text" id="county" name="county" required>
+                            <p class="error-message" id="county-error"></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="accreditation">Accreditation/ID Numbers*</label>
+                            <input type="text" id="accreditation" name="accreditation" required>
+                            <p class="error-message" id="accreditation-error"></p>
+                            <p class="input-hint">Business registration, license numbers, or other official identifiers</p>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-button" id="step2-back-btn">Back</button>
+                            <button type="button" class="primary-button" id="step2-next-btn">Next: Security Credentials</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Security Credentials -->
+                    <div class="form-step" id="step-3">
+                        <h3>Security Credentials</h3>
+                        <p class="step-description">Create a secure password and set up security questions for your account.</p>
+                        
+                        <div class="form-group">
+                            <label for="password">Password*</label>
+                            <div class="password-input-container">
+                                <input type="password" id="password" name="password" required>
+                                <button type="button" class="toggle-password" data-target="password">
+                                    <span class="show-icon">👁️</span>
+                                </button>
+                            </div>
+                            <p class="error-message" id="password-error"></p>
+                            <div class="password-strength-meter">
+                                <div class="strength-bar"></div>
+                            </div>
+                            <ul class="password-requirements">
+                                <li id="length-req">At least 8 characters</li>
+                                <li id="uppercase-req">At least one uppercase letter</li>
+                                <li id="lowercase-req">At least one lowercase letter</li>
+                                <li id="number-req">At least one number</li>
+                                <li id="special-req">At least one special character</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password*</label>
+                            <div class="password-input-container">
+                                <input type="password" id="confirm-password" name="confirm-password" required>
+                                <button type="button" class="toggle-password" data-target="confirm-password">
+                                    <span class="show-icon">👁️</span>
+                                </button>
+                            </div>
+                            <p class="error-message" id="confirm-password-error"></p>
+                        </div>
+                        
+                        <div class="security-questions">
+                            <h4>Security Questions</h4>
+                            <p class="input-hint">These questions will help verify your identity if you need to recover your account.</p>
+                            
+                            <div class="form-group">
+                                <label for="security-q1">Security Question 1*</label>
+                                <select id="security-q1" name="security-q1" required>
+                                    <option value="">Select a security question</option>
+                                    <option value="q1-1">What was the name of your first school?</option>
+                                    <option value="q1-2">In what city were you born?</option>
+                                    <option value="q1-3">What is your mother's maiden name?</option>
+                                    <option value="q1-4">What was the make of your first car?</option>
+                                    <option value="q1-5">What was your childhood nickname?</option>
+                                </select>
+                                <p class="error-message" id="security-q1-error"></p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="security-a1">Answer 1*</label>
+                                <input type="text" id="security-a1" name="security-a1" required>
+                                <p class="error-message" id="security-a1-error"></p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="security-q2">Security Question 2*</label>
+                                <select id="security-q2" name="security-q2" required>
+                                    <option value="">Select a security question</option>
+                                    <option value="q2-1">What was the name of your first pet?</option>
+                                    <option value="q2-2">What is your favorite book?</option>
+                                    <option value="q2-3">What street did you grow up on?</option>
+                                    <option value="q2-4">What was the first concert you attended?</option>
+                                    <option value="q2-5">What is the name of your favorite teacher?</option>
+                                </select>
+                                <p class="error-message" id="security-q2-error"></p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="security-a2">Answer 2*</label>
+                                <input type="text" id="security-a2" name="security-a2" required>
+                                <p class="error-message" id="security-a2-error"></p>
+                            </div>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-button" id="step3-back-btn">Back</button>
+                            <button type="button" class="primary-button" id="step3-next-btn">Next: Review & Submit</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Review & Submit -->
+                    <div class="form-step" id="step-4">
+                        <h3>Review & Submit</h3>
+                        <p class="step-description">Please review your information before submitting your application.</p>
+                        
+                        <div class="review-section">
+                            <h4>Administrator Details</h4>
+                            <div class="review-item">
+                                <span class="review-label">Full Name:</span>
+                                <span class="review-value" id="review-full-name"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Position/Title:</span>
+                                <span class="review-value" id="review-position"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Unique Job ID:</span>
+                                <span class="review-value" id="review-job-id"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Work Email:</span>
+                                <span class="review-value" id="review-email"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Phone Number:</span>
+                                <span class="review-value" id="review-phone"></span>
+                            </div>
+                            <button type="button" class="edit-button" data-step="1">Edit</button>
+                        </div>
+                        
+                        <div class="review-section">
+                            <h4>Organization Details</h4>
+                            <div class="review-item">
+                                <span class="review-label">Organization Name:</span>
+                                <span class="review-value" id="review-org-name"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Physical Address:</span>
+                                <span class="review-value" id="review-address"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">P.O. Box:</span>
+                                <span class="review-value" id="review-po-box"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">City:</span>
+                                <span class="review-value" id="review-city"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">County:</span>
+                                <span class="review-value" id="review-county"></span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Accreditation/ID Numbers:</span>
+                                <span class="review-value" id="review-accreditation"></span>
+                            </div>
+                            <button type="button" class="edit-button" data-step="2">Edit</button>
+                        </div>
+                        
+                        <div class="review-section">
+                            <h4>Security Information</h4>
+                            <div class="review-item">
+                                <span class="review-label">Password:</span>
+                                <span class="review-value">••••••••••• (Hidden for security)</span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Security Questions:</span>
+                                <span class="review-value">Set up successfully</span>
+                            </div>
+                            <button type="button" class="edit-button" data-step="3">Edit</button>
+                        </div>
+                        
+                        <div class="terms-agreement">
+                            <div class="checkbox-container">
+                                <input type="checkbox" id="terms-check" name="terms-check" required>
+                                <label for="terms-check">I agree to the <a href="#" id="terms-link">Terms & Conditions</a> and <a href="#" id="privacy-link">Privacy Policy</a></label>
+                            </div>
+                            <p class="error-message" id="terms-check-error"></p>
+                            
+                            <div class="checkbox-container">
+                                <input type="checkbox" id="onboarding-check" name="onboarding-check">
+                                <label for="onboarding-check">I would like to schedule a guided onboarding session once my account is approved</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="secondary-button" id="step4-back-btn">Back</button>
+                            <button type="submit" class="primary-button" id="submit-btn">Submit Application</button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Registration Success Message (Hidden by default) -->
+                <div class="success-message" id="success-message">
+                    <div class="success-icon">✓</div>
+                    <h3>Application Submitted Successfully!</h3>
+                    <p>Your administrator account application has been submitted and is pending approval.</p>
+                    <p>A confirmation email has been sent to <span id="confirmation-email"></span></p>
+                    <div class="next-steps">
+                        <h4>Next Steps:</h4>
+                        <ol>
+                            <li>Your application will be reviewed by an existing platform administrator</li>
+                            <li>Upon approval, you'll receive a confirmation link via email</li>
+                            <li>Click the link to finalize your account activation</li>
+                            <li>You'll then be able to access the administrator dashboard</li>
+                        </ol>
+                    </div>
+                    <p id="onboarding-message" class="onboarding-message">We'll contact you to schedule your guided onboarding session after your account is approved.</p>
+                    <div class="form-buttons">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Landing Page\landing_page.html" class="secondary-button">Return to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p id="loading-message">Processing your application...</p>
+    </div>
+    
+    <!-- JavaScript file link -->
+    <script src="create_account.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Performance & History]
+    
+    C --> D[Trip History]
+    D --> D1[Daily Trip Records]
+    D1 --> D1a[Morning Trips]
+    D1 --> D1b[Afternoon Trips]
+    
+    D --> D2[Weekly Trip Summary]
+    D2 --> D2a[Total Trips Completed]
+    D2 --> D2b[Total Distance Covered]
+    D2 --> D2c[Total Students Transported]
+    
+    D --> D3[Trip Details View]
+    D3 --> D3a[Route Information]
+    D3 --> D3b[Student List]
+    D3 --> D3c[Pickup/Drop-off Times]
+    D3 --> D3d[Incidents During Trip]
+    
+    D --> D4[Search & Filter]
+    D4 --> D4a[Filter by Date]
+    D4 --> D4b[Filter by Route]
+    
+    C --> E[Ratings & Feedback]
+    E --> E1[Parent Ratings]
+    E1 --> E1a[View Individual Ratings]
+    E1 --> E1b[View Rating Comments]
+    
+    E --> E2[School Admin Feedback]
+    E2 --> E2a[Performance Reviews]
+    E2 --> E2b[Improvement Suggestions]
+    
+    E --> E3[Overall Rating Score]
+    E3 --> E3a[Current Rating]
+    E3 --> E3b[Rating History]
+    
+    C --> F[Performance Metrics]
+    F --> F1[Punctuality Score]
+    F1 --> F1a[On-Time Arrivals]
+    F1 --> F1b[Delayed Trips]
+    
+    F --> F2[Safety Score]
+    F2 --> F2a[Incident-Free Trips]
+    F2 --> F2b[Safety Reports]
+    
+    F --> F3[Attendance Accuracy]
+    F3 --> F3a[Student Verification Rate]
+    F3 --> F3b[Attendance Reporting]
+    
+    F --> F4[Comparison Metrics]
+    F4 --> F4a[School Average Comparison]
+    F4 --> F4b[Personal Improvement Chart]
+    
+    subgraph "Key MVP Features"
+        D1
+        D3
+        D3a
+        D3b
+        D3c
+        E1
+        E1a
+        E3a
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D3,D3a,D3b,D3c,E1,E1a,E3a mvpFeature;

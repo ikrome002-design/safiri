@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safiri by Citrus - Driver Login</title>
+
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- Google Fonts -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="log_in.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <a
+                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                    alt="Safiri by Citrus Logo" class="logo">
+            </a>
+            <h1 class="login-title">Driver Login</h1>
+            <p class="login-subtitle">Enter your credentials to access your dashboard</p>
+        </div>
+
+        <div class="login-form">
+            <!-- Email Step -->
+            <div class="form-step active" id="email-step">
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <div class="input-with-icon">
+                        <input type="email" id="email" class="form-input" placeholder="your.email@example.com" required>
+                        <i class="fas fa-envelope input-icon"></i>
+                    </div>
+                    <div class="error-message" id="email-error">Please enter a valid email address</div>
+                </div>
+
+                <button type="button" id="request-code-btn" class="btn">
+                    Request Verification Code
+                    <span class="spinner"></span>
+                </button>
+            </div>
+
+            <!-- Verification Step -->
+            <div class="form-step" id="verification-step">
+                <div class="form-group">
+                    <label class="form-label">Verification Code</label>
+                    <p style="font-size: 13px; margin-bottom: 15px; color: var(--light-text);">
+                        A 6-digit verification code has been sent to your registered phone number
+                    </p>
+
+                    <div class="otp-container">
+                        <input type="text" class="otp-input" maxlength="1" autofocus>
+                        <input type="text" class="otp-input" maxlength="1">
+                        <input type="text" class="otp-input" maxlength="1">
+                        <input type="text" class="otp-input" maxlength="1">
+                        <input type="text" class="otp-input" maxlength="1">
+                        <input type="text" class="otp-input" maxlength="1">
+                    </div>
+
+                    <div class="error-message" id="verification-error">Invalid verification code</div>
+                </div>
+
+                <button type="button" id="verify-code-btn" class="btn">
+                    Verify & Log In
+                    <span class="spinner"></span>
+                </button>
+
+                <div class="resend-container">
+                    <p class="resend-text">
+                        Didn't receive the code?
+                        <span id="countdown-container">
+                            <span class="countdown" id="countdown">60</span>s
+                        </span>
+                        <a href="#" class="resend-link" id="resend-link" style="display: none;">Resend Code</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Success Step -->
+            <div class="form-step" id="success-step">
+                <div class="success-checkmark">
+                    <div class="check-icon"></div>
+                </div>
+
+                <h2 style="text-align: center; color: var(--success-color); margin-bottom: 15px;">Login Successful</h2>
+                <p style="text-align: center; margin-bottom: 20px; font-size: 14px;">
+                    You will be redirected to your dashboard
+                </p>
+            </div>
+        </div>
+
+        <div class="tagline">
+            Safiri by Citrus - Smart. Safe. Seamless.
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const emailStep = document.getElementById('email-step');
+        const verificationStep = document.getElementById('verification-step');
+        const successStep = document.getElementById('success-step');
+        const emailInput = document.getElementById('email');
+        const emailError = document.getElementById('email-error');
+        const requestCodeBtn = document.getElementById('request-code-btn');
+        const verifyCodeBtn = document.getElementById('verify-code-btn');
+        const verificationError = document.getElementById('verification-error');
+        const otpInputs = document.querySelectorAll('.otp-input');
+        const countdownElement = document.getElementById('countdown');
+        const countdownContainer = document.getElementById('countdown-container');
+        const resendLink = document.getElementById('resend-link');
+        const successCheckmark = document.querySelector('.success-checkmark');
+
+        // Email validation
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        // OTP input handling
+        otpInputs.forEach((input, index) => {
+            // Handle input
+            input.addEventListener('input', (e) => {
+                // Allow only numbers
+                input.value = input.value.replace(/[^0-9]/g, '');
+
+                // Auto move to next input
+                if (input.value && index < otpInputs.length - 1) {
+                    otpInputs[index + 1].focus();
+                }
+            });
+
+            // Handle backspace
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && !input.value && index > 0) {
+                    otpInputs[index - 1].focus();
+                }
+            });
+        });
+
+        // Request verification code button click
+        requestCodeBtn.addEventListener('click', function () {
+            const email = emailInput.value.trim();
+
+            if (!isValidEmail(email)) {
+                emailError.classList.add('show');
+                emailInput.focus();
+                return;
+            }
+
+            // Hide error message if previously shown
+            emailError.classList.remove('show');
+
+            // Show loading state
+            requestCodeBtn.classList.add('loading');
+            requestCodeBtn.disabled = true;
+
+            // Simulate API call to request verification code
+            setTimeout(() => {
+                // Move to verification step
+                emailStep.classList.remove('active');
+                verificationStep.classList.add('active');
+
+                // Start countdown
+                startCountdown();
+
+                // Reset loading state
+                requestCodeBtn.classList.remove('loading');
+                requestCodeBtn.disabled = false;
+
+                // Focus on first OTP input
+                otpInputs[0].focus();
+            }, 1500);
+        });
+
+        // Verify code button click
+        verifyCodeBtn.addEventListener('click', function () {
+            // Get OTP value
+            let otpValue = '';
+            let isComplete = true;
+
+            otpInputs.forEach(input => {
+                otpValue += input.value;
+                if (!input.value) {
+                    isComplete = false;
+                }
+            });
+
+            if (!isComplete) {
+                verificationError.textContent = 'Please enter the complete verification code';
+                verificationError.classList.add('show');
+                return;
+            }
+
+            // For demo purposes, consider "123456" as the valid code
+            // In a real implementation, this would validate against an API
+            if (otpValue !== '123456') {
+                verificationError.textContent = 'Invalid verification code';
+                verificationError.classList.add('show');
+                return;
+            }
+
+            // Hide error message if previously shown
+            verificationError.classList.remove('show');
+
+            // Show loading state
+            verifyCodeBtn.classList.add('loading');
+            verifyCodeBtn.disabled = true;
+
+            // Simulate API verification
+            setTimeout(() => {
+                // Move to success step
+                verificationStep.classList.remove('active');
+                successStep.classList.add('active');
+                successCheckmark.classList.add('show');
+
+                // Reset loading state
+                verifyCodeBtn.classList.remove('loading');
+                verifyCodeBtn.disabled = false;
+
+                // Redirect to dashboard after a delay
+                setTimeout(() => {
+                    window.location.href = 'C:\\Users\\nderu\\Documents\\Development\\Product\\Safiri by Citrus\\Safiri by Citrus Account Users\\Driver Account\\Dashboard\\driver_dashboard.html';
+                }, 2000);
+            }, 1500);
+        });
+
+        // Countdown timer for resend code
+        function startCountdown() {
+            let seconds = 60;
+            countdownElement.textContent = seconds;
+
+            const timer = setInterval(() => {
+                seconds--;
+                countdownElement.textContent = seconds;
+
+                if (seconds <= 0) {
+                    clearInterval(timer);
+                    countdownContainer.style.display = 'none';
+                    resendLink.style.display = 'inline';
+                }
+            }, 1000);
+        }
+
+        // Resend code link
+        resendLink.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            // Hide resend link
+            resendLink.style.display = 'none';
+            countdownContainer.style.display = 'inline';
+
+            // Reset OTP inputs
+            otpInputs.forEach(input => {
+                input.value = '';
+            });
+            otpInputs[0].focus();
+
+            // Hide error message if previously shown
+            verificationError.classList.remove('show');
+
+            // Start countdown again
+            startCountdown();
+
+            // Show notification (could be enhanced with a proper notification UI)
+            alert('A new verification code has been sent to your registered phone number');
+        });
+
+        // Initialize email input focus
+        window.addEventListener('load', function () {
+            emailInput.focus();
+        });
+
+        // Error handling for network errors
+        window.addEventListener('offline', function () {
+            alert('Network connection lost. Please check your internet connection and try again.');
+        });
+    </script>
+</body>
+
+</html>

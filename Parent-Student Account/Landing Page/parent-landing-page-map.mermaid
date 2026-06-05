@@ -1,0 +1,79 @@
+flowchart TD
+    A[Landing Page] --> B[Login/Sign Up]
+    A --> C[About Safiri]
+    A --> D[Partnered Schools]
+    A --> E[How It Works]
+    A --> F[Contact Support]
+    A --> G[FAQ Section]
+    
+    B --> B1[Manual Account Creation]
+    B --> B2[School-Initiated Setup]
+    B --> B3[2FA Verification]
+    
+    B1 & B2 & B3 --> H[Dashboard]
+    
+    H --> I[Profile Management]
+    H --> J[Student Management]
+    H --> K[Transport Tracking]
+    H --> L[Payments & Billing]
+    H --> M[Communication Center]
+    H --> N[Safety & Verification]
+    H --> O[Settings]
+    H --> P[Support]
+    
+    I --> I1[Personal Details]
+    I --> I2[Payment Methods]
+    I --> I3[Preferences]
+    I --> I4[Security Settings]
+    
+    J --> J1[Add/Link Student]
+    J --> J2[Multiple Student Management]
+    J --> J3[School Selection]
+    J --> J4[Transport Subscription]
+    J --> J5[Absence Marking]
+    
+    K --> K1[Live Bus Tracking]
+    K --> K2[ETA Updates]
+    K --> K3[Ride History]
+    K --> K4[Schedule View]
+    K --> K5[Emergency Alerts]
+    
+    L --> L1[Transport Fee Plans]
+    L --> L2[Payment Options]
+    L --> L3[Invoices & Receipts]
+    L --> L4[Transaction History]
+    L --> L5[SMS Billing]
+    
+    M --> M1[School Admin Chat]
+    M --> M2[Driver Chat]
+    M --> M3[Route Group Chat]
+    M --> M4[Message History]
+    
+    N --> N1[Ride Notifications]
+    N --> N2[Authorized Guardians]
+    N --> N3[QR Code/PIN Access]
+    N --> N4[Incident Reporting]
+    
+    O --> O1[Notification Preferences]
+    O --> O2[Language Settings]
+    O --> O3[Biometric Login]
+    O --> O4[Access Control]
+    
+    P --> P1[Live Chat Support]
+    P --> P2[Help Center/FAQs]
+    P --> P3[Submit Support Ticket]
+    
+    %% Add connections between related sections
+    J4 --> L1
+    K1 --> N1
+    L3 --> L4
+    J5 --> K4
+    N4 --> M1
+    
+    classDef primary fill:#4682B4,stroke:#333,stroke-width:1px,color:white;
+    classDef secondary fill:#90EE90,stroke:#333,stroke-width:1px,color:black;
+    classDef tertiary fill:#FFD700,stroke:#333,stroke-width:1px,color:black;
+    
+    class A,H primary;
+    class B,I,J,K,L,M,N,O,P secondary;
+    class B1,B2,B3,I1,I2,I3,I4,J1,J2,J3,J4,J5,K1,K2,K3,K4,K5,L1,L2,L3,L4,L5,M1,M2,M3,M4,N1,N2,N3,N4,O1,O2,O3,O4,P1,P2,P3 tertiary;

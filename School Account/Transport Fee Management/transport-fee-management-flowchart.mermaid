@@ -1,0 +1,78 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> G[Transport Fee Management]
+    
+    %% Set Transport Pricing Section
+    G --> G1[Set Transport Pricing]
+    G1 --> G1a[Standard Pricing]
+    G1a --> G1a1[Set Base Fee]
+    G1a --> G1a2[Define Payment Terms]
+    G1a --> G1a3[Full-term Payment Option]
+    G1a --> G1a4[Monthly Payment Option]
+    
+    G1 --> G1b[Route-based Pricing]
+    G1b --> G1b1[Set Fees by Distance]
+    G1b --> G1b2[Set Fees by Zone]
+    G1b --> G1b3[Special Routes Pricing]
+    
+    %% Payment Collection Section
+    G --> G2[Payment Collection]
+    G2 --> G2a[Platform Payments]
+    G2a --> G2a1[Review M-Pesa Transactions]
+    G2a --> G2a2[Review Card Payments]
+    G2a --> G2a3[Review Bank Transfers]
+    G2a --> G2a4[Service Fee Management\n10% Added to Parent Invoice]
+    
+    G2 --> G2b[External Payments]
+    G2b --> G2b1[Record Manual Payments]
+    G2b --> G2b2[Verify Payment Proof]
+    G2b --> G2b3[Subscription Fee Management\n10% Charged to School]
+    
+    %% Invoice Management Section
+    G --> G3[Invoice Management]
+    G3 --> G3a[Generate Invoices]
+    G3a --> G3a1[Bulk Invoice Creation]
+    G3a --> G3a2[Individual Invoice Creation]
+    
+    G3 --> G3b[Review Invoice Status]
+    G3b --> G3b1[Paid Invoices]
+    G3b --> G3b2[Pending Invoices]
+    G3b --> G3b3[Overdue Invoices]
+    
+    G3 --> G3c[Send Invoices to Parents]
+    G3c --> G3c1[Email Delivery]
+    G3c --> G3c2[In-app Notification]
+    G3c --> G3c3[SMS Notification]
+    
+    %% Payment Reminders Section
+    G --> G4[Payment Reminders]
+    G4 --> G4a[Configure Reminder Settings]
+    G4a --> G4a1[Reminder Schedule]
+    G4a --> G4a2[Reminder Templates]
+    
+    G4 --> G4b[Send Automated Reminders]
+    G4b --> G4b1[Before Due Date]
+    G4b --> G4b2[On Due Date]
+    G4b --> G4b3[After Due Date]
+    
+    G4 --> G4c[Review Reminder History]
+    G4c --> G4c1[Sent Reminders]
+    G4c --> G4c2[Reminder Effectiveness]
+    
+    %% Transaction Management Section
+    G --> G5[Transaction Management]
+    G5 --> G5a[View Transaction History]
+    G5 --> G5b[Issue Refunds]
+    G5 --> G5c[Resolve Payment Disputes]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class G subNode;
+    class G1,G2,G3,G4,G5 actionNode;
+    class G1a,G1b,G2a,G2b,G3a,G3b,G3c,G4a,G4b,G4c optionNode;

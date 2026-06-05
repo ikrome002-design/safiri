@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Administration | Safiri by Citrus</title>
+
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+
+    <!-- Google Fonts - Montserrat and Inter -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="account_administration.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Account Administration/account_administration.html">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Account Administration</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Student Management/student_management.html">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Student Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Driver Management/driver_management.html">
+                        <i class="fas fa-id-card"></i>
+                        <span>Driver Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Vehicle & Route Management/vehicle_&_route_management.html">
+                        <i class="fas fa-bus"></i>
+                        <span>Vehicle & Route Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Fee Management/transport_fee_management.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Transport Fee Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Financial Reporting/financial_reporting.html">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Financial Reporting</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Tracking/transport_tracking.html">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Transport Tracking</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Communication Center/communication_center.html">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication Center</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Safety & Security/safety_&_security.html">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safety & Security</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Reporting & Analytics/reporting_&_analytics.html">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Reporting & Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Support & Help/support_&_help.html">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Support & Help</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <!-- Top Navigation Bar -->
+            <header class="top-nav">
+                <div class="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="nav-right">
+                    <div class="notification-icon" id="notificationIcon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileIcon">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                            alt="User Profile">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Account Administration Content -->
+            <div class="admin-content">
+                <h1>Account Administration</h1>
+                <p class="subtitle">Manage school profile, transport services, and user access</p>
+
+                <!-- Tab Navigation -->
+                <div class="tab-navigation">
+                    <button class="tab-btn active" data-tab="school-profile">School Profile Management</button>
+                    <button class="tab-btn" data-tab="user-management">User Management</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- School Profile Management Tab -->
+                    <div class="tab-pane active" id="school-profile">
+                        <div class="sub-tab-navigation">
+                            <button class="sub-tab-btn active" data-subtab="school-details">School Details</button>
+                            <button class="sub-tab-btn" data-subtab="transport-services">Transport Services</button>
+                            <button class="sub-tab-btn" data-subtab="payment-preferences">Payment Preferences</button>
+                        </div>
+
+                        <!-- School Details Sub Tab -->
+                        <div class="sub-tab-pane active" id="school-details">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Update School Details</h2>
+                                    <button class="edit-btn" id="editSchoolDetailsBtn">
+                                        <i class="fas fa-edit"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="card-body">
+
+                                    <!-- Add this code at the beginning of the form inside the card-body -->
+                                    <div class="school-profile-container">
+                                        <div class="school-profile-picture">
+                                            <img id="schoolProfileImage"
+                                                src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-150.png"
+                                                alt="School Logo">
+                                            <div class="image-overlay" id="imageOverlay">
+                                                <i class="fas fa-camera"></i>
+                                                <span>Change Image</span>
+                                            </div>
+                                        </div>
+                                        <div class="school-profile-actions">
+                                            <button type="button" class="profile-action-btn" id="uploadImageBtn">
+                                                <i class="fas fa-upload"></i> Upload New Image
+                                            </button>
+                                            <button type="button" class="profile-action-btn remove" id="removeImageBtn">
+                                                <i class="fas fa-trash-alt"></i> Remove
+                                            </button>
+                                        </div>
+                                        <input type="file" id="profileImageInput" accept="image/*"
+                                            style="display: none;">
+                                    </div>
+
+
+
+                                    <form id="schoolDetailsForm">
+                                        <div class="form-group">
+                                            <label for="schoolName">School Name</label>
+                                            <input type="text" id="schoolName" value="Greenhill Academy" disabled>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="registrationNumber">Registration Number</label>
+                                            <input type="text" id="registrationNumber" value="SCH-2023-45678" disabled>
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group">
+                                                <label for="streetAddress">Street Address</label>
+                                                <input type="text" id="streetAddress" value="123 Education Lane"
+                                                    disabled>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="city">City</label>
+                                                <input type="text" id="city" value="Nairobi" disabled>
+                                            </div>
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group">
+                                                <label for="county">County</label>
+                                                <input type="text" id="county" value="Nairobi County" disabled>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="postalCode">Postal Code</label>
+                                                <input type="text" id="postalCode" value="00100" disabled>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="primaryPhone">Primary Phone</label>
+                                            <input type="tel" id="primaryPhone" value="+254 712 345 678" disabled>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="alternatePhone">Alternate Phone</label>
+                                            <input type="tel" id="alternatePhone" value="+254 723 456 789" disabled>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email Address</label>
+                                            <input type="email" id="email" value="info@greenhillacademy.edu" disabled>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="website">Website</label>
+                                            <input type="url" id="website" value="https://www.greenhillacademy.edu"
+                                                disabled>
+                                        </div>
+                                        <div class="form-actions" style="display: none;">
+                                            <button type="button" class="cancel-btn"
+                                                id="cancelSchoolDetailsBtn">Cancel</button>
+                                            <button type="submit" class="save-btn">Save Changes</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Transport Services Sub Tab -->
+                        <div class="sub-tab-pane" id="transport-services">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Configure Transport Services</h2>
+                                    <button class="edit-btn" id="editTransportServicesBtn">
+                                        <i class="fas fa-edit"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <form id="transportServicesForm">
+                                        <h3>Transport Fee Structure</h3>
+                                        <div class="fee-structure">
+                                            <div class="fee-item">
+                                                <div class="fee-header">
+                                                    <h4>Zone A (0-5 km)</h4>
+                                                    <div class="fee-amount">
+                                                        <span>KES. 8,000</span>
+                                                        <span class="fee-period">per term</span>
+                                                    </div>
+                                                </div>
+                                                <div class="fee-details">
+                                                    <p>Areas: Westlands, Parklands, Highridge</p>
+                                                </div>
+                                                <div class="fee-edit" style="display: none;">
+                                                    <div class="form-group">
+                                                        <label for="zoneAFee">Fee Amount (KES.)</label>
+                                                        <input type="number" id="zoneAFee" value="8000">
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="zoneAAreas">Areas Covered</label>
+                                                        <input type="text" id="zoneAAreas"
+                                                            value="Westlands, Parklands, Highridge">
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="fee-item">
+                                                <div class="fee-header">
+                                                    <h4>Zone B (5-10 km)</h4>
+                                                    <div class="fee-amount">
+                                                        <span>KES. 12,000</span>
+                                                        <span class="fee-period">per term</span>
+                                                    </div>
+                                                </div>
+                                                <div class="fee-details">
+                                                    <p>Areas: Kilimani, Kileleshwa, Lavington</p>
+                                                </div>
+                                                <div class="fee-edit" style="display: none;">
+                                                    <div class="form-group">
+                                                        <label for="zoneBFee">Fee Amount (KES.)</label>
+                                                        <input type="number" id="zoneBFee" value="12000">
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="zoneBAreas">Areas Covered</label>
+                                                        <input type="text" id="zoneBAreas"
+                                                            value="Kilimani, Kileleshwa, Lavington">
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="fee-item">
+                                                <div class="fee-header">
+                                                    <h4>Zone C (10-15 km)</h4>
+                                                    <div class="fee-amount">
+                                                        <span>KES. 15,000</span>
+                                                        <span class="fee-period">per term</span>
+                                                    </div>
+                                                </div>
+                                                <div class="fee-details">
+                                                    <p>Areas: Karen, Langata, South B</p>
+                                                </div>
+                                                <div class="fee-edit" style="display: none;">
+                                                    <div class="form-group">
+                                                        <label for="zoneCFee">Fee Amount (KES.)</label>
+                                                        <input type="number" id="zoneCFee" value="15000">
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="zoneCAreas">Areas Covered</label>
+                                                        <input type="text" id="zoneCAreas"
+                                                            value="Karen, Langata, South B">
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="fee-actions" style="display: none;">
+                                                <button type="button" class="add-zone-btn">
+                                                    <i class="fas fa-plus"></i> Add Service Zone
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <h3>Service Areas</h3>
+                                        <div class="service-areas-map">
+                                            <div class="map-placeholder">
+                                                <i class="fas fa-map-marked-alt"></i>
+                                                <p>Interactive map for defining service areas will be displayed here</p>
+                                            </div>
+                                            <div class="map-controls" style="display: none;">
+                                                <button type="button" class="map-control-btn">
+                                                    <i class="fas fa-draw-polygon"></i> Draw Zone
+                                                </button>
+                                                <button type="button" class="map-control-btn">
+                                                    <i class="fas fa-trash-alt"></i> Clear Selection
+                                                </button>
+                                                <button type="button" class="map-control-btn">
+                                                    <i class="fas fa-save"></i> Save Zones
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-actions" style="display: none;">
+                                            <button type="button" class="cancel-btn"
+                                                id="cancelTransportServicesBtn">Cancel</button>
+                                            <button type="submit" class="save-btn">Save Changes</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment Preferences Sub Tab -->
+                        <div class="sub-tab-pane" id="payment-preferences">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Set Payment Preferences</h2>
+                                    <button class="edit-btn" id="editPaymentPreferencesBtn">
+                                        <i class="fas fa-edit"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <form id="paymentPreferencesForm">
+                                        <div class="payment-options">
+                                            <div class="payment-option active">
+                                                <div class="payment-option-header">
+                                                    <div class="payment-option-radio">
+                                                        <input type="radio" id="platformPayments" name="paymentOption"
+                                                            value="platform" checked disabled>
+                                                        <label for="platformPayments"></label>
+                                                    </div>
+                                                    <div class="payment-option-title">
+                                                        <h3>Platform Payments</h3>
+                                                        <span class="badge primary">15% Service Fee to Safiri
+                                                            Platform</span>
+                                                    </div>
+                                                </div>
+                                                <div class="payment-option-details">
+                                                    <p>Allow parents to pay transport fees directly through the Safiri
+                                                        by Citrus platform. We handle payment processing,
+                                                        reconciliation, and provide detailed reports.</p>
+                                                    <div class="payment-advantages">
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Real-time payment tracking</span>
+                                                        </div>
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Automated receipt generation</span>
+                                                        </div>
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Simplified reconciliation</span>
+                                                        </div>
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Multiple payment methods (M-Pesa, Cards, Bank
+                                                                Transfer)</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="payment-option">
+                                                <div class="payment-option-header">
+                                                    <div class="payment-option-radio">
+                                                        <input type="radio" id="externalPayments" name="paymentOption"
+                                                            value="external" disabled>
+                                                        <label for="externalPayments"></label>
+                                                    </div>
+                                                    <div class="payment-option-title">
+                                                        <h3>External Payments</h3>
+                                                        <span class="badge secondary">10% Subscription Fee to
+                                                            School</span>
+                                                    </div>
+                                                </div>
+                                                <div class="payment-option-details">
+                                                    <p>Collect transport fees through your existing school fee
+                                                        collection system. You'll be responsible for payment
+                                                        reconciliation and fee status updates on the platform.</p>
+                                                    <div class="payment-advantages">
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Integrate with your existing payment system</span>
+                                                        </div>
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Unified fee collection process</span>
+                                                        </div>
+                                                        <div class="advantage-item">
+                                                            <i class="fas fa-check-circle"></i>
+                                                            <span>Manual payment status updates required</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="bank-details">
+                                            <h3>School Bank Details</h3>
+                                            <p class="bank-details-note">These details will be used to transfer
+                                                collected funds (applicable for Platform Payments option)</p>
+
+                                            <div class="form-group">
+                                                <label for="bankName">Bank Name</label>
+                                                <input type="text" id="bankName" value="Kenya Commercial Bank" disabled>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="accountName">Account Name</label>
+                                                <input type="text" id="accountName" value="Citrus Labs Limited"
+                                                    disabled>
+                                            </div>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="accountNumber">Account Number</label>
+                                                    <input type="text" id="accountNumber" value="1234567890" disabled>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="branchCode">Branch Code</label>
+                                                    <input type="text" id="branchCode" value="001" disabled>
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="swiftCode">SWIFT Code</label>
+                                                <input type="text" id="swiftCode" value="KCBLKENX" disabled>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-actions" style="display: none;">
+                                            <button type="button" class="cancel-btn"
+                                                id="cancelPaymentPreferencesBtn">Cancel</button>
+                                            <button type="submit" class="save-btn">Save Changes</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User Management Tab -->
+                    <div class="tab-pane" id="user-management">
+                        <div class="sub-tab-navigation">
+                            <button class="sub-tab-btn active" data-subtab="sub-admins">Sub-Admins</button>
+                            <button class="sub-tab-btn" data-subtab="roles-permissions">Roles & Permissions</button>
+                            <button class="sub-tab-btn" data-subtab="access-control">Access Control</button>
+                        </div>
+
+                        <!-- Sub-Admins Sub Tab -->
+                        <div class="sub-tab-pane active" id="sub-admins">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Manage Sub-Admins</h2>
+                                    <button class="action-btn primary" id="addSubAdminBtn">
+                                        <i class="fas fa-plus"></i> Add Sub-Admin
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <div class="search-filter">
+                                        <div class="search-box">
+                                            <i class="fas fa-search"></i>
+                                            <input type="text" placeholder="Search sub-admins...">
+                                        </div>
+                                        <div class="filter-box">
+                                            <label for="statusFilter">Status:</label>
+                                            <select id="statusFilter">
+                                                <option value="all">All</option>
+                                                <option value="active">Active</option>
+                                                <option value="inactive">Inactive</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="table-container">
+                                        <table class="data-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Name</th>
+                                                    <th>Email</th>
+                                                    <th>Role</th>
+                                                    <th>Status</th>
+                                                    <th>Last Login</th>
+                                                    <th>Actions</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <div class="user-info">
+                                                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                alt="User">
+                                                            <span>John Kamau</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>john.k@greenhillacademy.edu</td>
+                                                    <td>Transport Team</td>
+                                                    <td><span class="status-badge active">Active</span></td>
+                                                    <td>Today, 9:45 AM</td>
+                                                    <td>
+                                                        <div class="table-actions">
+                                                            <button class="action-icon edit">
+                                                                <i class="fas fa-edit"></i>
+                                                            </button>
+                                                            <button class="action-icon delete">
+                                                                <i class="fas fa-trash-alt"></i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <div class="user-info">
+                                                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                alt="User">
+                                                            <span>Mary Wanjiku</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>mary.w@greenhillacademy.edu</td>
+                                                    <td>Finance Team</td>
+                                                    <td><span class="status-badge active">Active</span></td>
+                                                    <td>Yesterday, 2:30 PM</td>
+                                                    <td>
+                                                        <div class="table-actions">
+                                                            <button class="action-icon edit">
+                                                                <i class="fas fa-edit"></i>
+                                                            </button>
+                                                            <button class="action-icon delete">
+                                                                <i class="fas fa-trash-alt"></i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <div class="user-info">
+                                                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                alt="User">
+                                                            <span>David Omondi</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>david.o@greenhillacademy.edu</td>
+                                                    <td>Communication Team</td>
+                                                    <td><span class="status-badge inactive">Inactive</span></td>
+                                                    <td>March 15, 2025</td>
+                                                    <td>
+                                                        <div class="table-actions">
+                                                            <button class="action-icon edit">
+                                                                <i class="fas fa-edit"></i>
+                                                            </button>
+                                                            <button class="action-icon delete">
+                                                                <i class="fas fa-trash-alt"></i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="pagination">
+                                        <button class="pagination-btn prev" disabled>
+                                            <i class="fas fa-chevron-left"></i> Previous
+                                        </button>
+                                        <div class="pagination-info">Page 1 of 1</div>
+                                        <button class="pagination-btn next" disabled>
+                                            Next <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Roles & Permissions Sub Tab -->
+                        <div class="sub-tab-pane" id="roles-permissions">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Assign Roles & Permissions</h2>
+                                </div>
+                                <div class="card-body">
+                                    <div class="roles-container">
+                                        <div class="role-item">
+                                            <div class="role-header">
+                                                <h3>Transport Team</h3>
+                                                <div class="role-actions">
+                                                    <button class="edit-role-btn">
+                                                        <i class="fas fa-edit"></i> Edit Role
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="role-description">
+                                                <p>Members responsible for managing vehicles, routes, and tracking
+                                                    transport operations.</p>
+                                            </div>
+                                            <div class="permissions-list">
+                                                <h4>Permissions</h4>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Vehicle & Route Management</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm1" checked disabled>
+                                                            <label for="perm1">Register Vehicles</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm2" checked disabled>
+                                                            <label for="perm2">Configure Routes</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm3" checked disabled>
+                                                            <label for="perm3">Assign Vehicles to Routes</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Transport Tracking</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm4" checked disabled>
+                                                            <label for="perm4">View Live GPS Tracking</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm5" checked disabled>
+                                                            <label for="perm5">Manage Arrival/Departure Logs</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm6" checked disabled>
+                                                            <label for="perm6">Handle Emergency Alerts</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Driver Management</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm7" checked disabled>
+                                                            <label for="perm7">Add Drivers</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm8" checked disabled>
+                                                            <label for="perm8">Manage Driver Details</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm9" disabled>
+                                                            <label for="perm9">View Driver Performance</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="assigned-users">
+                                                <h4>Assigned Users</h4>
+                                                <div class="assigned-users-list">
+                                                    <div class="assigned-user">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="User">
+                                                        <span>John Kamau</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="role-item">
+                                            <div class="role-header">
+                                                <h3>Communication Team</h3>
+                                                <div class="role-actions">
+                                                    <button class="edit-role-btn">
+                                                        <i class="fas fa-edit"></i> Edit Role
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="role-description">
+                                                <p>Members responsible for managing communications with parents,
+                                                    drivers, and other stakeholders.</p>
+                                            </div>
+                                            <div class="permissions-list">
+                                                <h4>Permissions</h4>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Communication Center</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm10" checked disabled>
+                                                            <label for="perm10">Message Parents</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm11" checked disabled>
+                                                            <label for="perm11">Message Drivers</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm12" checked disabled>
+                                                            <label for="perm12">Create Group Chats</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Notifications</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm13" checked disabled>
+                                                            <label for="perm13">Send Announcements</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm14" checked disabled>
+                                                            <label for="perm14">Send Emergency Alerts</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="assigned-users">
+                                                <h4>Assigned Users</h4>
+                                                <div class="assigned-users-list">
+                                                    <div class="assigned-user">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="User">
+                                                        <span>David Omondi</span>
+                                                        <span class="status-indicator inactive"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="role-item">
+                                            <div class="role-header">
+                                                <h3>Finance Team</h3>
+                                                <div class="role-actions">
+                                                    <button class="edit-role-btn">
+                                                        <i class="fas fa-edit"></i> Edit Role
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="role-description">
+                                                <p>Members responsible for managing transport fees, payments, and
+                                                    financial reporting.</p>
+                                            </div>
+                                            <div class="permissions-list">
+                                                <h4>Permissions</h4>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Transport Fee Management</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm15" checked disabled>
+                                                            <label for="perm15">Set Transport Pricing</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm16" checked disabled>
+                                                            <label for="perm16">Manage Payment Collection</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm17" checked disabled>
+                                                            <label for="perm17">Handle Invoice Management</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="permission-group">
+                                                    <div class="permission-group-header">
+                                                        <h5>Financial Reporting</h5>
+                                                    </div>
+                                                    <div class="permission-items">
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm18" checked disabled>
+                                                            <label for="perm18">View Transaction History</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm19" checked disabled>
+                                                            <label for="perm19">Manage Outstanding Balances</label>
+                                                        </div>
+                                                        <div class="permission-item">
+                                                            <input type="checkbox" id="perm20" checked disabled>
+                                                            <label for="perm20">Generate Financial Reports</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="assigned-users">
+                                                <h4>Assigned Users</h4>
+                                                <div class="assigned-users-list">
+                                                    <div class="assigned-user">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="User">
+                                                        <span>Mary Wanjiku</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-role-container">
+                                            <button class="add-role-btn">
+                                                <i class="fas fa-plus"></i>
+                                                <span>Create New Role</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Access Control Sub Tab -->
+                        <div class="sub-tab-pane" id="access-control">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Manage Access Control</h2>
+                                </div>
+                                <div class="card-body">
+                                    <div class="action-filters">
+                                        <div class="action-filter">
+                                            <span>Quick Actions:</span>
+                                            <button class="quick-action-btn" data-action="reset-password">
+                                                <i class="fas fa-key"></i> Reset Password
+                                            </button>
+                                            <button class="quick-action-btn" data-action="lock-account">
+                                                <i class="fas fa-lock"></i> Lock Account
+                                            </button>
+                                            <button class="quick-action-btn" data-action="unlock-account">
+                                                <i class="fas fa-unlock"></i> Unlock Account
+                                            </button>
+                                        </div>
+                                        <div class="action-filter">
+                                            <span>Filter Logs:</span>
+                                            <select id="logTypeFilter">
+                                                <option value="all">All Activities</option>
+                                                <option value="login">Login Attempts</option>
+                                                <option value="password">Password Changes</option>
+                                                <option value="profile">Profile Updates</option>
+                                                <option value="permission">Permission Changes</option>
+                                            </select>
+                                            <select id="logDateFilter">
+                                                <option value="today">Today</option>
+                                                <option value="week">This Week</option>
+                                                <option value="month" selected>This Month</option>
+                                                <option value="all">All Time</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="tabs-in-card">
+                                        <div class="tabs-header">
+                                            <button class="tab-in-card active" data-tab="user-status">User
+                                                Status</button>
+                                            <button class="tab-in-card" data-tab="access-logs">Access Logs</button>
+                                        </div>
+                                        <div class="tabs-content">
+                                            <div class="tab-in-card-content active" id="user-status-content">
+                                                <div class="table-container">
+                                                    <table class="data-table">
+                                                        <thead>
+                                                            <tr>
+                                                                <th>
+                                                                    <input type="checkbox" id="selectAllUsers">
+                                                                </th>
+                                                                <th>User</th>
+                                                                <th>Role</th>
+                                                                <th>Status</th>
+                                                                <th>Last Login</th>
+                                                                <th>Account Created</th>
+                                                                <th>Actions</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>
+                                                                    <input type="checkbox" class="user-select">
+                                                                </td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                            alt="User">
+                                                                        <div class="user-info-text">
+                                                                            <span class="user-name">John Kamau</span>
+                                                                            <span
+                                                                                class="user-email">john.k@greenhillacademy.edu</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Transport Team</td>
+                                                                <td><span class="status-badge active">Active</span></td>
+                                                                <td>Today, 9:45 AM</td>
+                                                                <td>Jan 15, 2025</td>
+                                                                <td>
+                                                                    <div class="dropdown">
+                                                                        <button class="dropdown-btn">
+                                                                            <i class="fas fa-ellipsis-v"></i>
+                                                                        </button>
+                                                                        <div class="dropdown-content">
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-key"></i> Reset
+                                                                                Password
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-lock"></i> Lock Account
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-history"></i> View
+                                                                                Login History
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <input type="checkbox" class="user-select">
+                                                                </td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                            alt="User">
+                                                                        <div class="user-info-text">
+                                                                            <span class="user-name">Mary Wanjiku</span>
+                                                                            <span
+                                                                                class="user-email">mary.w@greenhillacademy.edu</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Finance Team</td>
+                                                                <td><span class="status-badge active">Active</span></td>
+                                                                <td>Yesterday, 2:30 PM</td>
+                                                                <td>Jan 10, 2025</td>
+                                                                <td>
+                                                                    <div class="dropdown">
+                                                                        <button class="dropdown-btn">
+                                                                            <i class="fas fa-ellipsis-v"></i>
+                                                                        </button>
+                                                                        <div class="dropdown-content">
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-key"></i> Reset
+                                                                                Password
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-lock"></i> Lock Account
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-history"></i> View
+                                                                                Login History
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <input type="checkbox" class="user-select">
+                                                                </td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                                            alt="User">
+                                                                        <div class="user-info-text">
+                                                                            <span class="user-name">David Omondi</span>
+                                                                            <span
+                                                                                class="user-email">david.o@greenhillacademy.edu</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Communication Team</td>
+                                                                <td><span class="status-badge inactive">Inactive</span>
+                                                                </td>
+                                                                <td>March 15, 2025</td>
+                                                                <td>Jan 5, 2025</td>
+                                                                <td>
+                                                                    <div class="dropdown">
+                                                                        <button class="dropdown-btn">
+                                                                            <i class="fas fa-ellipsis-v"></i>
+                                                                        </button>
+                                                                        <div class="dropdown-content">
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-key"></i> Reset
+                                                                                Password
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-unlock"></i> Unlock
+                                                                                Account
+                                                                            </a>
+                                                                            <a href="#" class="dropdown-item">
+                                                                                <i class="fas fa-history"></i> View
+                                                                                Login History
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+
+                                            <div class="tab-in-card-content" id="access-logs-content">
+                                                <div class="table-container">
+                                                    <table class="data-table">
+                                                        <thead>
+                                                            <tr>
+                                                                <th>Date & Time</th>
+                                                                <th>User</th>
+                                                                <th>Activity</th>
+                                                                <th>Status</th>
+                                                                <th>IP Address</th>
+                                                                <th>Device</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>19 Mar 2025, 9:45 AM</td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                            alt="User">
+                                                                        <span>John Kamau</span>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Login</td>
+                                                                <td><span class="log-status success">Success</span></td>
+                                                                <td>196.201.223.45</td>
+                                                                <td>Chrome / Windows</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>18 Mar 2025, 2:30 PM</td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                            alt="User">
+                                                                        <span>Mary Wanjiku</span>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Login</td>
+                                                                <td><span class="log-status success">Success</span></td>
+                                                                <td>196.201.223.46</td>
+                                                                <td>Safari / macOS</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>18 Mar 2025, 10:15 AM</td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                            alt="User">
+                                                                        <span>David Omondi</span>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Login</td>
+                                                                <td><span class="log-status failed">Failed</span></td>
+                                                                <td>196.201.223.48</td>
+                                                                <td>Firefox / Ubuntu</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>17 Mar 2025, 3:45 PM</td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                            alt="User">
+                                                                        <span>John Kamau</span>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Password Change</td>
+                                                                <td><span class="log-status success">Success</span></td>
+                                                                <td>196.201.223.45</td>
+                                                                <td>Chrome / Windows</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>16 Mar 2025, 11:30 AM</td>
+                                                                <td>
+                                                                    <div class="user-info">
+                                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                            alt="User">
+                                                                        <span>Mary Wanjiku</span>
+                                                                    </div>
+                                                                </td>
+                                                                <td>Profile Update</td>
+                                                                <td><span class="log-status success">Success</span></td>
+                                                                <td>196.201.223.46</td>
+                                                                <td>Safari / iOS</td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+
+                                                <div class="pagination">
+                                                    <button class="pagination-btn prev" disabled>
+                                                        <i class="fas fa-chevron-left"></i> Previous
+                                                    </button>
+                                                    <div class="pagination-info">Page 1 of 3</div>
+                                                    <button class="pagination-btn next">
+                                                        Next <i class="fas fa-chevron-right"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Sub-Admin Modal -->
+    <div class="modal" id="addSubAdminModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add Sub-Admin</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="addSubAdminForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name <span class="required">*</span></label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name <span class="required">*</span></label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminEmail">Email Address <span class="required">*</span></label>
+                        <input type="email" id="adminEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminPhone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="adminPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminRole">Role <span class="required">*</span></label>
+                        <select id="adminRole" required>
+                            <option value="">Select a role</option>
+                            <option value="transport">Transport Team</option>
+                            <option value="communication">Communication Team</option>
+                            <option value="finance">Finance Team</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Send Login Credentials</label>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="sendEmail" checked>
+                            <label for="sendEmail">Send login details via email</label>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" id="cancelAddSubAdmin">Cancel</button>
+                        <button type="submit" class="save-btn">Add Sub-Admin</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="closeNotifications">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New sub-admin account created: John Kamau</p>
+                    <p class="notification-time">10 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-cog"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Transport service configuration updated</p>
+                    <p class="notification-time">1 hour ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Security alert: Multiple failed login attempts for David Omondi</p>
+                    <p class="notification-time">3 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Payment preferences updated to Platform Payments</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">System maintenance scheduled for Saturday</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a
+                href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Notifications/notifications.html">View
+                All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-popup" id="closeUserProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                        alt="User Profile">
+                </div>
+                <div class="user-details">
+                    <h4>Sarah Kimani</h4>
+                    <p>School Administrator</p>
+                    <p>Greenhill Academy</p>
+                </div>
+            </div>
+
+            <ul class="profile-options">
+                <li>
+                    <a href="#" id="myProfileOption">
+                        <i class="fas fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="settingsOption">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="activityHistoryOption">
+                        <i class="fas fa-history"></i>
+                        <span>Activity History</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="subscriptionsOption">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Subscriptions & Plans</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Additional Profile Sections (Hidden by Default) -->
+    <!-- My Profile Section -->
+    <div class="profile-section" id="myProfileSection">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="closeMyProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                    alt="Profile Picture">
+                <button class="change-image-btn">Change Picture</button>
+            </div>
+
+            <form class="profile-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" value="Sarah Kimani">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="sarah.k@greenhill.edu">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" value="+254 712 345 678">
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" value="School Administrator" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="school">School</label>
+                    <input type="text" id="school" value="Greenhill Academy" disabled>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="profile-section" id="settingsSection">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="closeSettings">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Change Password</span>
+                            <button class="change-btn">Change</button>
+                        </div>
+                        <p class="settings-description">Update your account password</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Add an extra layer of security to your account</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>Notification Preferences</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via email</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via SMS</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Alert Preferences</span>
+                            <button class="settings-btn">Customize</button>
+                        </div>
+                        <p class="settings-description">Choose which alerts you want to receive</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>Display Settings</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Dark Mode</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Switch between light and dark themes</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en">English</option>
+                                <option value="sw">Swahili</option>
+                            </select>
+                        </div>
+                        <p class="settings-description">Choose your preferred language</p>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activityHistorySection">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="closeActivityHistory">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="activityType">Filter by:</label>
+                    <select id="activityType">
+                        <option value="all">All Activities</option>
+                        <option value="drivers">Drivers</option>
+                        <option value="students">Students</option>
+                        <option value="vehicles">Vehicles</option>
+                        <option value="payments">Payments</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="dateRange">Date Range:</label>
+                    <select id="dateRange">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month" selected>This Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:15 AM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">John Mwangi (Driver)</p>
+                        <p class="activity-description">Started morning route with Bus A1</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">8:30 AM</span>
+                    </div>
+                    <div class="activity-icon admin">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Updated route schedule for Bus C2</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">3:45 PM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Emma Wanjiku (Student)</p>
+                        <p class="activity-description">Checked in for afternoon transport</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">1:20 PM</span>
+                    </div>
+                    <div class="activity-icon payment">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">David Mwangi (Parent)</p>
+                        <p class="activity-description">Made transport fee payment of KSh 28,500</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">9:15 AM</span>
+                    </div>
+                    <div class="activity-icon vehicle">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Bus A1</p>
+                        <p class="activity-description">Scheduled for maintenance on March 24, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">Page 1 of 5</div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscriptions & Plans Section -->
+    <div class="profile-section" id="subscriptionsSection">
+        <div class="popup-header">
+            <h3>Subscriptions & Plans</h3>
+            <button class="close-popup" id="closeSubscriptions">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <span class="plan-badge premium">Premium</span>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Annual</p>
+                        <p><strong>Next Billing Date:</strong> January 15, 2026</p>
+                        <p><strong>Amount:</strong> KSh 180,000 / year</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Features Included:</h5>
+                        <ul>
+                            <li>Unlimited students</li>
+                            <li>Up to 30 vehicles</li>
+                            <li>Real-time GPS tracking</li>
+                            <li>Advanced analytics & reporting</li>
+                            <li>API access</li>
+                            <li>Priority support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <button class="change-plan-btn">Change Plan</button>
+                    <button class="manage-payment-btn">Manage Payment Methods</button>
+                </div>
+            </div>
+
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2025</div>
+                        <div class="payment-description">Annual Premium Plan</div>
+                        <div class="payment-amount">KSh 180,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2024</div>
+                        <div class="payment-description">Annual Standard Plan</div>
+                        <div class="payment-amount">KSh 120,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2023</div>
+                        <div class="payment-description">Annual Basic Plan</div>
+                        <div class="payment-amount">KSh 84,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay background for popups -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="account_administration.js"></script>
+
+    <!-- Add this modal code right before the end of the body tag -->
+    <div class="modal" id="cropImageModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Crop Profile Image</h2>
+                <button class="close-modal" id="closeCropModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="crop-container">
+                    <img id="cropImage" src="" alt="Image to crop">
+                </div>
+                <div class="crop-controls">
+                    <button type="button" class="cancel-btn" id="cancelCrop">Cancel</button>
+                    <button type="button" class="save-btn" id="applyCrop">Apply and Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

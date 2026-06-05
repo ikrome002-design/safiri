@@ -1,0 +1,110 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Notification Settings]
+    
+    %% Custom Alerts Section
+    B --> C[Custom Alerts]
+    C --> C1[Alert Categories]
+    C1 --> C1a[Transport Alerts]
+    C1a --> C1a1[Bus Approaching]
+    C1a --> C1a2[Pickup Confirmation]
+    C1a --> C1a3[Drop-off Confirmation]
+    C1a --> C1a4[Delay Notifications]
+    
+    C1 --> C1b[Payment Alerts]
+    C1b --> C1b1[Payment Due]
+    C1b --> C1b2[Payment Confirmation]
+    C1b --> C1b3[Invoice Reminders]
+    
+    C1 --> C1c[Student Alerts]
+    C1c --> C1c1[Attendance Updates]
+    C1c --> C1c2[Safety Notifications]
+    C1c --> C1c3[Schedule Changes]
+    
+    C --> C2[Alert Timing]
+    C2 --> C2a[Advance Notice Settings]
+    C2 --> C2b[Time of Day Preferences]
+    C2 --> C2c[Frequency Settings]
+    
+    C --> C3[Alert Priority]
+    C3 --> C3a[High Priority]
+    C3 --> C3b[Medium Priority]
+    C3 --> C3c[Low Priority]
+    
+    %% Push Notifications Section
+    B --> D[Push Notifications]
+    D --> D1[Device Management]
+    D1 --> D1a[Registered Devices]
+    D1 --> D1b[Add New Device]
+    D1 --> D1c[Remove Device]
+    
+    D --> D2[Notification Style]
+    D2 --> D2a[Banner Alerts]
+    D2 --> D2b[Sound Alerts]
+    D2 --> D2c[Vibration Alerts]
+    
+    D --> D3[Do Not Disturb]
+    D3 --> D3a[Schedule Quiet Hours]
+    D3 --> D3b[Emergency Override]
+    
+    D --> D4[App Badge Settings]
+    
+    %% SMS Alerts Section
+    B --> E[SMS Alerts]
+    E --> E1[Phone Number Management]
+    E1 --> E1a[Primary Number]
+    E1 --> E1b[Secondary Numbers]
+    E1 --> E1c[Verify Number]
+    
+    E --> E2[SMS Categories]
+    E2 --> E2a[Emergency Only]
+    E2 --> E2b[Critical Updates]
+    E2 --> E2c[All Notifications]
+    
+    E --> E3[Cost Management]
+    E3 --> E3a[View SMS Charges]
+    E3 --> E3b[Monthly Limit]
+    E3 --> E3c[Billing Preferences]
+    
+    %% Email Notifications
+    B --> F[Email Notifications]
+    F --> F1[Email Management]
+    F1 --> F1a[Primary Email]
+    F1 --> F1b[Secondary Emails]
+    F1 --> F1c[Verify Email]
+    
+    F --> F2[Email Content]
+    F2 --> F2a[Detailed Reports]
+    F2 --> F2b[Summary Digests]
+    F2 --> F2c[Urgent Alerts]
+    
+    F --> F3[Email Frequency]
+    F3 --> F3a[Real-time]
+    F3 --> F3b[Daily Digest]
+    F3 --> F3c[Weekly Summary]
+    
+    %% Notification History
+    B --> G[Notification History]
+    G --> G1[Recent Notifications]
+    G --> G2[Notification Log]
+    G --> G3[Filter Notifications]
+    G3 --> G3a[By Type]
+    G3 --> G3b[By Date]
+    G3 --> G3c[By Student]
+    
+    %% Multi-student Settings
+    B --> H[Multi-student Settings]
+    H --> H1[Individual Settings]
+    H --> H2[Group Settings]
+    H --> H3[Duplicate Settings]
+    
+    %% System Notifications
+    B --> I[System Notifications]
+    I --> I1[App Updates]
+    I --> I2[System Maintenance]
+    I --> I3[Terms & Policy Updates]
+    
+    %% Guardian Notification Access
+    B --> J[Guardian Notification Access]
+    J --> J1[Authorized Guardians]
+    J --> J2[Permission Levels]
+    J --> J3[Notification Sharing]

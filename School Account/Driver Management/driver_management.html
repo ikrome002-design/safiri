@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Management - Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" type="image/x-icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="driver_management.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Account Administration\account_administration.html">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Account Administration</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Student Management\student_management.html">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Student Management</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Driver Management\driver_management.html">
+                        <i class="fas fa-id-card"></i>
+                        <span>Driver Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Vehicle & Route Management\vehicle_&_route_management.html">
+                        <i class="fas fa-bus"></i>
+                        <span>Vehicle & Route Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Fee Management\transport_fee_management.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Transport Fee Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Financial Reporting\financial_reporting.html">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Financial Reporting</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Tracking\transport_tracking.html">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Transport Tracking</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Communication Center\communication_center.html">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication Center</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Safety & Security\safety_&_security.html">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safety & Security</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Reporting & Analytics\reporting_&_analytics.html">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Reporting & Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Support & Help\support_&_help.html">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Support & Help</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content" id="content">
+            <!-- Top Navigation Bar -->
+            <nav class="top-nav">
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-right">
+                    <div class="notification-icon" id="notification-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-profile" id="user-profile">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Profile">
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Driver Management Dashboard Content -->
+            <div class="dashboard-content">
+                <h1>Driver Management</h1>
+                <p class="subtitle">Manage your school's drivers, monitor performance, and handle incidents.</p>
+
+                <!-- Quick Action Buttons -->
+                <section class="quick-actions-section">
+                    <div class="section-header">
+                        <h2>Quick Actions</h2>
+                    </div>
+                    <div class="actions-grid">
+                        <div class="action-card" id="add-driver-btn">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Add New Driver</span>
+                        </div>
+                        <div class="action-card" id="bulk-import-btn">
+                            <i class="fas fa-file-import"></i>
+                            <span>Bulk Import</span>
+                        </div>
+                        <div class="action-card" id="manage-routes-btn">
+                            <i class="fas fa-route"></i>
+                            <span>Manage Routes</span>
+                        </div>
+                        <div class="action-card" id="performance-report-btn">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Performance Reports</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Driver Stats Section -->
+                <section class="stats-section">
+                    <div class="section-header">
+                        <h2>Driver Statistics</h2>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Drivers</h3>
+                                <div class="stat-number">14</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 2 this month
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Active Routes</h3>
+                                <div class="stat-number">8</div>
+                                <div class="stat-change">
+                                    <i class="fas fa-minus"></i> No change
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Reported Incidents</h3>
+                                <div class="stat-number">3</div>
+                                <div class="stat-change negative">
+                                    <i class="fas fa-arrow-up"></i> 1 this week
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Average Rating</h3>
+                                <div class="stat-number">4.7</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 0.2 points
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Driver Management Tabs -->
+                <section class="driver-management-section">
+                    <div class="tabs-container">
+                        <div class="tabs">
+                            <button class="tab-btn active" data-tab="all-drivers">All Drivers</button>
+                            <button class="tab-btn" data-tab="active-drivers">Active Drivers</button>
+                            <button class="tab-btn" data-tab="inactive-drivers">Inactive Drivers</button>
+                            <button class="tab-btn" data-tab="performance">Performance</button>
+                            <button class="tab-btn" data-tab="incidents">Incidents</button>
+                        </div>
+
+                        <div class="tab-content active" id="all-drivers">
+                            <div class="search-filter-container">
+                                <div class="search-box">
+                                    <i class="fas fa-search"></i>
+                                    <input type="text" placeholder="Search by name, ID, or route">
+                                </div>
+                                <div class="filter-options">
+                                    <select id="filter-status">
+                                        <option value="all">All Status</option>
+                                        <option value="active">Active</option>
+                                        <option value="inactive">Inactive</option>
+                                        <option value="suspended">Suspended</option>
+                                    </select>
+                                    <select id="filter-route">
+                                        <option value="all">All Routes</option>
+                                        <option value="route1">Route A (North)</option>
+                                        <option value="route2">Route B (East)</option>
+                                        <option value="route3">Route C (South)</option>
+                                        <option value="route4">Route D (West)</option>
+                                    </select>
+                                    <select id="filter-rating">
+                                        <option value="all">All Ratings</option>
+                                        <option value="5">5 Stars</option>
+                                        <option value="4">4+ Stars</option>
+                                        <option value="3">3+ Stars</option>
+                                        <option value="2">2+ Stars</option>
+                                    </select>
+                                    <button class="reset-filter-btn">Reset</button>
+                                </div>
+                            </div>
+
+                            <div class="drivers-table-container">
+                                <table class="drivers-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Driver ID</th>
+                                            <th>Name</th>
+                                            <th>Contact</th>
+                                            <th>Assigned Route</th>
+                                            <th>Status</th>
+                                            <th>Rating</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>DR-001</td>
+                                            <td>
+                                                <div class="driver-name">
+                                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png"
+                                                        alt="Driver">
+                                                    <span>John Mwangi</span>
+                                                </div>
+                                            </td>
+                                            <td>+254 711 223344</td>
+                                            <td>Route A (North)</td>
+                                            <td><span class="status-badge active">Active</span></td>
+                                            <td>
+                                                <div class="rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <span>4.8</span>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="view-btn" data-id="DR-001"><i
+                                                            class="fas fa-eye"></i></button>
+                                                    <button class="edit-btn" data-id="DR-001"><i
+                                                            class="fas fa-edit"></i></button>
+                                                    <button class="more-btn" data-id="DR-001"><i
+                                                            class="fas fa-ellipsis-v"></i></button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>DR-002</td>
+                                            <td>
+                                                <div class="driver-name">
+                                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png"
+                                                        alt="Driver">
+                                                    <span>Sarah Njeri</span>
+                                                </div>
+                                            </td>
+                                            <td>+254 722 334455</td>
+                                            <td>Route B (East)</td>
+                                            <td><span class="status-badge active">Active</span></td>
+                                            <td>
+                                                <div class="rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <span>4.9</span>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="view-btn" data-id="DR-002"><i
+                                                            class="fas fa-eye"></i></button>
+                                                    <button class="edit-btn" data-id="DR-002"><i
+                                                            class="fas fa-edit"></i></button>
+                                                    <button class="more-btn" data-id="DR-002"><i
+                                                            class="fas fa-ellipsis-v"></i></button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>DR-003</td>
+                                            <td>
+                                                <div class="driver-name">
+                                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png"
+                                                        alt="Driver">
+                                                    <span>David Kamau</span>
+                                                </div>
+                                            </td>
+                                            <td>+254 733 445566</td>
+                                            <td>Route C (South)</td>
+                                            <td><span class="status-badge inactive">Inactive</span></td>
+                                            <td>
+                                                <div class="rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <span>4.2</span>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="view-btn" data-id="DR-003"><i
+                                                            class="fas fa-eye"></i></button>
+                                                    <button class="edit-btn" data-id="DR-003"><i
+                                                            class="fas fa-edit"></i></button>
+                                                    <button class="more-btn" data-id="DR-003"><i
+                                                            class="fas fa-ellipsis-v"></i></button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>DR-004</td>
+                                            <td>
+                                                <div class="driver-name">
+                                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png"
+                                                        alt="Driver">
+                                                    <span>Michael Omondi</span>
+                                                </div>
+                                            </td>
+                                            <td>+254 744 556677</td>
+                                            <td>Route D (West)</td>
+                                            <td><span class="status-badge active">Active</span></td>
+                                            <td>
+                                                <div class="rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <span>4.7</span>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="view-btn" data-id="DR-004"><i
+                                                            class="fas fa-eye"></i></button>
+                                                    <button class="edit-btn" data-id="DR-004"><i
+                                                            class="fas fa-edit"></i></button>
+                                                    <button class="more-btn" data-id="DR-004"><i
+                                                            class="fas fa-ellipsis-v"></i></button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>DR-005</td>
+                                            <td>
+                                                <div class="driver-name">
+                                                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png"
+                                                        alt="Driver">
+                                                    <span>Lucy Wanjiku</span>
+                                                </div>
+                                            </td>
+                                            <td>+254 755 667788</td>
+                                            <td>Route A (North)</td>
+                                            <td><span class="status-badge suspended">Suspended</span></td>
+                                            <td>
+                                                <div class="rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <span>3.5</span>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="view-btn" data-id="DR-005"><i
+                                                            class="fas fa-eye"></i></button>
+                                                    <button class="edit-btn" data-id="DR-005"><i
+                                                            class="fas fa-edit"></i></button>
+                                                    <button class="more-btn" data-id="DR-005"><i
+                                                            class="fas fa-ellipsis-v"></i></button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="pagination">
+                                <button class="pagination-btn prev" disabled>
+                                    <i class="fas fa-chevron-left"></i> Previous
+                                </button>
+                                <div class="pagination-info">
+                                    Showing 1-5 of 14 items
+                                </div>
+                                <button class="pagination-btn next">
+                                    Next <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="active-drivers">
+                            <!-- Content for active drivers tab -->
+                            <p>Loading active drivers data...</p>
+                        </div>
+
+                        <div class="tab-content" id="inactive-drivers">
+                            <!-- Content for inactive drivers tab -->
+                            <p>Loading inactive drivers data...</p>
+                        </div>
+
+                        <div class="tab-content" id="performance">
+                            <div class="performance-header">
+                                <h3>Driver Performance Overview</h3>
+                                <div class="period-selector">
+                                    <button class="period-btn active" data-period="week">This Week</button>
+                                    <button class="period-btn" data-period="month">This Month</button>
+                                    <button class="period-btn" data-period="quarter">This Quarter</button>
+                                </div>
+                            </div>
+
+                            <div class="performance-charts">
+                                <div class="chart-container">
+                                    <h4>Punctuality Ratings</h4>
+                                    <div class="chart-placeholder" id="punctuality-chart">
+                                        <div class="loading-chart">
+                                            <i class="fas fa-chart-bar"></i>
+                                            <span>Loading chart data...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chart-container">
+                                    <h4>Parent Satisfaction Ratings</h4>
+                                    <div class="chart-placeholder" id="satisfaction-chart">
+                                        <div class="loading-chart">
+                                            <i class="fas fa-chart-line"></i>
+                                            <span>Loading chart data...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="top-performers">
+                                <h3>Top Performing Drivers</h3>
+                                <div class="performers-cards">
+                                    <div class="performer-card">
+                                        <div class="performer-rank">1</div>
+                                        <div class="performer-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                                                alt="Driver">
+                                            <div class="performer-details">
+                                                <h4>Sarah Njeri</h4>
+                                                <p>Route B (East)</p>
+                                                <div class="performance-metrics">
+                                                    <span class="metric">
+                                                        <i class="fas fa-star"></i> 4.9
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-clock"></i> 99% On-time
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-exclamation-triangle"></i> 0 Incidents
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="performer-card">
+                                        <div class="performer-rank">2</div>
+                                        <div class="performer-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                                                alt="Driver">
+                                            <div class="performer-details">
+                                                <h4>John Mwangi</h4>
+                                                <p>Route A (North)</p>
+                                                <div class="performance-metrics">
+                                                    <span class="metric">
+                                                        <i class="fas fa-star"></i> 4.8
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-clock"></i> 98% On-time
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-exclamation-triangle"></i> 0 Incidents
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="performer-card">
+                                        <div class="performer-rank">3</div>
+                                        <div class="performer-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                                                alt="Driver">
+                                            <div class="performer-details">
+                                                <h4>Michael Omondi</h4>
+                                                <p>Route D (West)</p>
+                                                <div class="performance-metrics">
+                                                    <span class="metric">
+                                                        <i class="fas fa-star"></i> 4.7
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-clock"></i> 95% On-time
+                                                    </span>
+                                                    <span class="metric">
+                                                        <i class="fas fa-exclamation-triangle"></i> 1 Incident
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="incidents">
+                            <div class="incidents-header">
+                                <h3>Reported Incidents</h3>
+                                <div class="incidents-filter">
+                                    <select id="filter-incident-type">
+                                        <option value="all">All Incident Types</option>
+                                        <option value="safety">Safety Concerns</option>
+                                        <option value="behavior">Behavior Issues</option>
+                                        <option value="vehicle">Vehicle Problems</option>
+                                    </select>
+                                    <select id="filter-incident-status">
+                                        <option value="all">All Statuses</option>
+                                        <option value="open">Open</option>
+                                        <option value="investigating">Investigating</option>
+                                        <option value="resolved">Resolved</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="incidents-list">
+                                <div class="incident-card">
+                                    <div class="incident-header">
+                                        <div class="incident-id">INC-001</div>
+                                        <div class="incident-type safety">Safety Concern</div>
+                                        <div class="incident-status open">Open</div>
+                                    </div>
+                                    <div class="incident-body">
+                                        <div class="incident-info">
+                                            <h4>Speeding Reported on Route C</h4>
+                                            <p class="incident-details">Parent reported driver exceeding speed limit
+                                                near Main Street junction during morning pickup.</p>
+                                            <div class="incident-meta">
+                                                <div class="incident-driver">
+                                                    <strong>Driver:</strong> David Kamau (DR-003)
+                                                </div>
+                                                <div class="incident-date">
+                                                    <strong>Reported:</strong> Mar 17, 2025, 8:45 AM
+                                                </div>
+                                                <div class="incident-reporter">
+                                                    <strong>Reported by:</strong> Mrs. Otieno (Parent)
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="incident-actions">
+                                        <button class="details-btn" data-id="INC-001">View Details</button>
+                                        <button class="update-btn" data-id="INC-001">Update Status</button>
+                                    </div>
+                                </div>
+
+                                <div class="incident-card">
+                                    <div class="incident-header">
+                                        <div class="incident-id">INC-002</div>
+                                        <div class="incident-type vehicle">Vehicle Problem</div>
+                                        <div class="incident-status investigating">Investigating</div>
+                                    </div>
+                                    <div class="incident-body">
+                                        <div class="incident-info">
+                                            <h4>A/C Malfunction on Bus #5</h4>
+                                            <p class="incident-details">Students complained about excessive heat due to
+                                                air conditioning failure during afternoon return trip.</p>
+                                            <div class="incident-meta">
+                                                <div class="incident-driver">
+                                                    <strong>Driver:</strong> Sarah Njeri (DR-002)
+                                                </div>
+                                                <div class="incident-date">
+                                                    <strong>Reported:</strong> Mar 16, 2025, 4:10 PM
+                                                </div>
+                                                <div class="incident-reporter">
+                                                    <strong>Reported by:</strong> Vehicle Maintenance System
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="incident-actions">
+                                        <button class="details-btn" data-id="INC-002">View Details</button>
+                                        <button class="update-btn" data-id="INC-002">Update Status</button>
+                                    </div>
+                                </div>
+
+                                <div class="incident-card">
+                                    <div class="incident-header">
+                                        <div class="incident-id">INC-003</div>
+                                        <div class="incident-type behavior">Behavior Issue</div>
+                                        <div class="incident-status resolved">Resolved</div>
+                                    </div>
+                                    <div class="incident-body">
+                                        <div class="incident-info">
+                                            <h4>Unprofessional Interaction with Parent</h4>
+                                            <p class="incident-details">Parent reported rude behavior from driver during
+                                                afternoon pickup. Driver disputed the claim.</p>
+                                            <div class="incident-meta">
+                                                <div class="incident-driver">
+                                                    <strong>Driver:</strong> Lucy Wanjiku (DR-005)
+                                                </div>
+                                                <div class="incident-date">
+                                                    <strong>Reported:</strong> Mar 14, 2025, 3:20 PM
+                                                </div>
+                                                <div class="incident-reporter">
+                                                    <strong>Reported by:</strong> Mr. Gitau (Parent)
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="incident-actions">
+                                        <button class="details-btn" data-id="INC-003">View Details</button>
+                                        <button class="update-btn" data-id="INC-003">Update Status</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Activity Section -->
+                <section class="two-column-section">
+                    <div class="recent-activity-section">
+                        <div class="section-header">
+                            <h2>Recent Activity</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">New driver <strong>Peter Ndungu</strong> was added to the
+                                        system</p>
+                                    <p class="activity-time">Today, 10:15 AM</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-route"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Driver <strong>John Mwangi</strong> was assigned to
+                                        <strong>Route A (North)</strong></p>
+                                    <p class="activity-time">Today, 9:30 AM</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">New incident reported for driver <strong>David
+                                            Kamau</strong></p>
+                                    <p class="activity-time">Yesterday, 3:45 PM</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-id-card"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Driver <strong>Lucy Wanjiku</strong> status changed to
+                                        <strong>Suspended</strong></p>
+                                    <p class="activity-time">Yesterday, 2:20 PM</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="activity-details">
+                                    <p class="activity-text">Driver <strong>Sarah Njeri</strong> completed safety
+                                        training certification</p>
+                                    <p class="activity-time">Mar 15, 2025, 11:10 AM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="announcements-section">
+                        <div class="section-header">
+                            <h2>Announcements</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="announcements-list">
+                            <div class="announcement-item">
+                                <h3>Mandatory Safety Training</h3>
+                                <p>All drivers must complete the updated safety protocol training by March 30th. Login
+                                    credentials have been sent to your registered email.</p>
+                                <p class="announcement-date">Mar 18, 2025</p>
+                            </div>
+                            <div class="announcement-item">
+                                <h3>Route Schedule Changes</h3>
+                                <p>Due to road construction, Route C (South) will be temporarily modified starting next
+                                    week. Please check the updated routes in the system.</p>
+                                <p class="announcement-date">Mar 16, 2025</p>
+                            </div>
+                            <div class="announcement-item">
+                                <h3>Driver Assessment Next Month</h3>
+                                <p>Annual driver assessments will be conducted next month. Please ensure all
+                                    documentation is up to date in your profile.</p>
+                                <p class="announcement-date">Mar 12, 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Overlay for Popups -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notifications-popup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="close-notifications"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New incident reported: Speeding on Route C</p>
+                    <p class="notification-time">15 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New driver application submitted</p>
+                    <p class="notification-time">2 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Driver Sarah Njeri completed safety training</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Vehicle maintenance scheduled for Bus #5</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a
+                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Notifications\notifications.html">View
+                All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="user-profile-popup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-popup" id="close-profile"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                        alt="User Avatar">
+                </div>
+                <div class="user-details">
+                    <h4>Rachel Kamau</h4>
+                    <p>School Admin</p>
+                </div>
+            </div>
+            <ul class="profile-options">
+                <li><a href="#" id="my-profile-btn"><i class="fas fa-user"></i> My Profile</a></li>
+                <li><a href="#" id="settings-btn"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="#" id="activity-history-btn"><i class="fas fa-history"></i> Activity History</a></li>
+                <li><a href="#" id="subscriptions-btn"><i class="fas fa-credit-card"></i> Subscriptions</a></li>
+                <li><a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- My Profile Section -->
+    <div class="profile-section" id="my-profile-section">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="close-my-profile"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png"
+                    alt="Profile Image">
+                <button class="change-image-btn">Change Profile Image</button>
+            </div>
+            <form id="profile-form">
+                <div class="form-group">
+                    <label for="profile-name">Full Name</label>
+                    <input type="text" id="profile-name" value="Rachel Kamau">
+                </div>
+                <div class="form-group">
+                    <label for="profile-email">Email Address</label>
+                    <input type="email" id="profile-email" value="rachel@exampleschool.edu" disabled>
+                </div>
+                <div class="form-group">
+                    <label for="profile-phone">Phone Number</label>
+                    <input type="tel" id="profile-phone" value="+254 712 345678">
+                </div>
+                <div class="form-group">
+                    <label for="profile-role">Role</label>
+                    <input type="text" id="profile-role" value="School Admin" disabled>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn" id="cancel-profile">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="profile-section" id="settings-section">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="close-settings"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Change Password</span>
+                            <button class="change-btn">Change</button>
+                        </div>
+                        <p class="settings-description">Update your account password</p>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Enhance your account security</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>Notification Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive notifications via email</p>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive notifications via SMS</p>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Incident Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Get immediate alerts for safety incidents</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>System Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en" selected>English</option>
+                                <option value="sw">Swahili</option>
+                                <option value="fr">French</option>
+                            </select>
+                        </div>
+                        <p class="settings-description">Set your preferred language</p>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Time Zone</span>
+                            <select class="language-select">
+                                <option value="EAT" selected>East Africa Time (GMT+3)</option>
+                                <option value="GMT">Greenwich Mean Time (GMT)</option>
+                                <option value="EST">Eastern Standard Time (GMT-5)</option>
+                            </select>
+                        </div>
+                        <p class="settings-description">Set your time zone for accurate scheduling</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activity-history-section">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="close-activity-history"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="filter-activity">Filter by:</label>
+                    <select id="filter-activity">
+                        <option value="all">All Activities</option>
+                        <option value="login">Login/Logout</option>
+                        <option value="driver">Driver Management</option>
+                        <option value="student">Student Management</option>
+                        <option value="route">Route Management</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filter-date">Date:</label>
+                    <select id="filter-date">
+                        <option value="all">All Time</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:15 AM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">You</p>
+                        <p class="activity-description">Added new driver Peter Ndungu to the system</p>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">09:30 AM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">You</p>
+                        <p class="activity-description">Assigned driver John Mwangi to Route A (North)</p>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">08:45 AM</span>
+                    </div>
+                    <div class="activity-icon admin">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">You</p>
+                        <p class="activity-description">Logged in to the system</p>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">04:30 PM</span>
+                    </div>
+                    <div class="activity-icon vehicle">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">James Mutuku (Transport Manager)</p>
+                        <p class="activity-description">Updated vehicle maintenance schedule for Bus #5</p>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">02:15 PM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">You</p>
+                        <p class="activity-description">Changed status of driver Lucy Wanjiku to Suspended</p>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">09:20 AM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Elizabeth Wambui (Registrar)</p>
+                        <p class="activity-description">Added 3 new students to Route B (East)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">
+                    Showing 1-6 of 42 activities
+                </div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscriptions Section -->
+    <div class="profile-section" id="subscriptions-section">
+        <div class="popup-header">
+            <h3>Subscriptions & Plans</h3>
+            <button class="close-popup" id="close-subscriptions"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <div class="plan-badge premium">Premium</div>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Annual</p>
+                        <p><strong>Next Billing:</strong> December 15, 2025</p>
+                        <p><strong>Amount:</strong> KES 120,000 / year</p>
+                        <p><strong>Payment Method:</strong> Bank Transfer</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Plan Features</h5>
+                        <ul>
+                            <li>Unlimited driver accounts</li>
+                            <li>Real-time tracking for all vehicles</li>
+                            <li>Advanced performance analytics</li>
+                            <li>Unlimited incident reports</li>
+                            <li>Custom route optimization</li>
+                            <li>Priority customer support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <a href="#" class="change-plan-btn">Change Plan</a>
+                    <a href="#" class="manage-payment-btn">Manage Payment</a>
+                </div>
+            </div>
+
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Dec 15, 2024</div>
+                        <div class="payment-description">Annual Premium Plan Subscription</div>
+                        <div class="payment-amount">KES 120,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Dec 15, 2023</div>
+                        <div class="payment-description">Annual Standard Plan Subscription</div>
+                        <div class="payment-amount">KES 80,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Dec 15, 2022</div>
+                        <div class="payment-description">Annual Basic Plan Subscription</div>
+                        <div class="payment-amount">KES 50,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Driver Modal -->
+    <div class="modal" id="add-driver-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Driver</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="add-driver-form">
+                    <div class="form-tabs">
+                        <button type="button" class="form-tab active" data-tab="personal-info">Personal
+                            Information</button>
+                        <button type="button" class="form-tab" data-tab="contact-info">Contact Information</button>
+                        <button type="button" class="form-tab" data-tab="license-info">License & Certification</button>
+                        <button type="button" class="form-tab" data-tab="emergency-info">Emergency Contacts</button>
+                    </div>
+
+                    <div class="tab-form-content active" id="personal-info">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name*</label>
+                                <input type="text" id="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name*</label>
+                                <input type="text" id="last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender">
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth*</label>
+                                <input type="date" id="dob" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="id-number">ID Number / Passport*</label>
+                            <input type="text" id="id-number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="photo">Upload Photo</label>
+                            <input type="file" id="photo" accept="image/*">
+                        </div>
+                    </div>
+
+                    <div class="tab-form-content" id="contact-info">
+                        <div class="form-group">
+                            <label for="email">Email Address*</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number*</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="alt-phone">Alternative Phone</label>
+                            <input type="tel" id="alt-phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Physical Address*</label>
+                            <textarea id="address" rows="3" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="tab-form-content" id="license-info">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="license-number">Driver's License Number*</label>
+                                <input type="text" id="license-number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="license-expiry">License Expiry Date*</label>
+                                <input type="date" id="license-expiry" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="license-class">License Class*</label>
+                            <select id="license-class" required>
+                                <option value="">Select License Class</option>
+                                <option value="B">Class B (Regular)</option>
+                                <option value="C">Class C (Commercial)</option>
+                                <option value="D">Class D (PSV)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="license-upload">Upload License Scan*</label>
+                            <input type="file" id="license-upload" accept="image/*,.pdf" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="certifications">Additional Certifications</label>
+                            <textarea id="certifications" rows="3"
+                                placeholder="List any relevant certifications, training, or qualifications"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="tab-form-content" id="emergency-info">
+                        <div class="form-group">
+                            <label for="emergency-name">Emergency Contact Name*</label>
+                            <input type="text" id="emergency-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-relation">Relationship*</label>
+                            <input type="text" id="emergency-relation" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-phone">Emergency Phone*</label>
+                            <input type="tel" id="emergency-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-alt-phone">Alternative Emergency Phone</label>
+                            <input type="tel" id="emergency-alt-phone">
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="button" id="prev-btn" disabled>Previous</button>
+                        <button type="button" id="next-btn">Next</button>
+                        <button type="submit" id="submit-btn" style="display: none;">Create Driver Account</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Citrus Labs</a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="driver_management.js"></script>
+</body>
+
+</html>

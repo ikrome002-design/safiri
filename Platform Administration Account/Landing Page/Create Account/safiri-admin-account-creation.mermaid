@@ -1,0 +1,53 @@
+flowchart TD
+    Start([Start]) --> LandingPage[Landing Page]
+    LandingPage --> CreateAccount[Create Account Page]
+    
+    subgraph "Core Registration Functionality"
+        CreateAccount --> AdminDetails[Administrator Details Entry]
+        AdminDetails --> |User Inputs| AdminInput[/"Full Name\nPosition/Title\nUnique Job ID"/]
+        
+        AdminDetails --> OrgDetails[Organization Details Entry]
+        OrgDetails --> |User Inputs| OrgInput[/"Organization Name\nAddress\nP.O. Box\nCity\nCounty\nAccreditation/ID Numbers"/]
+        
+        OrgDetails --> SecurityCredentials[Security Credentials]
+        SecurityCredentials --> |User Inputs| SecurityInput[/"Password Creation\nPassword Confirmation\nSecurity Questions"/]
+        
+        SecurityCredentials --> |Real-time Validation| ValidationCheck{Data Validated?}
+        ValidationCheck --> |No| ValidationErrors[Display Error Messages]
+        ValidationErrors --> SecurityCredentials
+    end
+    
+    ValidationCheck --> |Yes| SubmitRegistration[Submit Registration Form]
+    
+    SubmitRegistration --> PendingStatus[Set Account to "Pending Approval" State]
+    
+    subgraph "Administrator Confirmation Process"
+        PendingStatus --> NotifyOriginalAdmin[Notify Original Platform Administrator]
+        NotifyOriginalAdmin --> ApprovalDashboard[Original Admin Accesses Pending Approvals Dashboard]
+        
+        ApprovalDashboard --> AdminReview{Approve or Reject?}
+        AdminReview --> |Reject| RejectionNotice[Send Rejection Notice]
+        RejectionNotice --> ReviseResubmit[Prompt to Revise and Resubmit]
+        ReviseResubmit --> CreateAccount
+        
+        AdminReview --> |Approve| EmailConfirmation[Send Confirmation URL to Work Email]
+        EmailConfirmation --> ConfirmationPage[User Accesses Confirmation Page]
+        ConfirmationPage --> FinalizeActivation[Finalize Account Activation]
+    end
+    
+    subgraph "Backend Integration and Security"
+        FinalizeActivation --> SecureStorage[Secure Data Storage]
+        SecureStorage --> RoleAssignment[Assign Administrator Permissions]
+        RoleAssignment --> AuditLogging[Log Registration and Approval Actions]
+    end
+    
+    AuditLogging --> SuccessNotification[Display Success Notification]
+    SuccessNotification --> EmailNotifications[Send Status Notification Emails]
+    
+    EmailNotifications --> OnboardingOption{Schedule Onboarding?}
+    OnboardingOption --> |Yes| GuidedOnboarding[Schedule Guided Onboarding Session]
+    OnboardingOption --> |No| AccountComplete
+    
+    GuidedOnboarding --> AccountComplete
+    
+    AccountComplete([Account Creation Complete])

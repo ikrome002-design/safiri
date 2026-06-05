@@ -1,0 +1,62 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> E[Analytics & Monitoring]
+    
+    E --> E1[User Statistics]
+    E1 --> E1a[Active Users Tracking]
+    E1a --> E1a1[School Admin Usage]
+    E1a --> E1a2[Parent/Student Usage]
+    E1a --> E1a3[Driver Usage]
+    E1 --> E1b[Trip Completion Rates]
+    E1b --> E1b1[By School]
+    E1b --> E1b2[By Region]
+    E1b --> E1b3[Service Quality Scores]
+    
+    E --> E2[Transaction Monitoring]
+    E2 --> E2a[Payment Verification]
+    E2a --> E2a1[M-Pesa Transactions]
+    E2a --> E2a2[Bank Transfer Verification]
+    E2 --> E2b[Failed Transaction Alerts]
+    E2b --> E2b1[Duplicate Payment Detection]
+    E2b --> E2b2[Chargeback Requests]
+    E2 --> E2c[Fraud Detection]
+    E2c --> E2c1[Unusual Transaction Patterns]
+    
+    E --> E3[Basic Reports]
+    E3 --> E3a[School Performance]
+    E3a --> E3a1[Transport Efficiency Reports]
+    E3a --> E3a2[Driver Performance Analytics]
+    E3 --> E3b[Financial Reports]
+    E3b --> E3b1[Revenue Breakdown]
+    E3b --> E3b2[Outstanding Payments]
+    E3 --> E3c[Export & Share]
+    E3c --> E3c1[CSV Export]
+    E3c --> E3c2[PDF Export]
+    E3c --> E3c3[Excel Export]
+    
+    E --> E4[Live Transport Monitoring]
+    E4 --> E4a[Active Trips Dashboard]
+    E4a --> E4a1[Real-time Vehicle Tracking]
+    E4a --> E4a2[Delay Notifications]
+    E4 --> E4b[Route Analysis]
+    E4b --> E4b1[Traffic Pattern Analysis]
+    E4b --> E4b2[Route Optimization Suggestions]
+    
+    E --> E5[Safety & Incident Tracking]
+    E5 --> E5a[Incident Reports]
+    E5a --> E5a1[Safety Concerns]
+    E5a --> E5a2[Vehicle Issues]
+    E5 --> E5b[Resolution Tracking]
+    E5b --> E5b1[Incident Response Time]
+    E5b --> E5b2[Issue Resolution Rate]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    classDef detailSection fill:#eef,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class E,E1,E2,E3,E4,E5 mainSection;
+    class E1a,E1b,E2a,E2b,E2c,E3a,E3b,E3c,E4a,E4b,E5a,E5b subSection;
+    class E1a1,E1a2,E1a3,E1b1,E1b2,E1b3,E2a1,E2a2,E2b1,E2b2,E2c1,E3a1,E3a2,E3b1,E3b2,E3c1,E3c2,E3c3,E4a1,E4a2,E4b1,E4b2,E5a1,E5a2,E5b1,E5b2 detailSection;

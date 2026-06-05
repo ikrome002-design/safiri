@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Safiri by Citrus</title>
+    <meta name="description" content="Create your driver account with Safiri by Citrus and start your journey as a school transport driver.">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Font imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="create_account.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <div class="tagline">
+                <p>Smart. Safe. Seamless.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="main-content">
+        <div class="container">
+            <div class="account-creation-container">
+                <!-- Left Column - Form Steps -->
+                <div class="steps-container">
+                    <div class="steps-header">
+                        <h2>Create Driver Account</h2>
+                        <p>Follow the steps below to set up your account</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step active" id="step-1">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Contact Information</h3>
+                                <p>Enter your details and credentials</p>
+                            </div>
+                        </div>
+                        <div class="step" id="step-2">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Verify School</h3>
+                                <p>Confirm your school association</p>
+                            </div>
+                        </div>
+                        <div class="step" id="step-3">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Account Setup</h3>
+                                <p>Set your password and terms</p>
+                            </div>
+                        </div>
+                        <div class="step" id="step-4">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Completion</h3>
+                                <p>Your account is ready</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="steps-info">
+                        <div class="info-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <p>Your information is securely encrypted</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-headset"></i>
+                            <p>Need help? <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html">Contact support</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Form Content -->
+                <div class="form-container">
+                    <!-- Progress Bar -->
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    
+                    <!-- Step 1: Contact Information Form -->
+                    <div class="form-step active" id="contact-info-form">
+                        <h2>Contact Information</h2>
+                        <p class="form-description">Enter your details as provided by your school</p>
+                        
+                        <form id="contact-info">
+                            <div class="form-group">
+                                <label for="mobile-number">Mobile Number <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-phone"></i>
+                                    <input type="tel" id="mobile-number" name="mobile-number" placeholder="+254 7XX XXX XXX" required>
+                                </div>
+                                <p class="input-hint">We'll send a verification code to this number</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" id="email" name="email" placeholder="yourname@example.com" required>
+                                </div>
+                                <p class="input-hint">For account recovery and notifications</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="school-id">School ID <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-school"></i>
+                                    <input type="text" id="school-id" name="school-id" placeholder="School ID provided by your institution" required>
+                                </div>
+                                <p class="input-hint">Find this in your invitation or ask your administrator</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="job-id">Job ID <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-id-badge"></i>
+                                    <input type="text" id="job-id" name="job-id" placeholder="Your unique job identifier" required>
+                                </div>
+                                <p class="input-hint">This verifies your employment with the school</p>
+                            </div>
+                            
+                            <div class="error-message" id="validation-error"></div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-primary" id="verify-credentials">Verify Credentials</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Step 2: School Information -->
+                    <div class="form-step" id="school-info">
+                        <h2>Verify School Association</h2>
+                        <p class="form-description">Confirm that this is the correct school you're associated with</p>
+                        
+                        <div class="school-details">
+                            <div class="school-logo">
+                                <!-- Placeholder image, would be dynamically loaded -->
+                                <img src="https://via.placeholder.com/150" alt="School Logo" id="school-logo-img">
+                            </div>
+                            
+                            <div class="school-info">
+                                <h3 id="school-name">School Name</h3>
+                                <p id="school-contact">Contact: <span></span></p>
+                                <p id="school-address">Address: <span></span></p>
+                                <p id="school-id-display">School ID: <span></span></p>
+                            </div>
+                        </div>
+                        
+                        <div class="confirmation-box">
+                            <p>Is this the correct school you're associated with?</p>
+                            <p class="small-text">By confirming, you verify that you are employed by this school and authorized to drive for them.</p>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" id="back-to-contact">Back</button>
+                            <button type="button" class="btn btn-primary" id="confirm-association">Confirm & Proceed</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Account Setup -->
+                    <div class="form-step" id="account-setup">
+                        <h2>Set Up Your Account</h2>
+                        <p class="form-description">Create a secure password and accept terms</p>
+                        
+                        <form id="setup-form">
+                            <div class="form-group">
+                                <label for="password">Password <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="password" name="password" required>
+                                    <button type="button" class="toggle-password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <div class="password-strength">
+                                    <div class="strength-meter">
+                                        <div class="strength-bar" id="strength-bar"></div>
+                                    </div>
+                                    <p class="strength-text" id="strength-text">Password strength</p>
+                                </div>
+                                <ul class="password-requirements">
+                                    <li id="length-check">At least 8 characters</li>
+                                    <li id="uppercase-check">At least one uppercase letter</li>
+                                    <li id="number-check">At least one number</li>
+                                    <li id="special-check">At least one special character</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="confirm-password">Confirm Password <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="confirm-password" name="confirm-password" required>
+                                    <button type="button" class="toggle-password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                                <p class="input-error" id="password-match-error"></p>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="accept-terms" name="accept-terms" required>
+                                    <label for="accept-terms">I accept the <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Terms of Service\terms_of_service.html" class="terms-link">Terms & Conditions</a>, <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Privacy Policy\privacy_policy.html" class="terms-link">Privacy Policy</a> and <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Data Policy\data_policy.html" class="terms-link">Data Policy</a></label>
+                                </div>
+                                <p class="input-error" id="terms-error"></p>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary" id="back-to-school">Back</button>
+                                <button type="button" class="btn btn-primary" id="complete-registration">Complete Registration</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Step 4: Account Created -->
+                    <div class="form-step" id="account-created">
+                        <div class="success-message">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h2>Account Created Successfully!</h2>
+                            <p>Your driver account has been set up and is ready to use.</p>
+                            
+                            <div class="account-details">
+                                <p><strong>Mobile Number:</strong> <span id="display-mobile"></span></p>
+                                <p><strong>Email:</strong> <span id="display-email"></span></p>
+                                <p><strong>School:</strong> <span id="display-school"></span></p>
+                            </div>
+                            
+                            <div class="next-steps">
+                                <h3>Next Steps</h3>
+                                <ul>
+                                    <li><i class="fas fa-sign-in-alt"></i> Log in to your account</li>
+                                    <li><i class="fas fa-user-circle"></i> Complete your profile</li>
+                                    <li><i class="fas fa-route"></i> View your assigned routes</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="form-actions center">
+                                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html" class="btn btn-primary">Go to Dashboard</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="copyright">
+                    <p>&copy; 2025 Safiri by Citrus. All Rights Reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\FAQ\faq.html">Help</a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Privacy Policy\privacy_policy.html">Privacy Policy</a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Terms of Service\terms_of_service.html">Terms of Service</a>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="create_account.js"></script>
+</body>
+</html>

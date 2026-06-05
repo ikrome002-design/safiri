@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support & Help | Safiri by Citrus</title>
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon" type="image/ico" href="/Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="support_&_help.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="/Parent-Student Account/Dashboard/parent_dashboard.html">
+                <img src="/Technical Writings/Images/Random Logo/logo.png" alt="Safiri by Citrus Logo" class="logo">
+            </a>
+        </div>
+        
+        <div class="header-right">
+            <!-- Notification Icon -->
+            <div class="notification-icon" id="notificationIcon">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+            
+            <!-- User Profile -->
+            <div class="user-profile" id="userProfile">
+                <img src="/Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Profile" class="profile-image">
+                <span class="profile-name">Sarah Johnson</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Profile Popup -->
+    <div class="profile-popup" id="profilePopup">
+        <div class="profile-popup-header">
+            <img src="/Technical Writings/Images/Icons/icons8-profile-picture-48.png" alt="User Profile" class="popup-profile-image">
+            <div>
+                <h3>Sarah Johnson</h3>
+                <p>sarah.johnson@example.com</p>
+            </div>
+        </div>
+        <ul class="profile-popup-menu">
+            <li><a href="#"><i class="fa-regular fa-user"></i> My Profile</a></li>
+            <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            <li><a href="#"><i class="fa-solid fa-clock-rotate-left"></i> Activity History</a></li>
+            <li><a href="#"><i class="fa-regular fa-circle-question"></i> Help & Support</a></li>
+            <li><a href="/Parent-Student Account/Landing Page/landing_page.html"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a></li>
+        </ul>
+    </div>
+    
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="notifications-header">
+            <h3>Notifications</h3>
+            <a href="/Parent-Student Account/Notifications/notifications.html" class="view-all">View All</a>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-bus"></i>
+                </div>
+                <div class="notification-content">
+                    <p><strong>Bus #203 Arriving</strong> - ETA 5 minutes to pickup point.</p>
+                    <span class="notification-time">Just now</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-money-bill"></i>
+                </div>
+                <div class="notification-content">
+                    <p><strong>Payment Received</strong> - Thank you for your transport subscription payment.</p>
+                    <span class="notification-time">2 hours ago</span>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <p><strong>System Update</strong> - New features available in the latest app update.</p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <div class="notification-content">
+                    <p><strong>Attendance Updated</strong> - Alex has been marked present today.</p>
+                    <span class="notification-time">2 days ago</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="/Parent-Student Account/Dashboard/parent_dashboard.html"><i class="fa-solid fa-gauge-high"></i> <span>Dashboard</span></a></li>
+                    <li><a href="/Parent-Student Account/Account Management/account_management.html"><i class="fa-solid fa-user-gear"></i> <span>Account Management</span></a></li>
+                    <li><a href="/Parent-Student Account/Student Management/student_management.html"><i class="fa-solid fa-graduation-cap"></i> <span>Student Management</span></a></li>
+                    <li><a href="/Parent-Student Account/Transport Subscription/transport_subscription.html"><i class="fa-solid fa-bus"></i> <span>Transport Subscription</span></a></li>
+                    <li><a href="/Parent-Student Account/Payments & Billing/payments_&_billing.html"><i class="fa-solid fa-credit-card"></i> <span>Payments & Billing</span></a></li>
+                    <li><a href="/Parent-Student Account/Transport Tracking/transport_tracking.html"><i class="fa-solid fa-location-dot"></i> <span>Transport Tracking</span></a></li>
+                    <li><a href="/Parent-Student Account/Attendance Management/attendance_management.html"><i class="fa-solid fa-calendar-check"></i> <span>Attendance Management</span></a></li>
+                    <li><a href="/Parent-Student Account/Communication Center/communication_center.html"><i class="fa-solid fa-comments"></i> <span>Communication Center</span></a></li>
+                    <li><a href="/Parent-Student Account/Ride Verification/ride_verification.html"><i class="fa-solid fa-check-circle"></i> <span>Ride Verification</span></a></li>
+                    <li><a href="/Parent-Student Account/Reports & Analytics/reports_&_analytics.html"><i class="fa-solid fa-chart-line"></i> <span>Reports & Analytics</span></a></li>
+                    <li><a href="/Parent-Student Account/Language & Accessibility/language_&_accessibility.html"><i class="fa-solid fa-universal-access"></i> <span>Language & Accessibility</span></a></li>
+                    <li class="active"><a href="/Parent-Student Account/Support & Help/support_&_help.html"><i class="fa-solid fa-circle-info"></i> <span>Support & Help</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Support & Help</h1>
+                <p class="date-time">Thursday, March 13, 2025 | <span id="currentTime">10:45 AM</span></p>
+            </div>
+            
+            <!-- Support Tabs -->
+            <div class="support-tabs">
+                <button class="tab-button active" data-tab="live-chat">Live Chat Support</button>
+                <button class="tab-button" data-tab="help-center">Help Center/FAQs</button>
+                <button class="tab-button" data-tab="support-ticket">Submit Support Ticket</button>
+                <button class="tab-button" data-tab="contact-info">Contact Information</button>
+                <button class="tab-button" data-tab="knowledge-base">Knowledge Base</button>
+                <button class="tab-button" data-tab="feedback">Feedback & Suggestions</button>
+                <button class="tab-button" data-tab="community">Community Support</button>
+            </div>
+            
+            <!-- Tab Content -->
+            <div class="tab-content-container">
+                <!-- Live Chat Support -->
+                <div class="tab-content active" id="live-chat">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-messages"></i> Live Chat Support</h2>
+                        <p>Get instant help from our support agents. Our team is available to assist you with any questions or issues.</p>
+                    </div>
+                    
+                    <div class="live-chat-container">
+                        <div class="chat-sidebar">
+                            <div class="chat-options">
+                                <button class="chat-option-button active" data-option="new-chat">
+                                    <i class="fa-solid fa-plus-circle"></i> Start New Chat
+                                </button>
+                                <button class="chat-option-button" data-option="active-chats">
+                                    <i class="fa-solid fa-comment-dots"></i> Active Chats 
+                                    <span class="badge">1</span>
+                                </button>
+                                <button class="chat-option-button" data-option="chat-history">
+                                    <i class="fa-solid fa-clock-rotate-left"></i> Chat History
+                                </button>
+                            </div>
+                            
+                            <div class="support-agents">
+                                <h3>Support Departments</h3>
+                                <div class="agent-list">
+                                    <div class="agent-item">
+                                        <div class="agent-icon">
+                                            <i class="fa-solid fa-headset"></i>
+                                        </div>
+                                        <div class="agent-info">
+                                            <h4>Citrus Labs Support</h4>
+                                            <p>General inquiries & assistance</p>
+                                        </div>
+                                        <div class="agent-status available"></div>
+                                    </div>
+                                    
+                                    <div class="agent-item">
+                                        <div class="agent-icon">
+                                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                                        </div>
+                                        <div class="agent-info">
+                                            <h4>Technical Support</h4>
+                                            <p>App & system troubleshooting</p>
+                                        </div>
+                                        <div class="agent-status available"></div>
+                                    </div>
+                                    
+                                    <div class="agent-item">
+                                        <div class="agent-icon">
+                                            <i class="fa-solid fa-credit-card"></i>
+                                        </div>
+                                        <div class="agent-info">
+                                            <h4>Billing Support</h4>
+                                            <p>Payment & subscription help</p>
+                                        </div>
+                                        <div class="agent-status busy">
+                                            <span class="tooltip">Busy (Est. wait: 10 mins)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-availability">
+                                <h3>Chat Availability</h3>
+                                <div class="availability-info">
+                                    <div class="availability-item">
+                                        <i class="fa-solid fa-clock"></i>
+                                        <div class="availability-details">
+                                            <h4>Operating Hours</h4>
+                                            <p>Mon-Fri: 8AM - 8PM</p>
+                                            <p>Sat: 9AM - 5PM</p>
+                                            <p>Sun: Closed</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="availability-item">
+                                        <i class="fa-solid fa-hourglass-half"></i>
+                                        <div class="availability-details">
+                                            <h4>Current Wait Time</h4>
+                                            <div class="wait-time">
+                                                <span class="wait-indicator low">~2 minutes</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-main">
+                            <div class="chat-header">
+                                <div class="chat-user">
+                                    <div class="chat-user-avatar">
+                                        <i class="fa-solid fa-headset"></i>
+                                    </div>
+                                    <div class="chat-user-info">
+                                        <h3>Citrus Labs Support</h3>
+                                        <p>Currently online</p>
+                                    </div>
+                                </div>
+                                <div class="chat-actions">
+                                    <button class="action-button" title="Share Screen">
+                                        <i class="fa-solid fa-display"></i>
+                                    </button>
+                                    <button class="action-button" title="Share Location">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </button>
+                                    <button class="action-button" title="End Chat">
+                                        <i class="fa-solid fa-phone-slash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-messages">
+                                <div class="message-timestamp">Today at 10:30 AM</div>
+                                
+                                <div class="message system">
+                                    <div class="message-content">
+                                        <p>You've been connected with Citrus Labs Support. How can we help you today?</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="message agent">
+                                    <div class="message-avatar">
+                                        <i class="fa-solid fa-headset"></i>
+                                    </div>
+                                    <div class="message-content">
+                                        <div class="message-sender">Support Agent (Daniel)</div>
+                                        <p>Hello Sarah! Welcome to Safiri by Citrus Support. How can I assist you today?</p>
+                                    </div>
+                                    <div class="message-time">10:31 AM</div>
+                                </div>
+                                
+                                <div class="message user">
+                                    <div class="message-content">
+                                        <p>Hi Daniel. I'm having trouble with the transportation tracking feature. It's not showing the current location of my child's bus.</p>
+                                    </div>
+                                    <div class="message-time">10:32 AM</div>
+                                </div>
+                                
+                                <div class="message agent">
+                                    <div class="message-avatar">
+                                        <i class="fa-solid fa-headset"></i>
+                                    </div>
+                                    <div class="message-content">
+                                        <div class="message-sender">Support Agent (Daniel)</div>
+                                        <p>I'm sorry to hear that, Sarah. Let me help you troubleshoot this issue. Could you please tell me which child's bus you're trying to track and when you first noticed this problem?</p>
+                                    </div>
+                                    <div class="message-time">10:34 AM</div>
+                                </div>
+                                
+                                <div class="message user">
+                                    <div class="message-content">
+                                        <p>It's for my son Alex. The tracking was working fine yesterday, but today it just shows "Location information unavailable" when I try to view the bus route.</p>
+                                    </div>
+                                    <div class="message-time">10:35 AM</div>
+                                </div>
+                                
+                                <div class="message agent typing">
+                                    <div class="message-avatar">
+                                        <i class="fa-solid fa-headset"></i>
+                                    </div>
+                                    <div class="message-content">
+                                        <div class="typing-indicator">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-input">
+                                <div class="input-attachments">
+                                    <button class="attachment-button" title="Attach File">
+                                        <i class="fa-solid fa-paperclip"></i>
+                                    </button>
+                                    <button class="attachment-button" title="Attach Image">
+                                        <i class="fa-solid fa-image"></i>
+                                    </button>
+                                </div>
+                                <input type="text" placeholder="Type your message here..." class="message-input">
+                                <button class="send-button">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Help Center/FAQs -->
+                <div class="tab-content" id="help-center">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-circle-question"></i> Help Center & FAQs</h2>
+                        <p>Find answers to common questions and learn how to use Safiri by Citrus features effectively.</p>
+                    </div>
+                    
+                    <div class="search-section">
+                        <div class="search-container">
+                            <i class="fa-solid fa-search search-icon"></i>
+                            <input type="text" placeholder="Search for help articles, topics, or keywords..." class="search-input">
+                            <button class="search-button">Search</button>
+                        </div>
+                        
+                        <div class="popular-searches">
+                            <h3>Popular Searches:</h3>
+                            <div class="popular-tags">
+                                <a href="#" class="tag">Track Bus</a>
+                                <a href="#" class="tag">Payment Methods</a>
+                                <a href="#" class="tag">Add Student</a>
+                                <a href="#" class="tag">Change Route</a>
+                                <a href="#" class="tag">Verification Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-categories">
+                        <div class="category-grid">
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-rocket"></i>
+                                </div>
+                                <h3>Getting Started</h3>
+                                <p>Learn the basics of using the Safiri app and set up your account.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">12 articles</div>
+                            </div>
+                            
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-user-gear"></i>
+                                </div>
+                                <h3>Account Management</h3>
+                                <p>Manage your profile, payment methods, and account settings.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">8 articles</div>
+                            </div>
+                            
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <h3>Transport Tracking</h3>
+                                <p>Learn how to track your child's bus and get real-time updates.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">10 articles</div>
+                            </div>
+                            
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-credit-card"></i>
+                                </div>
+                                <h3>Payments & Billing</h3>
+                                <p>Understand billing cycles, payment options, and subscription management.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">9 articles</div>
+                            </div>
+                            
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <h3>Student Safety</h3>
+                                <p>Learn about safety features and how we protect your child.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">11 articles</div>
+                            </div>
+                            
+                            <div class="category-card">
+                                <div class="category-icon">
+                                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                                </div>
+                                <h3>Technical Issues</h3>
+                                <p>Troubleshoot common problems and find technical solutions.</p>
+                                <a href="#" class="category-link">View Articles <i class="fa-solid fa-arrow-right"></i></a>
+                                <div class="article-count">14 articles</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="interactive-guides">
+                        <h3>Interactive Guides & Tutorials</h3>
+                        <div class="guides-container">
+                            <div class="guide-card">
+                                <div class="guide-thumbnail">
+                                    <i class="fa-solid fa-play-circle"></i>
+                                    <img src="/api/placeholder/320/180" alt="Getting Started with Safiri" class="guide-image">
+                                </div>
+                                <div class="guide-content">
+                                    <h4>Getting Started with Safiri</h4>
+                                    <p>A complete walkthrough of all essential features.</p>
+                                    <span class="guide-duration"><i class="fa-solid fa-clock"></i> 5:32</span>
+                                </div>
+                            </div>
+                            
+                            <div class="guide-card">
+                                <div class="guide-thumbnail">
+                                    <i class="fa-solid fa-play-circle"></i>
+                                    <img src="/api/placeholder/320/180" alt="How to Track Your Child's Bus" class="guide-image">
+                                </div>
+                                <div class="guide-content">
+                                    <h4>How to Track Your Child's Bus</h4>
+                                    <p>Learn to use the real-time tracking features.</p>
+                                    <span class="guide-duration"><i class="fa-solid fa-clock"></i> 3:45</span>
+                                </div>
+                            </div>
+                            
+                            <div class="guide-card">
+                                <div class="guide-thumbnail">
+                                    <i class="fa-solid fa-play-circle"></i>
+                                    <img src="/api/placeholder/320/180" alt="Setting Up Payment Methods" class="guide-image">
+                                </div>
+                                <div class="guide-content">
+                                    <h4>Setting Up Payment Methods</h4>
+                                    <p>Step-by-step guide to manage your payments.</p>
+                                    <span class="guide-duration"><i class="fa-solid fa-clock"></i> 4:10</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="self-help-tools">
+                        <h3>Self-Help Tools</h3>
+                        <div class="tools-container">
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </div>
+                                <div class="tool-content">
+                                    <h4>Troubleshooting Wizard</h4>
+                                    <p>Solve common problems with our interactive troubleshooter.</p>
+                                    <button class="btn btn-primary">Start Wizard</button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fa-solid fa-stethoscope"></i>
+                                </div>
+                                <div class="tool-content">
+                                    <h4>Account Diagnostics</h4>
+                                    <p>Check your account health and fix potential issues.</p>
+                                    <button class="btn btn-primary">Run Diagnostics</button>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-card">
+                                <div class="tool-icon">
+                                    <i class="fa-solid fa-wifi"></i>
+                                </div>
+                                <div class="tool-content">
+                                    <h4>Connectivity Checker</h4>
+                                    <p>Test your connection to Safiri servers.</p>
+                                    <button class="btn btn-primary">Check Connection</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Submit Support Ticket -->
+                <div class="tab-content" id="support-ticket">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-ticket"></i> Submit Support Ticket</h2>
+                        <p>Need more detailed help? Submit a support ticket and our team will assist you.</p>
+                    </div>
+                    
+                    <div class="ticket-container">
+                        <div class="ticket-form-container">
+                            <form class="ticket-form">
+                                <div class="form-section">
+                                    <h3>Ticket Information</h3>
+                                    
+                                    <div class="form-group">
+                                        <label for="ticketCategory">Ticket Category</label>
+                                        <select id="ticketCategory" class="form-control" required>
+                                            <option value="" disabled selected>Select a category</option>
+                                            <option value="technical">Technical Issue</option>
+                                            <option value="billing">Billing Inquiry</option>
+                                            <option value="feature">Feature Request</option>
+                                            <option value="account">Account Issue</option>
+                                            <option value="safety">Safety Concern</option>
+                                            <option value="feedback">General Feedback</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="ticketSubject">Subject</label>
+                                        <input type="text" id="ticketSubject" class="form-control" placeholder="Brief summary of your issue" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="ticketDescription">Description</label>
+                                        <textarea id="ticketDescription" class="form-control" rows="5" placeholder="Please provide as much detail as possible about your issue" required></textarea>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="ticketPriority">Priority</label>
+                                        <select id="ticketPriority" class="form-control" required>
+                                            <option value="low">Low - No urgency</option>
+                                            <option value="medium" selected>Medium - Needs attention, but not critical</option>
+                                            <option value="high">High - Urgent issue that needs immediate attention</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <h3>Attachments</h3>
+                                    <div class="form-group">
+                                        <label for="ticketAttachments">Add Files (Optional)</label>
+                                        <div class="file-upload">
+                                            <input type="file" id="ticketAttachments" class="file-input" multiple>
+                                            <div class="file-upload-box">
+                                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                                <p>Drag files here or click to browse</p>
+                                                <span class="file-details">Max. 5 files, 5MB each (PNG, JPG, PDF)</span>
+                                            </div>
+                                        </div>
+                                        <div class="attached-files" id="attachedFiles"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-section">
+                                    <h3>Contact Preferences</h3>
+                                    <div class="form-group">
+                                        <label for="contactMethod">Preferred Contact Method</label>
+                                        <select id="contactMethod" class="form-control">
+                                            <option value="app">App Notification</option>
+                                            <option value="email">Email</option>
+                                            <option value="phone">Phone Call</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group" id="phoneGroup" style="display: none;">
+                                        <label for="phoneNumber">Phone Number</label>
+                                        <input type="tel" id="phoneNumber" class="form-control" placeholder="Enter your phone number">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <div class="checkbox-group">
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" id="followUpConsent" checked>
+                                                <span class="checkbox-text">I consent to being contacted about this ticket</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary">Submit Ticket</button>
+                                    <button type="reset" class="btn btn-outline">Clear Form</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <div class="ticket-management">
+                            <div class="ticket-management-header">
+                                <h3>Your Support Tickets</h3>
+                                <div class="ticket-filters">
+                                    <button class="filter-button active" data-filter="all">All</button>
+                                    <button class="filter-button" data-filter="open">Open</button>
+                                    <button class="filter-button" data-filter="closed">Closed</button>
+                                </div>
+                            </div>
+                            
+                            <div class="ticket-list">
+                                <div class="ticket-item">
+                                    <div class="ticket-status open">Open</div>
+                                    <div class="ticket-details">
+                                        <h4>Billing Inquiry - March Subscription</h4>
+                                        <p>Ticket #SFR-23940 | Submitted on Mar 10, 2025</p>
+                                    </div>
+                                    <div class="ticket-actions">
+                                        <button class="btn btn-sm">View Details</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="ticket-item">
+                                    <div class="ticket-status in-progress">In Progress</div>
+                                    <div class="ticket-details">
+                                        <h4>App Notification Issues</h4>
+                                        <p>Ticket #SFR-23842 | Submitted on Mar 05, 2025</p>
+                                    </div>
+                                    <div class="ticket-actions">
+                                        <button class="btn btn-sm">View Details</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="ticket-item">
+                                    <div class="ticket-status closed">Closed</div>
+                                    <div class="ticket-details">
+                                        <h4>Account Verification Problem</h4>
+                                        <p>Ticket #SFR-22981 | Submitted on Feb 15, 2025</p>
+                                    </div>
+                                    <div class="ticket-actions">
+                                        <button class="btn btn-sm">View Details</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="ticket-item">
+                                    <div class="ticket-status closed">Closed</div>
+                                    <div class="ticket-details">
+                                        <h4>Student Profile Update Request</h4>
+                                        <p>Ticket #SFR-22687 | Submitted on Feb 02, 2025</p>
+                                    </div>
+                                    <div class="ticket-actions">
+                                        <button class="btn btn-sm">View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="pagination">
+                                <button class="page-button disabled"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="page-button active">1</button>
+                                <button class="page-button">2</button>
+                                <button class="page-button">3</button>
+                                <button class="page-button"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="tab-content" id="contact-info">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-address-book"></i> Contact Information</h2>
+                        <p>Multiple ways to get in touch with our support team.</p>
+                    </div>
+                    
+                    <div class="contact-grid">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <h3>Phone Support</h3>
+                            <div class="contact-details">
+                                <p><strong>Customer Service:</strong> +254 700 123 456</p>
+                                <p><strong>Technical Support:</strong> +254 700 456 789</p>
+                                <p><strong>Billing Department:</strong> +254 700 789 123</p>
+                                <div class="contact-hours">
+                                    <p><strong>Hours:</strong> Monday-Friday, 8AM - 8PM</p>
+                                    <p>Saturday, 9AM - 5PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <h3>Email Support</h3>
+                            <div class="contact-details">
+                                <p><strong>General Inquiries:</strong> support@safiri.citruslabs.co.ke</p>
+                                <p><strong>Technical Support:</strong> techsupport@safiri.citruslabs.co.ke</p>
+                                <p><strong>Billing Department:</strong> billing@safiri.citruslabs.co.ke</p>
+                                <p><strong>Feedback:</strong> feedback@safiri.citruslabs.co.ke</p>
+                                <div class="contact-hours">
+                                    <p><strong>Response Time:</strong> Within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <h3>Social Media</h3>
+                            <div class="contact-details">
+                                <div class="social-contact-links">
+                                    <a href="https://www.instagram.com/@citruske" target="_blank" class="social-contact-link">
+                                        <i class="fab fa-instagram"></i> @citruske
+                                    </a>
+                                    <a href="https://x.com/LabsCitrus" target="_blank" class="social-contact-link">
+                                        <i class="fab fa-x-twitter"></i> @LabsCitrus
+                                    </a>
+                                    <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" class="social-contact-link">
+                                        <i class="fab fa-facebook-f"></i> Citrus Labs
+                                    </a>
+                                    <a href="https://linkedin.com/company/citrus-labs" target="_blank" class="social-contact-link">
+                                        <i class="fab fa-linkedin-in"></i> Citrus Labs
+                                    </a>
+                                </div>
+                                <div class="contact-hours">
+                                    <p><strong>Social Media Support:</strong> Monday-Friday, 9AM - 6PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3>Office Locations</h3>
+                            <div class="contact-details">
+                                <div class="office-location">
+                                    <h4>Headquarters</h4>
+                                    <p>Citrus House</p>
+                                    <p>Ngong Road, Nairobi</p>
+                                    <p>Kenya</p>
+                                </div>
+                                <div class="office-location">
+                                    <h4>Regional Office</h4>
+                                    <p>Citrus Center</p>
+                                    <p>Mombasa Road</p>
+                                    <p>Mombasa, Kenya</p>
+                                </div>
+                                <div class="office-hours">
+                                    <p><strong>Office Hours:</strong> Monday-Friday, 8AM - 5PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Knowledge Base -->
+                <div class="tab-content" id="knowledge-base">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-book"></i> Knowledge Base</h2>
+                        <p>Comprehensive guides and resources to help you make the most of Safiri by Citrus.</p>
+                    </div>
+                    
+                    <div class="knowledge-base-container">
+                        <div class="kb-sidebar">
+                            <div class="kb-search">
+                                <input type="text" placeholder="Search knowledge base..." class="kb-search-input">
+                                <button class="kb-search-button"><i class="fa-solid fa-search"></i></button>
+                            </div>
+                            
+                            <div class="kb-categories">
+                                <h3>Categories</h3>
+                                <ul class="kb-category-list">
+                                    <li class="active"><a href="#">User Guides</a></li>
+                                    <li><a href="#">Recent Updates</a></li>
+                                    <li><a href="#">Known Issues</a></li>
+                                    <li><a href="#">Service Status</a></li>
+                                    <li><a href="#">Security</a></li>
+                                    <li><a href="#">API Documentation</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="kb-content">
+                            <div class="kb-section">
+                                <h3>User Guides</h3>
+                                <div class="kb-articles">
+                                    <div class="kb-article">
+                                        <h4><a href="#">Complete Guide to Safiri by Citrus</a></h4>
+                                        <p>A comprehensive overview of all features and functionalities of the Safiri platform.</p>
+                                        <div class="article-meta">
+                                            <span class="article-date">Updated: Mar 1, 2025</span>
+                                            <span class="article-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="kb-article">
+                                        <h4><a href="#">Setting Up Your Account</a></h4>
+                                        <p>Learn how to set up and manage your Safiri account, including adding payment methods and managing preferences.</p>
+                                        <div class="article-meta">
+                                            <span class="article-date">Updated: Feb 15, 2025</span>
+                                            <span class="article-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="kb-article">
+                                        <h4><a href="#">Transport Tracking Features</a></h4>
+                                        <p>Detailed explanation of all transport tracking features, including real-time location, estimated arrival times, and notifications.</p>
+                                        <div class="article-meta">
+                                            <span class="article-date">Updated: Mar 5, 2025</span>
+                                            <span class="article-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="kb-article">
+                                        <h4><a href="#">Student Management Guide</a></h4>
+                                        <p>How to add, edit, and manage student profiles, including setting up pickups and drop-offs.</p>
+                                        <div class="article-meta">
+                                            <span class="article-date">Updated: Feb 28, 2025</span>
+                                            <span class="article-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="kb-article">
+                                        <h4><a href="#">Payment and Subscription Management</a></h4>
+                                        <p>Understanding billing cycles, payment options, and how to manage your transport subscription.</p>
+                                        <div class="article-meta">
+                                            <span class="article-date">Updated: Mar 10, 2025</span>
+                                            <span class="article-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="kb-pagination">
+                                    <button class="kb-page-button active">1</button>
+                                    <button class="kb-page-button">2</button>
+                                    <button class="kb-page-button">3</button>
+                                    <button class="kb-page-button">...</button>
+                                    <button class="kb-page-button">8</button>
+                                    <button class="kb-page-button"><i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                            
+                            <div class="kb-section">
+                                <h3>Recent Updates</h3>
+                                <div class="update-list">
+                                    <div class="update-item">
+                                        <div class="update-badge new">New</div>
+                                        <div class="update-details">
+                                            <h4>Real-time Chat with Drivers</h4>
+                                            <p>Now you can chat directly with your child's bus driver through the app during active trips.</p>
+                                            <span class="update-date">Released: Mar 12, 2025</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="update-item">
+                                        <div class="update-badge improved">Improved</div>
+                                        <div class="update-details">
+                                            <h4>Location Accuracy Enhancement</h4>
+                                            <p>We've improved the accuracy of our GPS tracking system for more precise bus location updates.</p>
+                                            <span class="update-date">Released: Mar 5, 2025</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="update-item">
+                                        <div class="update-badge fixed">Fixed</div>
+                                        <div class="update-details">
+                                            <h4>Notification Delay Issue</h4>
+                                            <p>Fixed an issue where some parents were experiencing delays in receiving arrival notifications.</p>
+                                            <span class="update-date">Released: Feb 28, 2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <a href="#" class="view-all-link">View all updates <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="kb-section">
+                                <h3>Service Status</h3>
+                                <div class="service-status">
+                                    <div class="status-header">
+                                        <h4>Current System Status</h4>
+                                        <div class="status-indicator operational">
+                                            <i class="fa-solid fa-circle-check"></i> All Systems Operational
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="service-components">
+                                        <div class="component-item">
+                                            <div class="component-name">Web Application</div>
+                                            <div class="component-status operational">Operational</div>
+                                        </div>
+                                        
+                                        <div class="component-item">
+                                            <div class="component-name">Mobile Application</div>
+                                            <div class="component-status operational">Operational</div>
+                                        </div>
+                                        
+                                        <div class="component-item">
+                                            <div class="component-name">GPS Tracking</div>
+                                            <div class="component-status operational">Operational</div>
+                                        </div>
+                                        
+                                        <div class="component-item">
+                                            <div class="component-name">Payment Processing</div>
+                                            <div class="component-status operational">Operational</div>
+                                        </div>
+                                        
+                                        <div class="component-item">
+                                            <div class="component-name">Push Notifications</div>
+                                            <div class="component-status operational">Operational</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <a href="#" class="status-history-link">View incident history <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Feedback & Suggestions -->
+                <div class="tab-content" id="feedback">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-comment-dots"></i> Feedback & Suggestions</h2>
+                        <p>We value your input! Help us improve Safiri by Citrus by sharing your thoughts and ideas.</p>
+                    </div>
+                    
+                    <div class="feedback-container">
+                        <div class="feedback-options">
+                            <div class="feedback-option active" data-form="app-feedback">
+                                <div class="feedback-icon">
+                                    <i class="fa-solid fa-mobile-screen"></i>
+                                </div>
+                                <h3>App Feedback</h3>
+                                <p>Share your experience using our app</p>
+                            </div>
+                            
+                            <div class="feedback-option" data-form="feature-requests">
+                                <div class="feedback-icon">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                </div>
+                                <h3>Feature Requests</h3>
+                                <p>Suggest new features or improvements</p>
+                            </div>
+                            
+                            <div class="feedback-option" data-form="service-quality">
+                                <div class="feedback-icon">
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h3>Service Quality</h3>
+                                <p>Rate our transport service quality</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feedback-forms">
+                            <!-- App Feedback Form -->
+                            <div class="feedback-form active" id="app-feedback-form">
+                                <h3>App Feedback</h3>
+                                <form>
+                                    <div class="rating-section">
+                                        <h4>How would you rate your overall experience with our app?</h4>
+                                        <div class="star-rating">
+                                            <input type="radio" id="app-rating-5" name="app-rating" value="5">
+                                            <label for="app-rating-5"><i class="fa-solid fa-star"></i></label>
+                                            <input type="radio" id="app-rating-4" name="app-rating" value="4">
+                                            <label for="app-rating-4"><i class="fa-solid fa-star"></i></label>
+                                            <input type="radio" id="app-rating-3" name="app-rating" value="3">
+                                            <label for="app-rating-3"><i class="fa-solid fa-star"></i></label>
+                                            <input type="radio" id="app-rating-2" name="app-rating" value="2">
+                                            <label for="app-rating-2"><i class="fa-solid fa-star"></i></label>
+                                            <input type="radio" id="app-rating-1" name="app-rating" value="1">
+                                            <label for="app-rating-1"><i class="fa-solid fa-star"></i></label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appFeedbackDetails">What do you like or dislike about our app?</label>
+                                        <textarea id="appFeedbackDetails" class="form-control" rows="4" placeholder="Share your experience..."></textarea>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appFeatureUsage">Which features do you use most frequently?</label>
+                                        <div class="checkbox-group">
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="feature-tracking">
+                                                <span class="checkbox-text">Transport Tracking</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="feature-payments">
+                                                <span class="checkbox-text">Payments & Billing</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="feature-attendance">
+                                                <span class="checkbox-text">Attendance Management</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="feature-communication">
+                                                <span class="checkbox-text">Communication Center</span>
+                                            </label>
+                                            <label class="checkbox-label">
+                                                <input type="checkbox" name="feature-verification">
+                                                <span class="checkbox-text">Ride Verification</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appUsability">How easy is it to use our app?</label>
+                                        <select id="appUsability" class="form-control">
+                                            <option value="5">Very easy to use</option>
+                                            <option value="4">Somewhat easy to use</option>
+                                            <option value="3">Neither easy nor difficult</option>
+                                            <option value="2">Somewhat difficult to use</option>
+                                            <option value="1">Very difficult to use</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary">Submit Feedback</button>
+                                </form>
+                            </div>
+                            
+                            <!-- Feature Requests Form -->
+                            <div class="feedback-form" id="feature-requests-form">
+                                <h3>Feature Requests</h3>
+                                <form>
+                                    <div class="form-group">
+                                        <label for="featureTitle">Feature Name</label>
+                                        <input type="text" id="featureTitle" class="form-control" placeholder="Give your feature idea a name">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="featureDescription">Feature Description</label>
+                                        <textarea id="featureDescription" class="form-control" rows="4" placeholder="Describe your feature idea in detail..."></textarea>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label>How would this feature benefit users?</label>
+                                        <textarea class="form-control" rows="3" placeholder="Explain how this feature would improve the app experience..."></textarea>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="featureCategory">Feature Category</label>
+                                        <select id="featureCategory" class="form-control">
+                                            <option value="tracking">Transport Tracking</option>
+                                            <option value="communication">Communication</option>
+                                            <option value="payments">Payments & Billing</option>
+                                            <option value="reporting">Reporting & Analytics</option>
+                                            <option value="safety">Safety & Security</option>
+                                            <option value="user-interface">User Interface</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="featurePriority">How important is this feature to you?</label>
+                                        <select id="featurePriority" class="form-control">
+                                            <option value="critical">Critical - The app is significantly limited without it</option>
+                                            <option value="high">High - Would greatly improve the experience</option>
+                                            <option value="medium">Medium - Would be a nice addition</option>
+                                            <option value="low">Low - Just an idea that might be useful</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary">Submit Feature Request</button>
+                                </form>
+                            </div>
+                            
+                            <!-- Service Quality Form -->
+                            <div class="feedback-form" id="service-quality-form">
+                                <h3>Service Quality Feedback</h3>
+                                <form>
+                                    <div class="rating-categories">
+                                        <div class="rating-category">
+                                            <h4>Driver Professionalism</h4>
+                                            <div class="star-rating">
+                                                <input type="radio" id="driver-rating-5" name="driver-rating" value="5">
+                                                <label for="driver-rating-5"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="driver-rating-4" name="driver-rating" value="4">
+                                                <label for="driver-rating-4"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="driver-rating-3" name="driver-rating" value="3">
+                                                <label for="driver-rating-3"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="driver-rating-2" name="driver-rating" value="2">
+                                                <label for="driver-rating-2"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="driver-rating-1" name="driver-rating" value="1">
+                                                <label for="driver-rating-1"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="rating-category">
+                                            <h4>Vehicle Cleanliness & Condition</h4>
+                                            <div class="star-rating">
+                                                <input type="radio" id="vehicle-rating-5" name="vehicle-rating" value="5">
+                                                <label for="vehicle-rating-5"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="vehicle-rating-4" name="vehicle-rating" value="4">
+                                                <label for="vehicle-rating-4"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="vehicle-rating-3" name="vehicle-rating" value="3">
+                                                <label for="vehicle-rating-3"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="vehicle-rating-2" name="vehicle-rating" value="2">
+                                                <label for="vehicle-rating-2"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="vehicle-rating-1" name="vehicle-rating" value="1">
+                                                <label for="vehicle-rating-1"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="rating-category">
+                                            <h4>Punctuality</h4>
+                                            <div class="star-rating">
+                                                <input type="radio" id="punctuality-rating-5" name="punctuality-rating" value="5">
+                                                <label for="punctuality-rating-5"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="punctuality-rating-4" name="punctuality-rating" value="4">
+                                                <label for="punctuality-rating-4"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="punctuality-rating-3" name="punctuality-rating" value="3">
+                                                <label for="punctuality-rating-3"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="punctuality-rating-2" name="punctuality-rating" value="2">
+                                                <label for="punctuality-rating-2"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="punctuality-rating-1" name="punctuality-rating" value="1">
+                                                <label for="punctuality-rating-1"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="rating-category">
+                                            <h4>Safety Measures</h4>
+                                            <div class="star-rating">
+                                                <input type="radio" id="safety-rating-5" name="safety-rating" value="5">
+                                                <label for="safety-rating-5"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="safety-rating-4" name="safety-rating" value="4">
+                                                <label for="safety-rating-4"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="safety-rating-3" name="safety-rating" value="3">
+                                                <label for="safety-rating-3"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="safety-rating-2" name="safety-rating" value="2">
+                                                <label for="safety-rating-2"><i class="fa-solid fa-star"></i></label>
+                                                <input type="radio" id="safety-rating-1" name="safety-rating" value="1">
+                                                <label for="safety-rating-1"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="serviceComments">Additional Comments</label>
+                                        <textarea id="serviceComments" class="form-control" rows="4" placeholder="Please share any additional feedback about our service..."></textarea>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="serviceRoute">Route Information (Optional)</label>
+                                        <select id="serviceRoute" class="form-control">
+                                            <option value="">Select a route</option>
+                                            <option value="route-1">Route #203: City Center - Highland Schools</option>
+                                            <option value="route-2">Route #157: Westlands - Riverside Schools</option>
+                                            <option value="route-3">Route #318: Parklands - Eastview Academy</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary">Submit Service Feedback</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Community Support -->
+                <div class="tab-content" id="community">
+                    <div class="content-header">
+                        <h2><i class="fa-solid fa-users"></i> Community Support</h2>
+                        <p>Connect with other Safiri users, share experiences, and find solutions from the community.</p>
+                    </div>
+                    
+                    <div class="community-container">
+                        <div class="community-sidebar">
+                            <div class="community-search">
+                                <input type="text" placeholder="Search community forums..." class="community-search-input">
+                                <button class="community-search-button"><i class="fa-solid fa-search"></i></button>
+                            </div>
+                            
+                            <div class="community-categories">
+                                <h3>Popular Forums</h3>
+                                <ul class="community-category-list">
+                                    <li class="active"><a href="#">General Discussion</a></li>
+                                    <li><a href="#">Tips & Tricks</a></li>
+                                    <li><a href="#">Route Sharing</a></li>
+                                    <li><a href="#">App Feedback</a></li>
+                                    <li><a href="#">Safety Discussions</a></li>
+                                    <li><a href="#">Parent Community</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="community-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">15,482</div>
+                                    <div class="stat-label">Community Members</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">3,241</div>
+                                    <div class="stat-label">Topics</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">27,896</div>
+                                    <div class="stat-label">Posts</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="community-content">
+                            <div class="forum-header">
+                                <h3>General Discussion</h3>
+                                <div class="forum-actions">
+                                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> New Topic</button>
+                                    <div class="forum-sort">
+                                        <label for="topicSort">Sort by:</label>
+                                        <select id="topicSort" class="form-control form-control-sm">
+                                            <option value="latest">Latest Activity</option>
+                                            <option value="newest">Newest Topics</option>
+                                            <option value="popular">Most Popular</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="forum-topics">
+                                <div class="topic-item">
+                                    <div class="topic-icon">
+                                        <i class="fa-solid fa-thumbtack pinned"></i>
+                                    </div>
+                                    <div class="topic-content">
+                                        <h4><a href="#">Welcome to the Safiri by Citrus Community!</a></h4>
+                                        <p>New to the community? Start here for guidelines and introductions.</p>
+                                        <div class="topic-meta">
+                                            <span class="topic-tag pinned">Pinned</span>
+                                            <span class="topic-author">by <strong>Admin</strong></span>
+                                            <span class="topic-activity">Updated 3 days ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="topic-stats">
+                                        <div class="stat">
+                                            <div class="stat-value">243</div>
+                                            <div class="stat-label">Views</div>
+                                        </div>
+                                        <div class="stat">
+                                            <div class="stat-value">18</div>
+                                            <div class="stat-label">Replies</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="topic-item">
+                                    <div class="topic-icon">
+                                        <i class="fa-solid fa-fire-flame-curved hot"></i>
+                                    </div>
+                                    <div class="topic-content">
+                                        <h4><a href="#">Tips for dealing with traffic delays</a></h4>
+                                        <p>Share your strategies for managing morning routines when there are traffic delays.</p>
+                                        <div class="topic-meta">
+                                            <span class="topic-tag hot">Hot</span>
+                                            <span class="topic-author">by <strong>KenyaMom</strong></span>
+                                            <span class="topic-activity">Updated 6 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="topic-stats">
+                                        <div class="stat">
+                                            <div class="stat-value">187</div>
+                                            <div class="stat-label">Views</div>
+                                        </div>
+                                        <div class="stat">
+                                            <div class="stat-value">32</div>
+                                            <div class="stat-label">Replies</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="topic-item">
+                                    <div class="topic-icon">
+                                        <i class="fa-regular fa-comment-dots"></i>
+                                    </div>
+                                    <div class="topic-content">
+                                        <h4><a href="#">Recommended items for school transportation</a></h4>
+                                        <p>What items do you make sure your child always has for the bus journey?</p>
+                                        <div class="topic-meta">
+                                            <span class="topic-author">by <strong>SafiriDad</strong></span>
+                                            <span class="topic-activity">Updated yesterday</span>
+                                        </div>
+                                    </div>
+                                    <div class="topic-stats">
+                                        <div class="stat">
+                                            <div class="stat-value">104</div>
+                                            <div class="stat-label">Views</div>
+                                        </div>
+                                        <div class="stat">
+                                            <div class="stat-value">14</div>
+                                            <div class="stat-label">Replies</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="topic-item">
+                                    <div class="topic-icon">
+                                        <i class="fa-regular fa-comment-dots"></i>
+                                    </div>
+                                    <div class="topic-content">
+                                        <h4><a href="#">How reliable is the ETA feature for you?</a></h4>
+                                        <p>Discussion about the accuracy of estimated arrival times in the app.</p>
+                                        <div class="topic-meta">
+                                            <span class="topic-author">by <strong>TimeKeeper</strong></span>
+                                            <span class="topic-activity">Updated 2 days ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="topic-stats">
+                                        <div class="stat">
+                                            <div class="stat-value">89</div>
+                                            <div class="stat-label">Views</div>
+                                        </div>
+                                        <div class="stat">
+                                            <div class="stat-value">21</div>
+                                            <div class="stat-label">Replies</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="topic-item">
+                                    <div class="topic-icon">
+                                        <i class="fa-regular fa-comment-dots"></i>
+                                    </div>
+                                    <div class="topic-content">
+                                        <h4><a href="#">Ride verification feature request discussion</a></h4>
+                                        <p>What improvements would you like to see in the ride verification process?</p>
+                                        <div class="topic-meta">
+                                            <span class="topic-author">by <strong>SafetyFirst</strong></span>
+                                            <span class="topic-activity">Updated 4 days ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="topic-stats">
+                                        <div class="stat">
+                                            <div class="stat-value">76</div>
+                                            <div class="stat-label">Views</div>
+                                        </div>
+                                        <div class="stat">
+                                            <div class="stat-value">8</div>
+                                            <div class="stat-label">Replies</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="community-pagination">
+                                <button class="page-button disabled"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="page-button active">1</button>
+                                <button class="page-button">2</button>
+                                <button class="page-button">3</button>
+                                <button class="page-button">4</button>
+                                <button class="page-button">5</button>
+                                <button class="page-button"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                            
+                            <div class="community-faqs">
+                                <h3>Community-Generated FAQs</h3>
+                                <div class="faq-list">
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <h4>How do I set up notifications for only certain children?</h4>
+                                            <i class="fa-solid fa-chevron-down"></i>
+                                        </div>
+                                        <div class="faq-answer">
+                                            <p>You can customize notifications for each child separately by going to Student Management > [Child's Name] > Notification Preferences. From there, you can select which types of notifications you want to receive for that specific child.</p>
+                                            <div class="answer-meta">
+                                                <span class="answer-author">Answered by <strong>NotificationPro</strong></span>
+                                                <span class="answer-votes"><i class="fa-solid fa-thumbs-up"></i> 24 found this helpful</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <h4>What's the best way to communicate with drivers?</h4>
+                                            <i class="fa-solid fa-chevron-down"></i>
+                                        </div>
+                                        <div class="faq-answer">
+                                            <p>The most effective way to communicate with drivers is through the Communication Center > Direct Message feature. Drivers can only read and respond to messages when the vehicle is not in motion for safety reasons. For urgent matters during transit, contact the support team who can relay critical information.</p>
+                                            <div class="answer-meta">
+                                                <span class="answer-author">Answered by <strong>SafetyMom</strong></span>
+                                                <span class="answer-votes"><i class="fa-solid fa-thumbs-up"></i> 31 found this helpful</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <h4>How far in advance can you change a pickup/drop-off location?</h4>
+                                            <i class="fa-solid fa-chevron-down"></i>
+                                        </div>
+                                        <div class="faq-answer">
+                                            <p>For temporary changes, you can update pickup/drop-off locations up to 1 hour before the scheduled time. For permanent changes, it's recommended to make updates at least 24 hours in advance to ensure route optimization. Emergency changes can be made by directly contacting support.</p>
+                                            <div class="answer-meta">
+                                                <span class="answer-author">Answered by <strong>RouteExpert</strong></span>
+                                                <span class="answer-votes"><i class="fa-solid fa-thumbs-up"></i> 19 found this helpful</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank">Citrus Labs Corporate Website</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="support_&_help.js"></script>
+</body>
+</html>

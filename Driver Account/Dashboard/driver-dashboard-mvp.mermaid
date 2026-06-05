@@ -1,0 +1,59 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Profile Management]
+    C --> C1[Update Contact Info]
+    C --> C2[Update Profile Picture]
+    C --> C3[Update Emergency Details]
+    
+    B --> D[Daily Trip Management]
+    D --> D1[View Route & Schedule]
+    D --> D2[Start/Complete Trip]
+    D --> D3[GPS Navigation]
+    D --> D4[Student Verification]
+    D4 --> D4a[QR Code Scanning]
+    D4 --> D4b[PIN Entry]
+    
+    B --> E[Student Attendance]
+    E --> E1[Mark Present/Absent]
+    E --> E2[View Absentee List]
+    E --> E3[Incident Reporting]
+    E3 --> E3a[Safety Concerns]
+    E3 --> E3b[Delays]
+    E3 --> E3c[Vehicle Issues]
+    
+    B --> F[Communication Center]
+    F --> F1[Chat with School Admin]
+    F --> F2[Chat with Parents]
+    F --> F4[Emergency Contacts]
+    F --> F5[SOS Button]
+    
+    B --> G[Earnings & Payments]
+    G --> G1[View Earnings]
+    G --> G2[Reimbursement Requests]
+    G --> G3[Expense Tracking]
+    
+    B --> H[Vehicle Management]
+    H --> H1[Vehicle Condition Reports]
+    H --> H2[Refueling Logs]
+    H --> H3[Maintenance Requests]
+    
+    B --> J[Performance & History]
+    J --> J1[Trip History]
+    J --> J2[View Ratings & Feedback]
+    
+    subgraph "Key MVP Features"
+        D1
+        D2
+        D3
+        D4a
+        D4b
+        E1
+        F1
+        F2
+        F5
+        H1
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D2,D3,D4a,D4b,E1,F1,F2,F5,H1 mvpFeature;

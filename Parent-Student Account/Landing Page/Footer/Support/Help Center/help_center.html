@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center - Safiri by Citrus</title>
+    <meta name="description" content="Access everything you need to make your school transportation experience smooth and worry-free with Safiri by Citrus Help Center.">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Font imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="help_center.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-container">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html">Home</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Learn More\learn_more.html">Learn More</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Log In\log_in.html">Log In</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Help Center</h1>
+                <p class="tagline">Your One-Stop Resource for a Smart, Safe, and Seamless Experience</p>
+                <p class="hero-description">Welcome to the Safiri by Citrus Help Center, where you can access everything you need to make your school transportation experience smooth and worry-free. Our comprehensive resource hub is designed for parents and students to quickly find answers, learn how to use our web app, and optimize your daily commute.</p>
+                <div class="search-container">
+                    <input type="text" id="help-search" placeholder="Search for articles, guides, and tutorials...">
+                    <button class="search-button">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="category-navigation">
+        <div class="container">
+            <div class="categories-wrapper">
+                <button class="category-tab active" data-category="all">
+                    <i class="fas fa-th-list"></i>
+                    <span>All Categories</span>
+                </button>
+                <button class="category-tab" data-category="getting-started">
+                    <i class="fas fa-rocket"></i>
+                    <span>Getting Started</span>
+                </button>
+                <button class="category-tab" data-category="account">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Account Management</span>
+                </button>
+                <button class="category-tab" data-category="payment">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Payment & Billing</span>
+                </button>
+                <button class="category-tab" data-category="transport">
+                    <i class="fas fa-bus"></i>
+                    <span>Transport Services</span>
+                </button>
+                <button class="category-tab" data-category="communication">
+                    <i class="fas fa-comments"></i>
+                    <span>Communication Tools</span>
+                </button>
+                <button class="category-tab" data-category="safety">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Safety & Security</span>
+                </button>
+                <button class="category-tab" data-category="troubleshooting">
+                    <i class="fas fa-tools"></i>
+                    <span>Troubleshooting</span>
+                </button>
+                <button class="category-tab" data-category="videos">
+                    <i class="fas fa-video"></i>
+                    <span>Video Tutorials</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="main-content">
+        <div class="container">
+            <div class="content-layout">
+                <!-- Sidebar: Popular Articles -->
+                <aside class="sidebar">
+                    <div class="popular-articles">
+                        <h2>Popular Articles</h2>
+                        <ul class="article-list">
+                            <li>
+                                <a href="#" class="article-link">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>How to Track Your Child's Bus</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="article-link">
+                                    <i class="fas fa-wallet"></i>
+                                    <span>Setting Up Payment Methods</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="article-link">
+                                    <i class="fas fa-calendar-times"></i>
+                                    <span>Marking Your Child Absent</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="article-link">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Understanding Transport Fees</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="article-link">
+                                    <i class="fas fa-qrcode"></i>
+                                    <span>QR Code Verification Explained</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="search-history">
+                        <h2>Recent Searches</h2>
+                        <ul class="search-list" id="recent-searches">
+                            <!-- Will be populated by JavaScript -->
+                            <li><a href="#" class="search-term">bus tracking</a></li>
+                            <li><a href="#" class="search-term">reset password</a></li>
+                            <li><a href="#" class="search-term">payment methods</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="search-history">
+                        <h2>Popular Searches</h2>
+                        <ul class="search-list">
+                            <li><a href="#" class="search-term">tracking</a></li>
+                            <li><a href="#" class="search-term">payment</a></li>
+                            <li><a href="#" class="search-term">login issues</a></li>
+                            <li><a href="#" class="search-term">QR code</a></li>
+                            <li><a href="#" class="search-term">absent</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contact-support">
+                        <h2>Need More Help?</h2>
+                        <p>Our support team is ready to assist you with any questions or concerns.</p>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Contact Support\contact_support.html" class="btn-primary">Contact Support</a>
+                    </div>
+                </aside>
+                
+                <!-- Main Area: Help Categories -->
+                <div class="help-content">
+                    <!-- Getting Started Section -->
+                    <div class="help-category" id="getting-started">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h2>Getting Started</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <h3>Account Creation Guide</h3>
+                                <p>Begin your journey by creating your Safiri by Citrus account in just a few simple steps.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <h3>Onboarding Process</h3>
+                                <p>Our streamlined onboarding process guides you from registration to full integration.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <h3>School Linking Tutorial</h3>
+                                <p>Linking your account to your child's school is simple and secure with our interactive tutorial.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-laptop"></i>
+                                </div>
+                                <h3>Web App Setup</h3>
+                                <p>Access Safiri by Citrus seamlessly from any modern web browser with our responsive web app.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Account Management Section -->
+                    <div class="help-category" id="account-management">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <h2>Account Management</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-id-card"></i>
+                                </div>
+                                <h3>Profile Management</h3>
+                                <p>Maintain up-to-date personal information and adjust your notification settings with ease.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-child"></i>
+                                </div>
+                                <h3>Student Profile Management</h3>
+                                <p>Add and update multiple student profiles within your account with our detailed instructions.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h3>Multiple Student Handling</h3>
+                                <p>For families with more than one student, our system offers a streamlined method to switch between profiles.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <h3>Account Settings</h3>
+                                <p>Customize your account by accessing a wide range of settings from security preferences to communication options.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Payment & Billing Section -->
+                    <div class="help-category" id="payment-billing">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <h2>Payment & Billing</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-wallet"></i>
+                                </div>
+                                <h3>Payment Methods</h3>
+                                <p>We offer a variety of secure payment options including credit/debit cards, mobile money, and online banking.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-file-invoice-dollar"></i>
+                                </div>
+                                <h3>Understanding Invoices</h3>
+                                <p>Our invoicing system is designed for complete transparency with detailed sample invoices and a glossary of billing terms.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <h3>Payment Troubleshooting</h3>
+                                <p>Encountering a payment issue? Our troubleshooting guide offers clear, step-by-step solutions for common problems.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-sms"></i>
+                                </div>
+                                <h3>SMS Billing Explained</h3>
+                                <p>Our SMS billing service provides instant notifications for every transaction to keep you informed.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-history"></i>
+                                </div>
+                                <h3>Transaction History</h3>
+                                <p>Keep track of your spending with our detailed transaction history view, search, and filter options.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Transport Services Section -->
+                    <div class="help-category" id="transport-services">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <h2>Transport Services</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card feature-article">
+                                <div class="article-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <h3>Tracking Your Child's Bus</h3>
+                                <p>Experience real-time monitoring with our advanced GPS tracking system. Our interactive guide explains how to use the live tracking feature.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-calendar-times"></i>
+                                </div>
+                                <h3>Absence Marking Guide</h3>
+                                <p>Mark your child as absent effortlessly with our intuitive process using detailed steps and screenshots.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <h3>Transport Schedules</h3>
+                                <p>Stay informed with accurate transport schedules, including departure times and estimated arrival times.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h3>Understanding ETA Updates</h3>
+                                <p>Our system provides precise Estimated Time of Arrival (ETA) updates to help you plan better.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <h3>Emergency Alerts Guide</h3>
+                                <p>Safety is our top priority. Learn how our emergency alert system works and what each alert means.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Communication Tools Section -->
+                    <div class="help-category" id="communication-tools">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h2>Communication Tools</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <h3>Messaging School Admin</h3>
+                                <p>Easily reach out to your child's school administrators using our secure messaging system.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-id-badge"></i>
+                                </div>
+                                <h3>Communicating with Drivers</h3>
+                                <p>Stay connected with bus drivers for real-time updates on pick-up and drop-off times.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h3>Group Chat Features</h3>
+                                <p>Participate in group chats to stay updated with other parents and school representatives.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-sms"></i>
+                                </div>
+                                <h3>Offline SMS Functionality</h3>
+                                <p>Even when internet access is limited, our offline SMS feature keeps you informed.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-folder"></i>
+                                </div>
+                                <h3>Message Organization</h3>
+                                <p>Keep your communication streamlined with our built-in message organization tools.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Safety & Security Section -->
+                    <div class="help-category" id="safety-security">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h2>Safety & Security</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-qrcode"></i>
+                                </div>
+                                <h3>QR/PIN Verification Guide</h3>
+                                <p>Our secure boarding system uses QR codes and PIN verification to ensure that only authorized individuals can pick up your child.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-user-friends"></i>
+                                </div>
+                                <h3>Adding Authorized Guardians</h3>
+                                <p>Enhance your child's safety by adding trusted individuals as authorized guardians.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </div>
+                                <h3>Incident Reporting Process</h3>
+                                <p>In the unlikely event of an incident, our reporting process ensures immediate action.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-check-double"></i>
+                                </div>
+                                <h3>Child Safety Best Practices</h3>
+                                <p>Discover expert tips and recommendations to maximize your child's safety during school transportation.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <h3>Understanding Security Alerts</h3>
+                                <p>Our platform sends various security alerts to keep you informed. Learn what each alert means.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Troubleshooting Section -->
+                    <div class="help-category" id="troubleshooting">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h2>Troubleshooting</h2>
+                        </div>
+                        
+                        <div class="article-grid">
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-laptop-medical"></i>
+                                </div>
+                                <h3>App Troubleshooting</h3>
+                                <p>Facing issues with the web app? Our troubleshooting section provides clear, step-by-step solutions.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                </div>
+                                <h3>Login Issues</h3>
+                                <p>If you're having trouble logging in, our detailed guide covers everything from password resets to account recovery.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h3>Tracking Problems</h3>
+                                <p>When the live tracking feature isn't working as expected, refer to our troubleshooting guide.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-times-circle"></i>
+                                </div>
+                                <h3>Payment Failures</h3>
+                                <p>Encounter payment failures? Our guide offers practical solutions to resolve common payment issues.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            
+                            <div class="article-card">
+                                <div class="article-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <h3>Common Error Messages</h3>
+                                <p>A list of frequently encountered error messages and their explanations is available here.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Video Tutorials Section -->
+                    <div class="help-category" id="video-tutorials">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <h2>Video Tutorials</h2>
+                        </div>
+                        
+                        <div class="video-grid">
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="https://via.placeholder.com/300x200" alt="Account Setup Video">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                </div>
+                                <h3>Account Setup Videos</h3>
+                                <p>Watch our comprehensive video tutorials that guide you through the entire account setup process.</p>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="https://via.placeholder.com/300x200" alt="Payment Process Demo">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                </div>
+                                <h3>Payment Process Demos</h3>
+                                <p>View our in-depth demos that explain the payment process from start to finish.</p>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="https://via.placeholder.com/300x200" alt="Live Tracking Tutorial">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                </div>
+                                <h3>Live Tracking Tutorials</h3>
+                                <p>Our live tracking tutorials show you exactly how to monitor your child's bus in real time.</p>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="https://via.placeholder.com/300x200" alt="Safety Feature Walkthrough">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                </div>
+                                <h3>Safety Feature Walkthroughs</h3>
+                                <p>Watch detailed walkthroughs of our safety features, including QR/PIN verification and emergency alert systems.</p>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="https://via.placeholder.com/300x200" alt="Communication Tools Guide">
+                                    <div class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </div>
+                                </div>
+                                <h3>Communication Tools Guides</h3>
+                                <p>Discover how to make the most of our messaging and group chat features through our video guides.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Support Section -->
+    <section class="contact-support-section">
+        <div class="container">
+            <div class="support-content">
+                <h2>Need Additional Support?</h2>
+                <p>If you still need assistance after exploring our Help Center, our support team is ready to help:</p>
+                
+                <div class="support-options">
+                    <div class="support-option">
+                        <div class="option-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h3>Live Chat</h3>
+                        <p>Connect with a support agent in real time for immediate assistance.</p>
+                        <a href="#" class="btn-secondary live-chat-btn">Start Live Chat</a>
+                    </div>
+                    
+                    <div class="support-option">
+                        <div class="option-icon">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <h3>Support Ticket</h3>
+                        <p>Create a ticket for non-urgent issues and track its status.</p>
+                        <a href="#" class="btn-secondary">Create Ticket</a>
+                    </div>
+                    
+                    <div class="support-option">
+                        <div class="option-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Support</h3>
+                        <p>Send your inquiries directly to our support team.</p>
+                        <a href="mailto:support@saferiby.citrus.com" class="btn-secondary">support@saferiby.citrus.com</a>
+                    </div>
+                    
+                    <div class="support-option">
+                        <div class="option-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone Support</h3>
+                        <p>For urgent matters during business hours (M-F, 8 AM – 5 PM EAT).</p>
+                        <a href="tel:+254112400000" class="btn-secondary">+254 112 400 000</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Learn Connect Section -->
+    <section class="explore-section">
+        <div class="container">
+            <div class="explore-content">
+                <h2>Explore, Learn, and Connect</h2>
+                <p>At Safiri by Citrus, our Help Center is dedicated to empowering you with the knowledge and resources needed for a smart, safe, and seamless school transportation experience. With detailed guides, interactive tutorials, and robust troubleshooting support, you can resolve any issues quickly and maximize the benefits of our web app.</p>
+                <div class="tagline">Smart. Safe. Seamless.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section quick-links">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\About\about_safiri.html">About Safiri</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Features\key_features.html">Key Features</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\Partnered Schools\partnered_schools.html">Partnered Schools</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Quick Links\How It Works\how_it_works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section support">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Contact Support\contact_support.html">Contact Support</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\FAQ\faq.html">FAQ</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Support\Help Center\help_center.html">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section legal">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms of Service</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/@citruske" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/LabsCitrus" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@citrus-labs" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com/company/citrus-labs" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="website-link">
+                        <a href="https://citruslabs.co.ke/">Visit our corporate website</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="help_center.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Earnings & Payments]
+    
+    C --> D[Earnings Overview]
+    D --> D1[Current Earnings]
+    D1 --> D1a[Daily Earnings]
+    D1 --> D1b[Weekly Earnings]
+    D1 --> D1c[Monthly Earnings]
+    
+    D --> D2[Payment Status]
+    D2 --> D2a[Pending Payments]
+    D2 --> D2b[Completed Payments]
+    
+    D --> D3[Trip-Based Earnings]
+    D3 --> D3a[Morning Routes]
+    D3 --> D3b[Afternoon Routes]
+    
+    C --> E[Reimbursement Requests]
+    E --> E1[Create New Request]
+    E1 --> E1a[Select Expense Type]
+    E1a --> E1a1[Fuel]
+    E1a --> E1a2[Maintenance]
+    E1a --> E1a3[Other]
+    
+    E1 --> E1b[Add Amount]
+    E1 --> E1c[Attach Receipt/Photo]
+    E1 --> E1d[Add Description]
+    E1 --> E1e[Submit Request]
+    
+    E --> E2[Request Status]
+    E2 --> E2a[Pending Requests]
+    E2 --> E2b[Approved Requests]
+    E2 --> E2c[Rejected Requests]
+    
+    C --> F[Expense Tracking]
+    F --> F1[Log New Expense]
+    F1 --> F1a[Fuel Expense]
+    F1 --> F1b[Maintenance Expense]
+    F1 --> F1c[Other Expenses]
+    
+    F --> F2[Expense History]
+    F2 --> F2a[View All Expenses]
+    F2 --> F2b[Filter by Date]
+    F2 --> F2c[Filter by Type]
+    
+    C --> G[Payment History]
+    G --> G1[View Payment Records]
+    G --> G2[Search Payments]
+    G --> G3[Download Payment Summary]
+    
+    subgraph "Key MVP Features"
+        D1
+        D2
+        E1
+        E1a1
+        E1a2
+        E1b
+        E1e
+        E2
+        F1a
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D2,E1,E1a1,E1a2,E1b,E1e,E2,F1a mvpFeature;

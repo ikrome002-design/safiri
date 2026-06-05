@@ -1,0 +1,89 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Attendance Management]
+    
+    %% Mark Child Absent Section
+    B --> C[Mark Child Absent]
+    C --> C1[Select Student]
+    C --> C2[Select Date/Period]
+    C2 --> C2a[Single Day]
+    C2 --> C2b[Date Range]
+    C2 --> C2c[Recurring Absence]
+    
+    C --> C3[Absence Reason]
+    C3 --> C3a[Illness]
+    C3 --> C3b[Vacation]
+    C3 --> C3c[School Event]
+    C3 --> C3d[Other]
+    
+    C --> C4[Notification Settings]
+    C4 --> C4a[Notify School]
+    C4 --> C4b[Notify Driver]
+    
+    C --> C5[Submit Absence]
+    C5 --> C5a[Confirmation]
+    C5 --> C5b[Automatic Fee Adjustment]
+    
+    %% Reschedule Transport Section
+    B --> D[Reschedule Transport]
+    D --> D1[Select Student]
+    D --> D2[Current Schedule]
+    D --> D3[Request Change]
+    D3 --> D3a[Change Pickup Time]
+    D3 --> D3b[Change Drop-off Time]
+    D3 --> D3c[Change Pickup/Drop-off Location]
+    
+    D --> D4[Submit Request]
+    D4 --> D4a[Pending Approval]
+    D4 --> D4b[School Confirmation]
+    D4 --> D4c[Driver Notification]
+    
+    %% View Attendance History Section
+    B --> E[View Attendance History]
+    E --> E1[Select Student]
+    E --> E2[Select Time Period]
+    E2 --> E2a[This Week]
+    E2 --> E2b[This Month]
+    E2 --> E2c[School Term]
+    E2 --> E2d[Custom Range]
+    
+    E --> E3[Attendance Summary]
+    E3 --> E3a[Present Days]
+    E3 --> E3b[Absent Days]
+    E3 --> E3c[Late Arrivals]
+    
+    E --> E4[Detailed View]
+    E4 --> E4a[Daily Records]
+    E4 --> E4b[Pickup/Drop-off Times]
+    E4 --> E4c[Driver Information]
+    
+    E --> E5[Export/Share]
+    E5 --> E5a[Download PDF]
+    E5 --> E5b[Email Report]
+    E5 --> E5c[Print Report]
+    
+    %% Multi-student Management
+    B --> F[Multi-student Management]
+    F --> F1[View All Students]
+    F --> F2[Bulk Absence Marking]
+    F --> F3[Compare Attendance]
+    
+    %% Calendar View
+    B --> G[Calendar View]
+    G --> G1[Monthly Calendar]
+    G --> G2[Daily View]
+    G --> G3[School Calendar Integration]
+    G3 --> G3a[School Holidays]
+    G3 --> G3b[Exam Periods]
+    G3 --> G3c[Special Events]
+    
+    %% Notifications & Reminders
+    B --> H[Notifications & Reminders]
+    H --> H1[Absence Confirmations]
+    H --> H2[Schedule Change Updates]
+    H --> H3[School Response Alerts]
+    
+    %% Communication Tools
+    B --> I[Quick Communication]
+    I --> I1[Message School Admin]
+    I --> I2[Message Driver]
+    I --> I3[View Message History]

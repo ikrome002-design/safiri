@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communication Center | Safiri by Citrus</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="communication_center.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                    <h2>Safiri by Citrus</h2>
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <div class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <div class="notifications" id="notificationsToggle">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileToggle">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Avatar" class="user-avatar">
+                        <span class="user-name">John Driver</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New message from Sarah Wanjiku (Parent)</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>School Admin: Early dismissal tomorrow at 2:30 PM</p>
+                            <span class="notification-time">45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New student added to your afternoon route</p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Weather alert: Heavy rain expected tomorrow morning</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Avatar" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Driver</h4>
+                        <p>john.driver@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help & Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Communication Center Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Communication Center</h1>
+                    <div class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 07:45 AM</div>
+                </div>
+
+                <!-- Communication Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Unread Messages</h3>
+                            <div class="stat-number">5</div>
+                            <span>3 from parents, 2 from school</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Sent Messages</h3>
+                            <div class="stat-number">12</div>
+                            <span>Today</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Active Chats</h3>
+                            <div class="stat-number">8</div>
+                            <span>6 parents, 2 school admin</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Announcements</h3>
+                            <div class="stat-number">2</div>
+                            <span>New school announcements</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chat Section -->
+                <div class="chat-container">
+                    <!-- Left Sidebar - Contacts & Chat Options -->
+                    <div class="contacts-sidebar">
+                        <!-- Search Bar -->
+                        <div class="search-container">
+                            <input type="text" placeholder="Search messages or contacts..." class="search-input">
+                            <button class="search-btn"><i class="fas fa-search"></i></button>
+                        </div>
+
+                        <!-- Chat Tabs -->
+                        <div class="chat-tabs">
+                            <button class="tab-btn active" data-tab="inbox">Inbox</button>
+                            <button class="tab-btn" data-tab="school">School Admin</button>
+                            <button class="tab-btn" data-tab="parents">Parents</button>
+                            <button class="tab-btn" data-tab="groups">Groups</button>
+                        </div>
+
+                        <!-- Contact Lists -->
+                        <div class="contact-lists">
+                            <!-- Inbox Tab -->
+                            <div class="contact-list active" id="inbox-list">
+                                <div class="list-header">
+                                    <h3>Messages</h3>
+                                    <div class="list-actions">
+                                        <select class="filter-select">
+                                            <option value="all">All</option>
+                                            <option value="unread">Unread</option>
+                                            <option value="read">Read</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="contacts-scroll">
+                                    <div class="contact-item unread active" data-contact="sarah-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Sarah Wanjiku <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Can my child be picked up 15 mins earlier
+                                                tomorrow?</div>
+                                            <div class="message-time">10:25 AM</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item unread" data-contact="school-admin">
+                                        <div class="contact-avatar school">
+                                            <i class="fas fa-school"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">School Admin <span
+                                                    class="contact-tag school-tag">School</span></div>
+                                            <div class="message-preview">Early dismissal tomorrow due to staff meeting
+                                            </div>
+                                            <div class="message-time">09:15 AM</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">2</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="david-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">David Omondi <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Thank you for the update</div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item unread" data-contact="faith-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Faith Muthoni <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Is the bus running late today?</div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="group-morning">
+                                        <div class="contact-avatar group">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Morning Route <span
+                                                    class="contact-tag group-tag">Group</span></div>
+                                            <div class="message-preview">You: We'll be running 10 minutes late today
+                                            </div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="citrus-support">
+                                        <div class="contact-avatar support">
+                                            <i class="fas fa-headset"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Citrus Support <span
+                                                    class="contact-tag support-tag">Support</span></div>
+                                            <div class="message-preview">How can we help you today?</div>
+                                            <div class="message-time">Mar 10</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- School Admin Tab -->
+                            <div class="contact-list" id="school-list">
+                                <div class="list-header">
+                                    <h3>School Administrators</h3>
+                                </div>
+
+                                <div class="contacts-scroll">
+                                    <div class="contact-item unread" data-contact="school-admin">
+                                        <div class="contact-avatar school">
+                                            <i class="fas fa-school"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">School Admin <span
+                                                    class="contact-tag school-tag">School</span></div>
+                                            <div class="message-preview">Early dismissal tomorrow due to staff meeting
+                                            </div>
+                                            <div class="message-time">09:15 AM</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">2</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="principal">
+                                        <div class="contact-avatar school">
+                                            <i class="fas fa-user-tie"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Mrs. Njambi <span
+                                                    class="contact-tag school-tag">Principal</span></div>
+                                            <div class="message-preview">Thank you for your excellent service</div>
+                                            <div class="message-time">Mar 9</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="transportation-office">
+                                        <div class="contact-avatar school">
+                                            <i class="fas fa-building"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Transportation Office <span
+                                                    class="contact-tag school-tag">School</span></div>
+                                            <div class="message-preview">Updated route maps for this month</div>
+                                            <div class="message-time">Mar 5</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Parents Tab -->
+                            <div class="contact-list" id="parents-list">
+                                <div class="list-header">
+                                    <h3>Parents</h3>
+                                    <div class="list-actions">
+                                        <select class="filter-select">
+                                            <option value="all">All Routes</option>
+                                            <option value="morning">Morning Route</option>
+                                            <option value="afternoon">Afternoon Route</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="contacts-scroll">
+                                    <div class="contact-item unread" data-contact="sarah-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Sarah Wanjiku <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Can my child be picked up 15 mins earlier
+                                                tomorrow?</div>
+                                            <div class="message-time">10:25 AM</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="david-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">David Omondi <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Thank you for the update</div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item unread" data-contact="faith-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Faith Muthoni <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Is the bus running late today?</div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                        <div class="contact-status">
+                                            <span class="unread-badge">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="peter-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Peter Kamau <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">My son will be absent tomorrow</div>
+                                            <div class="message-time">Mar 10</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="jane-parent">
+                                        <div class="contact-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Jane Njeri <span
+                                                    class="contact-tag parent-tag">Parent</span></div>
+                                            <div class="message-preview">Thank you for your assistance</div>
+                                            <div class="message-time">Mar 8</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Groups Tab -->
+                            <div class="contact-list" id="groups-list">
+                                <div class="list-header">
+                                    <h3>Group Chats</h3>
+                                </div>
+
+                                <div class="contacts-scroll">
+                                    <div class="contact-item" data-contact="group-morning">
+                                        <div class="contact-avatar group">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Morning Route <span
+                                                    class="contact-tag group-tag">Group</span></div>
+                                            <div class="message-preview">You: We'll be running 10 minutes late today
+                                            </div>
+                                            <div class="message-time">Yesterday</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="group-afternoon">
+                                        <div class="contact-avatar group">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">Afternoon Route <span
+                                                    class="contact-tag group-tag">Group</span></div>
+                                            <div class="message-preview">You: All students safely dropped off</div>
+                                            <div class="message-time">Mar 10</div>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item" data-contact="group-all-parents">
+                                        <div class="contact-avatar group">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="contact-info">
+                                            <div class="contact-name">All Parents <span
+                                                    class="contact-tag group-tag">Group</span></div>
+                                            <div class="message-preview">School Admin: New schedule for next week</div>
+                                            <div class="message-time">Mar 5</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side - Chat Area -->
+                    <div class="chat-area">
+                        <!-- Chat Header -->
+                        <div class="chat-header">
+                            <div class="chat-contact-info">
+                                <div class="contact-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <h3>Sarah Wanjiku</h3>
+                                    <span class="contact-tag parent-tag">Parent</span>
+                                    <span class="contact-status-indicator online"></span>
+                                    <span class="status-text">Online</span>
+                                </div>
+                            </div>
+                            <div class="chat-actions">
+                                <button class="action-btn" title="View Child Details" id="viewChildBtn">
+                                    <i class="fas fa-child"></i>
+                                </button>
+                                <button class="action-btn" title="Route Information" id="routeInfoBtn">
+                                    <i class="fas fa-route"></i>
+                                </button>
+                                <button class="action-btn" title="Call" id="callBtn">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                                <button class="action-btn" title="More Options" id="moreOptionsBtn">
+                                    <i class="fas fa-ellipsis-v"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chat Messages -->
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message-date-separator">
+                                <span>Today</span>
+                            </div>
+
+                            <div class="message-item received">
+                                <div class="message-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-info">
+                                        <span class="message-sender">Sarah Wanjiku</span>
+                                        <span class="message-time">9:30 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        Good morning! Is the bus on schedule today?
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="message-item sent">
+                                <div class="message-content">
+                                    <div class="message-info">
+                                        <span class="message-time">9:32 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        Good morning, Mrs. Wanjiku! Yes, we're on schedule and will arrive at the usual
+                                        time.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="message-item received">
+                                <div class="message-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-info">
+                                        <span class="message-sender">Sarah Wanjiku</span>
+                                        <span class="message-time">9:35 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        That's great to hear. Can my child be picked up 15 mins earlier tomorrow? We
+                                        have a doctor's appointment and need to leave right after school.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Child Details Panel (Initially Hidden) -->
+                        <div class="child-details-panel" id="childDetailsPanel">
+                            <div class="panel-header">
+                                <h3>Child Details</h3>
+                                <button class="close-panel-btn" id="closeChildDetailsBtn">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="panel-content">
+                                <div class="child-info-card">
+                                    <div class="child-avatar">
+                                        <i class="fas fa-child"></i>
+                                    </div>
+                                    <div class="child-basic-info">
+                                        <h4>Lisa Wanjiku</h4>
+                                        <p>Grade 4 | 9 years old</p>
+                                    </div>
+                                </div>
+                                <div class="info-section">
+                                    <h5>Pickup & Drop-off Details</h5>
+                                    <div class="info-item">
+                                        <span class="info-label">Morning Pickup:</span>
+                                        <span class="info-value">7:15 AM - Green View Estate, Gate 2</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Afternoon Drop-off:</span>
+                                        <span class="info-value">3:45 PM - Green View Estate, Gate 2</span>
+                                    </div>
+                                </div>
+                                <div class="info-section">
+                                    <h5>Special Notes</h5>
+                                    <p>Child has mild asthma. Inhaler is kept in the front pocket of her backpack.</p>
+                                </div>
+                                <div class="info-section">
+                                    <h5>Authorized Pickup Persons</h5>
+                                    <ul class="authorized-persons">
+                                        <li>Sarah Wanjiku (Mother)</li>
+                                        <li>James Wanjiku (Father)</li>
+                                        <li>Mary Njeri (Grandmother)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Input Area -->
+                        <div class="message-input-area">
+                            <div class="input-actions">
+                                <button class="action-btn" title="Attach File">
+                                    <i class="fas fa-paperclip"></i>
+                                </button>
+                                <button class="action-btn" title="Send Location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </button>
+                                <button class="action-btn" title="Use Template">
+                                    <i class="fas fa-clipboard-list"></i>
+                                </button>
+                            </div>
+                            <div class="message-input-container">
+                                <textarea placeholder="Type your message here..." class="message-input"
+                                    id="messageInput"></textarea>
+                                <button class="send-btn" id="sendMessageBtn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Emergency Communication Section -->
+                    <div class="emergency-sidebar">
+                        <div class="emergency-section">
+                            <h3>Emergency Contacts</h3>
+                            <div class="emergency-contact-item">
+                                <div class="emergency-icon school">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <div class="emergency-contact-info">
+                                    <h4>School Emergency</h4>
+                                    <p>+254 722 123 456</p>
+                                </div>
+                                <button class="emergency-call-btn" title="Call School Emergency">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                            </div>
+                            <div class="emergency-contact-item">
+                                <div class="emergency-icon support">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <div class="emergency-contact-info">
+                                    <h4>Citrus Support</h4>
+                                    <p>+254 733 987 654</p>
+                                </div>
+                                <button class="emergency-call-btn" title="Call Citrus Support">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                            </div>
+                            <div class="emergency-contact-item">
+                                <div class="emergency-icon emergency">
+                                    <i class="fas fa-ambulance"></i>
+                                </div>
+                                <div class="emergency-contact-info">
+                                    <h4>Medical Emergency</h4>
+                                    <p>999 / 911</p>
+                                </div>
+                                <button class="emergency-call-btn" title="Call Medical Emergency">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="sos-section">
+                            <button class="sos-button" id="sosButton">
+                                <i class="fas fa-exclamation-circle"></i>
+                                <span>SOS EMERGENCY</span>
+                            </button>
+                            <p class="sos-info">Press in case of emergency. Will alert school, parents, and Citrus
+                                support simultaneously.</p>
+                        </div>
+
+                        <div class="message-templates">
+                            <h3>Quick Templates</h3>
+                            <div class="template-list">
+                                <button class="template-item"
+                                    data-template="We are currently running about 10-15 minutes behind schedule due to traffic. Will update when closer to your stop.">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Delay Notice</span>
+                                </button>
+                                <button class="template-item"
+                                    data-template="We have arrived at the school/pickup location. Your child is safely on board the bus.">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Pickup Confirmation</span>
+                                </button>
+                                <button class="template-item"
+                                    data-template="Your child has been safely dropped off at the designated location.">
+                                    <i class="fas fa-home"></i>
+                                    <span>Dropoff Confirmation</span>
+                                </button>
+                                <button class="template-item"
+                                    data-template="Due to unexpected weather conditions, there may be slight delays in our route today. We're taking extra precautions for safety.">
+                                    <i class="fas fa-cloud-rain"></i>
+                                    <span>Weather Alert</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Message Settings Modal (Initially Hidden) -->
+                <div class="modal" id="messageSettingsModal">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Message Settings</h3>
+                            <button class="close-modal-btn" id="closeMessageSettingsBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="settings-section">
+                                <h4>Notification Preferences</h4>
+                                <div class="setting-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="emailNotifications" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                    <div class="setting-info">
+                                        <p>Email Notifications</p>
+                                        <span>Receive email alerts for new messages</span>
+                                    </div>
+                                </div>
+                                <div class="setting-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="smsNotifications" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                    <div class="setting-info">
+                                        <p>SMS Notifications</p>
+                                        <span>Receive text alerts for new messages</span>
+                                    </div>
+                                </div>
+                                <div class="setting-item">
+                                    <label class="switch">
+                                        <input type="checkbox" id="appNotifications" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                    <div class="setting-info">
+                                        <p>App Notifications</p>
+                                        <span>Receive in-app alerts for new messages</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="settings-section">
+                                <h4>Message Templates</h4>
+                                <div class="template-management">
+                                    <div class="template-item-editable">
+                                        <div class="template-content">
+                                            <p>We are currently running about 10-15 minutes behind schedule due to
+                                                traffic. Will update when closer to your stop.</p>
+                                        </div>
+                                        <div class="template-actions">
+                                            <button class="edit-template-btn"><i class="fas fa-edit"></i></button>
+                                            <button class="delete-template-btn"><i class="fas fa-trash"></i></button>
+                                        </div>
+                                    </div>
+                                    <div class="template-item-editable">
+                                        <div class="template-content">
+                                            <p>We have arrived at the school/pickup location. Your child is safely on
+                                                board the bus.</p>
+                                        </div>
+                                        <div class="template-actions">
+                                            <button class="edit-template-btn"><i class="fas fa-edit"></i></button>
+                                            <button class="delete-template-btn"><i class="fas fa-trash"></i></button>
+                                        </div>
+                                    </div>
+                                    <button class="add-template-btn">
+                                        <i class="fas fa-plus"></i> Add New Template
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOS Confirmation Modal (Initially Hidden) -->
+                <div class="modal" id="sosConfirmModal">
+                    <div class="modal-content">
+                        <div class="modal-header sos-header">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Emergency SOS Alert</h3>
+                            <button class="close-modal-btn" id="closeSosConfirmBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="sos-warning">
+                                <p>You are about to trigger an emergency SOS alert. This will:</p>
+                                <ul>
+                                    <li>Notify school administrators immediately</li>
+                                    <li>Alert all parents of children on your route</li>
+                                    <li>Notify Citrus emergency support team</li>
+                                    <li>Share your current location automatically</li>
+                                </ul>
+                                <p class="warning-text">Only use this feature in case of a genuine emergency situation.
+                                </p>
+                            </div>
+                            <div class="emergency-type">
+                                <h4>Select Emergency Type:</h4>
+                                <div class="emergency-options">
+                                    <button class="emergency-option" data-type="medical">
+                                        <i class="fas fa-medkit"></i>
+                                        <span>Medical</span>
+                                    </button>
+                                    <button class="emergency-option" data-type="vehicle">
+                                        <i class="fas fa-bus"></i>
+                                        <span>Vehicle</span>
+                                    </button>
+                                    <button class="emergency-option" data-type="security">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Security</span>
+                                    </button>
+                                    <button class="emergency-option" data-type="other">
+                                        <i class="fas fa-exclamation-circle"></i>
+                                        <span>Other</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="sos-buttons">
+                                <button class="cancel-sos-btn" id="cancelSosBtn">Cancel</button>
+                                <button class="confirm-sos-btn" id="confirmSosBtn">Confirm SOS Alert</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                            alt="Safiri by Citrus Logo" class="footer-logo-img">
+                        <p>Smart. Safe. Seamless.</p>
+                    </div>
+
+                    <div class="footer-social">
+                        <p>Connect with us</p>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/@citruske" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i
+                                    class="fab fa-youtube"></i></a>
+                            <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+                    <a href="https://citruslabs.co.ke/" class="corporate-link" target="_blank">Visit Corporate
+                        Website</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="communication_center.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support | Safiri by Citrus</title>
+    
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon"
+        type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="customer_support.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo Container -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Dashboard\master_admin_dashboard.html" class="nav-link">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Platform Administration\platform_administration.html" class="nav-link">
+                            <i class="fas fa-cogs"></i>
+                            <span>Administration</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Revenue Management\revenue_management.html" class="nav-link">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Revenue</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Analytics & Monitoring\analytics_&_monitoring.html" class="nav-link">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Analytics</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Communication Management\communication_management.html" class="nav-link">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Customer Support\customer_support.html" class="nav-link active">
+                            <i class="fas fa-headset"></i>
+                            <span>Support</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Security & Compliance\security_&_compliance.html" class="nav-link">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Controls (Notifications and User Profile) -->
+            <div class="controls">
+                <!-- Notifications -->
+                <div class="notifications-container">
+                    <button class="notifications-btn" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    <span class="notification-badge">3</span>
+                    
+                    <!-- Notifications Popup -->
+                    <div class="notifications-popup" id="notificationsPopup">
+                        <div class="popup-header">
+                            <h3>Notifications</h3>
+                            <button class="close-btn" id="closeNotificationsBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="notifications-list">
+                            <div class="notification-item unread">
+                                <div class="notification-icon">
+                                    <i class="fas fa-ticket-alt"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">New high-priority support ticket from Westlands School</div>
+                                    <div class="notification-time">10 minutes ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--status-warning);">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Support ticket #2587 has been escalated to level 2</div>
+                                    <div class="notification-time">1 hour ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-icon" style="background-color: var(--status-success);">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Support staff David has resolved 10 tickets today</div>
+                                    <div class="notification-time">3 hours ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-icon" style="background-color: var(--accent-green);">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">New FAQ about route tracking has been published</div>
+                                    <div class="notification-time">Yesterday at 4:30 PM</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-icon" style="background-color: var(--status-info);">
+                                    <i class="fas fa-chart-pie"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <div class="notification-text">Weekly support analytics report is ready to view</div>
+                                    <div class="notification-time">2 days ago</div>
+                                </div>
+                                <div class="notification-actions">
+                                    <button class="mark-read-btn">
+                                        <i class="fas fa-check"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-footer">
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Notifications\notifications.html" class="view-all-btn">View All Notifications</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- User Profile -->
+                <div class="user-profile-container">
+                    <button class="user-profile-btn" id="userProfileBtn">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png" alt="User Avatar" class="user-avatar">
+                    </button>
+                    
+                    <!-- User Profile Popup -->
+                    <div class="user-profile-popup" id="userProfilePopup">
+                        <div class="popup-header">
+                            <h3>User Profile</h3>
+                            <button class="close-btn" id="closeProfileBtn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="profile-content">
+                            <div class="profile-info">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png" alt="Profile Picture" class="profile-picture">
+                                <div class="profile-details">
+                                    <h4>Jane Muthoni</h4>
+                                    <p>Platform Administrator</p>
+                                    <p>jane.muthoni@safiri.citrus.co.ke</p>
+                                </div>
+                            </div>
+                            <div class="profile-menu">
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-user"></i>
+                                        My Profile
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-cog"></i>
+                                        Settings
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-history"></i>
+                                        Activity History
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="#" class="profile-menu-link">
+                                        <i class="fas fa-question-circle"></i>
+                                        Help or Support
+                                    </a>
+                                </div>
+                                <div class="profile-menu-item">
+                                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Landing Page\landing_page.html" class="profile-menu-link">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        Log Out
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1 class="page-title">Customer Support</h1>
+            <div class="breadcrumb">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Dashboard\master_admin_dashboard.html">Dashboard</a>
+                <span class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current-page">Customer Support</span>
+            </div>
+        </div>
+
+        <!-- Support Dashboard Overview -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2 class="panel-title"><i class="fas fa-tachometer-alt"></i> Support Overview</h2>
+            </div>
+            <div class="panel-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-new);">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>18</h3>
+                            <p>Open Tickets</p>
+                        </div>
+                        <div class="stat-badge increasing">
+                            <i class="fas fa-arrow-up"></i> 12%
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-success);">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>42</h3>
+                            <p>Resolved This Week</p>
+                        </div>
+                        <div class="stat-badge increasing">
+                            <i class="fas fa-arrow-up"></i> 8%
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-warning);">
+                            <i class="fas fa-hourglass-half"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>4.2h</h3>
+                            <p>Avg. Response Time</p>
+                        </div>
+                        <div class="stat-badge decreasing">
+                            <i class="fas fa-arrow-down"></i> 15%
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background-color: var(--status-info);">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>4.7/5</h3>
+                            <p>Satisfaction Rating</p>
+                        </div>
+                        <div class="stat-badge increasing">
+                            <i class="fas fa-arrow-up"></i> 3%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ticketing System Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-ticket-alt"></i> Ticketing System</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tabs for Ticketing System -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="manage-tickets">Manage Tickets</button>
+                        <button class="tab-btn" data-tab="track-resolution">Track Resolution</button>
+                        <button class="tab-btn" data-tab="ticket-analytics">Ticket Analytics</button>
+                    </div>
+
+                    <!-- Manage Tickets Tab Content -->
+                    <div class="tab-content active" id="manage-tickets">
+                        <div class="tab-header">
+                            <h3>All Support Tickets</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search tickets...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <div class="filter-dropdown">
+                                    <button class="filter-btn">
+                                        <i class="fas fa-filter"></i>
+                                        Filter
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                    <div class="filter-dropdown-content">
+                                        <h4>User Type</h4>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-school" checked>
+                                            <label for="filter-school">School Admin</label>
+                                        </div>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-driver" checked>
+                                            <label for="filter-driver">Driver</label>
+                                        </div>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-parent" checked>
+                                            <label for="filter-parent">Parent</label>
+                                        </div>
+                                        <h4>Priority</h4>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-high" checked>
+                                            <label for="filter-high">High</label>
+                                        </div>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-medium" checked>
+                                            <label for="filter-medium">Medium</label>
+                                        </div>
+                                        <div class="filter-option">
+                                            <input type="checkbox" id="filter-low" checked>
+                                            <label for="filter-low">Low</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> New Ticket
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Subject</th>
+                                        <th>User Type</th>
+                                        <th>Created</th>
+                                        <th>Status</th>
+                                        <th>Priority</th>
+                                        <th>Assigned To</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#2591</td>
+                                        <td>App not showing student check-in notification</td>
+                                        <td>Parent</td>
+                                        <td>Today, 10:25 AM</td>
+                                        <td><span class="status-badge new">New</span></td>
+                                        <td><span class="priority-badge high">High</span></td>
+                                        <td>Unassigned</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn assign-btn" title="Assign Ticket">
+                                                    <i class="fas fa-user-plus"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2590</td>
+                                        <td>Route tracking shows incorrect location</td>
+                                        <td>School Admin</td>
+                                        <td>Today, 09:14 AM</td>
+                                        <td><span class="status-badge in-progress">In Progress</span></td>
+                                        <td><span class="priority-badge high">High</span></td>
+                                        <td>David Kamau</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn chat-btn" title="Send Message">
+                                                    <i class="fas fa-comment"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2589</td>
+                                        <td>Need help setting up new bus routes</td>
+                                        <td>School Admin</td>
+                                        <td>Yesterday, 3:42 PM</td>
+                                        <td><span class="status-badge in-progress">In Progress</span></td>
+                                        <td><span class="priority-badge medium">Medium</span></td>
+                                        <td>Esther Wanjiku</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn chat-btn" title="Send Message">
+                                                    <i class="fas fa-comment"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2588</td>
+                                        <td>Payment integration with M-Pesa not working</td>
+                                        <td>Parent</td>
+                                        <td>Yesterday, 1:17 PM</td>
+                                        <td><span class="status-badge in-progress">In Progress</span></td>
+                                        <td><span class="priority-badge high">High</span></td>
+                                        <td>John Otieno</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn chat-btn" title="Send Message">
+                                                    <i class="fas fa-comment"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2587</td>
+                                        <td>Driver app keeps crashing when starting route</td>
+                                        <td>Driver</td>
+                                        <td>Yesterday, 09:23 AM</td>
+                                        <td><span class="status-badge escalated">Escalated</span></td>
+                                        <td><span class="priority-badge high">High</span></td>
+                                        <td>Lucy Njeri</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn chat-btn" title="Send Message">
+                                                    <i class="fas fa-comment"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2586</td>
+                                        <td>How to add multiple children to one account</td>
+                                        <td>Parent</td>
+                                        <td>Mar 14, 2025</td>
+                                        <td><span class="status-badge resolved">Resolved</span></td>
+                                        <td><span class="priority-badge low">Low</span></td>
+                                        <td>James Maina</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn close-ticket-btn" title="Close Ticket">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#2585</td>
+                                        <td>Need to update school contact information</td>
+                                        <td>School Admin</td>
+                                        <td>Mar 14, 2025</td>
+                                        <td><span class="status-badge resolved">Resolved</span></td>
+                                        <td><span class="priority-badge low">Low</span></td>
+                                        <td>Esther Wanjiku</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn view-btn" title="View Details">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                                <button class="icon-btn close-ticket-btn" title="Close Ticket">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="pagination-btn" disabled>
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Track Resolution Tab Content -->
+                    <div class="tab-content" id="track-resolution">
+                        <div class="tab-header">
+                            <h3>Resolution Tracking</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search by ticket ID...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="resolution-metrics">
+                            <div class="metric-card">
+                                <div class="metric-header">
+                                    <h4>Resolution Time</h4>
+                                    <div class="time-period-selector">
+                                        <button class="time-btn active">Day</button>
+                                        <button class="time-btn">Week</button>
+                                        <button class="time-btn">Month</button>
+                                    </div>
+                                </div>
+                                <div class="metric-chart" id="resolutionTimeChart">
+                                    <!-- Chart will be rendered here by JS -->
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-header">
+                                    <h4>Escalation Management</h4>
+                                </div>
+                                <div class="escalation-stats">
+                                    <div class="escalation-item">
+                                        <div class="escalation-level">Level 1</div>
+                                        <div class="escalation-bar">
+                                            <div class="escalation-progress" style="width: 75%;">
+                                                <span>75%</span>
+                                            </div>
+                                        </div>
+                                        <div class="escalation-count">32 tickets</div>
+                                    </div>
+                                    <div class="escalation-item">
+                                        <div class="escalation-level">Level 2</div>
+                                        <div class="escalation-bar">
+                                            <div class="escalation-progress" style="width: 18%;">
+                                                <span>18%</span>
+                                            </div>
+                                        </div>
+                                        <div class="escalation-count">8 tickets</div>
+                                    </div>
+                                    <div class="escalation-item">
+                                        <div class="escalation-level">Level 3</div>
+                                        <div class="escalation-bar">
+                                            <div class="escalation-progress" style="width: 7%;">
+                                                <span>7%</span>
+                                            </div>
+                                        </div>
+                                        <div class="escalation-count">3 tickets</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resolution-timeline">
+                            <h4>Recent Resolution Timeline</h4>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-header">
+                                            <span class="timeline-ticket">#2587</span>
+                                            <span class="timeline-time">1 hour ago</span>
+                                        </div>
+                                        <div class="timeline-body">
+                                            <p>Escalated to Level 2 support team by Lucy Njeri</p>
+                                            <p><strong>Note:</strong> "Requires technical investigation of app crash dumps"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-header">
+                                            <span class="timeline-ticket">#2586</span>
+                                            <span class="timeline-time">3 hours ago</span>
+                                        </div>
+                                        <div class="timeline-body">
+                                            <p>Ticket resolved by James Maina</p>
+                                            <p><strong>Resolution:</strong> "Provided step-by-step guide for adding multiple children and verified parent can now see all children on their account"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-header">
+                                            <span class="timeline-ticket">#2585</span>
+                                            <span class="timeline-time">5 hours ago</span>
+                                        </div>
+                                        <div class="timeline-body">
+                                            <p>Ticket resolved by Esther Wanjiku</p>
+                                            <p><strong>Resolution:</strong> "Updated school contact information in the database and verified changes are visible in the admin portal"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-point"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-header">
+                                            <span class="timeline-ticket">#2588</span>
+                                            <span class="timeline-time">Yesterday at 4:15 PM</span>
+                                        </div>
+                                        <div class="timeline-body">
+                                            <p>John Otieno assigned to ticket</p>
+                                            <p><strong>Note:</strong> "Working with M-Pesa technical team to troubleshoot API integration issue"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ticket Analytics Tab Content -->
+                    <div class="tab-content" id="ticket-analytics">
+                        <div class="tab-header">
+                            <h3>Support Analytics</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="analytics-grid">
+                            <div class="analytics-card">
+                                <h4>Common Issues Report</h4>
+                                <div class="analytics-chart" id="commonIssuesChart">
+                                    <!-- Chart will be rendered here by JS -->
+                                </div>
+                                <div class="issues-list">
+                                    <div class="issue-item">
+                                        <div class="issue-name">App Functionality</div>
+                                        <div class="issue-count">42 tickets (38%)</div>
+                                    </div>
+                                    <div class="issue-item">
+                                        <div class="issue-name">Payment Issues</div>
+                                        <div class="issue-count">27 tickets (24%)</div>
+                                    </div>
+                                    <div class="issue-item">
+                                        <div class="issue-name">Account Setup</div>
+                                        <div class="issue-count">18 tickets (16%)</div>
+                                    </div>
+                                    <div class="issue-item">
+                                        <div class="issue-name">GPS Tracking</div>
+                                        <div class="issue-count">15 tickets (13%)</div>
+                                    </div>
+                                    <div class="issue-item">
+                                        <div class="issue-name">Other Issues</div>
+                                        <div class="issue-count">10 tickets (9%)</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h4>Resolution Time Metrics</h4>
+                                <div class="analytics-chart" id="resolutionMetricsChart">
+                                    <!-- Chart will be rendered here by JS -->
+                                </div>
+                                <div class="metrics-summary">
+                                    <div class="metric-item">
+                                        <div class="metric-label">Average First Response</div>
+                                        <div class="metric-value">1.8 hours</div>
+                                    </div>
+                                    <div class="metric-item">
+                                        <div class="metric-label">Average Resolution Time</div>
+                                        <div class="metric-value">8.3 hours</div>
+                                    </div>
+                                    <div class="metric-item">
+                                        <div class="metric-label">SLA Compliance</div>
+                                        <div class="metric-value">92%</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h4>Support Staff Performance</h4>
+                                <div class="staff-performance">
+                                    <table class="performance-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Staff Member</th>
+                                                <th>Tickets Resolved</th>
+                                                <th>Avg. Resolution</th>
+                                                <th>Customer Rating</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>David Kamau</td>
+                                                <td>27</td>
+                                                <td>4.2 hours</td>
+                                                <td>
+                                                    <div class="star-rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star-half-alt"></i>
+                                                        <span>4.5</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Esther Wanjiku</td>
+                                                <td>23</td>
+                                                <td>5.1 hours</td>
+                                                <td>
+                                                    <div class="star-rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <span>4.9</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>John Otieno</td>
+                                                <td>21</td>
+                                                <td>3.8 hours</td>
+                                                <td>
+                                                    <div class="star-rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="far fa-star"></i>
+                                                        <span>4.0</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Lucy Njeri</td>
+                                                <td>19</td>
+                                                <td>6.5 hours</td>
+                                                <td>
+                                                    <div class="star-rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="far fa-star"></i>
+                                                        <span>4.1</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>James Maina</td>
+                                                <td>18</td>
+                                                <td>4.9 hours</td>
+                                                <td>
+                                                    <div class="star-rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star-half-alt"></i>
+                                                        <span>4.6</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Knowledge Base Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-book"></i> Knowledge Base</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tabs for Knowledge Base -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="maintain-faqs">Maintain FAQs</button>
+                        <button class="tab-btn" data-tab="tutorials">Tutorials</button>
+                        <button class="tab-btn" data-tab="knowledge-analytics">Knowledge Analytics</button>
+                    </div>
+
+                    <!-- Maintain FAQs Tab Content -->
+                    <div class="tab-content active" id="maintain-faqs">
+                        <div class="tab-header">
+                            <h3>FAQ Management</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search FAQs...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Add FAQ
+                                </button>
+                            </div>
+                        </div>
+                        <div class="faq-categories">
+                            <div class="category-list">
+                                <div class="category-item active">
+                                    <span class="category-name">All Categories</span>
+                                    <span class="category-count">34</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Getting Started</span>
+                                    <span class="category-count">8</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Route Management</span>
+                                    <span class="category-count">7</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Student Management</span>
+                                    <span class="category-count">6</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Driver App</span>
+                                    <span class="category-count">5</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Parent App</span>
+                                    <span class="category-count">5</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="category-name">Payments</span>
+                                    <span class="category-count">3</span>
+                                </div>
+                            </div>
+                            <div class="category-content">
+                                <div class="faq-list">
+                                    <div class="faq-item">
+                                        <div class="faq-header">
+                                            <div class="faq-title">How do I add a new student to my account?</div>
+                                            <div class="faq-actions">
+                                                <span class="faq-category">Getting Started</span>
+                                                <button class="icon-btn edit-btn" title="Edit FAQ">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn delete-btn" title="Delete FAQ">
+                                                    <i class="fas fa-trash"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="faq-content">
+                                            <p>To add a new student to your account, follow these steps:</p>
+                                            <ol>
+                                                <li>Login to your parent account</li>
+                                                <li>Navigate to the "My Children" section</li>
+                                                <li>Click the "Add Child" button</li>
+                                                <li>Fill in all required details for the child</li>
+                                                <li>Select their school from the dropdown menu</li>
+                                                <li>Submit the form</li>
+                                            </ol>
+                                            <p>Note: The school administrator will need to approve new students before they appear on the bus route.</p>
+                                        </div>
+                                    </div>
+                                    <div class="faq-item">
+                                        <div class="faq-header">
+                                            <div class="faq-title">How do I set up a new bus route?</div>
+                                            <div class="faq-actions">
+                                                <span class="faq-category">Route Management</span>
+                                                <button class="icon-btn edit-btn" title="Edit FAQ">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn delete-btn" title="Delete FAQ">
+                                                    <i class="fas fa-trash"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="faq-content">
+                                            <p>Setting up a new bus route as a school administrator requires the following steps:</p>
+                                            <ol>
+                                                <li>Go to the "Routes" section in your school dashboard</li>
+                                                <li>Click "Create New Route"</li>
+                                                <li>Name the route (e.g., "Morning North Route")</li>
+                                                <li>Set start and end locations (usually the school)</li>
+                                                <li>Add stops by clicking on the map or entering addresses</li>
+                                                <li>Assign a vehicle and driver to the route</li>
+                                                <li>Set the schedule (days of week and times)</li>
+                                                <li>Review and activate the route</li>
+                                            </ol>
+                                            <p>Once activated, parents will be able to select this route for their children if their stop is nearby.</p>
+                                        </div>
+                                    </div>
+                                    <div class="faq-item">
+                                        <div class="faq-header">
+                                            <div class="faq-title">Why am I not getting notifications when the bus arrives?</div>
+                                            <div class="faq-actions">
+                                                <span class="faq-category">Parent App</span>
+                                                <button class="icon-btn edit-btn" title="Edit FAQ">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn delete-btn" title="Delete FAQ">
+                                                    <i class="fas fa-trash"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div class="faq-content">
+                                            <p>If you're not receiving notifications when the bus arrives, please check the following:</p>
+                                            <ol>
+                                                <li>Ensure notifications are enabled in your phone settings for the Safiri app</li>
+                                                <li>Check that you have set up the notification preferences in the app settings</li>
+                                                <li>Verify that your child is properly assigned to the correct route</li>
+                                                <li>Make sure your phone has a stable internet connection</li>
+                                                <li>Check if the driver has properly started the route tracking in their app</li>
+                                            </ol>
+                                            <p>If you've verified all these points and still aren't receiving notifications, please contact support.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tutorials Tab Content -->
+                    <div class="tab-content" id="tutorials">
+                        <div class="tab-header">
+                            <h3>Tutorials & Guides</h3>
+                            <div class="tab-actions">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search tutorials...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Add Tutorial
+                                </button>
+                            </div>
+                        </div>
+                        <div class="tutorials-grid">
+                            <div class="tutorial-card">
+                                <div class="tutorial-type video">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <div class="tutorial-info">
+                                    <h4>Getting Started with Safiri School Admin Portal</h4>
+                                    <p>A complete walkthrough of setting up your school on the Safiri platform.</p>
+                                    <div class="tutorial-meta">
+                                        <span class="tutorial-duration"><i class="fas fa-clock"></i> 12:34</span>
+                                        <span class="tutorial-views"><i class="fas fa-eye"></i> 1,245 views</span>
+                                        <span class="tutorial-date"><i class="fas fa-calendar-alt"></i> Mar 5, 2025</span>
+                                    </div>
+                                </div>
+                                <div class="tutorial-actions">
+                                    <button class="icon-btn edit-btn" title="Edit Tutorial">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn delete-btn" title="Delete Tutorial">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="tutorial-card">
+                                <div class="tutorial-type guide">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="tutorial-info">
+                                    <h4>Parent's Guide to the Safiri Mobile App</h4>
+                                    <p>Step-by-step instructions for parents to set up and use the Safiri mobile app.</p>
+                                    <div class="tutorial-meta">
+                                        <span class="tutorial-pages"><i class="fas fa-file"></i> 8 pages</span>
+                                        <span class="tutorial-views"><i class="fas fa-eye"></i> 2,378 views</span>
+                                        <span class="tutorial-date"><i class="fas fa-calendar-alt"></i> Feb 18, 2025</span>
+                                    </div>
+                                </div>
+                                <div class="tutorial-actions">
+                                    <button class="icon-btn edit-btn" title="Edit Tutorial">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn delete-btn" title="Delete Tutorial">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="tutorial-card">
+                                <div class="tutorial-type video">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <div class="tutorial-info">
+                                    <h4>Driver's Guide to Using the Safiri Driver App</h4>
+                                    <p>Essential tutorial for drivers on route tracking, student check-in and safety features.</p>
+                                    <div class="tutorial-meta">
+                                        <span class="tutorial-duration"><i class="fas fa-clock"></i> 9:42</span>
+                                        <span class="tutorial-views"><i class="fas fa-eye"></i> 876 views</span>
+                                        <span class="tutorial-date"><i class="fas fa-calendar-alt"></i> Feb 10, 2025</span>
+                                    </div>
+                                </div>
+                                <div class="tutorial-actions">
+                                    <button class="icon-btn edit-btn" title="Edit Tutorial">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn delete-btn" title="Delete Tutorial">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="tutorial-card">
+                                <div class="tutorial-type manual">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="tutorial-info">
+                                    <h4>Complete Safiri System Administrator Manual</h4>
+                                    <p>Comprehensive guide for platform administrators covering all system functions.</p>
+                                    <div class="tutorial-meta">
+                                        <span class="tutorial-pages"><i class="fas fa-file"></i> 42 pages</span>
+                                        <span class="tutorial-views"><i class="fas fa-eye"></i> 543 views</span>
+                                        <span class="tutorial-date"><i class="fas fa-calendar-alt"></i> Jan 25, 2025</span>
+                                    </div>
+                                </div>
+                                <div class="tutorial-actions">
+                                    <button class="icon-btn edit-btn" title="Edit Tutorial">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="icon-btn delete-btn" title="Delete Tutorial">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Knowledge Analytics Tab Content -->
+                    <div class="tab-content" id="knowledge-analytics">
+                        <div class="tab-header">
+                            <h3>Knowledge Base Analytics</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="analytics-grid">
+                            <div class="analytics-card">
+                                <h4>Most Viewed Articles</h4>
+                                <div class="analytics-chart" id="mostViewedChart">
+                                    <!-- Chart will be rendered here by JS -->
+                                </div>
+                                <div class="article-list">
+                                    <div class="article-item">
+                                        <div class="article-rank">1</div>
+                                        <div class="article-info">
+                                            <div class="article-title">How do I add a new student to my account?</div>
+                                            <div class="article-meta">
+                                                <span class="article-category">Getting Started</span>
+                                                <span class="article-views">2,476 views</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="article-item">
+                                        <div class="article-rank">2</div>
+                                        <div class="article-info">
+                                            <div class="article-title">How to track my child's bus in real-time?</div>
+                                            <div class="article-meta">
+                                                <span class="article-category">Parent App</span>
+                                                <span class="article-views">1,923 views</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="article-item">
+                                        <div class="article-rank">3</div>
+                                        <div class="article-info">
+                                            <div class="article-title">How do I set up a new bus route?</div>
+                                            <div class="article-meta">
+                                                <span class="article-category">Route Management</span>
+                                                <span class="article-views">1,845 views</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="article-item">
+                                        <div class="article-rank">4</div>
+                                        <div class="article-info">
+                                            <div class="article-title">Why am I not getting notifications when the bus arrives?</div>
+                                            <div class="article-meta">
+                                                <span class="article-category">Parent App</span>
+                                                <span class="article-views">1,568 views</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="article-item">
+                                        <div class="article-rank">5</div>
+                                        <div class="article-info">
+                                            <div class="article-title">How to add a new driver to the system?</div>
+                                            <div class="article-meta">
+                                                <span class="article-category">Driver Management</span>
+                                                <span class="article-views">1,342 views</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h4>Search Term Analysis</h4>
+                                <div class="search-terms-list">
+                                    <div class="search-term-item">
+                                        <div class="search-term">payment</div>
+                                        <div class="search-count">342 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 72%;">72%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-term-item">
+                                        <div class="search-term">notification</div>
+                                        <div class="search-count">287 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 85%;">85%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-term-item">
+                                        <div class="search-term">add student</div>
+                                        <div class="search-count">264 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 93%;">93%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-term-item">
+                                        <div class="search-term">track bus</div>
+                                        <div class="search-count">236 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 88%;">88%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-term-item">
+                                        <div class="search-term">m-pesa</div>
+                                        <div class="search-count">198 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 65%;">65%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-term-item">
+                                        <div class="search-term">route setup</div>
+                                        <div class="search-count">187 searches</div>
+                                        <div class="satisfaction-rate">
+                                            <span class="rate-label">Found answer:</span>
+                                            <div class="rate-bar">
+                                                <div class="rate-fill" style="width: 81%;">81%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="knowledge-gap">
+                                    <h5>Knowledge Gaps Identified</h5>
+                                    <ul class="gap-list">
+                                        <li>Detailed M-Pesa payment troubleshooting</li>
+                                        <li>Information about route schedule changes</li>
+                                        <li>Advanced driver app features</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h4>Content Feedback</h4>
+                                <div class="feedback-summary">
+                                    <div class="feedback-stat">
+                                        <div class="stat-value">78%</div>
+                                        <div class="stat-label">Found Helpful</div>
+                                    </div>
+                                    <div class="feedback-stat">
+                                        <div class="stat-value">12%</div>
+                                        <div class="stat-label">Needed More Info</div>
+                                    </div>
+                                    <div class="feedback-stat">
+                                        <div class="stat-value">10%</div>
+                                        <div class="stat-label">Not Relevant</div>
+                                    </div>
+                                </div>
+                                <div class="recent-feedback">
+                                    <h5>Recent Feedback</h5>
+                                    <div class="feedback-item positive">
+                                        <div class="feedback-text">"Very clear instructions, helped me set up the parent app quickly."</div>
+                                        <div class="feedback-meta">
+                                            <span class="article-ref">Parent App Guide</span>
+                                            <span class="feedback-time">2 days ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="feedback-item negative">
+                                        <div class="feedback-text">"Needs more screenshots for the M-Pesa integration process."</div>
+                                        <div class="feedback-meta">
+                                            <span class="article-ref">Payment Setup Guide</span>
+                                            <span class="feedback-time">3 days ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="feedback-item positive">
+                                        <div class="feedback-text">"The video tutorial was extremely helpful for our new drivers."</div>
+                                        <div class="feedback-meta">
+                                            <span class="article-ref">Driver App Tutorial</span>
+                                            <span class="feedback-time">5 days ago</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Staff Management Section -->
+        <section class="administration-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title"><i class="fas fa-users"></i> Support Staff Management</h2>
+                </div>
+                <div class="panel-content">
+                    <!-- Tabs for Support Staff Management -->
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="staff-assignment">Staff Assignment</button>
+                        <button class="tab-btn" data-tab="performance-monitoring">Performance Monitoring</button>
+                    </div>
+
+                    <!-- Staff Assignment Tab Content -->
+                    <div class="tab-content active" id="staff-assignment">
+                        <div class="tab-header">
+                            <h3>Support Staff Roles & Assignments</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Add Support Staff
+                                </button>
+                            </div>
+                        </div>
+                        <div class="data-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Staff Name</th>
+                                        <th>Email</th>
+                                        <th>Role</th>
+                                        <th>Specialization</th>
+                                        <th>Active Tickets</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>David Kamau</span>
+                                            </div>
+                                        </td>
+                                        <td>david.kamau@safiri.citrus.co.ke</td>
+                                        <td>Senior Support Specialist</td>
+                                        <td>Technical Issues, API Integration</td>
+                                        <td>4</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>Esther Wanjiku</span>
+                                            </div>
+                                        </td>
+                                        <td>esther.wanjiku@safiri.citrus.co.ke</td>
+                                        <td>Support Specialist</td>
+                                        <td>School Administration, Account Setup</td>
+                                        <td>3</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>John Otieno</span>
+                                            </div>
+                                        </td>
+                                        <td>john.otieno@safiri.citrus.co.ke</td>
+                                        <td>Support Specialist</td>
+                                        <td>Payment Systems, M-Pesa Integration</td>
+                                        <td>5</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>Lucy Njeri</span>
+                                            </div>
+                                        </td>
+                                        <td>lucy.njeri@safiri.citrus.co.ke</td>
+                                        <td>Technical Support</td>
+                                        <td>Mobile Apps, GPS Tracking</td>
+                                        <td>3</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>James Maina</span>
+                                            </div>
+                                        </td>
+                                        <td>james.maina@safiri.citrus.co.ke</td>
+                                        <td>Support Specialist</td>
+                                        <td>Parent App, User Accounts</td>
+                                        <td>3</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="staff-info">
+                                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Profile Picture" class="staff-avatar">
+                                                <span>Nancy Wambui</span>
+                                            </div>
+                                        </td>
+                                        <td>nancy.wambui@safiri.citrus.co.ke</td>
+                                        <td>Support Specialist</td>
+                                        <td>General Support, Knowledge Base</td>
+                                        <td>0</td>
+                                        <td><span class="status-badge inactive">On Leave</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn edit-btn" title="Edit Staff">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <button class="icon-btn view-btn" title="View Assignments">
+                                                    <i class="fas fa-tasks"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Performance Monitoring Tab Content -->
+                    <div class="tab-content" id="performance-monitoring">
+                        <div class="tab-header">
+                            <h3>Support Staff Performance</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-picker">
+                                    <button class="date-range-btn">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Last 30 Days
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-file-export"></i> Export Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="performance-metrics">
+                            <div class="performance-card">
+                                <h4>Ticket Resolution Rate</h4>
+                                <div class="performance-chart" id="resolutionRateChart">
+                                    <!-- Chart will be rendered here by JS -->
+                                </div>
+                                <div class="performance-legend">
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: var(--primary-blue);"></div>
+                                        <div class="legend-label">David Kamau</div>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: var(--secondary-yellow);"></div>
+                                        <div class="legend-label">Esther Wanjiku</div>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: var(--accent-green);"></div>
+                                        <div class="legend-label">John Otieno</div>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: var(--status-info);"></div>
+                                        <div class="legend-label">Lucy Njeri</div>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div class="legend-color" style="background-color: var(--status-danger);"></div>
+                                        <div class="legend-label">James Maina</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="performance-card">
+                                <h4>Response Time Tracking</h4>
+                                <div class="response-metrics">
+                                    <div class="response-metric">
+                                        <h5>Average First Response Time</h5>
+                                        <div class="staff-metrics">
+                                            <div class="staff-metric">
+                                                <div class="staff-name">David Kamau</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 80%;">1.2h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">Esther Wanjiku</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 73%;">1.8h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">John Otieno</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 85%;">0.9h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">Lucy Njeri</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 62%;">2.4h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">James Maina</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 68%;">2.1h</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="response-metric">
+                                        <h5>Average Resolution Time</h5>
+                                        <div class="staff-metrics">
+                                            <div class="staff-metric">
+                                                <div class="staff-name">David Kamau</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 75%;">4.2h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">Esther Wanjiku</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 66%;">5.1h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">John Otieno</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 78%;">3.8h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">Lucy Njeri</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 55%;">6.5h</div>
+                                                </div>
+                                            </div>
+                                            <div class="staff-metric">
+                                                <div class="staff-name">James Maina</div>
+                                                <div class="metric-bar">
+                                                    <div class="metric-fill" style="width: 68%;">4.9h</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="performance-details">
+                            <div class="performance-summary">
+                                <h4>Team Performance Summary</h4>
+                                <div class="summary-metrics">
+                                    <div class="summary-metric">
+                                        <div class="summary-value">89%</div>
+                                        <div class="summary-label">SLA Compliance</div>
+                                    </div>
+                                    <div class="summary-metric">
+                                        <div class="summary-value">4.5h</div>
+                                        <div class="summary-label">Avg. Resolution</div>
+                                    </div>
+                                    <div class="summary-metric">
+                                        <div class="summary-value">4.6/5</div>
+                                        <div class="summary-label">Customer Rating</div>
+                                    </div>
+                                    <div class="summary-metric">
+                                        <div class="summary-value">94%</div>
+                                        <div class="summary-label">First Contact Resolution</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" class="social-icon" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" class="social-icon" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" class="social-icon" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" class="social-icon" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" class="footer-link" target="_blank">Corporate Website</a>
+                
+            </div>
+            <div class="footer-copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="customer_support.js"></script>
+</body>
+</html>
+

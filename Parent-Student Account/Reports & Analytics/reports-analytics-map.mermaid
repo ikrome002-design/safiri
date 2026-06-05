@@ -1,0 +1,111 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Reports & Analytics]
+    
+    %% Transport History Section
+    B --> C[Transport History]
+    C --> C1[Student Selection]
+    C1 --> C1a[Select Child]
+    C1 --> C1b[All Children View]
+    
+    C --> C2[Time Period]
+    C2 --> C2a[Daily View]
+    C2 --> C2b[Weekly Summary]
+    C2 --> C2c[Monthly Report]
+    C2 --> C2d[Term Overview]
+    C2 --> C2e[Custom Date Range]
+    
+    C --> C3[Transport Metrics]
+    C3 --> C3a[Trips Completed]
+    C3 --> C3b[Distance Traveled]
+    C3 --> C3c[Average Trip Time]
+    C3 --> C3d[Punctuality Analysis]
+    
+    C --> C4[History Visualization]
+    C4 --> C4a[Timeline View]
+    C4 --> C4b[Calendar View]
+    C4 --> C4c[Route Maps]
+    
+    %% Ride Logs Section
+    B --> D[Ride Logs]
+    D --> D1[Daily Rides]
+    D1 --> D1a[Morning Pickup]
+    D1 --> D1b[Afternoon Drop-off]
+    D1 --> D1c[Special Trips]
+    
+    D --> D2[Ride Details]
+    D2 --> D2a[Check-in/Check-out Times]
+    D2 --> D2b[Route Information]
+    D2 --> D2c[Driver Details]
+    D2 --> D2d[Vehicle Information]
+    
+    D --> D3[Attendance Record]
+    D3 --> D3a[Present Days]
+    D3 --> D3b[Absent Days]
+    D3 --> D3c[Late Arrivals]
+    
+    D --> D4[Log Filters]
+    D4 --> D4a[By Date]
+    D4 --> D4b[By Driver]
+    D4 --> D4c[By Route]
+    D4 --> D4d[By Status]
+    
+    %% Safety Reports Section
+    B --> E[Safety Reports]
+    E --> E1[Incident History]
+    E1 --> E1a[Reported Issues]
+    E1 --> E1b[Resolution Status]
+    E1 --> E1c[Follow-up Actions]
+    
+    E --> E2[Safety Metrics]
+    E2 --> E2a[Safety Score]
+    E2 --> E2b[Incident Frequency]
+    E2 --> E2c[Response Time]
+    
+    E --> E3[School Safety Reports]
+    E3 --> E3a[Weekly Report]
+    E3 --> E3b[Monthly Report]
+    E3 --> E3c[Improvement Plans]
+    
+    %% Driver Ratings Section
+    B --> F[Driver Ratings]
+    F --> F1[Rate Driver]
+    F1 --> F1a[Star Rating]
+    F1 --> F1b[Written Feedback]
+    F1 --> F1c[Category Rating]
+    F1c --> F1c1[Punctuality]
+    F1c --> F1c2[Safety]
+    F1c --> F1c3[Professionalism]
+    
+    F --> F2[View Driver Profiles]
+    F2 --> F2a[Current Drivers]
+    F2 --> F2b[Past Drivers]
+    F2 --> F2c[Driver Performance]
+    
+    F --> F3[Rating History]
+    F3 --> F3a[My Ratings]
+    F3 --> F3b[Overall Score]
+    
+    %% Report Export Options
+    B --> G[Export & Share]
+    G --> G1[Download Format]
+    G1 --> G1a[PDF Report]
+    G1 --> G1b[CSV Data]
+    G1 --> G1c[Excel Spreadsheet]
+    
+    G --> G2[Sharing Options]
+    G2 --> G2a[Email Report]
+    G2 --> G2b[Print Report]
+    G2 --> G2c[Share Link]
+    
+    %% Multi-student Analytics
+    B --> H[Multi-student Analytics]
+    H --> H1[Family Overview]
+    H --> H2[Comparative Analysis]
+    H --> H3[Combined Reports]
+    
+    %% Dashboard Insights
+    B --> I[Dashboard Insights]
+    I --> I1[Key Metrics Summary]
+    I --> I2[Recent Activity]
+    I --> I3[Alerts & Notifications]
+    I --> I4[Customizable Widgets]

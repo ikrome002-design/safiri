@@ -1,0 +1,1830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Reporting | Safiri by Citrus</title>
+    
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="financial_reporting.css">
+    <link rel="stylesheet" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Account Administration\account_administration.html">
+                            <i class="fas fa-user-shield"></i>
+                            <span>Account Administration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Student Management\student_management.html">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Student Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Driver Management\driver_management.html">
+                            <i class="fas fa-id-card"></i>
+                            <span>Driver Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Vehicle & Route Management\vehicle_&_route_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle & Route Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Fee Management\transport_fee_management.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Transport Fee Management</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Financial Reporting\financial_reporting.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Financial Reporting</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Tracking\transport_tracking.html">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Transport Tracking</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Safety & Security\safety_&_security.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Safety & Security</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Reporting & Analytics\reporting_&_analytics.html">
+                            <i class="fas fa-chart-pie"></i>
+                            <span>Reporting & Analytics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Log Out</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content" id="content">
+            <!-- Top Navigation -->
+            <div class="top-nav">
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-right">
+                    <div class="notification-icon" id="notification-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-profile" id="user-profile">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png" alt="User Profile">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <div class="page-header">
+                    <h1>Financial Reporting</h1>
+                    <p class="subtitle">Manage and view all financial data for your school transport operations</p>
+                </div>
+
+                <!-- Financial Overview Section -->
+                <section class="financial-overview-section">
+                    <div class="section-header">
+                        <h2>Financial Overview</h2>
+                        <div class="date-filter">
+                            <label for="date-range">Date Range:</label>
+                            <select id="date-range" class="filter-select">
+                                <option value="this-month">This Month</option>
+                                <option value="last-month">Last Month</option>
+                                <option value="this-quarter">This Quarter</option>
+                                <option value="last-quarter">Last Quarter</option>
+                                <option value="this-year">This Year</option>
+                                <option value="custom">Custom Range</option>
+                            </select>
+                            <div class="custom-date-range" id="custom-date-range">
+                                <input type="date" id="start-date" class="date-input">
+                                <span>to</span>
+                                <input type="date" id="end-date" class="date-input">
+                                <button class="apply-date-btn">Apply</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Revenue</h3>
+                                <div class="stat-number">KES. 1,245,780</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 8.5% from last month
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Outstanding Balances</h3>
+                                <div class="stat-number">KES. 324,550</div>
+                                <div class="stat-change negative">
+                                    <i class="fas fa-arrow-up"></i> 12.3% from last month
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Completed Payments</h3>
+                                <div class="stat-number">458</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 5.2% from last month
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Platform Fee</h3>
+                                <div class="stat-number">KES. 124,578</div>
+                                <div class="stat-change positive">
+                                    <i class="fas fa-arrow-up"></i> 8.5% from last month
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Revenue Trends Chart -->
+                <section class="revenue-chart-section">
+                    <div class="section-header">
+                        <h2>Revenue Trends</h2>
+                        <div class="chart-filters">
+                            <select id="chart-period" class="filter-select">
+                                <option value="monthly">Monthly</option>
+                                <option value="quarterly">Quarterly</option>
+                                <option value="yearly">Yearly</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </section>
+
+                <!-- Transaction History Section -->
+                <section class="transaction-history-section" id="transaction-history">
+                    <div class="section-header">
+                        <h2>Transaction History</h2>
+                        <div class="filter-actions">
+                            <select id="transaction-filter" class="filter-select">
+                                <option value="all">All Transactions</option>
+                                <option value="platform">Platform Payments</option>
+                                <option value="external">External Payments</option>
+                            </select>
+                            <button class="export-btn" id="export-transactions">
+                                <i class="fas fa-download"></i> Export
+                            </button>
+                        </div>
+                    </div>
+                    <div class="filter-row">
+                        <div class="filter-group">
+                            <label for="date-range-filter">Date Range:</label>
+                            <input type="date" id="date-range-filter-start" class="date-input" placeholder="Start Date">
+                            <span>to</span>
+                            <input type="date" id="date-range-filter-end" class="date-input" placeholder="End Date">
+                        </div>
+                        <div class="filter-group">
+                            <label for="payment-method-filter">Payment Method:</label>
+                            <select id="payment-method-filter" class="filter-select">
+                                <option value="all">All Methods</option>
+                                <option value="mpesa">M-Pesa</option>
+                                <option value="card">Card Payment</option>
+                                <option value="cash">Cash</option>
+                                <option value="bank">Bank Transfer</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="parent-filter">Parent/Student:</label>
+                            <input type="text" id="parent-filter" class="text-input" placeholder="Search name...">
+                        </div>
+                        <button class="apply-filter-btn">Apply Filters</button>
+                        <button class="reset-filter-btn">Reset</button>
+                    </div>
+                    <div class="transaction-table-container">
+                        <table class="transaction-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Transaction ID</th>
+                                    <th>Student</th>
+                                    <th>Parent</th>
+                                    <th>Amount</th>
+                                    <th>Payment Method</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="transaction-table-body">
+                                <!-- Transaction rows will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="pagination">
+                        <button class="pagination-btn prev" disabled>
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <div class="pagination-info">Page 1 of 10</div>
+                        <button class="pagination-btn next">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Outstanding Balances Section -->
+                <section class="outstanding-balances-section" id="outstanding-balances">
+                    <div class="section-header">
+                        <h2>Outstanding Balances</h2>
+                        <div class="filter-actions">
+                            <select id="balance-filter" class="filter-select">
+                                <option value="all">All Balances</option>
+                                <option value="overdue">Overdue Payments</option>
+                                <option value="upcoming">Upcoming Payments</option>
+                            </select>
+                            <button class="export-btn" id="export-balances">
+                                <i class="fas fa-download"></i> Export
+                            </button>
+                        </div>
+                    </div>
+                    <div class="payment-status-summary">
+                        <div class="status-card">
+                            <div class="status-info">
+                                <h3>Fully Paid</h3>
+                                <div class="status-count">245</div>
+                            </div>
+                            <div class="status-percentage">
+                                <div class="progress-circle" data-percentage="68">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle class="progress-ring-circle-bg" stroke="#e0e0e0" stroke-width="4" cx="30" cy="30" r="26" fill="transparent"></circle>
+                                        <circle class="progress-ring-circle" stroke="#4CAF50" stroke-width="4" cx="30" cy="30" r="26" fill="transparent" stroke-dasharray="163.4" stroke-dashoffset="52.3"></circle>
+                                    </svg>
+                                    <div class="progress-text">68%</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="status-card">
+                            <div class="status-info">
+                                <h3>Partially Paid</h3>
+                                <div class="status-count">72</div>
+                            </div>
+                            <div class="status-percentage">
+                                <div class="progress-circle" data-percentage="20">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle class="progress-ring-circle-bg" stroke="#e0e0e0" stroke-width="4" cx="30" cy="30" r="26" fill="transparent"></circle>
+                                        <circle class="progress-ring-circle" stroke="#FFC107" stroke-width="4" cx="30" cy="30" r="26" fill="transparent" stroke-dasharray="163.4" stroke-dashoffset="130.7"></circle>
+                                    </svg>
+                                    <div class="progress-text">20%</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="status-card">
+                            <div class="status-info">
+                                <h3>Unpaid</h3>
+                                <div class="status-count">42</div>
+                            </div>
+                            <div class="status-percentage">
+                                <div class="progress-circle" data-percentage="12">
+                                    <svg class="progress-ring" width="60" height="60">
+                                        <circle class="progress-ring-circle-bg" stroke="#e0e0e0" stroke-width="4" cx="30" cy="30" r="26" fill="transparent"></circle>
+                                        <circle class="progress-ring-circle" stroke="#f44336" stroke-width="4" cx="30" cy="30" r="26" fill="transparent" stroke-dasharray="163.4" stroke-dashoffset="143.8"></circle>
+                                    </svg>
+                                    <div class="progress-text">12%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="balances-table-container">
+                        <table class="balances-table">
+                            <thead>
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Parent</th>
+                                    <th>Route</th>
+                                    <th>Total Amount</th>
+                                    <th>Paid Amount</th>
+                                    <th>Balance</th>
+                                    <th>Due Date</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="balances-table-body">
+                                <!-- Balances rows will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="pagination">
+                        <button class="pagination-btn prev" disabled>
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <div class="pagination-info">Page 1 of 5</div>
+                        <button class="pagination-btn next">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="bulk-actions">
+                        <button class="bulk-action-btn" id="send-reminders">
+                            <i class="fas fa-envelope"></i> Send Reminders
+                        </button>
+                        <button class="bulk-action-btn" id="mark-as-paid">
+                            <i class="fas fa-check-circle"></i> Mark as Paid
+                        </button>
+                        <button class="bulk-action-btn" id="apply-discount">
+                            <i class="fas fa-percent"></i> Apply Discount
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Payment Settlements Section -->
+                <section class="payment-settlements-section" id="payment-settlements">
+                    <div class="section-header">
+                        <h2>Payment Settlements</h2>
+                        <div class="filter-actions">
+                            <button class="action-btn primary" id="process-payment-btn">
+                                <i class="fas fa-plus"></i> Process Payment
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Platform Fees Summary Card -->
+                    <div class="settlement-cards">
+                        <div class="settlement-card">
+                            <h3>Platform Fees Summary</h3>
+                            <div class="fee-details">
+                                <div class="fee-item">
+                                    <span class="fee-label">Service Fees Collected</span>
+                                    <span class="fee-value">KES. 124,578</span>
+                                </div>
+                                <div class="fee-item">
+                                    <span class="fee-label">Subscription Fees Due</span>
+                                    <span class="fee-value">KES. 12,500</span>
+                                </div>
+                                <div class="fee-item total">
+                                    <span class="fee-label">Total Platform Fees</span>
+                                    <span class="fee-value">KES. 137,078</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Revenue Breakdown Card -->
+                        <div class="settlement-card">
+                            <h3>Revenue Breakdown</h3>
+                            <div class="fee-details">
+                                <div class="fee-item">
+                                    <span class="fee-label">Total Transport Revenue</span>
+                                    <span class="fee-value">KES. 1,245,780</span>
+                                </div>
+                                <div class="fee-item">
+                                    <span class="fee-label">Platform Fee Deductions</span>
+                                    <span class="fee-value negative">KES. 124,578</span>
+                                </div>
+                                <div class="fee-item">
+                                    <span class="fee-label">SMS Charges</span>
+                                    <span class="fee-value negative">KES. 5,845</span>
+                                </div>
+                                <div class="fee-item total">
+                                    <span class="fee-label">Net School Earnings</span>
+                                    <span class="fee-value">KES. 1,115,357</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Settlement Schedule Card -->
+                        <div class="settlement-card">
+                            <h3>Settlement Schedule</h3>
+                            <div class="settlement-cycle">
+                                <div class="cycle-indicator">
+                                    <div class="cycle-dot completed"></div>
+                                    <div class="cycle-line completed"></div>
+                                    <div class="cycle-dot completed"></div>
+                                    <div class="cycle-line"></div>
+                                    <div class="cycle-dot current"></div>
+                                    <div class="cycle-line"></div>
+                                    <div class="cycle-dot"></div>
+                                </div>
+                                <div class="cycle-labels">
+                                    <div class="cycle-label">Payment Collection<br><span class="date">Mar 1-15</span></div>
+                                    <div class="cycle-label">Processing<br><span class="date">Mar 16-20</span></div>
+                                    <div class="cycle-label">Current Phase<br><span class="date">Mar 21-25</span></div>
+                                    <div class="cycle-label">Disbursement<br><span class="date">Mar 26-30</span></div>
+                                </div>
+                            </div>
+                            <div class="upcoming-settlement">
+                                <h4>Next Settlement</h4>
+                                <div class="settlement-date">
+                                    <i class="far fa-calendar-alt"></i> March 26, 2025
+                                </div>
+                                <div class="settlement-amount">
+                                    <i class="fas fa-money-bill-wave"></i> Est. KES. 1,115,357
+                                </div>
+                            </div>
+                            <a href="#" class="view-settlement-history">View Settlement History</a>
+                        </div>
+                    </div>
+                    
+                    <!-- SMS Billing Management -->
+                    <div class="sms-billing-card">
+                        <div class="sms-billing-header">
+                            <h3>SMS Billing Management</h3>
+                            <button class="manage-sms-btn">Manage Preferences</button>
+                        </div>
+                        <div class="sms-usage">
+                            <div class="usage-summary">
+                                <div class="usage-stat">
+                                    <div class="stat-label">Monthly SMS Allocation</div>
+                                    <div class="stat-value">1,000 SMS</div>
+                                </div>
+                                <div class="usage-stat">
+                                    <div class="stat-label">SMS Used</div>
+                                    <div class="stat-value">682 SMS</div>
+                                </div>
+                                <div class="usage-stat">
+                                    <div class="stat-label">SMS Remaining</div>
+                                    <div class="stat-value">318 SMS</div>
+                                </div>
+                                <div class="usage-stat">
+                                    <div class="stat-label">Extra SMS Cost</div>
+                                    <div class="stat-value">KES 2 per SMS</div>
+                                </div>
+                            </div>
+                            <div class="usage-progress">
+                                <div class="progress-label">SMS Usage (68.2%)</div>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 68.2%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Invoice Management Section -->
+                <section class="invoice-management-section" id="invoice-management">
+                    <div class="section-header">
+                        <h2>Invoice Management</h2>
+                        <div class="filter-actions">
+                            <select id="invoice-filter" class="filter-select">
+                                <option value="all">All Invoices</option>
+                                <option value="current">Current Invoices</option>
+                                <option value="past">Past Invoices</option>
+                            </select>
+                            <button class="export-btn" id="export-invoices">
+                                <i class="fas fa-download"></i> Export
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="unpaid-invoices-summary">
+                        <div class="summary-info">
+                            <h3>Unpaid Invoices</h3>
+                            <div class="invoice-count">15 Invoices</div>
+                            <div class="total-amount">Total: KES. 324,550</div>
+                        </div>
+                        <div class="summary-actions">
+                            <button class="action-btn primary" id="process-all-invoices">
+                                <i class="fas fa-credit-card"></i> Process All
+                            </button>
+                            <button class="action-btn secondary" id="send-all-reminders">
+                                <i class="fas fa-envelope"></i> Send Reminders
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="invoice-table-container">
+                        <table class="invoice-table">
+                            <thead>
+                                <tr>
+                                    <th>
+                                        <input type="checkbox" id="select-all-invoices">
+                                    </th>
+                                    <th>Invoice ID</th>
+                                    <th>Student</th>
+                                    <th>Parent</th>
+                                    <th>Issue Date</th>
+                                    <th>Due Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="invoice-table-body">
+                                <!-- Invoice rows will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="pagination">
+                        <button class="pagination-btn prev" disabled>
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <div class="pagination-info">Page 1 of 3</div>
+                        <button class="pagination-btn next">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </section>
+                
+                <!-- Export Financial Data Section -->
+                <section class="export-data-section" id="export-data">
+                    <div class="section-header">
+                        <h2>Export Financial Data</h2>
+                    </div>
+                    <div class="export-cards">
+                        <div class="export-card">
+                            <div class="export-icon">
+                                <i class="fas fa-file-excel"></i>
+                            </div>
+                            <h3>Excel/CSV Format</h3>
+                            <p>Export detailed financial data in spreadsheet format for analysis and record-keeping.</p>
+                            <button class="export-btn excel" id="export-excel">
+                                <i class="fas fa-download"></i> Export as Excel
+                            </button>
+                            <button class="export-btn csv" id="export-csv">
+                                <i class="fas fa-download"></i> Export as CSV
+                            </button>
+                        </div>
+                        <div class="export-card">
+                            <div class="export-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <h3>PDF Format</h3>
+                            <p>Generate printable PDF reports with transaction history and financial summaries.</p>
+                            <button class="export-btn pdf" id="export-pdf">
+                                <i class="fas fa-download"></i> Export as PDF
+                            </button>
+                        </div>
+                        <div class="export-card">
+                            <div class="export-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h3>Custom Report</h3>
+                            <p>Create a customized financial report for a specific time period and data points.</p>
+                            <button class="export-btn custom" id="create-custom-report">
+                                <i class="fas fa-cog"></i> Create Custom Report
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+                </div>
+                <div class="copyright">
+                    © 2025 Citrus Labs. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Overlay for Popups -->
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notifications-popup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="close-notifications">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">New payment of <strong>KES 5,500</strong> received from <strong>James Mwangi</strong>.</div>
+                    <div class="notification-time">10 minutes ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text"><strong>15 payment reminders</strong> sent to parents with outstanding balances.</div>
+                    <div class="notification-time">2 hours ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">Monthly financial report for <strong>February 2025</strong> is now available.</div>
+                    <div class="notification-time">1 day ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">Platform fee of <strong>KES 124,578</strong> will be deducted on <strong>March 26, 2025</strong>.</div>
+                    <div class="notification-time">2 days ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text"><strong>3 students</strong> have overdue payments for more than 30 days.</div>
+                    <div class="notification-time">3 days ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Notifications\notifications.html">View All Notifications</a>
+        </div>
+    </div>
+    
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="user-profile-popup">
+        <div class="popup-header">
+            <h3>Profile</h3>
+            <button class="close-popup" id="close-profile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png" alt="User Avatar">
+                </div>
+                <div class="user-details">
+                    <h4>Jane Doe</h4>
+                    <p>School Administrator</p>
+                </div>
+            </div>
+            <ul class="profile-options">
+                <li>
+                    <a href="#" id="my-profile-link">
+                        <i class="fas fa-user"></i>
+                        My Profile
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="settings-link">
+                        <i class="fas fa-cog"></i>
+                        Settings
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="activity-history-link">
+                        <i class="fas fa-history"></i>
+                        Activity History
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="subscriptions-link">
+                        <i class="fas fa-credit-card"></i>
+                        Subscriptions
+                    </a>
+                </li>
+                <li>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Log Out
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- My Profile Section -->
+    <div class="profile-section" id="my-profile-section">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="close-my-profile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png" alt="Profile Picture">
+                <button class="change-image-btn">Change Profile Picture</button>
+            </div>
+            <form id="profile-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" value="Jane Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="jane.doe@school.edu">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" value="+254 712 345 678">
+                </div>
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" value="School Administrator" disabled>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn" id="cancel-profile-edit">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Settings Section -->
+    <div class="profile-section" id="settings-section">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="close-settings">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Password</span>
+                            <button class="change-btn" id="change-password">Change</button>
+                        </div>
+                        <div class="settings-description">Secure your account with a strong password</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Add an extra layer of security to your account</div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <h4>Notification Preferences</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Receive notifications via email</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Receive notifications via SMS</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Payment Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Get notified about payment activities</div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <h4>Display Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en">English</option>
+                                <option value="sw">Swahili</option>
+                                <option value="fr">French</option>
+                            </select>
+                        </div>
+                        <div class="settings-description">Set your preferred language</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Time Zone</span>
+                            <button class="settings-btn">Change</button>
+                        </div>
+                        <div class="settings-description">Currently set to: East Africa Time (EAT)</div>
+                    </div>
+                </div>
+            </div>
+            <div class="form-buttons">
+                <button type="button" class="cancel-btn" id="cancel-settings">Cancel</button>
+                <button type="button" class="save-btn" id="save-settings">Save Changes</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activity-history-section">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="close-activity">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="activity-type">Activity Type:</label>
+                    <select id="activity-type">
+                        <option value="all">All Activities</option>
+                        <option value="payment">Payments</option>
+                        <option value="admin">Administrative</option>
+                        <option value="student">Student-related</option>
+                        <option value="driver">Driver-related</option>
+                        <option value="vehicle">Vehicle-related</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="date-range">Date Range:</label>
+                    <select id="date-range">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month" selected>This Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:30 AM</span>
+                    </div>
+                    <div class="activity-icon payment">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Payment Received</div>
+                        <div class="activity-description">KES 5,500 payment received from James Mwangi for Emily Mwangi's transport fee.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">09:15 AM</span>
+                    </div>
+                    <div class="activity-icon admin">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Sent payment reminders to 15 parents with outstanding balances.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">04:22 PM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Added new student David Kamau to Route B4 (Westlands - School).</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">02:45 PM</span>
+                    </div>
+                    <div class="activity-icon driver">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">John Mbugua (Driver)</div>
+                        <div class="activity-description">Completed afternoon route A3 (School - Kileleshwa) with 24 students.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">10:20 AM</span>
+                    </div>
+                    <div class="activity-icon payment">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Payment Received</div>
+                        <div class="activity-description">KES 12,000 payment received from Sarah Njeri for Daniel Njeri's transport fee.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">03:15 PM</span>
+                    </div>
+                    <div class="activity-icon vehicle">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Scheduled maintenance for Vehicle KDA 456X on March 25, 2025.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">Page 1 of 8</div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Subscriptions Section -->
+    <div class="profile-section" id="subscriptions-section">
+        <div class="popup-header">
+            <h3>Subscriptions</h3>
+            <button class="close-popup" id="close-subscriptions">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <div class="plan-badge premium">Premium</div>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Monthly</p>
+                        <p><strong>Next Billing Date:</strong> April 15, 2025</p>
+                        <p><strong>Amount:</strong> KES 12,500 per month</p>
+                        <p><strong>Status:</strong> Active</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Plan Features</h5>
+                        <ul>
+                            <li>Unlimited students and routes</li>
+                            <li>Real-time GPS tracking</li>
+                            <li>1,000 SMS notifications per month</li>
+                            <li>Advanced financial reporting</li>
+                            <li>Priority customer support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <a href="#" class="change-plan-btn">Change Plan</a>
+                    <a href="#" class="manage-payment-btn">Manage Payment</a>
+                </div>
+            </div>
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Mar 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Feb 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Dec 15, 2024</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Transaction Detail Modal -->
+    <div class="modal" id="transaction-detail-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Transaction Details</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="transaction-detail-section">
+                    <h4>Payment Information</h4>
+                    <table class="detail-table">
+                        <tr>
+                            <td>Transaction ID:</td>
+                            <td id="detail-transaction-id">TRX-20250319-12345</td>
+                        </tr>
+                        <tr>
+                            <td>Date & Time:</td>
+                            <td id="detail-date">March 19, 2025, 10:30 AM</td>
+                        </tr>
+                        <tr>
+                            <td>Amount:</td>
+                            <td id="detail-amount">KES 5,500</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Method:</td>
+                            <td id="detail-payment-method">M-Pesa</td>
+                        </tr>
+                        <tr>
+                            <td>Status:</td>
+                            <td id="detail-status"><span class="status-badge success">Successful</span></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="transaction-detail-section">
+                    <h4>Student/Parent Information</h4>
+                    <table class="detail-table">
+                        <tr>
+                            <td>Student Name:</td>
+                            <td id="detail-student">Emily Mwangi</td>
+                        </tr>
+                        <tr>
+                            <td>Parent Name:</td>
+                            <td id="detail-parent">James Mwangi</td>
+                        </tr>
+                        <tr>
+                            <td>Contact:</td>
+                            <td id="detail-contact">+254 712 345 678</td>
+                        </tr>
+                        <tr>
+                            <td>Route:</td>
+                            <td id="detail-route">B4 (Westlands - School)</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="transaction-detail-section">
+                    <h4>Fee Breakdown</h4>
+                    <table class="detail-table">
+                        <tr>
+                            <td>Transport Fee:</td>
+                            <td id="detail-transport-fee">KES 5,000</td>
+                        </tr>
+                        <tr>
+                            <td>Service Fee (10%):</td>
+                            <td id="detail-service-fee">KES 500</td>
+                        </tr>
+                        <tr>
+                            <td>SMS Charges:</td>
+                            <td id="detail-sms-charges">KES 0</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td>Total:</td>
+                            <td id="detail-total">KES 5,500</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="transaction-detail-actions">
+                    <button class="action-btn secondary" id="print-receipt">
+                        <i class="fas fa-print"></i> Print Receipt
+                    </button>
+                    <button class="action-btn primary" id="download-receipt">
+                        <i class="fas fa-download"></i> Download Receipt
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Payment Modal -->
+    <div class="modal" id="process-payment-modal">
+        <div class="modal-content wide-modal">
+            <div class="modal-header">
+                <h3>Process Payment</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="payment-tabs">
+                    <div class="payment-tab active" data-tab="platform-payment">Platform Payment</div>
+                    <div class="payment-tab" data-tab="external-payment">External Payment</div>
+                </div>
+                
+                <div class="payment-tab-content" id="platform-payment-content">
+                    <div class="payment-method-tabs">
+                        <div class="payment-method-tab active" data-method="mpesa">M-Pesa</div>
+                        <div class="payment-method-tab" data-method="card">Card Payment</div>
+                    </div>
+                    
+                    <!-- M-Pesa Payment Form -->
+                    <div class="payment-method-content" id="mpesa-content">
+                        <div class="payment-form">
+                            <div class="form-group">
+                                <label for="mpesa-student">Student</label>
+                                <select id="mpesa-student" required>
+                                    <option value="">Select Student</option>
+                                    <option value="1">Emily Mwangi</option>
+                                    <option value="2">David Kamau</option>
+                                    <option value="3">Sarah Njeri</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="mpesa-amount">Amount (KES)</label>
+                                <input type="number" id="mpesa-amount" min="1" step="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mpesa-number">M-Pesa Phone Number</label>
+                                <input type="tel" id="mpesa-number" placeholder="+254 7XX XXX XXX" required>
+                            </div>
+                            <div class="saved-number-option">
+                                <input type="checkbox" id="use-default-number">
+                                <label for="use-default-number">Use Default M-Pesa Number</label>
+                            </div>
+                            <div class="payment-summary">
+                                <h4>Payment Summary</h4>
+                                <table class="summary-table">
+                                    <tr>
+                                        <td>Transport Fee:</td>
+                                        <td id="mpesa-transport-fee">KES 0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Service Fee (10%):</td>
+                                        <td id="mpesa-service-fee">KES 0</td>
+                                    </tr>
+                                    <tr class="total-row">
+                                        <td>Total Amount:</td>
+                                        <td id="mpesa-total">KES 0</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="cancel-btn">Cancel</button>
+                                <button type="button" class="primary-btn" id="process-mpesa">Process Payment</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card Payment Form -->
+                    <div class="payment-method-content" id="card-content" style="display: none;">
+                        <div class="payment-form">
+                            <div class="form-group">
+                                <label for="card-student">Student</label>
+                                <select id="card-student" required>
+                                    <option value="">Select Student</option>
+                                    <option value="1">Emily Mwangi</option>
+                                    <option value="2">David Kamau</option>
+                                    <option value="3">Sarah Njeri</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-amount">Amount (KES)</label>
+                                <input type="number" id="card-amount" min="1" step="1" required>
+                            </div>
+                            <div class="saved-cards">
+                                <h4>Saved Cards</h4>
+                                <div class="card-options">
+                                    <div class="card-option">
+                                        <input type="radio" name="saved-card" id="saved-card-1" value="1" checked>
+                                        <label for="saved-card-1">
+                                            <span class="card-info">
+                                                <i class="far fa-credit-card"></i>
+                                                Visa ending in 4321
+                                            </span>
+                                            <span class="card-expiry">Expires: 09/27</span>
+                                        </label>
+                                    </div>
+                                    <div class="card-option">
+                                        <input type="radio" name="saved-card" id="saved-card-2" value="2">
+                                        <label for="saved-card-2">
+                                            <span class="card-info">
+                                                <i class="far fa-credit-card"></i>
+                                                Mastercard ending in 8765
+                                            </span>
+                                            <span class="card-expiry">Expires: 12/26</span>
+                                        </label>
+                                    </div>
+                                    <div class="card-option">
+                                        <input type="radio" name="saved-card" id="new-card" value="new">
+                                        <label for="new-card">
+                                            <span class="card-info">
+                                                <i class="fas fa-plus-circle"></i>
+                                                Use a new card
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="new-card-form" style="display: none;">
+                                <div class="form-group">
+                                    <label for="card-holder">Cardholder Name</label>
+                                    <input type="text" id="card-holder" placeholder="Name on card">
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-number">Card Number</label>
+                                    <input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX">
+                                </div>
+                                <div class="card-details">
+                                    <div class="form-group">
+                                        <label for="expiry-date">Expiry Date</label>
+                                        <input type="text" id="expiry-date" placeholder="MM/YY">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">CVV/CVC</label>
+                                        <input type="text" id="cvv" placeholder="XXX">
+                                    </div>
+                                </div>
+                                <div class="save-card-option">
+                                    <input type="checkbox" id="save-card">
+                                    <label for="save-card">Save this card for future payments</label>
+                                </div>
+                            </div>
+                            <div class="payment-summary">
+                                <h4>Payment Summary</h4>
+                                <table class="summary-table">
+                                    <tr>
+                                        <td>Transport Fee:</td>
+                                        <td id="card-transport-fee">KES 0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Service Fee (10%):</td>
+                                        <td id="card-service-fee">KES 0</td>
+                                    </tr>
+                                    <tr class="total-row">
+                                        <td>Total Amount:</td>
+                                        <td id="card-total">KES 0</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="cancel-btn">Cancel</button>
+                                <button type="button" class="primary-btn" id="process-card">Process Payment</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="payment-tab-content" id="external-payment-content" style="display: none;">
+                    <div class="payment-form">
+                        <div class="form-group">
+                            <label for="external-student">Student</label>
+                            <select id="external-student" required>
+                                <option value="">Select Student</option>
+                                <option value="1">Emily Mwangi</option>
+                                <option value="2">David Kamau</option>
+                                <option value="3">Sarah Njeri</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="external-amount">Amount (KES)</label>
+                            <input type="number" id="external-amount" min="1" step="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-date">Payment Date</label>
+                            <input type="date" id="payment-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-method">Payment Method</label>
+                            <select id="payment-method" required>
+                                <option value="">Select Payment Method</option>
+                                <option value="cash">Cash</option>
+                                <option value="bank">Bank Transfer</option>
+                                <option value="check">Check</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="reference-number">Reference Number (Optional)</label>
+                            <input type="text" id="reference-number" placeholder="e.g., Receipt number, Transaction ID">
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-notes">Notes (Optional)</label>
+                            <textarea id="payment-notes" rows="3" placeholder="Add any additional details about this payment"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-proof">Upload Payment Proof (Optional)</label>
+                            <input type="file" id="payment-proof" accept="image/*,.pdf">
+                            <div class="file-upload-info">
+                                <i class="fas fa-info-circle"></i> 
+                                Accepted file types: JPG, PNG, PDF. Max size: 5MB
+                            </div>
+                        </div>
+                        <div class="payment-summary">
+                            <h4>Payment Summary</h4>
+                            <table class="summary-table">
+                                <tr>
+                                    <td>Transport Fee:</td>
+                                    <td id="external-transport-fee">KES 0</td>
+                                </tr>
+                                <tr>
+                                    <td>Service Fee (10%):</td>
+                                    <td id="external-service-fee">KES 0</td>
+                                </tr>
+                                <tr class="total-row">
+                                    <td>Total Amount:</td>
+                                    <td id="external-total">KES 0</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="cancel-btn">Cancel</button>
+                            <button type="button" class="primary-btn" id="record-external-payment">Record Payment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Confirmation Modal -->
+    <div class="modal" id="payment-confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Payment Successful</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="confirmation-message">
+                    <p>Your payment has been processed successfully!</p>
+                    <p id="confirmation-transaction-id">Transaction ID: TRX-20250319-12345</p>
+                </div>
+                <div class="confirmation-details">
+                    <h4>Payment Details</h4>
+                    <table class="summary-table">
+                        <tr>
+                            <td>Student:</td>
+                            <td id="confirmation-student">Emily Mwangi</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Method:</td>
+                            <td id="confirmation-method">M-Pesa</td>
+                        </tr>
+                        <tr>
+                            <td>Amount:</td>
+                            <td id="confirmation-amount">KES 5,500</td>
+                        </tr>
+                        <tr>
+                            <td>Date:</td>
+                            <td id="confirmation-date">March 19, 2025</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="confirmation-actions">
+                    <button class="action-btn secondary" id="email-receipt">
+                        <i class="fas fa-envelope"></i> Email Receipt
+                    </button>
+                    <button class="action-btn secondary" id="print-confirmation">
+                        <i class="fas fa-print"></i> Print
+                    </button>
+                    <button class="action-btn primary" id="done-confirmation">
+                        <i class="fas fa-check"></i> Done
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Send Reminder Modal -->
+    <div class="modal" id="send-reminder-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Send Payment Reminders</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="reminder-summary">
+                    <p>You are about to send payment reminders to <span id="reminder-count">0</span> parents.</p>
+                </div>
+                <div class="form-group">
+                    <label for="reminder-method">Reminder Method</label>
+                    <div class="method-options">
+                        <div class="method-option">
+                            <input type="checkbox" id="sms-reminder" checked>
+                            <label for="sms-reminder">SMS</label>
+                        </div>
+                        <div class="method-option">
+                            <input type="checkbox" id="email-reminder" checked>
+                            <label for="email-reminder">Email</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="reminder-message">Custom Message (Optional)</label>
+                    <textarea id="reminder-message" rows="4" placeholder="Add a personalized message to your payment reminder"></textarea>
+                    <div class="message-preview">
+                        <h4>Message Preview</h4>
+                        <div class="preview-content">
+                            <p>Dear Parent,</p>
+                            <p>This is a friendly reminder that your transport fee payment of KES <span class="amount-placeholder">X,XXX</span> for <span class="student-placeholder">Student Name</span> is due on <span class="date-placeholder">Due Date</span>.</p>
+                            <p class="custom-message-preview"></p>
+                            <p>Please make your payment at your earliest convenience to avoid any interruption in transport services.</p>
+                            <p>Thank you,<br>Safiri by Citrus - School Admin</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="primary-btn" id="send-reminders-btn">Send Reminders</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Apply Discount Modal -->
+    <div class="modal" id="apply-discount-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Apply Discount</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="discount-summary">
+                    <p>You are applying a discount to <span id="discount-count">0</span> selected student(s).</p>
+                </div>
+                <div class="form-group">
+                    <label for="discount-type">Discount Type</label>
+                    <div class="discount-type-options">
+                        <div class="discount-type-option">
+                            <input type="radio" name="discount-type" id="percentage-discount" value="percentage" checked>
+                            <label for="percentage-discount">Percentage (%)</label>
+                        </div>
+                        <div class="discount-type-option">
+                            <input type="radio" name="discount-type" id="fixed-discount" value="fixed">
+                            <label for="fixed-discount">Fixed Amount (KES)</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group" id="percentage-input">
+                    <label for="discount-percentage">Discount Percentage</label>
+                    <input type="number" id="discount-percentage" min="1" max="100" value="10">
+                    <span class="input-suffix">%</span>
+                </div>
+                <div class="form-group" id="fixed-input" style="display: none;">
+                    <label for="discount-amount">Discount Amount</label>
+                    <input type="number" id="discount-amount" min="1" value="500">
+                    <span class="input-suffix">KES</span>
+                </div>
+                <div class="form-group">
+                    <label for="discount-reason">Reason for Discount</label>
+                    <select id="discount-reason">
+                        <option value="sibling">Sibling Discount</option>
+                        <option value="loyalty">Loyalty Discount</option>
+                        <option value="financial-aid">Financial Aid</option>
+                        <option value="special-offer">Special Offer</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group" id="other-reason-input" style="display: none;">
+                    <label for="other-discount-reason">Specify Reason</label>
+                    <input type="text" id="other-discount-reason" placeholder="Enter discount reason">
+                </div>
+                <div class="form-group">
+                    <label for="discount-notes">Notes (Optional)</label>
+                    <textarea id="discount-notes" rows="3" placeholder="Add any additional notes about this discount"></textarea>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="primary-btn" id="apply-discount-btn">Apply Discount</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Export Options Modal -->
+    <div class="modal" id="export-options-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Export Options</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="export-options">
+                    <div class="export-option">
+                        <input type="radio" name="export-format" id="export-excel" value="excel" checked>
+                        <label for="export-excel">
+                            <i class="fas fa-file-excel"></i>
+                            <span>Excel (.xlsx)</span>
+                        </label>
+                    </div>
+                    <div class="export-option">
+                        <input type="radio" name="export-format" id="export-csv" value="csv">
+                        <label for="export-csv">
+                            <i class="fas fa-file-csv"></i>
+                            <span>CSV (.csv)</span>
+                        </label>
+                    </div>
+                    <div class="export-option">
+                        <input type="radio" name="export-format" id="export-pdf" value="pdf">
+                        <label for="export-pdf">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>PDF (.pdf)</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="export-date-range">Date Range</label>
+                    <select id="export-date-range">
+                        <option value="all-time">All Time</option>
+                        <option value="current-month" selected>Current Month</option>
+                        <option value="last-month">Last Month</option>
+                        <option value="current-year">Current Year</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+                <div class="custom-date-range-export" id="custom-date-range-export" style="display: none;">
+                    <div class="form-group">
+                        <label for="export-start-date">Start Date</label>
+                        <input type="date" id="export-start-date">
+                    </div>
+                    <div class="form-group">
+                        <label for="export-end-date">End Date</label>
+                        <input type="date" id="export-end-date">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="export-data-options">Include Data</label>
+                    <div class="data-options">
+                        <div class="data-option">
+                            <input type="checkbox" id="export-transactions" checked>
+                            <label for="export-transactions">Transactions</label>
+                        </div>
+                        <div class="data-option">
+                            <input type="checkbox" id="export-balances" checked>
+                            <label for="export-balances">Outstanding Balances</label>
+                        </div>
+                        <div class="data-option">
+                            <input type="checkbox" id="export-settlements" checked>
+                            <label for="export-settlements">Settlement Information</label>
+                        </div>
+                        <div class="data-option">
+                            <input type="checkbox" id="export-summary" checked>
+                            <label for="export-summary">Financial Summary</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="primary-btn" id="start-export-btn">Export Data</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Report Modal -->
+    <div class="modal" id="custom-report-modal">
+        <div class="modal-content wide-modal">
+            <div class="modal-header">
+                <h3>Create Custom Report</h3>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="report-builder">
+                    <div class="report-settings">
+                        <div class="form-group">
+                            <label for="report-name">Report Name</label>
+                            <input type="text" id="report-name" placeholder="e.g., March 2025 Financial Summary">
+                        </div>
+                        <div class="form-group">
+                            <label for="report-period">Report Period</label>
+                            <select id="report-period">
+                                <option value="current-month" selected>Current Month</option>
+                                <option value="last-month">Last Month</option>
+                                <option value="current-quarter">Current Quarter</option>
+                                <option value="last-quarter">Last Quarter</option>
+                                <option value="current-year">Current Year</option>
+                                <option value="custom">Custom Range</option>
+                            </select>
+                        </div>
+                        <div class="custom-date-range-report" id="custom-date-range-report" style="display: none;">
+                            <div class="form-group">
+                                <label for="report-start-date">Start Date</label>
+                                <input type="date" id="report-start-date">
+                            </div>
+                            <div class="form-group">
+                                <label for="report-end-date">End Date</label>
+                                <input type="date" id="report-end-date">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="report-sections">
+                        <h4>Report Sections</h4>
+                        <p>Select the sections to include in your report:</p>
+                        <div class="section-options">
+                            <div class="section-option">
+                                <input type="checkbox" id="section-summary" checked>
+                                <label for="section-summary">Financial Summary</label>
+                            </div>
+                            <div class="section-option">
+                                <input type="checkbox" id="section-transactions" checked>
+                                <label for="section-transactions">Transaction History</label>
+                            </div>
+                            <div class="section-option">
+                                <input type="checkbox" id="section-balances" checked>
+                                <label for="section-balances">Outstanding Balances</label>
+                            </div>
+                            <div class="section-option">
+                                <input type="checkbox" id="section-revenue" checked>
+                                <label for="section-revenue">Revenue Breakdown</label>
+                            </div>
+                            <div class="section-option">
+                                <input type="checkbox" id="section-platform-fees">
+                                <label for="section-platform-fees">Platform Fees</label>
+                            </div>
+                            <div class="section-option">
+                                <input type="checkbox" id="section-charts" checked>
+                                <label for="section-charts">Charts & Graphs</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="report-filters">
+                        <h4>Additional Filters</h4>
+                        <div class="filter-options">
+                            <div class="form-group">
+                                <label for="filter-payment-method">Payment Method</label>
+                                <select id="filter-payment-method">
+                                    <option value="all" selected>All Methods</option>
+                                    <option value="mpesa">M-Pesa</option>
+                                    <option value="card">Card Payment</option>
+                                    <option value="cash">Cash</option>
+                                    <option value="bank">Bank Transfer</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="filter-route">Route</label>
+                                <select id="filter-route">
+                                    <option value="all" selected>All Routes</option>
+                                    <option value="A1">Route A1 (CBD - School)</option>
+                                    <option value="A2">Route A2 (Eastlands - School)</option>
+                                    <option value="B3">Route B3 (Karen - School)</option>
+                                    <option value="B4">Route B4 (Westlands - School)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="report-preview">
+                    <h4>Report Preview</h4>
+                    <div class="preview-panel">
+                        <div class="preview-placeholder">
+                            <i class="fas fa-file-alt"></i>
+                            <p>Your report will include the selected sections and filters.</p>
+                            <p>Preview will be generated when you click "Generate Preview".</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="secondary-btn" id="preview-report-btn">
+                        <i class="fas fa-eye"></i> Generate Preview
+                    </button>
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="primary-btn" id="create-report-btn">
+                        <i class="fas fa-file-export"></i> Create Report
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <script src="financial_reporting.js"></script>
+</body>
+</html>

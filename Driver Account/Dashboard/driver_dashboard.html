@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Dashboard | Safiri by Citrus</title>
+
+    <!-- Favicon links -->
+    <link rel="icon" type="image/x-icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="driver_dashboard.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Driver Account/Dashboard/driver_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+                <h2>Safiri by Citrus</h2>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Dashboard\driver_dashboard.html">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Profile Management\profile_management.html">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html">
+                            <i class="fas fa-route"></i>
+                            <span>Daily Trip Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\student_attendance.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Student Attendance</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Earnings & Payments\earnings_&_payments.html">
+                            <i class="fas fa-wallet"></i>
+                            <span>Earnings & Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Security & Safety\security_&_safety.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Security & Safety</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Performance & History\performance_&_history.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance & History</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Logout Button -->
+            <div class="logout-container">
+                <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"
+                    class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <header class="top-bar">
+                <div class="toggle-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="right-section">
+                    <!-- Notifications Icon -->
+                    <div class="notifications" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+
+                    <!-- User Profile -->
+                    <div class="user-profile" id="userProfileBtn">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Profile" class="user-avatar">
+                        <span class="user-name">John Doe</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- User Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                        alt="User Profile" class="popup-avatar">
+                    <div class="popup-user-info">
+                        <h4>John Doe</h4>
+                        <p>johndoe@example.com</p>
+                    </div>
+                </div>
+                <div class="popup-menu">
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-history"></i> Activity History</a>
+                    <a href="#"><i class="fas fa-headset"></i> Help or Support</a>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html"><i
+                            class="fas fa-sign-out-alt"></i> Log Out</a>
+                </div>
+            </div>
+
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="popup-header">
+                    <h3>Notifications</h3>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Notifications\notifications.html">View
+                        All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-route"></i></div>
+                        <div class="notification-content">
+                            <p>Your morning route has been updated</p>
+                            <span class="notification-time">10 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-user"></i></div>
+                        <div class="notification-content">
+                            <p>New student added to your route: Emma Johnson</p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon"><i class="fas fa-bus"></i></div>
+                        <div class="notification-content">
+                            <p>Vehicle maintenance reminder: Oil change due in 3 days</p>
+                            <span class="notification-time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon"><i class="fas fa-wallet"></i></div>
+                        <div class="notification-content">
+                            <p>Payment processed: KES 15,000 credited to your account</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon"><i class="fas fa-star"></i></div>
+                        <div class="notification-content">
+                            <p>You received a 5-star rating from parent: Sarah Miller</p>
+                            <span class="notification-time">2 days ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <div class="welcome-header">
+                    <h1>Welcome back, John!</h1>
+                    <p class="date-time" id="currentDateTime">Wednesday, March 12, 2025 | 08:30 AM</p>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Today's Trips</h3>
+                            <p class="stat-number">2</p>
+                            <span class="next-trip">Next trip: 02:30 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Students Today</h3>
+                            <p class="stat-number">28</p>
+                            <span class="status">2 absences reported</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Kilometers Driven</h3>
+                            <p class="stat-number">157</p>
+                            <span class="period">This week</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Rating</h3>
+                            <p class="stat-number">4.9</p>
+                            <span class="rating-count">From 42 reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Dashboard Sections -->
+                <div class="dashboard-sections">
+                    <!-- Current Route Section -->
+                    <div class="section-container route-section">
+                        <div class="section-header">
+                            <h2>Current Route</h2>
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Daily Trip Management\daily_trip_management.html"
+                                class="view-all">View Details</a>
+                        </div>
+                        <div class="route-map">
+                            <!-- Placeholder for Map -->
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>Interactive map will be displayed here</p>
+                            </div>
+
+                            <!-- Route Details -->
+                            <div class="route-details">
+                                <div class="route-info">
+                                    <h4>Afternoon Pickup</h4>
+                                    <div class="route-time">
+                                        <i class="far fa-clock"></i>
+                                        <span>Start: 2:30 PM</span>
+                                    </div>
+                                    <div class="route-stops">
+                                        <i class="fas fa-map-pin"></i>
+                                        <span>12 stops • 28 students</span>
+                                    </div>
+                                </div>
+                                <div class="route-actions">
+                                    <button class="start-trip-btn">
+                                        <i class="fas fa-play-circle"></i>
+                                        Start Trip
+                                    </button>
+                                    <button class="navigate-btn">
+                                        <i class="fas fa-directions"></i>
+                                        Navigate
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Student Check-in Section -->
+                    <div class="section-container students-section">
+                        <div class="section-header">
+                            <h2>Student Check-in</h2>
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Integration Management\student_attendance.html"
+                                class="view-all">View All</a>
+                        </div>
+                        <div class="students-list">
+                            <div class="student-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Emma Johnson</h4>
+                                    <p>Grade 5 • Stop #3</p>
+                                </div>
+                                <div class="verification-buttons">
+                                    <button class="qr-scan-btn">
+                                        <i class="fas fa-qrcode"></i>
+                                        Scan QR
+                                    </button>
+                                    <button class="pin-entry-btn">
+                                        <i class="fas fa-keyboard"></i>
+                                        PIN
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="student-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Jacob Smith</h4>
+                                    <p>Grade 3 • Stop #4</p>
+                                </div>
+                                <div class="verification-buttons">
+                                    <button class="qr-scan-btn">
+                                        <i class="fas fa-qrcode"></i>
+                                        Scan QR
+                                    </button>
+                                    <button class="pin-entry-btn">
+                                        <i class="fas fa-keyboard"></i>
+                                        PIN
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="student-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>Sophia Rodriguez</h4>
+                                    <p>Grade 6 • Stop #1</p>
+                                </div>
+                                <div class="verification-buttons">
+                                    <button class="qr-scan-btn">
+                                        <i class="fas fa-qrcode"></i>
+                                        Scan QR
+                                    </button>
+                                    <button class="pin-entry-btn">
+                                        <i class="fas fa-keyboard"></i>
+                                        PIN
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="student-item">
+                                <div class="student-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="student-info">
+                                    <h4>William Davis</h4>
+                                    <p>Grade 4 • Stop #5</p>
+                                </div>
+                                <div class="verification-buttons">
+                                    <button class="qr-scan-btn">
+                                        <i class="fas fa-qrcode"></i>
+                                        Scan QR
+                                    </button>
+                                    <button class="pin-entry-btn">
+                                        <i class="fas fa-keyboard"></i>
+                                        PIN
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Messages Section -->
+                    <div class="section-container messages-section">
+                        <div class="section-header">
+                            <h2>Recent Messages</h2>
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Student Attendance\communication_center.html"
+                                class="view-all">View All</a>
+                        </div>
+                        <div class="messages-list">
+                            <div class="message-item unread">
+                                <div class="message-sender">
+                                    <i class="fas fa-user-circle"></i>
+                                    <div class="sender-info">
+                                        <h4>Sarah Miller (Parent)</h4>
+                                        <span class="message-time">10:15 AM</span>
+                                    </div>
+                                </div>
+                                <p class="message-preview">Emma will be absent tomorrow due to a doctor's appointment...
+                                </p>
+                                <button class="reply-btn">Reply</button>
+                            </div>
+
+                            <div class="message-item unread">
+                                <div class="message-sender">
+                                    <i class="fas fa-user-tie"></i>
+                                    <div class="sender-info">
+                                        <h4>Mr. Thompson (School Admin)</h4>
+                                        <span class="message-time">Yesterday</span>
+                                    </div>
+                                </div>
+                                <p class="message-preview">Please remember there's an early dismissal on Friday...</p>
+                                <button class="reply-btn">Reply</button>
+                            </div>
+
+                            <div class="message-item">
+                                <div class="message-sender">
+                                    <i class="fas fa-user-circle"></i>
+                                    <div class="sender-info">
+                                        <h4>David Wilson (Parent)</h4>
+                                        <span class="message-time">Yesterday</span>
+                                    </div>
+                                </div>
+                                <p class="message-preview">Thank you for making sure Jacob had his lunch box...</p>
+                                <button class="reply-btn">Reply</button>
+                            </div>
+
+                            <div class="message-item">
+                                <div class="message-sender">
+                                    <i class="fas fa-headset"></i>
+                                    <div class="sender-info">
+                                        <h4>Safiri Support</h4>
+                                        <span class="message-time">Mar 10</span>
+                                    </div>
+                                </div>
+                                <p class="message-preview">Your maintenance request #5487 has been processed...</p>
+                                <button class="reply-btn">Reply</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vehicle Status Section -->
+                    <div class="section-container vehicle-section">
+                        <div class="section-header">
+                            <h2>Vehicle Status</h2>
+                            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Vehicle Management\vehicle_management.html"
+                                class="view-all">Full Report</a>
+                        </div>
+                        <div class="vehicle-status">
+                            <div class="vehicle-info">
+                                <h3>Toyota Hiace 2022</h3>
+                                <p class="license-plate">KDA 235X</p>
+                            </div>
+
+                            <div class="status-indicators">
+                                <div class="status-item">
+                                    <div class="status-icon">
+                                        <i class="fas fa-gas-pump"></i>
+                                    </div>
+                                    <div class="status-details">
+                                        <h4>Fuel Level</h4>
+                                        <div class="progress-bar">
+                                            <div class="progress" style="width: 72%;"></div>
+                                        </div>
+                                        <span>72%</span>
+                                    </div>
+                                </div>
+
+                                <div class="status-item">
+                                    <div class="status-icon">
+                                        <i class="fas fa-oil-can"></i>
+                                    </div>
+                                    <div class="status-details">
+                                        <h4>Oil Life</h4>
+                                        <div class="progress-bar">
+                                            <div class="progress warning" style="width: 35%;"></div>
+                                        </div>
+                                        <span>35% - Service soon</span>
+                                    </div>
+                                </div>
+
+                                <div class="status-item">
+                                    <div class="status-icon">
+                                        <i class="fas fa-tachometer-alt"></i>
+                                    </div>
+                                    <div class="status-details">
+                                        <h4>Odometer</h4>
+                                        <span class="odometer-reading">42,587 km</span>
+                                    </div>
+                                </div>
+
+                                <div class="status-item">
+                                    <div class="status-icon">
+                                        <i class="fas fa-tools"></i>
+                                    </div>
+                                    <div class="status-details">
+                                        <h4>Next Service</h4>
+                                        <span class="next-service">Due in 3 days</span>
+                                        <button class="schedule-btn">Schedule</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="vehicle-actions">
+                                <button class="report-issue-btn">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    Report Issue
+                                </button>
+                                <button class="log-refuel-btn">
+                                    <i class="fas fa-gas-pump"></i>
+                                    Log Refueling
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOS Button -->
+                <div class="sos-container">
+                    <button class="sos-button">
+                        <i class="fas fa-exclamation-circle"></i>
+                        SOS Emergency
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                    alt="Safiri by Citrus Logo" class="footer-logo-img">
+                <p>Smart. Safe. Seamless.</p>
+            </div>
+
+            <div class="footer-social">
+                <p>Connect with us:</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Citrus Labs. All Rights Reserved.</p>
+            <a href="https://citruslabs.co.ke/" target="_blank" class="corporate-link">Visit Citrus Labs Website</a>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="driver_dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Vehicle Management]
+    
+    C --> D[Vehicle Information]
+    D --> D1[View Assigned Vehicle]
+    D1 --> D1a[Vehicle Details]
+    D1 --> D1b[Registration Information]
+    D1 --> D1c[School Ownership]
+    
+    C --> E[Vehicle Condition Reports]
+    E --> E1[Daily Vehicle Checklist]
+    E1 --> E1a[Pre-Trip Inspection]
+    E1a --> E1a1[Exterior Check]
+    E1a --> E1a2[Interior Check]
+    E1a --> E1a3[Safety Equipment Check]
+    
+    E1 --> E1b[Post-Trip Inspection]
+    E1b --> E1b1[Report Issues]
+    E1b --> E1b2[Cleanliness Status]
+    
+    E --> E2[Report Vehicle Issues]
+    E2 --> E2a[Mechanical Problems]
+    E2 --> E2b[Safety Concerns]
+    E2 --> E2c[Cleanliness Issues]
+    
+    C --> F[Refueling Logs]
+    F --> F1[Add Refueling Entry]
+    F1 --> F1a[Enter Fuel Amount]
+    F1 --> F1b[Enter Odometer Reading]
+    F1 --> F1c[Upload Receipt Photo]
+    
+    F --> F2[View Refueling History]
+    F2 --> F2a[Weekly History]
+    F2 --> F2b[Monthly History]
+    
+    C --> G[Maintenance Requests]
+    G --> G1[Submit Maintenance Request]
+    G1 --> G1a[Select Issue Type]
+    G1 --> G1b[Describe Problem]
+    G1 --> G1c[Add Photos]
+    G1 --> G1d[Set Priority Level]
+    
+    G --> G2[Track Maintenance Status]
+    G2 --> G2a[Pending Requests]
+    G2 --> G2b[Approved Requests]
+    G2 --> G2c[Completed Maintenance]
+    
+    C --> H[Maintenance History]
+    H --> H1[View Past Maintenance]
+    H --> H2[Search by Date]
+    
+    subgraph "Key MVP Features"
+        D1
+        E1a
+        E1b1
+        E2
+        F1
+        G1
+        G2a
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,E1a,E1b1,E2,F1,G1,G2a mvpFeature;

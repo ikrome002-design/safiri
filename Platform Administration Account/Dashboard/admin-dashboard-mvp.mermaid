@@ -1,0 +1,76 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    
+    B --> C[Platform Administration]
+    C --> C1[School Onboarding]
+    C1 --> C1a[Review Applications]
+    C1 --> C1b[Verify Documentation]
+    C1 --> C1c[Approve/Reject Schools]
+    C --> C2[User Management]
+    C2 --> C2a[Manage School Accounts]
+    C2 --> C2b[Suspend/Deactivate Users]
+    
+    B --> D[Revenue Management]
+    D --> D1[Earnings Dashboard]
+    D1 --> D1a[View Total Revenue]
+    D1 --> D1b[Revenue Breakdown by School]
+    D --> D2[Fee Administration]
+    D2 --> D2a[Manage 10% Platform Fee]
+    D2 --> D2b[Monitor Fee Collection]
+    D --> D3[Invoicing System]
+    D3 --> D3a[Generate School Invoices]
+    D3 --> D3b[Track Outstanding Balances]
+    D --> D4[Payment Processing]
+    D4 --> D4a[M-Pesa Integration]
+    D4 --> D4b[Bank Transfer Verification]
+    
+    B --> E[Analytics & Monitoring]
+    E --> E1[User Statistics]
+    E1 --> E1a[Active Users Tracking]
+    E1 --> E1b[Trip Completion Rates]
+    E --> E2[Transaction Monitoring]
+    E2 --> E2a[Payment Verification]
+    E2 --> E2b[Failed Transaction Alerts]
+    
+    B --> F[Communication Management]
+    F --> F1[Announcements]
+    F1 --> F1a[System Updates]
+    F1 --> F1b[Policy Changes]
+    F --> F3[SMS Management]
+    F3 --> F3a[Track SMS Expenses]
+    F3 --> F3b[Invoice SMS Costs]
+    
+    B --> G[Customer Support]
+    G --> G1[Ticketing System]
+    G1 --> G1a[Manage Support Tickets]
+    G1 --> G1b[Track Resolution]
+    G --> G3[Dispute Handling]
+    G3 --> G3a[Handle Billing Disputes]
+    G3 --> G3b[Resolve Service Complaints]
+    
+    B --> H[Security & Compliance]
+    H --> H1[Data Protection]
+    H1 --> H1a[Manage User Data]
+    H1 --> H1b[Access Control]
+    H --> H2[Basic Audit System]
+    H2 --> H2a[Activity Logs]
+    H2 --> H2b[Security Alerts]
+    
+    subgraph "Key MVP Features"
+        C1a
+        C1c
+        C2b
+        D1a
+        D2a
+        D3a
+        D4a
+        E1a
+        E2a
+        F1a
+        G1a
+        H1b
+        H2a
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class C1a,C1c,C2b,D1a,D2a,D3a,D4a,E1a,E2a,F1a,G1a,H1b,H2a mvpFeature;

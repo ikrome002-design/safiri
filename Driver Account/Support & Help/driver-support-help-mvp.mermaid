@@ -1,0 +1,65 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Support & Help]
+    
+    C --> D[Live Chat with Support]
+    D --> D1[Chat with Citrus Support]
+    D1 --> D1a[Start New Chat]
+    D1 --> D1b[View Previous Chats]
+    
+    D --> D2[Chat with School Admin]
+    D2 --> D2a[Transport Coordinator]
+    D2 --> D2b[Technical Support]
+    
+    C --> E[FAQs & Tutorials]
+    E --> E1[Frequently Asked Questions]
+    E1 --> E1a[App Usage FAQs]
+    E1 --> E1b[Trip Management FAQs]
+    E1 --> E1c[Student Verification FAQs]
+    E1 --> E1d[Vehicle Management FAQs]
+    
+    E --> E2[Video Tutorials]
+    E2 --> E2a[App Navigation Guide]
+    E2 --> E2b[Trip Management Tutorial]
+    E2 --> E2c[Student Verification Tutorial]
+    
+    E --> E3[Quick Start Guides]
+    E3 --> E3a[Daily Checklist]
+    E3 --> E3b[Route Management Tips]
+    
+    C --> F[Report Technical Issues]
+    F --> F1[Submit Issue Report]
+    F1 --> F1a[Select Issue Type]
+    F1a --> F1a1[App Functionality]
+    F1a --> F1a2[GPS/Navigation Issues]
+    F1a --> F1a3[Login Problems]
+    F1a --> F1a4[Other Technical Issues]
+    
+    F1 --> F1b[Describe Problem]
+    F1 --> F1c[Add Screenshots]
+    F1 --> F1d[Submit Report]
+    
+    F --> F2[View Issue Status]
+    F2 --> F2a[Pending Issues]
+    F2 --> F2b[Resolved Issues]
+    
+    C --> G[Support Resources]
+    G --> G1[Emergency Contact Information]
+    G --> G2[Office Hours & Contact Details]
+    
+    subgraph "Key MVP Features"
+        D1
+        D1a
+        E1
+        E1a
+        E1b
+        E1c
+        F1
+        F1a1
+        F1b
+        F1d
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class D1,D1a,E1,E1a,E1b,E1c,F1,F1a1,F1b,F1d mvpFeature;

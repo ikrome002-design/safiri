@@ -1,0 +1,2262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management | Safiri by Citrus</title>
+
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon">
+
+    <!-- Google Fonts - Montserrat and Inter -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="student_management.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Dashboard/school_admin_dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Account Administration/account_administration.html">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Account Administration</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Student Management/student_management.html">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Student Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Driver Management/driver_management.html">
+                        <i class="fas fa-id-card"></i>
+                        <span>Driver Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Vehicle & Route Management/vehicle_&_route_management.html">
+                        <i class="fas fa-bus"></i>
+                        <span>Vehicle & Route Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Fee Management/transport_fee_management.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Transport Fee Management</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Financial Reporting/financial_reporting.html">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Financial Reporting</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Transport Tracking/transport_tracking.html">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Transport Tracking</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Communication Center/communication_center.html">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication Center</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Safety & Security/safety_&_security.html">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safety & Security</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Reporting & Analytics/reporting_&_analytics.html">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Reporting & Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Support & Help/support_&_help.html">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Support & Help</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <!-- Top Navigation Bar -->
+            <header class="top-nav">
+                <div class="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <div class="nav-right">
+                    <div class="notification-icon" id="notificationIcon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">4</span>
+                    </div>
+
+                    <div class="user-profile" id="userProfileIcon">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                            alt="User Profile">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Student Management Content -->
+            <div class="student-management-content">
+                <h1>Student Management</h1>
+                <p class="subtitle">Manage students, approve parent requests, and track attendance</p>
+
+                <!-- Tab Navigation -->
+                <div class="tab-navigation">
+                    <button class="tab-btn active" data-tab="add-students">Add Students</button>
+                    <button class="tab-btn" data-tab="student-approval">Student Approval</button>
+                    <button class="tab-btn" data-tab="student-records">Student Records</button>
+                    <button class="tab-btn" data-tab="attendance-tracking">Attendance Tracking</button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Add Students Tab -->
+                    <div class="tab-pane active" id="add-students">
+                        <div class="sub-tab-navigation">
+                            <button class="sub-tab-btn active" data-subtab="manual-entry">Manual Entry</button>
+                            <button class="sub-tab-btn" data-subtab="bulk-import">Bulk Import</button>
+                        </div>
+
+                        <!-- Manual Entry Sub Tab -->
+                        <div class="sub-tab-pane active" id="manual-entry">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Add Student Manually</h2>
+                                </div>
+                                <div class="card-body">
+                                    <form id="addStudentForm">
+                                        <div class="form-section">
+                                            <h3>Student Details</h3>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="firstName">First Name <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="firstName" required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="lastName">Last Name <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="lastName" required>
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="studentId">Student ID <span
+                                                        class="required">*</span></label>
+                                                <input type="text" id="studentId" required>
+                                            </div>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="grade">Grade/Class <span
+                                                            class="required">*</span></label>
+                                                    <select id="grade" required>
+                                                        <option value="">Select Grade</option>
+                                                        <option value="1">Grade 1</option>
+                                                        <option value="2">Grade 2</option>
+                                                        <option value="3">Grade 3</option>
+                                                        <option value="4">Grade 4</option>
+                                                        <option value="5">Grade 5</option>
+                                                        <option value="6">Grade 6</option>
+                                                        <option value="7">Grade 7</option>
+                                                        <option value="8">Grade 8</option>
+                                                    </select>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="dateOfBirth">Date of Birth</label>
+                                                    <input type="date" id="dateOfBirth">
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="pickupAddress">Pickup/Drop-off Address <span
+                                                        class="required">*</span></label>
+                                                <input type="text" id="pickupAddress" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="transportRoute">Transport Route <span
+                                                        class="required">*</span></label>
+                                                <select id="transportRoute" required>
+                                                    <option value="">Select Route</option>
+                                                    <option value="north">North Campus Route</option>
+                                                    <option value="south">South Campus Route</option>
+                                                    <option value="east">East Campus Route</option>
+                                                    <option value="west">West Campus Route</option>
+                                                </select>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="specialNeeds">Special Needs/Notes</label>
+                                                <textarea id="specialNeeds" rows="3"></textarea>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-section">
+                                            <h3>Parent/Guardian Details</h3>
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="parentFirstName">First Name <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="parentFirstName" required>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="parentLastName">Last Name <span
+                                                            class="required">*</span></label>
+                                                    <input type="text" id="parentLastName" required>
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="parentEmail">Email Address <span
+                                                        class="required">*</span></label>
+                                                <input type="email" id="parentEmail" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="parentPhone">Phone Number <span
+                                                        class="required">*</span></label>
+                                                <input type="tel" id="parentPhone" required>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="relationship">Relationship to Student <span
+                                                        class="required">*</span></label>
+                                                <select id="relationship" required>
+                                                    <option value="">Select Relationship</option>
+                                                    <option value="parent">Parent</option>
+                                                    <option value="guardian">Guardian</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                            </div>
+                                            <div class="form-group checkbox-group">
+                                                <input type="checkbox" id="sendCredentials" checked>
+                                                <label for="sendCredentials">Send temporary login credentials to
+                                                    parent</label>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-actions">
+                                            <button type="button" class="cancel-btn">Cancel</button>
+                                            <button type="submit" class="save-btn">Add Student</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bulk Import Sub Tab -->
+                        <div class="sub-tab-pane" id="bulk-import">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h2>Bulk Import Students</h2>
+                                </div>
+                                <div class="card-body">
+                                    <div class="bulk-import-steps">
+                                        <div class="step active" data-step="1">
+                                            <div class="step-number">1</div>
+                                            <div class="step-content">
+                                                <h3>Upload File</h3>
+                                                <p>Upload Excel or CSV file with student and parent information</p>
+                                            </div>
+                                        </div>
+                                        <div class="step" data-step="2">
+                                            <div class="step-number">2</div>
+                                            <div class="step-content">
+                                                <h3>Review Data</h3>
+                                                <p>Review and validate imported data</p>
+                                            </div>
+                                        </div>
+                                        <div class="step" data-step="3">
+                                            <div class="step-number">3</div>
+                                            <div class="step-content">
+                                                <h3>Confirm Import</h3>
+                                                <p>Confirm and finalize the import</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="step-content-container">
+                                        <!-- Step 1: Upload File -->
+                                        <div class="step-content-pane active" id="step-1-content">
+                                            <div class="upload-container">
+                                                <div class="upload-area" id="uploadArea">
+                                                    <i class="fas fa-cloud-upload-alt"></i>
+                                                    <h4>Drag & Drop File Here</h4>
+                                                    <p>or</p>
+                                                    <button class="browse-btn">Browse Files</button>
+                                                    <input type="file" id="fileUpload" class="file-input"
+                                                        accept=".csv, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, application/vnd.ms-excel">
+                                                    <p class="file-info">Supported formats: .xlsx, .xls, .csv</p>
+                                                </div>
+                                            </div>
+                                            <div class="uploaded-file" style="display: none;">
+                                                <div class="file-details">
+                                                    <i class="fas fa-file-excel"></i>
+                                                    <div class="file-info">
+                                                        <p class="file-name">students_data.xlsx</p>
+                                                        <p class="file-size">245 KB</p>
+                                                    </div>
+                                                </div>
+                                                <button class="remove-file-btn">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                            </div>
+                                            <div class="template-download">
+                                                <p>Need a template? <a href="#">Download our template</a></p>
+                                            </div>
+                                            <div class="step-actions">
+                                                <button class="next-btn" id="step1Next" disabled>Next</button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Step 2: Review Data -->
+                                        <div class="step-content-pane" id="step-2-content">
+                                            <div class="import-preview">
+                                                <div class="import-summary">
+                                                    <div class="summary-item">
+                                                        <span class="summary-label">Total Records</span>
+                                                        <span class="summary-value">50</span>
+                                                    </div>
+                                                    <div class="summary-item">
+                                                        <span class="summary-label">Valid Records</span>
+                                                        <span class="summary-value success">47</span>
+                                                    </div>
+                                                    <div class="summary-item">
+                                                        <span class="summary-label">Records with Errors</span>
+                                                        <span class="summary-value error">3</span>
+                                                    </div>
+                                                </div>
+                                                <div class="table-container">
+                                                    <table class="data-table">
+                                                        <thead>
+                                                            <tr>
+                                                                <th>Row</th>
+                                                                <th>Student Name</th>
+                                                                <th>Student ID</th>
+                                                                <th>Grade</th>
+                                                                <th>Parent Name</th>
+                                                                <th>Parent Email</th>
+                                                                <th>Status</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>1</td>
+                                                                <td>John Mwangi</td>
+                                                                <td>STU2025001</td>
+                                                                <td>Grade 3</td>
+                                                                <td>David Mwangi</td>
+                                                                <td>david.m@example.com</td>
+                                                                <td><span class="status-badge success">Valid</span></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>2</td>
+                                                                <td>Mary Wanjiku</td>
+                                                                <td>STU2025002</td>
+                                                                <td>Grade 5</td>
+                                                                <td>Sarah Wanjiku</td>
+                                                                <td>sarah.w@example.com</td>
+                                                                <td><span class="status-badge success">Valid</span></td>
+                                                            </tr>
+                                                            <tr class="row-error">
+                                                                <td>3</td>
+                                                                <td>Peter Omondi</td>
+                                                                <td>STU2025003</td>
+                                                                <td>Grade 2</td>
+                                                                <td>James Omondi</td>
+                                                                <td>invalid-email</td>
+                                                                <td><span class="status-badge error">Invalid
+                                                                        Email</span></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>4</td>
+                                                                <td>Susan Kamau</td>
+                                                                <td>STU2025004</td>
+                                                                <td>Grade 4</td>
+                                                                <td>Robert Kamau</td>
+                                                                <td>robert.k@example.com</td>
+                                                                <td><span class="status-badge success">Valid</span></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>5</td>
+                                                                <td>Daniel Njoroge</td>
+                                                                <td>STU2025005</td>
+                                                                <td>Grade 1</td>
+                                                                <td>Nancy Njoroge</td>
+                                                                <td>nancy.n@example.com</td>
+                                                                <td><span class="status-badge success">Valid</span></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                                <div class="error-handling">
+                                                    <div class="form-group checkbox-group">
+                                                        <input type="checkbox" id="skipErrors" checked>
+                                                        <label for="skipErrors">Skip records with errors and import only
+                                                            valid ones</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="step-actions">
+                                                <button class="back-btn" id="step2Back">Back</button>
+                                                <button class="next-btn" id="step2Next">Next</button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Step 3: Confirm Import -->
+                                        <div class="step-content-pane" id="step-3-content">
+                                            <div class="confirm-import">
+                                                <div class="confirmation-message">
+                                                    <i class="fas fa-info-circle"></i>
+                                                    <div class="message-content">
+                                                        <h3>Ready to Import</h3>
+                                                        <p>You are about to import <strong>47</strong> valid student
+                                                            records. This action will:</p>
+                                                        <ul>
+                                                            <li>Create new student profiles in the system</li>
+                                                            <li>Create associated parent accounts</li>
+                                                            <li>Send temporary login credentials to all parents</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="send-credentials-option">
+                                                    <div class="form-group checkbox-group">
+                                                        <input type="checkbox" id="sendBulkCredentials" checked>
+                                                        <label for="sendBulkCredentials">Send temporary login
+                                                            credentials to all parents</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="step-actions">
+                                                <button class="back-btn" id="step3Back">Back</button>
+                                                <button class="confirm-btn" id="confirmImport">Confirm Import</button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Import Success -->
+                                        <div class="step-content-pane" id="import-success">
+                                            <div class="import-success-message">
+                                                <div class="success-icon">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </div>
+                                                <h3>Import Successful!</h3>
+                                                <p>47 student records have been successfully imported.</p>
+                                                <p>47 parent accounts have been created and temporary login credentials
+                                                    have been sent to their email addresses.</p>
+                                                <div class="success-actions">
+                                                    <button class="view-students-btn">View Imported Students</button>
+                                                    <button class="new-import-btn">Start New Import</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Student Approval Tab -->
+                    <div class="tab-pane" id="student-approval">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Parent Link Requests</h2>
+                                <div class="header-actions">
+                                    <div class="filter-dropdown">
+                                        <button class="filter-btn">
+                                            <i class="fas fa-filter"></i> Filter
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                        <div class="filter-dropdown-content">
+                                            <div class="filter-option">
+                                                <input type="checkbox" id="filterPending" checked>
+                                                <label for="filterPending">Pending</label>
+                                            </div>
+                                            <div class="filter-option">
+                                                <input type="checkbox" id="filterApproved" checked>
+                                                <label for="filterApproved">Approved</label>
+                                            </div>
+                                            <div class="filter-option">
+                                                <input type="checkbox" id="filterRejected">
+                                                <label for="filterRejected">Rejected</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="search-box">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" placeholder="Search by name or ID...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="approval-list">
+                                    <div class="approval-item">
+                                        <div class="approval-header">
+                                            <div class="user-info">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                    alt="Parent">
+                                                <div class="user-details">
+                                                    <h4>Michael Otieno</h4>
+                                                    <p>michael.o@example.com | +254 712 345 678</p>
+                                                </div>
+                                            </div>
+                                            <div class="approval-status pending">
+                                                <span>Pending</span>
+                                            </div>
+                                        </div>
+                                        <div class="approval-body">
+                                            <div class="request-details">
+                                                <p><strong>Requested on:</strong> March 18, 2025, 3:45 PM</p>
+                                                <p><strong>Student:</strong> Grace Otieno</p>
+                                                <p><strong>Student ID:</strong> STU2025010</p>
+                                                <p><strong>Grade:</strong> Grade 2</p>
+                                                <p><strong>Relationship:</strong> Parent</p>
+                                            </div>
+                                            <div class="approval-actions">
+                                                <button class="approve-btn">
+                                                    <i class="fas fa-check"></i> Approve
+                                                </button>
+                                                <button class="reject-btn">
+                                                    <i class="fas fa-times"></i> Reject
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="approval-item">
+                                        <div class="approval-header">
+                                            <div class="user-info">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                    alt="Parent">
+                                                <div class="user-details">
+                                                    <h4>Jane Wangari</h4>
+                                                    <p>jane.w@example.com | +254 723 456 789</p>
+                                                </div>
+                                            </div>
+                                            <div class="approval-status pending">
+                                                <span>Pending</span>
+                                            </div>
+                                        </div>
+                                        <div class="approval-body">
+                                            <div class="request-details">
+                                                <p><strong>Requested on:</strong> March 18, 2025, 1:20 PM</p>
+                                                <p><strong>Student:</strong> Alex Wangari</p>
+                                                <p><strong>Student ID:</strong> STU2025015</p>
+                                                <p><strong>Grade:</strong> Grade 4</p>
+                                                <p><strong>Relationship:</strong> Parent</p>
+                                            </div>
+                                            <div class="approval-actions">
+                                                <button class="approve-btn">
+                                                    <i class="fas fa-check"></i> Approve
+                                                </button>
+                                                <button class="reject-btn">
+                                                    <i class="fas fa-times"></i> Reject
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="approval-item">
+                                        <div class="approval-header">
+                                            <div class="user-info">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                    alt="Parent">
+                                                <div class="user-details">
+                                                    <h4>James Kimani</h4>
+                                                    <p>james.k@example.com | +254 734 567 890</p>
+                                                </div>
+                                            </div>
+                                            <div class="approval-status approved">
+                                                <span>Approved</span>
+                                            </div>
+                                        </div>
+                                        <div class="approval-body">
+                                            <div class="request-details">
+                                                <p><strong>Requested on:</strong> March 17, 2025, 10:30 AM</p>
+                                                <p><strong>Student:</strong> Kevin Kimani</p>
+                                                <p><strong>Student ID:</strong> STU2025008</p>
+                                                <p><strong>Grade:</strong> Grade 3</p>
+                                                <p><strong>Relationship:</strong> Parent</p>
+                                            </div>
+                                            <div class="approval-info">
+                                                <p><strong>Approved on:</strong> March 17, 2025, 11:45 AM</p>
+                                                <p><strong>Approved by:</strong> Sarah Kimani (Admin)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="approval-item">
+                                        <div class="approval-header">
+                                            <div class="user-info">
+                                                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-40.png"
+                                                    alt="Parent">
+                                                <div class="user-details">
+                                                    <h4>Elizabeth Achieng</h4>
+                                                    <p>elizabeth.a@example.com | +254 745 678 901</p>
+                                                </div>
+                                            </div>
+                                            <div class="approval-status rejected">
+                                                <span>Rejected</span>
+                                            </div>
+                                        </div>
+                                        <div class="approval-body">
+                                            <div class="request-details">
+                                                <p><strong>Requested on:</strong> March 16, 2025, 2:15 PM</p>
+                                                <p><strong>Student:</strong> Emily Achieng</p>
+                                                <p><strong>Student ID:</strong> STU2025022</p>
+                                                <p><strong>Grade:</strong> Grade 5</p>
+                                                <p><strong>Relationship:</strong> Guardian</p>
+                                            </div>
+                                            <div class="rejection-details">
+                                                <p><strong>Rejected on:</strong> March 16, 2025, 4:30 PM</p>
+                                                <p><strong>Rejected by:</strong> Sarah Kimani (Admin)</p>
+                                                <p><strong>Reason:</strong> Student name doesn't match our records.
+                                                    Parent should contact school office for verification.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pagination">
+                                    <button class="pagination-btn prev" disabled>
+                                        <i class="fas fa-chevron-left"></i> Previous
+                                    </button>
+                                    <div class="pagination-info">Page 1 of 2</div>
+                                    <button class="pagination-btn next">
+                                        Next <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Student Records Tab -->
+                    <div class="tab-pane" id="student-records">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Student Records</h2>
+                                <div class="header-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                    <div class="filter-dropdown">
+                                        <button class="filter-btn">
+                                            <i class="fas fa-filter"></i> Filter
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                        <div class="filter-dropdown-content">
+                                            <div class="filter-group">
+                                                <label>Grade:</label>
+                                                <select id="gradeFilter">
+                                                    <option value="all">All Grades</option>
+                                                    <option value="1">Grade 1</option>
+                                                    <option value="2">Grade 2</option>
+                                                    <option value="3">Grade 3</option>
+                                                    <option value="4">Grade 4</option>
+                                                    <option value="5">Grade 5</option>
+                                                    <option value="6">Grade 6</option>
+                                                    <option value="7">Grade 7</option>
+                                                    <option value="8">Grade 8</option>
+                                                </select>
+                                            </div>
+                                            <div class="filter-group">
+                                                <label>Route:</label>
+                                                <select id="routeFilter">
+                                                    <option value="all">All Routes</option>
+                                                    <option value="north">North Campus Route</option>
+                                                    <option value="south">South Campus Route</option>
+                                                    <option value="east">East Campus Route</option>
+                                                    <option value="west">West Campus Route</option>
+                                                </select>
+                                            </div>
+                                            <div class="filter-group">
+                                                <label>Status:</label>
+                                                <select id="statusFilter">
+                                                    <option value="all">All</option>
+                                                    <option value="active">Active</option>
+                                                    <option value="inactive">Inactive</option>
+                                                </select>
+                                            </div>
+                                            <button class="apply-filter-btn">Apply Filters</button>
+                                        </div>
+                                    </div>
+                                    <div class="search-box">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" placeholder="Search by name or ID...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="table-container">
+                                    <table class="data-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Student ID</th>
+                                                <th>Name</th>
+                                                <th>Grade</th>
+                                                <th>Transport Route</th>
+                                                <th>Parent/Guardian</th>
+                                                <th>Status</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>STU2025001</td>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="Student">
+                                                        <span>John Mwangi</span>
+                                                    </div>
+                                                </td>
+                                                <td>Grade 3</td>
+                                                <td>North Campus Route</td>
+                                                <td>David Mwangi</td>
+                                                <td><span class="status-badge active">Active</span></td>
+                                                <td>
+                                                    <div class="table-actions">
+                                                        <button class="action-btn view-btn"
+                                                            data-student-id="STU2025001">
+                                                            <i class="fas fa-eye"></i>
+                                                        </button>
+                                                        <button class="action-btn edit-btn"
+                                                            data-student-id="STU2025001">
+                                                            <i class="fas fa-edit"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>STU2025002</td>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="Student">
+                                                        <span>Mary Wanjiku</span>
+                                                    </div>
+                                                </td>
+                                                <td>Grade 5</td>
+                                                <td>East Campus Route</td>
+                                                <td>Sarah Wanjiku</td>
+                                                <td><span class="status-badge active">Active</span></td>
+                                                <td>
+                                                    <div class="table-actions">
+                                                        <button class="action-btn view-btn"
+                                                            data-student-id="STU2025002">
+                                                            <i class="fas fa-eye"></i>
+                                                        </button>
+                                                        <button class="action-btn edit-btn"
+                                                            data-student-id="STU2025002">
+                                                            <i class="fas fa-edit"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>STU2025003</td>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="Student">
+                                                        <span>Peter Omondi</span>
+                                                    </div>
+                                                </td>
+                                                <td>Grade 2</td>
+                                                <td>West Campus Route</td>
+                                                <td>James Omondi</td>
+                                                <td><span class="status-badge active">Active</span></td>
+                                                <td>
+                                                    <div class="table-actions">
+                                                        <button class="action-btn view-btn"
+                                                            data-student-id="STU2025003">
+                                                            <i class="fas fa-eye"></i>
+                                                        </button>
+                                                        <button class="action-btn edit-btn"
+                                                            data-student-id="STU2025003">
+                                                            <i class="fas fa-edit"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>STU2025004</td>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="Student">
+                                                        <span>Susan Kamau</span>
+                                                    </div>
+                                                </td>
+                                                <td>Grade 4</td>
+                                                <td>South Campus Route</td>
+                                                <td>Robert Kamau</td>
+                                                <td><span class="status-badge inactive">Inactive</span></td>
+                                                <td>
+                                                    <div class="table-actions">
+                                                        <button class="action-btn view-btn"
+                                                            data-student-id="STU2025004">
+                                                            <i class="fas fa-eye"></i>
+                                                        </button>
+                                                        <button class="action-btn edit-btn"
+                                                            data-student-id="STU2025004">
+                                                            <i class="fas fa-edit"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>STU2025005</td>
+                                                <td>
+                                                    <div class="user-info">
+                                                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                            alt="Student">
+                                                        <span>Daniel Njoroge</span>
+                                                    </div>
+                                                </td>
+                                                <td>Grade 1</td>
+                                                <td>North Campus Route</td>
+                                                <td>Nancy Njoroge</td>
+                                                <td><span class="status-badge active">Active</span></td>
+                                                <td>
+                                                    <div class="table-actions">
+                                                        <button class="action-btn view-btn"
+                                                            data-student-id="STU2025005">
+                                                            <i class="fas fa-eye"></i>
+                                                        </button>
+                                                        <button class="action-btn edit-btn"
+                                                            data-student-id="STU2025005">
+                                                            <i class="fas fa-edit"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="pagination">
+                                    <button class="pagination-btn prev" disabled>
+                                        <i class="fas fa-chevron-left"></i> Previous
+                                    </button>
+                                    <div class="pagination-info">Page 1 of 10</div>
+                                    <button class="pagination-btn next">
+                                        Next <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Attendance Tracking Tab -->
+                    <div class="tab-pane" id="attendance-tracking">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2>Attendance Tracking</h2>
+                                <div class="header-actions">
+                                    <div class="date-selector">
+                                        <button class="date-nav prev">
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <div class="date-display">
+                                            <span id="currentDate">March 19, 2025</span>
+                                            <button class="calendar-btn" id="calendarToggle">
+                                                <i class="fas fa-calendar-alt"></i>
+                                            </button>
+                                            <div class="calendar-dropdown" id="calendarDropdown" style="display: none;">
+                                                <!-- Calendar will be inserted here by JavaScript -->
+                                            </div>
+                                        </div>
+                                        <button class="date-nav next">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="route-selector">
+                                        <select id="attendanceRouteFilter">
+                                            <option value="all">All Routes</option>
+                                            <option value="north">North Campus Route</option>
+                                            <option value="south">South Campus Route</option>
+                                            <option value="east">East Campus Route</option>
+                                            <option value="west">West Campus Route</option>
+                                        </select>
+                                    </div>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="attendance-summary">
+                                    <div class="summary-card">
+                                        <div class="summary-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="summary-details">
+                                            <h3>Total Students</h3>
+                                            <p class="summary-number">125</p>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon present">
+                                            <i class="fas fa-check-circle"></i>
+                                        </div>
+                                        <div class="summary-details">
+                                            <h3>Present</h3>
+                                            <p class="summary-number">118</p>
+                                            <p class="summary-percentage">94.4%</p>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon absent">
+                                            <i class="fas fa-times-circle"></i>
+                                        </div>
+                                        <div class="summary-details">
+                                            <h3>Absent</h3>
+                                            <p class="summary-number">7</p>
+                                            <p class="summary-percentage">5.6%</p>
+                                        </div>
+                                    </div>
+                                    <div class="summary-card">
+                                        <div class="summary-icon notified">
+                                            <i class="fas fa-bell"></i>
+                                        </div>
+                                        <div class="summary-details">
+                                            <h3>Pre-notified</h3>
+                                            <p class="summary-number">5</p>
+                                            <p class="summary-percentage">4.0%</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tabs-in-card">
+                                    <div class="tabs-header">
+                                        <button class="tab-in-card active" data-tab="present-students">Present Students
+                                            (118)</button>
+                                        <button class="tab-in-card" data-tab="absent-students">Absent Students
+                                            (7)</button>
+                                        <button class="tab-in-card" data-tab="notified-absences">Pre-notified Absences
+                                            (5)</button>
+                                    </div>
+                                    <div class="tabs-content">
+                                        <!-- Present Students Tab -->
+                                        <div class="tab-in-card-content active" id="present-students-content">
+                                            <div class="search-filter-bar">
+                                                <div class="search-box">
+                                                    <i class="fas fa-search"></i>
+                                                    <input type="text" placeholder="Search by name or ID...">
+                                                </div>
+                                                <div class="route-filter">
+                                                    <select id="presentRouteFilter">
+                                                        <option value="all">All Routes</option>
+                                                        <option value="north">North Campus Route</option>
+                                                        <option value="south">South Campus Route</option>
+                                                        <option value="east">East Campus Route</option>
+                                                        <option value="west">West Campus Route</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="table-container">
+                                                <table class="data-table">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Student ID</th>
+                                                            <th>Name</th>
+                                                            <th>Grade</th>
+                                                            <th>Route</th>
+                                                            <th>Pick-up Status</th>
+                                                            <th>Drop-off Status</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td>STU2025001</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>John Mwangi</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 3</td>
+                                                            <td>North Campus Route</td>
+                                                            <td><span class="attendance-status success">Picked Up (7:30
+                                                                    AM)</span></td>
+                                                            <td><span class="attendance-status success">Dropped Off
+                                                                    (4:15 PM)</span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025002</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Mary Wanjiku</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 5</td>
+                                                            <td>East Campus Route</td>
+                                                            <td><span class="attendance-status success">Picked Up (7:45
+                                                                    AM)</span></td>
+                                                            <td><span class="attendance-status pending">En Route</span>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025003</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Peter Omondi</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 2</td>
+                                                            <td>West Campus Route</td>
+                                                            <td><span class="attendance-status success">Picked Up (7:25
+                                                                    AM)</span></td>
+                                                            <td><span class="attendance-status success">Dropped Off
+                                                                    (4:10 PM)</span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025005</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Daniel Njoroge</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 1</td>
+                                                            <td>North Campus Route</td>
+                                                            <td><span class="attendance-status success">Picked Up (7:35
+                                                                    AM)</span></td>
+                                                            <td><span class="attendance-status success">Dropped Off
+                                                                    (4:05 PM)</span></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025008</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Kevin Kimani</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 3</td>
+                                                            <td>South Campus Route</td>
+                                                            <td><span class="attendance-status success">Picked Up (7:40
+                                                                    AM)</span></td>
+                                                            <td><span class="attendance-status pending">En Route</span>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                        <!-- Absent Students Tab -->
+                                        <div class="tab-in-card-content" id="absent-students-content">
+                                            <div class="table-container">
+                                                <table class="data-table">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Student ID</th>
+                                                            <th>Name</th>
+                                                            <th>Grade</th>
+                                                            <th>Route</th>
+                                                            <th>Status</th>
+                                                            <th>Actions</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td>STU2025004</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Susan Kamau</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 4</td>
+                                                            <td>South Campus Route</td>
+                                                            <td><span class="attendance-status absent">Absent
+                                                                    (Unannounced)</span></td>
+                                                            <td>
+                                                                <button class="contact-parent-btn">
+                                                                    <i class="fas fa-phone"></i> Contact Parent
+                                                                </button>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025012</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Brian Mutua</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 6</td>
+                                                            <td>East Campus Route</td>
+                                                            <td><span class="attendance-status absent">Absent
+                                                                    (Unannounced)</span></td>
+                                                            <td>
+                                                                <button class="contact-parent-btn">
+                                                                    <i class="fas fa-phone"></i> Contact Parent
+                                                                </button>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                        <!-- Pre-notified Absences Tab -->
+                                        <div class="tab-in-card-content" id="notified-absences-content">
+                                            <div class="table-container">
+                                                <table class="data-table">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Student ID</th>
+                                                            <th>Name</th>
+                                                            <th>Grade</th>
+                                                            <th>Route</th>
+                                                            <th>Status</th>
+                                                            <th>Reason</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td>STU2025007</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Emma Ndungu</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 2</td>
+                                                            <td>North Campus Route</td>
+                                                            <td><span class="attendance-status notified">Pre-notified
+                                                                    Absence</span></td>
+                                                            <td>Medical appointment</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025016</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Samuel Kariuki</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 5</td>
+                                                            <td>West Campus Route</td>
+                                                            <td><span class="attendance-status notified">Pre-notified
+                                                                    Absence</span></td>
+                                                            <td>Family event</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025020</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Olivia Chebet</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 3</td>
+                                                            <td>East Campus Route</td>
+                                                            <td><span class="attendance-status notified">Pre-notified
+                                                                    Absence</span></td>
+                                                            <td>Sick leave</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025023</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Thomas Ochieng</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 7</td>
+                                                            <td>South Campus Route</td>
+                                                            <td><span class="attendance-status notified">Pre-notified
+                                                                    Absence</span></td>
+                                                            <td>Sports competition</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>STU2025031</td>
+                                                            <td>
+                                                                <div class="user-info">
+                                                                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-30.png"
+                                                                        alt="Student">
+                                                                    <span>Hannah Nyambura</span>
+                                                                </div>
+                                                            </td>
+                                                            <td>Grade 4</td>
+                                                            <td>West Campus Route</td>
+                                                            <td><span class="attendance-status notified">Pre-notified
+                                                                    Absence</span></td>
+                                                            <td>Family emergency</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="report-generation">
+                                    <h3>Generate Attendance Report</h3>
+                                    <div class="report-form">
+                                        <div class="report-option">
+                                            <label>Report Type:</label>
+                                            <select id="reportType">
+                                                <option value="daily">Daily Report</option>
+                                                <option value="weekly">Weekly Report</option>
+                                                <option value="monthly">Monthly Report</option>
+                                            </select>
+                                        </div>
+                                        <div class="report-option" id="weekSelection" style="display: none;">
+                                            <label>Select Week:</label>
+                                            <select id="weekSelect">
+                                                <option value="current">Current Week</option>
+                                                <option value="previous">Previous Week</option>
+                                                <option value="custom">Custom Range</option>
+                                            </select>
+                                        </div>
+                                        <div class="report-option" id="monthSelection" style="display: none;">
+                                            <label>Select Month:</label>
+                                            <select id="monthSelect">
+                                                <option value="3">March 2025</option>
+                                                <option value="2">February 2025</option>
+                                                <option value="1">January 2025</option>
+                                            </select>
+                                        </div>
+                                        <div class="report-option">
+                                            <label>Format:</label>
+                                            <select id="reportFormat">
+                                                <option value="pdf">PDF</option>
+                                                <option value="excel">Excel</option>
+                                                <option value="csv">CSV</option>
+                                            </select>
+                                        </div>
+                                        <div class="report-option">
+                                            <button class="generate-report-btn">
+                                                <i class="fas fa-file-alt"></i> Generate Report
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Student Profile Modal -->
+    <div class="modal" id="studentProfileModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Student Profile</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="student-profile">
+                    <div class="profile-header">
+                        <div class="student-avatar">
+                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                                alt="Student Profile">
+                        </div>
+                        <div class="student-info">
+                            <h3>John Mwangi</h3>
+                            <p class="student-id">ID: STU2025001</p>
+                            <p class="student-grade">Grade 3</p>
+                            <div class="status-badge active">Active</div>
+                        </div>
+                        <div class="profile-actions">
+                            <button class="edit-profile-btn">
+                                <i class="fas fa-edit"></i> Edit
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="profile-tabs">
+                        <button class="profile-tab active" data-tab="personal-info">Personal Information</button>
+                        <button class="profile-tab" data-tab="transport-schedule">Transport Schedule</button>
+                        <button class="profile-tab" data-tab="payment-history">Payment History</button>
+                        <button class="profile-tab" data-tab="parent-info">Parent Information</button>
+                    </div>
+
+                    <div class="profile-tab-content">
+                        <!-- Personal Information Tab -->
+                        <div class="profile-tab-pane active" id="personal-info-content">
+                            <div class="info-section">
+                                <div class="info-group">
+                                    <div class="info-label">First Name</div>
+                                    <div class="info-value">John</div>
+                                </div>
+                                <div class="info-group">
+                                    <div class="info-label">Last Name</div>
+                                    <div class="info-value">Mwangi</div>
+                                </div>
+                                <div class="info-group">
+                                    <div class="info-label">Date of Birth</div>
+                                    <div class="info-value">June 12, 2017</div>
+                                </div>
+                                <div class="info-group">
+                                    <div class="info-label">Grade/Class</div>
+                                    <div class="info-value">Grade 3</div>
+                                </div>
+                                <div class="info-group full-width">
+                                    <div class="info-label">Address</div>
+                                    <div class="info-value">123 Westlands Avenue, Nairobi</div>
+                                </div>
+                                <div class="info-group full-width">
+                                    <div class="info-label">Special Needs/Notes</div>
+                                    <div class="info-value">No special needs noted.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Transport Schedule Tab -->
+                        <div class="profile-tab-pane" id="transport-schedule-content">
+                            <div class="schedule-section">
+                                <div class="route-info">
+                                    <div class="route-icon">
+                                        <i class="fas fa-bus"></i>
+                                    </div>
+                                    <div class="route-details">
+                                        <h4>North Campus Route</h4>
+                                        <p>Bus A1 - Driver: John Mwangi</p>
+                                    </div>
+                                </div>
+
+                                <div class="schedule-details">
+                                    <div class="schedule-card">
+                                        <div class="schedule-header">
+                                            <h4>Morning Pickup</h4>
+                                            <span class="schedule-time">7:30 AM</span>
+                                        </div>
+                                        <div class="schedule-body">
+                                            <p><strong>Pickup Location:</strong> 123 Westlands Avenue, Nairobi</p>
+                                            <p><strong>Stop Name:</strong> Westlands Stop 3</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="schedule-card">
+                                        <div class="schedule-header">
+                                            <h4>Afternoon Drop-off</h4>
+                                            <span class="schedule-time">4:15 PM</span>
+                                        </div>
+                                        <div class="schedule-body">
+                                            <p><strong>Drop-off Location:</strong> 123 Westlands Avenue, Nairobi</p>
+                                            <p><strong>Stop Name:</strong> Westlands Stop 3</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="attendance-history">
+                                    <h4>Recent Attendance</h4>
+                                    <table class="data-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Pickup Status</th>
+                                                <th>Drop-off Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Mar 19, 2025</td>
+                                                <td><span class="attendance-status success">Picked Up (7:30 AM)</span>
+                                                </td>
+                                                <td><span class="attendance-status success">Dropped Off (4:15 PM)</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 18, 2025</td>
+                                                <td><span class="attendance-status success">Picked Up (7:28 AM)</span>
+                                                </td>
+                                                <td><span class="attendance-status success">Dropped Off (4:17 PM)</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 17, 2025</td>
+                                                <td><span class="attendance-status success">Picked Up (7:32 AM)</span>
+                                                </td>
+                                                <td><span class="attendance-status success">Dropped Off (4:14 PM)</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 16, 2025</td>
+                                                <td><span class="attendance-status success">Picked Up (7:29 AM)</span>
+                                                </td>
+                                                <td><span class="attendance-status success">Dropped Off (4:16 PM)</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mar 15, 2025</td>
+                                                <td><span class="attendance-status success">Picked Up (7:31 AM)</span>
+                                                </td>
+                                                <td><span class="attendance-status success">Dropped Off (4:15 PM)</span>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment History Tab -->
+                        <div class="profile-tab-pane" id="payment-history-content">
+                            <div class="payment-section">
+                                <div class="payment-summary">
+                                    <div class="payment-status-card">
+                                        <h4>Current Term Status</h4>
+                                        <div class="payment-status paid">
+                                            <span>Paid</span>
+                                        </div>
+                                        <p>Term 1, 2025 (January - April)</p>
+                                    </div>
+                                    <div class="payment-info-card">
+                                        <div class="info-group">
+                                            <div class="info-label">Transport Fee</div>
+                                            <div class="info-value">KSh 15,000</div>
+                                        </div>
+                                        <div class="info-group">
+                                            <div class="info-label">Payment Date</div>
+                                            <div class="info-value">Jan 10, 2025</div>
+                                        </div>
+                                        <div class="info-group">
+                                            <div class="info-label">Payment Method</div>
+                                            <div class="info-value">M-Pesa</div>
+                                        </div>
+                                        <div class="info-group">
+                                            <div class="info-label">Transaction ID</div>
+                                            <div class="info-value">TRX12345678</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="payment-history-table">
+                                    <h4>Payment History</h4>
+                                    <table class="data-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Term</th>
+                                                <th>Amount</th>
+                                                <th>Payment Date</th>
+                                                <th>Status</th>
+                                                <th>Receipt</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Term 1, 2025</td>
+                                                <td>KSh 15,000</td>
+                                                <td>Jan 10, 2025</td>
+                                                <td><span class="payment-status-badge paid">Paid</span></td>
+                                                <td>
+                                                    <button class="view-receipt-btn">
+                                                        <i class="fas fa-file-alt"></i> View
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Term 3, 2024</td>
+                                                <td>KSh 15,000</td>
+                                                <td>Sep 5, 2024</td>
+                                                <td><span class="payment-status-badge paid">Paid</span></td>
+                                                <td>
+                                                    <button class="view-receipt-btn">
+                                                        <i class="fas fa-file-alt"></i> View
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Term 2, 2024</td>
+                                                <td>KSh 15,000</td>
+                                                <td>May 8, 2024</td>
+                                                <td><span class="payment-status-badge paid">Paid</span></td>
+                                                <td>
+                                                    <button class="view-receipt-btn">
+                                                        <i class="fas fa-file-alt"></i> View
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Parent Information Tab -->
+                        <div class="profile-tab-pane" id="parent-info-content">
+                            <div class="parent-section">
+                                <div class="parent-card">
+                                    <div class="parent-header">
+                                        <div class="parent-avatar">
+                                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-64.png"
+                                                alt="Parent">
+                                        </div>
+                                        <div class="parent-primary-info">
+                                            <h4>David Mwangi</h4>
+                                            <p>Primary Contact</p>
+                                            <p>Relationship: Father</p>
+                                        </div>
+                                    </div>
+                                    <div class="parent-contact">
+                                        <div class="contact-group">
+                                            <div class="contact-icon">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <div class="contact-label">Email</div>
+                                                <div class="contact-value">david.m@example.com</div>
+                                            </div>
+                                            <button class="contact-action-btn">
+                                                <i class="fas fa-paper-plane"></i>
+                                            </button>
+                                        </div>
+                                        <div class="contact-group">
+                                            <div class="contact-icon">
+                                                <i class="fas fa-phone"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <div class="contact-label">Phone</div>
+                                                <div class="contact-value">+254 712 345 678</div>
+                                            </div>
+                                            <button class="contact-action-btn">
+                                                <i class="fas fa-phone"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="parent-card">
+                                    <div class="parent-header">
+                                        <div class="parent-avatar">
+                                            <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-64.png"
+                                                alt="Parent">
+                                        </div>
+                                        <div class="parent-primary-info">
+                                            <h4>Grace Mwangi</h4>
+                                            <p>Secondary Contact</p>
+                                            <p>Relationship: Mother</p>
+                                        </div>
+                                    </div>
+                                    <div class="parent-contact">
+                                        <div class="contact-group">
+                                            <div class="contact-icon">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <div class="contact-label">Email</div>
+                                                <div class="contact-value">grace.m@example.com</div>
+                                            </div>
+                                            <button class="contact-action-btn">
+                                                <i class="fas fa-paper-plane"></i>
+                                            </button>
+                                        </div>
+                                        <div class="contact-group">
+                                            <div class="contact-icon">
+                                                <i class="fas fa-phone"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <div class="contact-label">Phone</div>
+                                                <div class="contact-value">+254 723 456 789</div>
+                                            </div>
+                                            <button class="contact-action-btn">
+                                                <i class="fas fa-phone"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="communication-history">
+                                    <h4>Recent Communication</h4>
+                                    <div class="communication-list">
+                                        <div class="communication-item">
+                                            <div class="communication-icon">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <div class="communication-details">
+                                                <div class="communication-header">
+                                                    <span class="communication-type">Email</span>
+                                                    <span class="communication-date">Mar 15, 2025</span>
+                                                </div>
+                                                <p class="communication-subject">Transport Schedule Change</p>
+                                                <p class="communication-recipient">To: David Mwangi</p>
+                                            </div>
+                                            <button class="view-communication-btn">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+
+                                        <div class="communication-item">
+                                            <div class="communication-icon">
+                                                <i class="fas fa-sms"></i>
+                                            </div>
+                                            <div class="communication-details">
+                                                <div class="communication-header">
+                                                    <span class="communication-type">SMS</span>
+                                                    <span class="communication-date">Mar 10, 2025</span>
+                                                </div>
+                                                <p class="communication-subject">Pickup Delay Notification</p>
+                                                <p class="communication-recipient">To: David Mwangi, Grace Mwangi</p>
+                                            </div>
+                                            <button class="view-communication-btn">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+
+                                        <div class="communication-item">
+                                            <div class="communication-icon">
+                                                <i class="fas fa-phone"></i>
+                                            </div>
+                                            <div class="communication-details">
+                                                <div class="communication-header">
+                                                    <span class="communication-type">Phone Call</span>
+                                                    <span class="communication-date">Mar 5, 2025</span>
+                                                </div>
+                                                <p class="communication-subject">Transport Fee Discussion</p>
+                                                <p class="communication-recipient">To: Grace Mwangi</p>
+                                            </div>
+                                            <button class="view-communication-btn">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reject Request Modal -->
+    <div class="modal" id="rejectRequestModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Reject Parent-Student Link Request</h2>
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-info">
+                    <p>You are about to reject the link request from:</p>
+                    <div class="request-summary">
+                        <p><strong>Parent:</strong> Jane Wangari (jane.w@example.com)</p>
+                        <p><strong>Student:</strong> Alex Wangari (STU2025015)</p>
+                    </div>
+                </div>
+                <form id="rejectRequestForm">
+                    <div class="form-group">
+                        <label for="rejectionReason">Rejection Reason <span class="required">*</span></label>
+                        <select id="rejectionReason" required>
+                            <option value="">Select a reason</option>
+                            <option value="no_match">Student name doesn't match our records</option>
+                            <option value="diff_parent">Student already linked to a different parent</option>
+                            <option value="other">Other (please specify)</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="otherReasonGroup" style="display: none;">
+                        <label for="otherReason">Specify Reason <span class="required">*</span></label>
+                        <textarea id="otherReason" rows="3"></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="sendRejectionNotification" checked>
+                        <label for="sendRejectionNotification">Send notification to parent with explanation</label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn">Cancel</button>
+                        <button type="submit" class="reject-confirm-btn">Confirm Rejection</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="closeNotifications">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New parent link request for Grace Otieno</p>
+                    <p class="notification-time">10 minutes ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">New parent link request for Alex Wangari</p>
+                    <p class="notification-time">1 hour ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Unannounced absence: Susan Kamau</p>
+                    <p class="notification-time">3 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Pre-notified absence: Emma Ndungu (Medical appointment)</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">10 new students successfully imported</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read"><i class="fas fa-check"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a
+                href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Notifications/notifications.html">View
+                All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-popup" id="closeUserProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                        alt="User Profile">
+                </div>
+                <div class="user-details">
+                    <h4>Sarah Kimani</h4>
+                    <p>School Administrator</p>
+                    <p>Greenhill Academy</p>
+                </div>
+            </div>
+
+            <ul class="profile-options">
+                <li>
+                    <a href="#" id="myProfileOption">
+                        <i class="fas fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="settingsOption">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="activityHistoryOption">
+                        <i class="fas fa-history"></i>
+                        <span>Activity History</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="subscriptionsOption">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Subscriptions & Plans</span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/School Account/Landing Page/landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Log Out</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- My Profile Section -->
+    <div class="profile-section" id="myProfileSection">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="closeMyProfile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                    alt="Profile Picture">
+                <button class="change-image-btn">Change Picture</button>
+            </div>
+
+            <form class="profile-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" value="Sarah Kimani">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="sarah.k@greenhill.edu">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" value="+254 712 345 678">
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" value="School Administrator" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="school">School</label>
+                    <input type="text" id="school" value="Greenhill Academy" disabled>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="profile-section" id="settingsSection">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="closeSettings">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Change Password</span>
+                            <button class="change-btn">Change</button>
+                        </div>
+                        <p class="settings-description">Update your account password</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Add an extra layer of security to your account</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>Notification Preferences</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via email</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Receive updates via SMS</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Student Approval Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Get notified when new parent-student link requests arrive</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Attendance Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Get notified about unannounced student absences</p>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h4>Display Settings</h4>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Dark Mode</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <p class="settings-description">Switch between light and dark themes</p>
+                    </div>
+
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en">English</option>
+                                <option value="sw">Swahili</option>
+                            </select>
+                        </div>
+                        <p class="settings-description">Choose your preferred language</p>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activityHistorySection">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="closeActivityHistory">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="activityType">Filter by:</label>
+                    <select id="activityType">
+                        <option value="all">All Activities</option>
+                        <option value="students">Students</option>
+                        <option value="approvals">Approvals</option>
+                        <option value="attendance">Attendance</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="dateRange">Date Range:</label>
+                    <select id="dateRange">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month" selected>This Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:15 AM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Approved parent link request for Kevin Kimani (STU2025008)</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">2:30 PM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Added new student: Mary Wanjiku (STU2025002)</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">11:45 AM</span>
+                    </div>
+                    <div class="activity-icon attendance">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Generated monthly attendance report for February 2025</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 16, 2025</span>
+                        <span class="time">4:30 PM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Rejected parent link request for Emily Achieng (STU2025022)</p>
+                    </div>
+                </div>
+
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 15, 2025</span>
+                        <span class="time">9:15 AM</span>
+                    </div>
+                    <div class="activity-icon student">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="activity-details">
+                        <p class="activity-user">Sarah Kimani (Admin)</p>
+                        <p class="activity-description">Bulk imported 10 new students</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">Page 1 of 5</div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscriptions & Plans Section -->
+    <div class="profile-section" id="subscriptionsSection">
+        <div class="popup-header">
+            <h3>Subscriptions & Plans</h3>
+            <button class="close-popup" id="closeSubscriptions">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <span class="plan-badge premium">Premium</span>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Annual</p>
+                        <p><strong>Next Billing Date:</strong> January 15, 2026</p>
+                        <p><strong>Amount:</strong> KSh 180,000 / year</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Features Included:</h5>
+                        <ul>
+                            <li>Unlimited students</li>
+                            <li>Up to 30 vehicles</li>
+                            <li>Real-time GPS tracking</li>
+                            <li>Advanced analytics & reporting</li>
+                            <li>API access</li>
+                            <li>Priority support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <button class="change-plan-btn">Change Plan</button>
+                    <button class="manage-payment-btn">Manage Payment Methods</button>
+                </div>
+            </div>
+
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2025</div>
+                        <div class="payment-description">Annual Premium Plan</div>
+                        <div class="payment-amount">KSh 180,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2024</div>
+                        <div class="payment-description">Annual Standard Plan</div>
+                        <div class="payment-amount">KSh 120,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2023</div>
+                        <div class="payment-description">Annual Basic Plan</div>
+                        <div class="payment-amount">KSh 84,000</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay background for popups -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="student_management.js"></script>
+</body>
+
+</html>

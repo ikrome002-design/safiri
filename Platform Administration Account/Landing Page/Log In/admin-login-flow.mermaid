@@ -1,0 +1,40 @@
+flowchart TD
+    A[Start] --> B[Platform Administrator Login Page]
+    B --> C{Email Field Input}
+    C --> |Valid Email| D[Request Verification Code]
+    C --> |Invalid Email| E[Show Error Message]
+    E --> C
+    
+    D --> F[Verification Code Sent to Work Email]
+    F --> G{Verification Code Input}
+    G --> |Valid Code| H[Authentication Successful]
+    G --> |Invalid Code| I[Show Error Message]
+    I --> G
+    G --> |Request New Code| F
+    
+    H --> J[Check Admin Role]
+    J --> |Super Admin| K[Master Admin Dashboard]
+    J --> |Finance Admin| L[Financial Management Dashboard]
+    J --> |Support Admin| M[Support Management Dashboard]
+    J --> |Marketing Admin| N[Marketing Dashboard]
+    
+    subgraph "Security Features"
+    O[Role-Based Access Control]
+    P[Session Timeout]
+    Q[Activity Logging]
+    R[IP Restriction Option]
+    end
+    
+    subgraph "Error Handling"
+    S[Network Error]
+    T[Account Lockout]
+    U[Security Alert for Multiple Failures]
+    end
+    
+    H -.-> O
+    H -.-> P
+    H -.-> Q
+    C -.-> R
+    D -.-> S
+    G -.-> T
+    T -.-> U

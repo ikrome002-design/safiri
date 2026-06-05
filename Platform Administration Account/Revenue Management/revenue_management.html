@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenue Management | Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon"
+        href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Favicon/favicon.icon"
+        type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Chart.js for Data Visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="revenue_management.css">
+</head>
+
+<body>
+    <!-- Header Section with Navigation Menu -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">
+                    <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Random Logo/logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html"
+                            class="nav-link">
+                            <i class="fas fa-tachometer-alt"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Platform Administration/platform_administration.html"
+                            class="nav-link">
+                            <i class="fas fa-cogs"></i> Administration
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Revenue Management/revenue_management.html"
+                            class="nav-link active">
+                            <i class="fas fa-money-bill-wave"></i> Revenue
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Analytics & Monitoring/analytics_&_monitoring.html"
+                            class="nav-link">
+                            <i class="fas fa-chart-line"></i> Analytics
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Communication Management/communication_management.html"
+                            class="nav-link">
+                            <i class="fas fa-comments"></i> Communication
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Customer Support/customer_support.html"
+                            class="nav-link">
+                            <i class="fas fa-headset"></i> Support
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Security & Compliance/security_&_compliance.html"
+                            class="nav-link">
+                            <i class="fas fa-shield-alt"></i> Security
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Right Side Controls -->
+            <div class="controls">
+                <!-- Notifications -->
+                <div class="notifications-container">
+                    <button class="notifications-btn" id="notificationsBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+
+                <!-- User Profile -->
+                <div class="user-profile-container">
+                    <button class="user-profile-btn" id="userProfileBtn">
+                        <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-48.png"
+                            alt="User Profile" class="user-avatar">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notificationsPopup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-btn" id="closeNotificationsBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">March invoice generation completed for 23 schools</p>
+                    <p class="notification-time">2 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">5 schools have outstanding balances for more than 30 days</p>
+                    <p class="notification-time">4 hours ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">Monthly revenue goal of KES 500,000 achieved</p>
+                    <p class="notification-time">Yesterday</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="notification-content">
+                    <p class="notification-text">M-Pesa integration successfully updated to API v2.0</p>
+                    <p class="notification-time">2 days ago</p>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read-btn">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="popup-footer">
+            <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Notifications/notifications.html"
+                class="view-all-btn">View All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="userProfilePopup">
+        <div class="popup-header">
+            <h3>User Profile</h3>
+            <button class="close-btn" id="closeProfileBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-content">
+            <div class="profile-info">
+                <img src="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Technical Writings/Images/Icons/icons8-profile-picture-100-2.png"
+                    alt="User Profile" class="profile-picture">
+                <div class="profile-details">
+                    <h4>Jane Smith</h4>
+                    <p>Finance Administrator</p>
+                    <p>jane.smith@citruscorp.com</p>
+                </div>
+            </div>
+            <ul class="profile-menu">
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-user"></i> My Profile
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-cog"></i> Settings
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-history"></i> Activity History
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="#" class="profile-menu-link">
+                        <i class="fas fa-question-circle"></i> Help & Support
+                    </a>
+                </li>
+                <li class="profile-menu-item">
+                    <a href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Landing Page/landing_page.html"
+                        class="profile-menu-link">
+                        <i class="fas fa-sign-out-alt"></i> Log Out
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">Revenue Management</h1>
+            <div class="breadcrumb">
+                <a
+                    href="C:/Users/nderu/Documents/Development/Product/Safiri by Citrus/Safiri by Citrus Account Users/Platform Administration Account/Dashboard/master_admin_dashboard.html">Dashboard</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="current-page">Revenue Management</span>
+            </div>
+        </div>
+
+        <!-- Revenue Management Section -->
+        <div class="revenue-section">
+            <!-- Quick Stats Cards -->
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>Total Revenue</h4>
+                        <div class="stat-value">KES 1,847,500</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i> 12.5% from last month
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>Platform Fees</h4>
+                        <div class="stat-value">KES 184,750</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i> 12.5% from last month
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>Outstanding</h4>
+                        <div class="stat-value">KES 67,350</div>
+                        <div class="stat-change negative">
+                            <i class="fas fa-arrow-up"></i> 3.2% from last month
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>SMS Costs</h4>
+                        <div class="stat-value">KES 43,800</div>
+                        <div class="stat-change negative">
+                            <i class="fas fa-arrow-up"></i> 5.7% from last month
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Revenue Tabs Section -->
+            <section class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">
+                        <i class="fas fa-chart-line"></i> Revenue Overview
+                    </h2>
+                </div>
+                <div class="panel-content">
+                    <div class="panel-tabs">
+                        <button class="tab-btn active" data-tab="dashboard">Earnings Dashboard</button>
+                        <button class="tab-btn" data-tab="fee-admin">Fee Administration</button>
+                        <button class="tab-btn" data-tab="invoicing">Invoicing System</button>
+                        <button class="tab-btn" data-tab="payments">Payment Processing</button>
+                        <button class="tab-btn" data-tab="sms-costs">SMS Cost Management</button>
+                        <button class="tab-btn" data-tab="reports">Financial Reports</button>
+                    </div>
+
+                    <!-- Earnings Dashboard Tab -->
+                    <div class="tab-content active" id="dashboard">
+                        <div class="tab-header">
+                            <h3>Earnings Dashboard</h3>
+                            <div class="tab-actions">
+                                <div class="date-range-select">
+                                    <select id="revenueTimePeriod">
+                                        <option value="week">Last Week</option>
+                                        <option value="month" selected>Last Month</option>
+                                        <option value="quarter">Last Quarter</option>
+                                        <option value="year">Last Year</option>
+                                    </select>
+                                </div>
+                                <button class="action-btn">
+                                    <i class="fas fa-download"></i> Export Data
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="chart-grid">
+                            <!-- Total Revenue Chart -->
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>Revenue Trend</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Refresh Data">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="revenueChart"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Revenue by School Chart -->
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>Revenue by School</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Refresh Data">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="schoolRevenueChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revenue by Time Period -->
+                        <div class="revenue-breakdown">
+                            <div class="breakdown-header">
+                                <h4>Income by Time Period</h4>
+                                <div class="breakdown-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="breakdown-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Period</th>
+                                            <th>Revenue (KES)</th>
+                                            <th>Platform Fee (KES)</th>
+                                            <th>SMS Costs (KES)</th>
+                                            <th>Net Income (KES)</th>
+                                            <th>Change</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>March 2025</td>
+                                            <td>1,847,500</td>
+                                            <td>184,750</td>
+                                            <td>43,800</td>
+                                            <td>1,618,950</td>
+                                            <td><span class="change-badge positive">+12.5%</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>February 2025</td>
+                                            <td>1,642,000</td>
+                                            <td>164,200</td>
+                                            <td>41,500</td>
+                                            <td>1,436,300</td>
+                                            <td><span class="change-badge positive">+4.2%</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>January 2025</td>
+                                            <td>1,575,000</td>
+                                            <td>157,500</td>
+                                            <td>39,800</td>
+                                            <td>1,377,700</td>
+                                            <td><span class="change-badge negative">-2.3%</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>December 2024</td>
+                                            <td>1,612,700</td>
+                                            <td>161,270</td>
+                                            <td>38,400</td>
+                                            <td>1,413,030</td>
+                                            <td><span class="change-badge positive">+7.8%</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>November 2024</td>
+                                            <td>1,495,300</td>
+                                            <td>149,530</td>
+                                            <td>37,200</td>
+                                            <td>1,308,570</td>
+                                            <td><span class="change-badge positive">+3.5%</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fee Administration Tab -->
+                    <div class="tab-content" id="fee-admin">
+                        <div class="tab-header">
+                            <h3>Fee Administration</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-cog"></i> Fee Settings
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Platform Fee Management -->
+                        <div class="settings-card">
+                            <div class="settings-header">
+                                <h4>Platform Fee Settings</h4>
+                                <button class="icon-btn" title="Edit Fee Settings">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                            <div class="settings-content">
+                                <div class="settings-item">
+                                    <div class="settings-label">Standard Platform Fee</div>
+                                    <div class="settings-value">10%</div>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-label">Volume Discount Threshold</div>
+                                    <div class="settings-value">KES 200,000</div>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-label">Volume Discount Rate</div>
+                                    <div class="settings-value">8%</div>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-label">Early Payment Discount</div>
+                                    <div class="settings-value">1%</div>
+                                </div>
+                                <div class="settings-item">
+                                    <div class="settings-label">Late Payment Surcharge</div>
+                                    <div class="settings-value">2%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Subscription Tier Management -->
+                        <div class="subscription-tiers">
+                            <div class="tier-header">
+                                <h4>Subscription Tiers</h4>
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Add New Tier
+                                </button>
+                            </div>
+                            <div class="tier-cards">
+                                <div class="tier-card">
+                                    <div class="tier-name">Basic</div>
+                                    <div class="tier-price">KES 5,000 <span>/month</span></div>
+                                    <ul class="tier-features">
+                                        <li><i class="fas fa-check"></i> Up to 10 buses</li>
+                                        <li><i class="fas fa-check"></i> GPS tracking</li>
+                                        <li><i class="fas fa-check"></i> Parent notifications</li>
+                                        <li><i class="fas fa-check"></i> Basic reports</li>
+                                        <li><i class="fas fa-times"></i> Route optimization</li>
+                                        <li><i class="fas fa-times"></i> Advanced analytics</li>
+                                    </ul>
+                                    <div class="tier-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i> Edit
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="tier-card">
+                                    <div class="tier-name">Standard</div>
+                                    <div class="tier-price">KES 8,000 <span>/month</span></div>
+                                    <ul class="tier-features">
+                                        <li><i class="fas fa-check"></i> Up to 20 buses</li>
+                                        <li><i class="fas fa-check"></i> GPS tracking</li>
+                                        <li><i class="fas fa-check"></i> Parent notifications</li>
+                                        <li><i class="fas fa-check"></i> Standard reports</li>
+                                        <li><i class="fas fa-check"></i> Route optimization</li>
+                                        <li><i class="fas fa-times"></i> Advanced analytics</li>
+                                    </ul>
+                                    <div class="tier-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i> Edit
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="tier-card featured">
+                                    <div class="tier-badge">Popular</div>
+                                    <div class="tier-name">Premium</div>
+                                    <div class="tier-price">KES 12,000 <span>/month</span></div>
+                                    <ul class="tier-features">
+                                        <li><i class="fas fa-check"></i> Unlimited buses</li>
+                                        <li><i class="fas fa-check"></i> GPS tracking</li>
+                                        <li><i class="fas fa-check"></i> Parent notifications</li>
+                                        <li><i class="fas fa-check"></i> Advanced reports</li>
+                                        <li><i class="fas fa-check"></i> Route optimization</li>
+                                        <li><i class="fas fa-check"></i> Advanced analytics</li>
+                                    </ul>
+                                    <div class="tier-actions">
+                                        <button class="action-btn edit-btn">
+                                            <i class="fas fa-edit"></i> Edit
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Invoicing System Tab -->
+                    <div class="tab-content" id="invoicing">
+                        <div class="tab-header">
+                            <h3>Invoicing System</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Generate New Invoice
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Invoice Management Section -->
+                        <div class="invoice-management">
+                            <div class="management-header">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Search invoices...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                                <div class="management-filters">
+                                    <select id="filterInvoiceStatus">
+                                        <option value="all">All Statuses</option>
+                                        <option value="paid">Paid</option>
+                                        <option value="pending">Pending</option>
+                                        <option value="overdue">Overdue</option>
+                                    </select>
+                                    <select id="filterInvoiceMonth">
+                                        <option value="all">All Months</option>
+                                        <option value="mar2025">March 2025</option>
+                                        <option value="feb2025">February 2025</option>
+                                        <option value="jan2025">January 2025</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Invoice #</th>
+                                            <th>School</th>
+                                            <th>Issue Date</th>
+                                            <th>Due Date</th>
+                                            <th>Amount (KES)</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>INV-2503</td>
+                                            <td>Brookside School</td>
+                                            <td>01-Mar-2025</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>45,000</td>
+                                            <td><span class="status-badge paid">Paid</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Invoice">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Email Invoice">
+                                                        <i class="fas fa-envelope"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INV-2502</td>
+                                            <td>Highland Academy</td>
+                                            <td>01-Mar-2025</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>32,000</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Invoice">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Email Invoice">
+                                                        <i class="fas fa-envelope"></i>
+                                                    </button>
+                                                    <button class="icon-btn reminder" title="Send Reminder">
+                                                        <i class="fas fa-bell"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INV-2501</td>
+                                            <td>Victory Preparatory</td>
+                                            <td>01-Mar-2025</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>36,500</td>
+                                            <td><span class="status-badge overdue">Overdue</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Invoice">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Email Invoice">
+                                                        <i class="fas fa-envelope"></i>
+                                                    </button>
+                                                    <button class="icon-btn reminder" title="Send Reminder">
+                                                        <i class="fas fa-bell"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>INV-2500</td>
+                                            <td>Greenfield Elementary</td>
+                                            <td>01-Mar-2025</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>28,000</td>
+                                            <td><span class="status-badge paid">Paid</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Invoice">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Email Invoice">
+                                                        <i class="fas fa-envelope"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="pagination">
+                                <button class="pagination-btn prev disabled">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="pagination-btn page-number active">1</button>
+                                <button class="pagination-btn page-number">2</button>
+                                <button class="pagination-btn page-number">3</button>
+                                <button class="pagination-btn next">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Outstanding Balances Section -->
+                        <div class="outstanding-balances">
+                            <div class="balances-header">
+                                <h4>Outstanding Balances</h4>
+                                <div class="balances-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-bell"></i> Send Reminders
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>School</th>
+                                            <th>Invoice #</th>
+                                            <th>Due Date</th>
+                                            <th>Days Overdue</th>
+                                            <th>Amount (KES)</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Victory Preparatory</td>
+                                            <td>INV-2501</td>
+                                            <td>15-Mar-2025</td>
+                                            <td><span class="overdue-days">1</span></td>
+                                            <td>36,500</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn reminder" title="Send Reminder">
+                                                        <i class="fas fa-bell"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Call School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Summit International School</td>
+                                            <td>INV-2481</td>
+                                            <td>15-Feb-2025</td>
+                                            <td><span class="overdue-days critical">31</span></td>
+                                            <td>42,000</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn reminder" title="Send Reminder">
+                                                        <i class="fas fa-bell"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Call School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Evergreen Academy</td>
+                                            <td>INV-2487</td>
+                                            <td>15-Feb-2025</td>
+                                            <td><span class="overdue-days critical">31</span></td>
+                                            <td>25,350</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn reminder" title="Send Reminder">
+                                                        <i class="fas fa-bell"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Call School">
+                                                        <i class="fas fa-phone"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Processing Tab -->
+                    <div class="tab-content" id="payments">
+                        <div class="tab-header">
+                            <h3>Payment Processing</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-sync-alt"></i> Sync Payments
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Payment Integrations -->
+                        <div class="payment-methods">
+                            <div class="methods-header">
+                                <h4>Payment Integrations</h4>
+                            </div>
+
+                            <div class="method-cards">
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <h5>M-Pesa Integration</h5>
+                                        <p>Process mobile money payments through Safaricom M-Pesa</p>
+                                        <div class="method-status connected">Connected</div>
+                                    </div>
+                                    <div class="method-actions">
+                                        <button class="action-btn">Configure</button>
+                                    </div>
+                                </div>
+
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-university"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <h5>Bank Transfer</h5>
+                                        <p>Process direct bank transfers and wire payments</p>
+                                        <div class="method-status connected">Connected</div>
+                                    </div>
+                                    <div class="method-actions">
+                                        <button class="action-btn">Configure</button>
+                                    </div>
+                                </div>
+
+                                <div class="method-card">
+                                    <div class="method-icon">
+                                        <i class="fas fa-credit-card"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <h5>Credit Card Payments</h5>
+                                        <p>Accept Visa, Mastercard, and other credit card payments</p>
+                                        <div class="method-status disconnected">Not Connected</div>
+                                    </div>
+                                    <div class="method-actions">
+                                        <button class="action-btn">Connect</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recent Transactions -->
+                        <div class="recent-transactions">
+                            <div class="transactions-header">
+                                <h4>Recent Transactions</h4>
+                                <div class="transactions-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Transaction ID</th>
+                                            <th>School</th>
+                                            <th>Date</th>
+                                            <th>Payment Method</th>
+                                            <th>Amount (KES)</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>TXN-38642</td>
+                                            <td>Brookside School</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>M-Pesa</td>
+                                            <td>45,000</td>
+                                            <td><span class="status-badge success">Completed</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38641</td>
+                                            <td>Greenfield Elementary</td>
+                                            <td>14-Mar-2025</td>
+                                            <td>Bank Transfer</td>
+                                            <td>28,000</td>
+                                            <td><span class="status-badge success">Completed</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Receipt">
+                                                        <i class="fas fa-download"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38640</td>
+                                            <td>Sunshine Academy</td>
+                                            <td>14-Mar-2025</td>
+                                            <td>M-Pesa</td>
+                                            <td>35,000</td>
+                                            <td><span class="status-badge warning">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn verify" title="Verify Payment">
+                                                        <i class="fas fa-check-circle"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>TXN-38639</td>
+                                            <td>Westlands Primary</td>
+                                            <td>13-Mar-2025</td>
+                                            <td>Bank Transfer</td>
+                                            <td>30,500</td>
+                                            <td><span class="status-badge danger">Failed</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn retry" title="Retry Transaction">
+                                                        <i class="fas fa-redo"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SMS Cost Management Tab -->
+                    <div class="tab-content" id="sms-costs">
+                        <div class="tab-header">
+                            <h3>SMS Cost Management</h3>
+                            <div class="tab-actions">
+                                <select id="smsCostMonth">
+                                    <option value="mar2025">March 2025</option>
+                                    <option value="feb2025">February 2025</option>
+                                    <option value="jan2025">January 2025</option>
+                                </select>
+                                <button class="action-btn">
+                                    <i class="fas fa-download"></i> Export Data
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- SMS Cost Overview -->
+                        <div class="sms-overview">
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <h4>SMS Usage Trend</h4>
+                                    <div class="chart-actions">
+                                        <button class="chart-action-btn" title="Refresh Data">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                        <button class="chart-action-btn" title="Download Chart">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="smsUsageChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SMS Cost By School -->
+                        <div class="sms-by-school">
+                            <div class="school-sms-header">
+                                <h4>SMS Costs by School</h4>
+                                <div class="school-sms-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-file-invoice"></i> Invoice All
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>School</th>
+                                            <th>SMS Count</th>
+                                            <th>Cost (KES)</th>
+                                            <th>Status</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Brookside School</td>
+                                            <td>2,450</td>
+                                            <td>4,900</td>
+                                            <td><span class="status-badge invoiced">Invoiced</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Highland Academy</td>
+                                            <td>1,840</td>
+                                            <td>3,680</td>
+                                            <td><span class="status-badge invoiced">Invoiced</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Victory Preparatory</td>
+                                            <td>2,120</td>
+                                            <td>4,240</td>
+                                            <td><span class="status-badge pending">Pending</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Generate Invoice">
+                                                        <i class="fas fa-file-invoice-dollar"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Greenfield Elementary</td>
+                                            <td>1,350</td>
+                                            <td>2,700</td>
+                                            <td><span class="status-badge invoiced">Invoiced</span></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Details">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Financial Reports Tab -->
+                    <div class="tab-content" id="reports">
+                        <div class="tab-header">
+                            <h3>Financial Reports</h3>
+                            <div class="tab-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-plus"></i> Create New Report
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Report Types -->
+                        <div class="report-types">
+                            <div class="report-card">
+                                <div class="report-icon">
+                                    <i class="fas fa-calendar-day"></i>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Monthly Reports</h4>
+                                    <p>Comprehensive monthly financial reports showing revenue, expenses, and profits
+                                    </p>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Generate
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <div class="report-icon">
+                                    <i class="fas fa-calendar-week"></i>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Quarterly Reports</h4>
+                                    <p>Quarterly summary of financial performance with trend analysis and projections
+                                    </p>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Generate
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <div class="report-icon">
+                                    <i class="fas fa-file-invoice-dollar"></i>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Invoice Summary</h4>
+                                    <p>Summary of all invoices generated, paid, and outstanding for selected time period
+                                    </p>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Generate
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <div class="report-icon">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <div class="report-details">
+                                    <h4>School Revenue</h4>
+                                    <p>Detailed breakdown of revenue by school with subscription tier and payment
+                                        history</p>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Generate
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="report-card">
+                                <div class="report-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="report-details">
+                                    <h4>Export Financial Data</h4>
+                                    <p>Export raw financial data in CSV or Excel format for further analysis</p>
+                                </div>
+                                <div class="report-actions">
+                                    <button class="action-btn">
+                                        <i class="fas fa-download"></i> Export
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recent Reports -->
+                        <div class="recent-reports">
+                            <div class="recent-reports-header">
+                                <h4>Recently Generated Reports</h4>
+                            </div>
+
+                            <div class="data-table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Report Name</th>
+                                            <th>Type</th>
+                                            <th>Date Generated</th>
+                                            <th>Generated By</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>March 2025 Monthly Report</td>
+                                            <td>Monthly</td>
+                                            <td>15-Mar-2025</td>
+                                            <td>Jane Smith</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-file-pdf"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Excel">
+                                                        <i class="fas fa-file-excel"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Q1 2025 Quarterly Report</td>
+                                            <td>Quarterly</td>
+                                            <td>05-Mar-2025</td>
+                                            <td>Jane Smith</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-file-pdf"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Excel">
+                                                        <i class="fas fa-file-excel"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>February 2025 Revenue by School</td>
+                                            <td>School Revenue</td>
+                                            <td>28-Feb-2025</td>
+                                            <td>Jane Smith</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="icon-btn" title="View Report">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download PDF">
+                                                        <i class="fas fa-file-pdf"></i>
+                                                    </button>
+                                                    <button class="icon-btn" title="Download Excel">
+                                                        <i class="fas fa-file-excel"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://www.instagram.com/@citruske" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/LabsCitrus" target="_blank" class="social-icon">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="https://citruslabs.co.ke/" target="_blank" class="footer-link">Corporate Website</a>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="revenue_management.js"></script>
+</body>
+
+</html>

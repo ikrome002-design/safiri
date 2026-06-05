@@ -1,0 +1,61 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Account Management]
+    
+    %% Profile Management Section
+    B --> C[Profile Management]
+    C --> C1[Update Profile Details]
+    C1 --> C1a[Personal Information]
+    C1 --> C1b[Contact Information]
+    C1 --> C1c[Emergency Contacts]
+    
+    C --> C2[Payment Methods]
+    C2 --> C2a[Add Payment Method]
+    C2 --> C2b[Edit Payment Method]
+    C2 --> C2c[Remove Payment Method]
+    C2 --> C2d[Set Default Payment]
+    
+    C --> C3[Preferences]
+    C3 --> C3a[Notification Preferences]
+    C3 --> C3b[Communication Preferences]
+    C3 --> C3c[Language Settings]
+    
+    %% Security Settings Section
+    B --> D[Security Settings]
+    D --> D1[Two-factor Authentication]
+    D1 --> D1a[Enable/Disable 2FA]
+    D1 --> D1b[Update Phone Number for 2FA]
+    D1 --> D1c[Generate Backup Codes]
+    
+    D --> D2[Biometric Login]
+    D2 --> D2a[Enable/Disable Fingerprint]
+    D2 --> D2b[Enable/Disable Face ID]
+    
+    D --> D3[Change Password]
+    D --> D4[Account Recovery Options]
+    
+    %% Access Management Section
+    B --> E[Access Management]
+    E --> E1[Authorized Guardians]
+    E1 --> E1a[Add Guardian]
+    E1 --> E1b[Remove Guardian]
+    E1 --> E1c[Edit Guardian Permissions]
+    
+    E --> E2[Student Access Controls]
+    E2 --> E2a[Manage Student View Permissions]
+    
+    %% Linked Students Section
+    B --> F[Linked Students]
+    F --> F1[View Linked Students]
+    F --> F2[Add New Student]
+    F --> F3[Remove Student]
+    
+    %% Account History
+    B --> G[Account History]
+    G --> G1[Session History]
+    G --> G2[Account Changes Log]
+    
+    %% Support Section
+    B --> H[Support & Help]
+    H --> H1[FAQ]
+    H --> H2[Contact Support]
+    H --> H3[Submit Support Ticket]

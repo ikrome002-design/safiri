@@ -1,0 +1,75 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> E[Driver Management]
+    
+    %% Add Drivers Section
+    E --> E1[Add Drivers]
+    E1 --> E1a[Input Driver Details]
+    E1a --> E1a1[Personal Information]
+    E1a --> E1a2[Contact Information]
+    E1a --> E1a3[License & Certification]
+    E1a --> E1a4[Emergency Contacts]
+    
+    E1 --> E1b[Create Login Credentials]
+    E1b --> E1b1[Generate Temporary Password]
+    E1b --> E1b2[Send Credentials to Driver]
+    
+    %% Manage Driver Details Section
+    E --> E2[Manage Driver Details]
+    E2 --> E2a[View Driver Profile]
+    E2a --> E2a1[Personal Information]
+    E2a --> E2a2[Employment Status]
+    
+    E2 --> E2b[Edit Driver Information]
+    E2b --> E2b1[Update Contact Details]
+    E2b --> E2b2[Modify Employment Status]
+    
+    E2 --> E2c[Assign Routes & Vehicles]
+    E2c --> E2c1[Select Vehicle]
+    E2c --> E2c2[Assign Route]
+    E2c --> E2c3[Set Schedule]
+    
+    %% Driver Performance Section
+    E --> E3[Driver Performance]
+    E3 --> E3a[View Trip History]
+    E3a --> E3a1[Daily Trips]
+    E3a --> E3a2[Weekly Summary]
+    E3a --> E3a3[Monthly Report]
+    
+    E3 --> E3b[Monitor Punctuality]
+    E3b --> E3b1[On-time Performance]
+    E3b --> E3b2[Delay Patterns]
+    E3b --> E3b3[Route Completion Time]
+    
+    E3 --> E3c[Review Ratings]
+    E3c --> E3c1[Parent Feedback]
+    E3c --> E3c2[Performance Trends]
+    E3c --> E3c3[Improvement Areas]
+    
+    %% Incident Management Section
+    E --> E4[Incident Management]
+    E4 --> E4a[View Reported Incidents]
+    E4a --> E4a1[Safety Concerns]
+    E4a --> E4a2[Behavior Issues]
+    E4a --> E4a3[Vehicle Problems]
+    
+    E4 --> E4b[Incident Resolution]
+    E4b --> E4b1[Document Actions Taken]
+    E4b --> E4b2[Notify Parents]
+    E4b --> E4b3[Follow-up Tasks]
+    
+    E4 --> E4c[Generate Incident Reports]
+    E4c --> E4c1[Individual Driver Reports]
+    E4c --> E4c2[Incident Patterns Analysis]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class E subNode;
+    class E1,E2,E3,E4 actionNode;
+    class E1a,E1b,E2a,E2b,E2c,E3a,E3b,E3c,E4a,E4b,E4c optionNode;

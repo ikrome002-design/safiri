@@ -1,0 +1,68 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> F[Communication Management]
+    
+    F --> F1[Announcements]
+    F1 --> F1a[System Updates]
+    F1a --> F1a1[Create System Updates]
+    F1a --> F1a2[Schedule Updates]
+    F1a --> F1a3[View Sent Updates]
+    F1 --> F1b[Policy Changes]
+    F1b --> F1b1[Create Policy Notices]
+    F1b --> F1b2[Schedule Policy Announcements]
+    F1b --> F1b3[View Policy Change History]
+    F1 --> F1c[New Feature Announcements]
+    F1c --> F1c1[Feature Release Notes]
+    F1c --> F1c2[Target User Groups]
+    
+    F --> F2[Basic Messaging Oversight]
+    F2 --> F2a[Monitor Chat Activity]
+    F2a --> F2a1[View Conversations]
+    F2a --> F2a2[Search Message History]
+    F2a --> F2a3[Flag Inappropriate Content]
+    F2 --> F2b[Message Restriction]
+    F2b --> F2b1[Temporarily Restrict Users]
+    F2b --> F2b2[Warning System]
+    F2b --> F2b3[Communication Blocking]
+    F2 --> F2c[Sentiment Analysis]
+    F2c --> F2c1[Flag Negative Conversations]
+    F2c --> F2c2[Dispute Identification]
+    
+    F --> F3[SMS Management]
+    F3 --> F3a[Track SMS Expenses]
+    F3a --> F3a1[SMS Usage Dashboard]
+    F3a --> F3a2[Cost Per School]
+    F3a --> F3a3[Monthly Summary]
+    F3 --> F3b[Invoice SMS Costs]
+    F3b --> F3b1[Generate Parent SMS Bills]
+    F3b --> F3b2[School SMS Reports]
+    F3 --> F3c[SMS Service Settings]
+    F3c --> F3c1[Configure SMS Providers]
+    F3c --> F3c2[Message Rate Settings]
+    
+    F --> F4[Emergency Communications]
+    F4 --> F4a[Emergency Broadcast]
+    F4a --> F4a1[System-Wide Alerts]
+    F4a --> F4a2[School-Specific Alerts]
+    F4 --> F4b[Critical Notifications]
+    F4b --> F4b1[Service Disruption Alerts]
+    F4b --> F4b2[Safety Announcements]
+    
+    F --> F5[Communication Reports]
+    F5 --> F5a[Message Analytics]
+    F5a --> F5a1[Volume Trends]
+    F5a --> F5a2[Peak Usage Times]
+    F5 --> F5b[Effectiveness Tracking]
+    F5b --> F5b1[Announcement Read Rates]
+    F5b --> F5b2[Response Analytics]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    classDef detailSection fill:#eef,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class F,F1,F2,F3,F4,F5 mainSection;
+    class F1a,F1b,F1c,F2a,F2b,F2c,F3a,F3b,F3c,F4a,F4b,F5a,F5b subSection;
+    class F1a1,F1a2,F1a3,F1b1,F1b2,F1b3,F1c1,F1c2,F2a1,F2a2,F2a3,F2b1,F2b2,F2b3,F2c1,F2c2,F3a1,F3a2,F3a3,F3b1,F3b2,F3c1,F3c2,F4a1,F4a2,F4b1,F4b2,F5a1,F5a2,F5b1,F5b2 detailSection;

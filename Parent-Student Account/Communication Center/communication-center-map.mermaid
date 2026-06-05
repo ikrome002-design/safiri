@@ -1,0 +1,97 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Communication Center]
+    
+    %% Chat with School Admin Section
+    B --> C[Chat with School Admin]
+    C --> C1[School Admin List]
+    C1 --> C1a[Transport Manager]
+    C1 --> C1b[Finance Manager]
+    C1 --> C1c[General Admin]
+    
+    C --> C2[Conversation View]
+    C2 --> C2a[Message Thread]
+    C2 --> C2b[Attachments]
+    C2 --> C2c[Message Status]
+    C2c --> C2c1[Sent]
+    C2c --> C2c2[Delivered]
+    C2c --> C2c3[Read]
+    
+    C --> C3[Payment Inquiries]
+    C --> C4[Schedule Changes]
+    C --> C5[Route Inquiries]
+    
+    %% Chat with Driver Section
+    B --> D[Chat with Driver]
+    D --> D1[Driver Selection]
+    D1 --> D1a[Assigned Drivers]
+    D1 --> D1b[Recent Drivers]
+    
+    D --> D2[Conversation View]
+    D2 --> D2a[Message Thread]
+    D2 --> D2b[Pickup/Drop-off Updates]
+    D2 --> D2c[Message Status]
+    
+    D --> D3[Live Trip Communication]
+    D3 --> D3a[Delay Notifications]
+    D3 --> D3b[Arrival Updates]
+    
+    D --> D4[Safety Concerns]
+    
+    %% Group Messages Section
+    B --> E[Group Messages]
+    E --> E1[Route-based Groups]
+    E1 --> E1a[Morning Route Group]
+    E1 --> E1b[Afternoon Route Group]
+    
+    E --> E2[School Transport Groups]
+    E --> E3[Special Event Groups]
+    
+    E --> E4[Group Conversation View]
+    E4 --> E4a[Threaded Messages]
+    E4 --> E4b[Participant List]
+    E4 --> E4c[Group Updates]
+    
+    %% View Message History Section
+    B --> F[View Message History]
+    F --> F1[Message Archive]
+    F1 --> F1a[By Contact]
+    F1 --> F1b[By Date]
+    F1 --> F1c[By Topic]
+    
+    F --> F2[Search Messages]
+    F2 --> F2a[Keyword Search]
+    F2 --> F2b[Advanced Filters]
+    
+    F --> F3[Message Actions]
+    F3 --> F3a[Download Conversation]
+    F3 --> F3b[Forward Message]
+    F3 --> F3c[Delete Message]
+    
+    %% Notification Management
+    B --> G[Notification Settings]
+    G --> G1[Message Alerts]
+    G1 --> G1a[Push Notifications]
+    G1 --> G1b[Email Notifications]
+    G1 --> G1c[SMS Alerts]
+    
+    G --> G2[Offline Message Handling]
+    G2 --> G2a[SMS Fallback]
+    G2 --> G2b[SMS Cost Information]
+    
+    %% Communication Restrictions
+    B --> H[Communication Rules]
+    H --> H1[Permitted Contacts]
+    H --> H2[Blocked Contacts]
+    H --> H3[Reporting Inappropriate Messages]
+    
+    %% Media Sharing
+    B --> I[Media Sharing]
+    I --> I1[Send Photos]
+    I --> I2[Share Documents]
+    I --> I3[Share Location]
+    
+    %% Quick Actions
+    B --> J[Quick Actions]
+    J --> J1[Report Absence]
+    J --> J2[Report Delay]
+    J --> J3[Emergency Contact]

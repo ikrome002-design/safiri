@@ -1,0 +1,31 @@
+flowchart TD
+    Start([Start]) --> LandingPage[Landing Page]
+    LandingPage --> CreateAccount[Create Account Button]
+    CreateAccount --> ContactInfoForm[Contact Information Form]
+    
+    ContactInfoForm --> |Input| MobileNumber[Mobile Number]
+    ContactInfoForm --> |Input| Email[Email Address]
+    ContactInfoForm --> |Input| SchoolID[School ID]
+    ContactInfoForm --> |Input| JobID[Job ID]
+    
+    MobileNumber & Email & SchoolID & JobID --> ValidateCredentials{Validate Driver Credentials}
+    
+    ValidateCredentials --> |Invalid Details| ValidationError[Show Error Message]
+    ValidationError --> ContactInfoForm
+    
+    ValidateCredentials --> |Valid Details| DisplaySchoolInfo[Display School Information]
+    DisplaySchoolInfo --> |Show| SchoolName[School Name]
+    DisplaySchoolInfo --> |Show| SchoolLogo[School Profile Picture]
+    DisplaySchoolInfo --> |Show| SchoolContact[School Contact Details]
+    
+    SchoolName & SchoolLogo & SchoolContact --> ConfirmAssociation[Confirm and Proceed Button]
+    
+    ConfirmAssociation --> |Click| AccountSetup[Account Setup]
+    AccountSetup --> |Input| Password[Set Password]
+    AccountSetup --> |Input| ConfirmPassword[Confirm Password]
+    AccountSetup --> |Check| AcceptTerms[Accept Terms & Conditions]
+    
+    Password & ConfirmPassword & AcceptTerms --> |Valid| CompleteRegistration[Complete Registration Button]
+    
+    CompleteRegistration --> |Click| AccountCreated[Account Created Successfully]
+    AccountCreated --> DriverDashboard([Driver Dashboard])

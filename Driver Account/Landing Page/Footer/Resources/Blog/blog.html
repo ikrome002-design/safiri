@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Safiri by Citrus</title>
+    <meta name="description" content="Discover insights, tips, and inspiring stories designed exclusively for Safiri by Citrus drivers.">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon" href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+    
+    <!-- Font imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-container">
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\landing_page.html">Home</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Learn More\learn_more.html">Learn More</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Log In\log_in.html">Log In</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Create Account\create_account.html" class="btn-primary">Create Account</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to the Safiri by Citrus Blog</h1>
+                <p class="tagline">Smart. Safe. Seamless.</p>
+                <p class="hero-description">Discover a world of insights, tips, and inspiring stories designed exclusively for our drivers. Whether you're looking to optimize your routes, stay updated on app features, or read real-life success stories, our blog is your go-to resource for enhancing every mile of your journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Navigation Section -->
+    <section class="blog-navigation">
+        <div class="container">
+            <div class="search-filter-container">
+                <div class="search-box">
+                    <input type="text" id="blog-search" placeholder="Search articles...">
+                    <button type="button" class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="filter-options">
+                    <div class="filter-dropdown">
+                        <button class="filter-btn" id="category-filter">
+                            Filter by Category <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-content" id="category-dropdown">
+                            <a href="#" data-category="all">All Categories</a>
+                            <a href="#" data-category="driver-tips">Driver Tips & Best Practices</a>
+                            <a href="#" data-category="safety">Safety Resources</a>
+                            <a href="#" data-category="app-updates">App Updates & Features</a>
+                            <a href="#" data-category="driver-stories">Driver Success Stories</a>
+                            <a href="#" data-category="industry-news">School Transport Industry News</a>
+                            <a href="#" data-category="company-updates">Safiri by Citrus Updates</a>
+                        </div>
+                    </div>
+                    <div class="filter-dropdown">
+                        <button class="filter-btn" id="date-filter">
+                            Filter by Date <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-content" id="date-dropdown">
+                            <a href="#" data-date="all">All Time</a>
+                            <a href="#" data-date="this-week">This Week</a>
+                            <a href="#" data-date="this-month">This Month</a>
+                            <a href="#" data-date="last-3-months">Last 3 Months</a>
+                            <a href="#" data-date="last-year">Last Year</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="quick-links">
+                <a href="#popular-posts" class="quick-link">Popular Posts</a>
+                <a href="#recent-posts" class="quick-link">Recent Posts</a>
+                <a href="#subscribe" class="quick-link">Subscribe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Blog Posts Carousel -->
+    <section class="featured-carousel">
+        <div class="container">
+            <h2>Featured Posts</h2>
+            <div class="carousel-container">
+                <div class="carousel-track" id="featured-carousel-track">
+                    <!-- Featured Post 1 -->
+                    <div class="carousel-item">
+                        <div class="featured-post">
+                            <div class="post-image">
+                                <img src="https://via.placeholder.com/600x400" alt="Safe Boarding Procedures">
+                                <span class="category-tag safety">Safety Resources</span>
+                            </div>
+                            <div class="post-content">
+                                <h3>Safe Boarding and Disembarking Procedures</h3>
+                                <p>Essential steps for ensuring secure student pick-up and drop-off. Learn the protocols that keep students safe during the most vulnerable parts of their journey.</p>
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar-alt"></i> Feb 28, 2025</span>
+                                    <span><i class="far fa-clock"></i> 5 min read</span>
+                                </div>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Featured Post 2 -->
+                    <div class="carousel-item">
+                        <div class="featured-post">
+                            <div class="post-image">
+                                <img src="https://via.placeholder.com/600x400" alt="GPS Navigation Improvements">
+                                <span class="category-tag app-updates">App Updates</span>
+                            </div>
+                            <div class="post-content">
+                                <h3>GPS Navigation Improvements and QR Code Updates</h3>
+                                <p>See how our latest features enhance route accuracy and efficiency. Our newest update brings improved GPS precision and faster QR code scanning.</p>
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar-alt"></i> Mar 5, 2025</span>
+                                    <span><i class="far fa-clock"></i> 3 min read</span>
+                                </div>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Featured Post 3 -->
+                    <div class="carousel-item">
+                        <div class="featured-post">
+                            <div class="post-image">
+                                <img src="https://via.placeholder.com/600x400" alt="Traffic Management">
+                                <span class="category-tag driver-tips">Driver Tips</span>
+                            </div>
+                            <div class="post-content">
+                                <h3>Maximizing Efficiency: Traffic Management & Alternate Route Strategies</h3>
+                                <p>Learn how to navigate peak hours and discover alternate routes to save time. Experienced drivers share their secrets to avoiding traffic bottlenecks.</p>
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar-alt"></i> Feb 15, 2025</span>
+                                    <span><i class="far fa-clock"></i> 6 min read</span>
+                                </div>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control prev" id="featured-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-control next" id="featured-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Blog Content -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <main class="blog-main">
+                    <!-- Blog Categories Section -->
+                    <section class="blog-categories">
+                        <h2>Explore Our Blog Categories</h2>
+                        
+                        <!-- Driver Tips & Best Practices -->
+                        <div class="category-section" id="driver-tips">
+                            <h3>Driver Tips & Best Practices</h3>
+                            <p>Unlock expert advice and actionable strategies:</p>
+                            
+                            <div class="article-grid">
+                                <!-- Article 1 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Route Optimization">
+                                        <span class="category-tag driver-tips">Driver Tips</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Maximizing Efficiency: Traffic Management & Alternate Route Strategies</h4>
+                                        <p>Learn how to navigate peak hours and discover alternate routes to save time.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Feb 15, 2025</span>
+                                            <span><i class="far fa-clock"></i> 6 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                                
+                                <!-- Article 2 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Time Management">
+                                        <span class="category-tag driver-tips">Driver Tips</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Morning Routines for a Punctual Start</h4>
+                                        <p>Explore top strategies for schedule adherence and punctuality.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Jan 28, 2025</span>
+                                            <span><i class="far fa-clock"></i> 4 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                                
+                                <!-- Article 3 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Communication Skills">
+                                        <span class="category-tag driver-tips">Driver Tips</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Enhancing Parent & School Interaction for a Smoother Ride</h4>
+                                        <p>Practical tips on maintaining clear, effective communication under pressure.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Feb 10, 2025</span>
+                                            <span><i class="far fa-clock"></i> 5 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                            </div>
+                            <a href="#" class="view-all">View All Driver Tips & Best Practices</a>
+                        </div>
+                        
+                        <!-- Safety Resources -->
+                        <div class="category-section" id="safety-resources">
+                            <h3>Safety Resources</h3>
+                            <p>Stay informed with the latest safety insights to keep you and your students secure:</p>
+                            
+                            <div class="article-grid">
+                                <!-- Article 1 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Defensive Driving">
+                                        <span class="category-tag safety">Safety</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Defensive Driving Techniques for Every Journey</h4>
+                                        <p>Master safe following distances, mirror checks, and hazard anticipation.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Jan 20, 2025</span>
+                                            <span><i class="far fa-clock"></i> 7 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                                
+                                <!-- Article 2 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Safe Boarding">
+                                        <span class="category-tag safety">Safety</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Safe Boarding and Disembarking Procedures</h4>
+                                        <p>Essential steps for ensuring secure student pick-up and drop-off.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Feb 28, 2025</span>
+                                            <span><i class="far fa-clock"></i> 5 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                                
+                                <!-- Article 3 -->
+                                <article class="blog-article">
+                                    <div class="article-image">
+                                        <img src="https://via.placeholder.com/400x300" alt="Weather Safety">
+                                        <span class="category-tag safety">Safety</span>
+                                    </div>
+                                    <div class="article-content">
+                                        <h4>Driving in Rain, Fog, and Extreme Heat</h4>
+                                        <p>Practical tips for adapting your driving style in adverse weather conditions.</p>
+                                        <div class="article-meta">
+                                            <span><i class="far fa-calendar-alt"></i> Mar 1, 2025</span>
+                                            <span><i class="far fa-clock"></i> 6 min read</span>
+                                        </div>
+                                        <a href="#" class="read-more">Read More</a>
+                                    </div>
+                                </article>
+                            </div>
+                            <a href="#" class="view-all">View All Safety Resources</a>
+                        </div>
+                        
+                        <!-- Load More Categories Button -->
+                        <button class="load-more" id="load-more-categories">Load More Categories</button>
+                    </section>
+
+                    <!-- Popular Posts Section -->
+                    <section class="popular-posts" id="popular-posts">
+                        <h2>Popular Posts</h2>
+                        <div class="popular-posts-grid">
+                            <!-- Popular Post 1 -->
+                            <article class="blog-article popular">
+                                <div class="article-content">
+                                    <span class="category-tag driver-stories">Driver Stories</span>
+                                    <h4>5-Star Rating Achievers: What Sets Them Apart</h4>
+                                    <p>Celebrating those who excel in every aspect of their driving career.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Jan 15, 2025</span>
+                                        <span><i class="far fa-eye"></i> 2,540 views</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Popular Post 2 -->
+                            <article class="blog-article popular">
+                                <div class="article-content">
+                                    <span class="category-tag app-updates">App Updates</span>
+                                    <h4>Step-by-Step Guide to Advanced Route Management</h4>
+                                    <p>Learn how to navigate the new features of your driver app with ease.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Feb 2, 2025</span>
+                                        <span><i class="far fa-eye"></i> 2,134 views</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Popular Post 3 -->
+                            <article class="blog-article popular">
+                                <div class="article-content">
+                                    <span class="category-tag safety">Safety</span>
+                                    <h4>First Aid Basics Every Driver Should Know</h4>
+                                    <p>Your guide to immediate and effective emergency response on the road.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Jan 30, 2025</span>
+                                        <span><i class="far fa-eye"></i> 1,985 views</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Popular Post 4 -->
+                            <article class="blog-article popular">
+                                <div class="article-content">
+                                    <span class="category-tag industry-news">Industry News</span>
+                                    <h4>Local and National Transport Regulations Explained</h4>
+                                    <p>Understand how new policies affect school transport.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Feb 18, 2025</span>
+                                        <span><i class="far fa-eye"></i> 1,856 views</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                    
+                    <!-- Recent Posts Section -->
+                    <section class="recent-posts" id="recent-posts">
+                        <h2>Recent Posts</h2>
+                        <div class="recent-posts-list">
+                            <!-- Recent Post 1 -->
+                            <article class="blog-article recent">
+                                <div class="article-image">
+                                    <img src="https://via.placeholder.com/300x200" alt="GPS Updates">
+                                </div>
+                                <div class="article-content">
+                                    <span class="category-tag app-updates">App Updates</span>
+                                    <h4>GPS Navigation Improvements and QR Code Updates</h4>
+                                    <p>See how our latest features enhance route accuracy and efficiency.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Mar 5, 2025</span>
+                                        <span><i class="far fa-clock"></i> 3 min read</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Recent Post 2 -->
+                            <article class="blog-article recent">
+                                <div class="article-image">
+                                    <img src="https://via.placeholder.com/300x200" alt="Weather Safety">
+                                </div>
+                                <div class="article-content">
+                                    <span class="category-tag safety">Safety</span>
+                                    <h4>Driving in Rain, Fog, and Extreme Heat</h4>
+                                    <p>Practical tips for adapting your driving style in adverse weather conditions.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Mar 1, 2025</span>
+                                        <span><i class="far fa-clock"></i> 6 min read</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Recent Post 3 -->
+                            <article class="blog-article recent">
+                                <div class="article-image">
+                                    <img src="https://via.placeholder.com/300x200" alt="Safe Boarding">
+                                </div>
+                                <div class="article-content">
+                                    <span class="category-tag safety">Safety</span>
+                                    <h4>Safe Boarding and Disembarking Procedures</h4>
+                                    <p>Essential steps for ensuring secure student pick-up and drop-off.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Feb 28, 2025</span>
+                                        <span><i class="far fa-clock"></i> 5 min read</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Recent Post 4 -->
+                            <article class="blog-article recent">
+                                <div class="article-image">
+                                    <img src="https://via.placeholder.com/300x200" alt="Regulations">
+                                </div>
+                                <div class="article-content">
+                                    <span class="category-tag industry-news">Industry News</span>
+                                    <h4>Local and National Transport Regulations Explained</h4>
+                                    <p>Understand how new policies affect school transport.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Feb 18, 2025</span>
+                                        <span><i class="far fa-clock"></i> 8 min read</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                            
+                            <!-- Recent Post 5 -->
+                            <article class="blog-article recent">
+                                <div class="article-image">
+                                    <img src="https://via.placeholder.com/300x200" alt="Traffic Management">
+                                </div>
+                                <div class="article-content">
+                                    <span class="category-tag driver-tips">Driver Tips</span>
+                                    <h4>Maximizing Efficiency: Traffic Management & Alternate Route Strategies</h4>
+                                    <p>Learn how to navigate peak hours and discover alternate routes to save time.</p>
+                                    <div class="article-meta">
+                                        <span><i class="far fa-calendar-alt"></i> Feb 15, 2025</span>
+                                        <span><i class="far fa-clock"></i> 6 min read</span>
+                                    </div>
+                                    <a href="#" class="read-more">Read More</a>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="load-more" id="load-more-posts">Load More Posts</button>
+                    </section>
+                </main>
+                
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Subscribe Section -->
+                    <div class="sidebar-section subscribe-section" id="subscribe">
+                        <h3>Never Miss an Update</h3>
+                        <p>Stay informed with our latest articles, tips, and industry news.</p>
+                        <form class="subscribe-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn-subscribe">Subscribe</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Categories Widget -->
+                    <div class="sidebar-section categories-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#driver-tips">Driver Tips & Best Practices <span>(15)</span></a></li>
+                            <li><a href="#safety-resources">Safety Resources <span>(12)</span></a></li>
+                            <li><a href="#">App Updates & Features <span>(8)</span></a></li>
+                            <li><a href="#">Driver Success Stories <span>(10)</span></a></li>
+                            <li><a href="#">School Transport Industry News <span>(7)</span></a></li>
+                            <li><a href="#">Safiri by Citrus Updates <span>(6)</span></a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Download Resources Widget -->
+                    <div class="sidebar-section download-widget">
+                        <h3>Helpful Resources</h3>
+                        <ul class="download-list">
+                            <li>
+                                <a href="#" class="download-item">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <div class="download-info">
+                                        <h4>Safe Driving Checklist</h4>
+                                        <span>PDF, 2.3 MB</span>
+                                    </div>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="download-item">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <div class="download-info">
+                                        <h4>Emergency Response Guide</h4>
+                                        <span>PDF, 3.1 MB</span>
+                                    </div>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="download-item">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <div class="download-info">
+                                        <h4>App Feature Quick Guide</h4>
+                                        <span>PDF, 1.5 MB</span>
+                                    </div>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Upcoming Events Widget -->
+                    <div class="sidebar-section events-widget">
+                        <h3>Upcoming Events</h3>
+                        <ul class="events-list">
+                            <li class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">15</span>
+                                    <span class="event-month">Mar</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Driver Safety Webinar</h4>
+                                    <p>Online @ 2:00 PM EAT</p>
+                                    <a href="#" class="event-link">Register Now</a>
+                                </div>
+                            </li>
+                            <li class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">22</span>
+                                    <span class="event-month">Mar</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>App Training Session</h4>
+                                    <p>Online @ 10:00 AM EAT</p>
+                                    <a href="#" class="event-link">Register Now</a>
+                                </div>
+                            </li>
+                            <li class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">05</span>
+                                    <span class="event-month">Apr</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Driver Meetup - Nairobi</h4>
+                                    <p>Citrus Labs Office @ 3:00 PM</p>
+                                    <a href="#" class="event-link">RSVP</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Tags Widget -->
+                    <div class="sidebar-section tags-widget">
+                        <h3>Popular Tags</h3>
+                        <div class="tags-cloud">
+                            <a href="#" class="tag">Safety</a>
+                            <a href="#" class="tag">Efficiency</a>
+                            <a href="#" class="tag">GPS</a>
+                            <a href="#" class="tag">Time Management</a>
+                            <a href="#" class="tag">Communication</a>
+                            <a href="#" class="tag">Weather</a>
+                            <a href="#" class="tag">Emergency</a>
+                            <a href="#" class="tag">App Features</a>
+                            <a href="#" class="tag">Success Stories</a>
+                            <a href="#" class="tag">Regulations</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join the Conversation Section -->
+    <section class="join-conversation">
+        <div class="container">
+            <div class="conversation-content">
+                <h2>Join the Conversation – Your Journey Starts Here</h2>
+                <p>At Safiri by Citrus, our blog is more than just articles—it's a community of drivers sharing real experiences, expert advice, and industry news. Explore our content, contribute your ideas, and drive your success with every read.</p>
+                <div class="conversation-actions">
+                    <a href="#driver-tips" class="btn-secondary">Explore Categories</a>
+                    <a href="#subscribe" class="btn-primary">Subscribe Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about-us">
+                    <h3>About Us</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Our Mission\our_mission.html">Our Mission</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\How It Works\how_it_works.html">How It Works</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Testimonials\testimonials.html">Testimonials</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\About Us\Contact Us\contact_us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section resources">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\FAQ\faq.html">FAQ</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Driver Support\driver_support.html">Driver Support</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Safety Guidelines\safety_guidelines.html">Safety Guidelines</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Resources\Blog\blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section legal">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Terms of Service\terms_of_service.html">Terms of Service</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Privacy Policy\privacy_policy.html">Privacy Policy</a></li>
+                        <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Driver Account\Landing Page\Footer\Legal\Data Policy\data_policy.html">Data Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/@citruske" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/LabsCitrus" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100063778943426" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@citrus-labs" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com/company/citrus-labs" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="website-link">
+                        <a href="https://citruslabs.co.ke/">Visit our corporate website</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Citrus Labs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="blog.js"></script>
+</body>
+</html>

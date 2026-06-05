@@ -1,0 +1,96 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> K[Safety & Security]
+    
+    %% Check-in/Check-out System Section
+    K --> K1[Check-in/Check-out System]
+    K1 --> K1a[System Configuration]
+    K1a --> K1a1[Setup Verification Method]
+    K1a --> K1a2[QR Code Generation]
+    K1a --> K1a3[PIN Management]
+    
+    K1 --> K1b[Daily Check-in Monitoring]
+    K1b --> K1b1[Morning Pickup Status]
+    K1b --> K1b2[School Arrival Status]
+    K1b --> K1b3[Departure Status]
+    K1b --> K1b4[Home Drop-off Status]
+    
+    K1 --> K1c[Attendance Reports]
+    K1c --> K1c1[Daily Attendance]
+    K1c --> K1c2[Weekly Summary]
+    K1c --> K1c3[Monthly Reports]
+    
+    %% Unauthorized Pickup Alerts Section
+    K --> K2[Unauthorized Pickup Alerts]
+    K2 --> K2a[Authorized Guardians Management]
+    K2a --> K2a1[View Guardian List]
+    K2a --> K2a2[Add/Remove Guardians]
+    K2a --> K2a3[Temporary Authorizations]
+    
+    K2 --> K2b[Alert Configuration]
+    K2b --> K2b1[Alert Recipients]
+    K2b --> K2b2[Alert Methods]
+    K2b --> K2b3[Response Protocol]
+    
+    K2 --> K2c[Alert History]
+    K2c --> K2c1[Recent Alerts]
+    K2c --> K2c2[Alert Resolution]
+    K2c --> K2c3[Pattern Analysis]
+    
+    %% Incident Resolution Section
+    K --> K3[Incident Resolution]
+    K3 --> K3a[Incident Reporting]
+    K3a --> K3a1[View Reported Incidents]
+    K3a --> K3a2[Incident Categories]
+    K3a --> K3a3[Severity Classification]
+    
+    K3 --> K3b[Resolution Management]
+    K3b --> K3b1[Assign Responsibility]
+    K3b --> K3b2[Track Resolution Progress]
+    K3b --> K3b3[Document Actions Taken]
+    
+    K3 --> K3c[Parent Communication]
+    K3c --> K3c1[Incident Notifications]
+    K3c --> K3c2[Resolution Updates]
+    K3c --> K3c3[Follow-up Measures]
+    
+    %% Security Reports Section
+    K --> K4[Security Reports]
+    K4 --> K4a[Safety Compliance]
+    K4a --> K4a1[Vehicle Safety]
+    K4a --> K4a2[Driver Compliance]
+    K4a --> K4a3[Route Safety Analysis]
+    
+    K4 --> K4b[Incident Analysis]
+    K4b --> K4b1[Incident Types]
+    K4b --> K4b2[Frequency Reports]
+    K4b --> K4b3[Risk Assessment]
+    
+    K4 --> K4c[Export & Share]
+    K4c --> K4c1[Download Reports]
+    K4c --> K4c2[Schedule Automatic Reports]
+    K4c --> K4c3[Print Security Logs]
+    
+    %% Emergency Management Section
+    K --> K5[Emergency Management]
+    K5 --> K5a[Emergency Protocols]
+    K5a --> K5a1[Define Procedures]
+    K5a --> K5a2[Staff Training]
+    K5a --> K5a3[Emergency Contacts]
+    
+    K5 --> K5b[Emergency Response]
+    K5b --> K5b1[Activate Emergency Alerts]
+    K5b --> K5b2[Coordinate Response]
+    K5b --> K5b3[Track Affected Students]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class K subNode;
+    class K1,K2,K3,K4,K5 actionNode;
+    class K1a,K1b,K1c,K2a,K2b,K2c,K3a,K3b,K3c,K4a,K4b,K4c,K5a,K5b optionNode;

@@ -1,0 +1,61 @@
+flowchart TD
+    A[Driver Login] --> B[Driver Dashboard]
+    
+    B --> C[Communication Center]
+    
+    C --> D[Message Management]
+    D --> D1[Inbox]
+    D1 --> D1a[Unread Messages]
+    D1 --> D1b[Read Messages]
+    D --> D2[Sent Messages]
+    
+    C --> E[School Admin Communication]
+    E --> E1[Chat with School Admin]
+    E1 --> E1a[Create New Message]
+    E1 --> E1b[Reply to Messages]
+    E1 --> E1c[Share Route Updates]
+    E1 --> E1d[Report Issues]
+    
+    C --> F[Parent Communication]
+    F --> F1[Chat with Parents]
+    F1 --> F1a[Select Parent]
+    F1 --> F1b[View Child Details]
+    F1 --> F1c[Send Pickup/Drop-off Updates]
+    F1 --> F1d[Respond to Inquiries]
+    
+    C --> G[Group Communication]
+    G --> G1[Route-Based Group Chats]
+    G1 --> G1a[View Group Messages]
+    G1 --> G1b[Send Group Updates]
+    
+    C --> H[Emergency Communication]
+    H --> H1[Emergency Contacts]
+    H1 --> H1a[School Emergency Contact]
+    H1 --> H1b[Citrus Support Contact]
+    H --> H2[SOS Button]
+    H2 --> H2a[Trigger Emergency Alert]
+    H2 --> H2b[Share Current Location]
+    H2 --> H2c[Receive Immediate Assistance]
+    
+    C --> I[Message Settings]
+    I --> I1[Notification Preferences]
+    I --> I2[Message Templates]
+    
+    C --> J[Communication History]
+    J --> J1[Search Messages]
+    J --> J2[Filter by Contact]
+    
+    subgraph "Key MVP Features"
+        E1
+        E1a
+        E1b
+        F1
+        F1c
+        H1a
+        H2
+        H2a
+        H2b
+    end
+
+    classDef mvpFeature fill:#90EE90,stroke:#006400,stroke-width:2px;
+    class E1,E1a,E1b,F1,F1c,H1a,H2,H2a,H2b mvpFeature;

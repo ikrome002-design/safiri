@@ -1,0 +1,96 @@
+flowchart TD
+    A[Data Policy\nDriver Account] --> B[1. Introduction & Scope]
+    A --> C[2. Definitions]
+    A --> D[3. Types of Data Collected]
+    A --> E[4. Legal Basis for Data Processing]
+    A --> F[5. Purpose of Data Collection and Processing]
+    A --> G[6. Data Storage and Security Measures]
+    A --> H[7. Data Sharing and Third-Party Disclosures]
+    A --> I[8. User Rights and Access]
+    A --> J[9. Data Retention and Deletion]
+    A --> K[10. Data Breach Notification and Response]
+    A --> L[11. Cookies and Tracking Technologies]
+    A --> M[12. Policy Updates and Amendments]
+    A --> N[13. Contact Information and Complaints]
+    
+    %% Detailed breakdown of key sections
+    C --> C1[Personal Data]
+    C --> C2[Processing]
+    C --> C3[Data Subject]
+    C --> C4[Data Controller]
+    C --> C5[Data Processor]
+    C --> C6[Sensitive Data]
+    
+    D --> D1[Personal Information]
+    D --> D2[Usage Data]
+    D --> D3[Device Information]
+    D --> D4[Cookies and Tracking Data]
+    
+    E --> E1[Consent]
+    E --> E2[Contractual Necessity]
+    E --> E3[Legal Obligation]
+    E --> E4[Legitimate Interests]
+    
+    F --> F1[Service Delivery]
+    F --> F2[Customer Support]
+    F --> F3[System Security]
+    F --> F4[Performance Optimization]
+    F --> F5[Compliance]
+    
+    G --> G1[Data Storage]
+    G --> G2[Security Measures]
+    G2 --> G2a[Encryption]
+    G2 --> G2b[Access Controls]
+    G2 --> G2c[Security Audits]
+    G2 --> G2d[Firewalls]
+    
+    H --> H1[Third-Party Service Providers]
+    H --> H2[Legal Disclosures]
+    H --> H3[Cross-Border Transfers]
+    
+    I --> I1[Right of Access]
+    I --> I2[Right to Rectification]
+    I --> I3[Right to Deletion]
+    I --> I4[Right to Restrict Processing]
+    I --> I5[Right to Data Portability]
+    I --> I6[Right to Object]
+    
+    J --> J1[Retention Period]
+    J --> J2[Deletion Process]
+    
+    K --> K1[Detection and Reporting]
+    K --> K2[Notification]
+    K --> K3[Response Plan]
+    
+    %% Document metadata
+    O[Document Metadata] --> O1[Effective Date: January 11th, 2025]
+    O --> O2[Last Updated: March 17th, 2025]
+    O --> O3[Contact Information]
+    O3 --> O3a[Email: legal@citruslabs.co.ke]
+    O3 --> O3b[Mailing Address: P.O. Box 23983 - 00100]
+    O3 --> O3c[Phone: +254 712 400 000]
+    
+    %% Key driver data flow
+    P[Driver Data Flow] --> P1[Data Collection]
+    P1 --> P2[Data Processing]
+    P2 --> P3[Data Storage]
+    P3 --> P4[Data Use]
+    P4 --> P5[Data Sharing]
+    P5 --> P6[Data Deletion]
+    
+    %% Connect metadata and data flow to main flow
+    A --- O
+    A --- P
+    
+    %% Styling
+    classDef mainSection fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subSection fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef detailPoint fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef metaData fill:#F5EEF8,stroke:#8E44AD,stroke-width:2px;
+    classDef dataFlow fill:#FADBD8,stroke:#E74C3C,stroke-width:2px;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N mainSection;
+    class C1,C2,C3,C4,C5,C6,D1,D2,D3,D4,E1,E2,E3,E4,F1,F2,F3,F4,F5,G1,G2,H1,H2,H3,I1,I2,I3,I4,I5,I6,J1,J2,K1,K2,K3 subSection;
+    class G2a,G2b,G2c,G2d detailPoint;
+    class O,O1,O2,O3,O3a,O3b,O3c metaData;
+    class P,P1,P2,P3,P4,P5,P6 dataFlow;

@@ -1,0 +1,1890 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Tracking | Safiri by Citrus</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Leaflet Maps CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="transport_tracking.css">
+    <link rel="stylesheet"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Dashboard\school_admin_dashboard.html">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Account Administration\account_administration.html">
+                            <i class="fas fa-user-shield"></i>
+                            <span>Account Administration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Student Management\student_management.html">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Student Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Driver Management\driver_management.html">
+                            <i class="fas fa-id-card"></i>
+                            <span>Driver Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Vehicle & Route Management\vehicle_&_route_management.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Vehicle & Route Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Fee Management\transport_fee_management.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Transport Fee Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Financial Reporting\financial_reporting.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Financial Reporting</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Transport Tracking\transport_tracking.html">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Transport Tracking</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Safety & Security\safety_&_security.html">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Safety & Security</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Reporting & Analytics\reporting_&_analytics.html">
+                            <i class="fas fa-chart-pie"></i>
+                            <span>Reporting & Analytics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Log Out</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content" id="content">
+            <!-- Top Navigation -->
+            <div class="top-nav">
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="nav-right">
+                    <div class="notification-icon" id="notification-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-profile" id="user-profile">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png"
+                            alt="User Profile">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <div class="page-header">
+                    <h1>Transport Tracking</h1>
+                    <p class="subtitle">Monitor and track all your school transport vehicles in real-time</p>
+                </div>
+
+                <!-- Live GPS Monitoring Section -->
+                <section class="tracking-section" id="live-gps-monitoring">
+                    <div class="section-header">
+                        <div class="section-title">
+                            <h2>Live GPS Monitoring</h2>
+                            <span class="live-indicator">
+                                <span class="live-dot"></span>LIVE
+                            </span>
+                        </div>
+                        <div class="tracking-actions">
+                            <button class="action-btn refresh-btn" id="refresh-tracking">
+                                <i class="fas fa-sync-alt"></i> Refresh
+                            </button>
+                            <select class="filter-select" id="route-filter">
+                                <option value="all">All Routes</option>
+                                <option value="morning">Morning Routes</option>
+                                <option value="afternoon">Afternoon Routes</option>
+                                <option value="special">Special Routes</option>
+                            </select>
+                            <div class="map-toggle">
+                                <span>Map View:</span>
+                                <button class="map-btn active" data-view="map"><i class="fas fa-map"></i></button>
+                                <button class="map-btn" data-view="satellite"><i class="fas fa-satellite"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tracking-container">
+                        <div class="vehicles-sidebar">
+                            <div class="vehicles-header">
+                                <h3>Active Vehicles</h3>
+                                <div class="vehicle-count"><span id="active-count">8</span> of 12</div>
+                                <div class="search-box">
+                                    <input type="text" placeholder="Search vehicle or route" id="vehicle-search">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <div class="vehicle-filters">
+                                    <button class="filter-btn active" data-status="all">All</button>
+                                    <button class="filter-btn" data-status="en-route">En Route</button>
+                                    <button class="filter-btn" data-status="stop">At Stop</button>
+                                    <button class="filter-btn" data-status="completed">Completed</button>
+                                    <button class="filter-btn" data-status="delayed">Delayed</button>
+                                </div>
+                            </div>
+                            <div class="vehicles-list" id="vehicles-list">
+                                <!-- Vehicles will be dynamically populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="map-container">
+                            <div id="tracking-map"></div>
+                            <div class="map-controls">
+                                <button class="control-btn" id="zoom-in">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                                <button class="control-btn" id="zoom-out">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <button class="control-btn" id="center-map">
+                                    <i class="fas fa-crosshairs"></i>
+                                </button>
+                                <div class="traffic-toggle">
+                                    <input type="checkbox" id="traffic-toggle" checked>
+                                    <label for="traffic-toggle">Traffic</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="vehicle-details-panel" id="vehicle-details">
+                            <div class="panel-header">
+                                <h3>Vehicle Details</h3>
+                                <button class="close-panel-btn" id="close-details">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="panel-content">
+                                <div class="vehicle-info">
+                                    <div class="vehicle-header">
+                                        <div class="vehicle-title">
+                                            <h4 id="detail-vehicle-name">Bus A1 - Toyota Coaster</h4>
+                                            <span class="status-badge en-route" id="detail-status">En Route</span>
+                                        </div>
+                                        <div class="vehicle-actions">
+                                            <button class="action-btn" id="send-message-btn">
+                                                <i class="fas fa-comment"></i> Message
+                                            </button>
+                                            <button class="action-btn" id="emergency-alert-btn">
+                                                <i class="fas fa-exclamation-triangle"></i> Alert
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="info-grid">
+                                        <div class="info-item">
+                                            <span class="info-label">Route</span>
+                                            <span class="info-value" id="detail-route">Route A1 (CBD - School)</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Driver</span>
+                                            <span class="info-value" id="detail-driver">John Mbugua</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">License Plate</span>
+                                            <span class="info-value" id="detail-license">KDA 123A</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Current Speed</span>
+                                            <span class="info-value" id="detail-speed">32 km/h</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Students on Board</span>
+                                            <span class="info-value" id="detail-students">24/30</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Next Stop</span>
+                                            <span class="info-value" id="detail-next-stop">Westlands Stage</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">ETA to Next Stop</span>
+                                            <span class="info-value" id="detail-eta">5 minutes</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Trip Progress</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" id="detail-progress" style="width: 65%;"></div>
+                                            </div>
+                                            <span class="progress-text" id="detail-progress-text">65%</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="tabs">
+                                        <button class="tab-btn active" data-tab="student-list">Student Manifest</button>
+                                        <button class="tab-btn" data-tab="trip-timeline">Trip Timeline</button>
+                                        <button class="tab-btn" data-tab="vehicle-info">Vehicle Information</button>
+                                    </div>
+
+                                    <div class="tab-content active" id="student-list">
+                                        <div class="student-manifest">
+                                            <div class="manifest-header">
+                                                <span>Student Name</span>
+                                                <span>Status</span>
+                                                <span>Pickup/Drop-off</span>
+                                            </div>
+                                            <div class="manifest-list" id="manifest-list">
+                                                <!-- Student manifest will be populated by JavaScript -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="tab-content" id="trip-timeline">
+                                        <div class="timeline">
+                                            <!-- Trip timeline will be populated by JavaScript -->
+                                        </div>
+                                    </div>
+
+                                    <div class="tab-content" id="vehicle-info">
+                                        <div class="vehicle-details-info">
+                                            <div class="details-row">
+                                                <span class="detail-label">Vehicle Model</span>
+                                                <span class="detail-value">Toyota Coaster 2024</span>
+                                            </div>
+                                            <div class="details-row">
+                                                <span class="detail-label">Capacity</span>
+                                                <span class="detail-value">30 Students</span>
+                                            </div>
+                                            <div class="details-row">
+                                                <span class="detail-label">Fuel Level</span>
+                                                <span class="detail-value">85%</span>
+                                            </div>
+                                            <div class="details-row">
+                                                <span class="detail-label">Last Maintenance</span>
+                                                <span class="detail-value">February 15, 2025</span>
+                                            </div>
+                                            <div class="details-row">
+                                                <span class="detail-label">Safety Features</span>
+                                                <span class="detail-value">GPS, Cameras, Seatbelts, First Aid Kit</span>
+                                            </div>
+                                            <div class="details-row">
+                                                <span class="detail-label">Assigned Routes</span>
+                                                <span class="detail-value">A1 (Morning), A2 (Afternoon)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Arrival/Departure Logs Section -->
+                <section class="logs-section" id="arrival-departure-logs">
+                    <div class="section-header">
+                        <h2>Arrival/Departure Logs</h2>
+                        <div class="logs-actions">
+                            <div class="date-selector">
+                                <button class="date-nav-btn" id="prev-date">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <input type="date" id="log-date" value="2025-03-19">
+                                <button class="date-nav-btn" id="next-date">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            <button class="action-btn" id="export-logs">
+                                <i class="fas fa-download"></i> Export
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="logs-tabs">
+                        <button class="log-tab active" data-log="daily-trips">Daily Trip Records</button>
+                        <button class="log-tab" data-log="student-attendance">Student Attendance</button>
+                        <button class="log-tab" data-log="punctuality">Transport Punctuality</button>
+                    </div>
+
+                    <div class="logs-content active" id="daily-trips-content">
+                        <div class="trip-filters">
+                            <button class="trip-filter active" data-trip="all">All Trips</button>
+                            <button class="trip-filter" data-trip="morning-pickup">Morning Pickups</button>
+                            <button class="trip-filter" data-trip="school-arrival">School Arrivals</button>
+                            <button class="trip-filter" data-trip="afternoon-departure">Afternoon Departures</button>
+                            <button class="trip-filter" data-trip="home-dropoff">Home Drop-offs</button>
+                        </div>
+
+                        <div class="logs-table-container">
+                            <table class="logs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Trip</th>
+                                        <th>Vehicle</th>
+                                        <th>Driver</th>
+                                        <th>Scheduled Time</th>
+                                        <th>Actual Time</th>
+                                        <th>Status</th>
+                                        <th>Students</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="trip-logs-body">
+                                    <!-- Trip logs will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="logs-content" id="student-attendance-content">
+                        <div class="attendance-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-user-check"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>Present Students</h4>
+                                    <div class="stat-value">245</div>
+                                    <div class="stat-percentage">92%</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-user-times"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>Absent Students</h4>
+                                    <div class="stat-value">21</div>
+                                    <div class="stat-percentage">8%</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-comment-dots"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>Parent-notified Absences</h4>
+                                    <div class="stat-value">18</div>
+                                    <div class="stat-percentage">86% of absences</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="attendance-filters">
+                            <div class="search-field">
+                                <input type="text" placeholder="Search student name..." id="attendance-search">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="filter-group">
+                                <label for="route-attendance-filter">Route:</label>
+                                <select id="route-attendance-filter">
+                                    <option value="all">All Routes</option>
+                                    <option value="a1">Route A1 (CBD - School)</option>
+                                    <option value="a2">Route A2 (Eastlands - School)</option>
+                                    <option value="b3">Route B3 (Karen - School)</option>
+                                    <option value="b4">Route B4 (Westlands - School)</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label for="status-attendance-filter">Status:</label>
+                                <select id="status-attendance-filter">
+                                    <option value="all">All Statuses</option>
+                                    <option value="present">Present</option>
+                                    <option value="absent">Absent</option>
+                                    <option value="notified">Parent-notified</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="logs-table-container">
+                            <table class="logs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Student</th>
+                                        <th>Grade</th>
+                                        <th>Route</th>
+                                        <th>Morning Status</th>
+                                        <th>Afternoon Status</th>
+                                        <th>Parent Notification</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="attendance-logs-body">
+                                    <!-- Attendance logs will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="logs-content" id="punctuality-content">
+                        <div class="punctuality-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>On-time</h4>
+                                    <div class="stat-value">42</div>
+                                    <div class="stat-percentage">87.5%</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>Delayed</h4>
+                                    <div class="stat-value">6</div>
+                                    <div class="stat-percentage">12.5%</div>
+                                </div>
+                            </div>
+                            <div class="stat-card wide-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <h4>Average Delay Time</h4>
+                                    <div class="stat-value">8 minutes</div>
+                                    <div class="stat-change positive">
+                                        <i class="fas fa-arrow-down"></i> 2 min from last week
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="punctuality-chart">
+                            <h4>Daily Punctuality Performance</h4>
+                            <div class="chart-container">
+                                <canvas id="punctualityChart"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="logs-table-container">
+                            <table class="logs-table">
+                                <thead>
+                                    <tr>
+                                        <th>Route</th>
+                                        <th>Vehicle</th>
+                                        <th>Trip Type</th>
+                                        <th>Scheduled Time</th>
+                                        <th>Actual Time</th>
+                                        <th>Delay</th>
+                                        <th>Reason</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="punctuality-logs-body">
+                                    <!-- Punctuality logs will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Notification & Alerts Sections -->
+                <div class="two-column-section">
+                    <!-- Send Custom Notifications Section -->
+                    <section class="notifications-section" id="custom-notifications">
+                        <div class="section-header">
+                            <h2>Send Custom Notifications</h2>
+                        </div>
+
+                        <div class="notification-form">
+                            <div class="form-group">
+                                <label for="notification-type">Notification Type</label>
+                                <select id="notification-type">
+                                    <option value="route-change">Route Change</option>
+                                    <option value="schedule-update">Schedule Update</option>
+                                    <option value="weather-alert">Weather Alert</option>
+                                    <option value="general">General Announcement</option>
+                                    <option value="custom">Custom Message</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="notification-template">Message Template</label>
+                                <textarea id="notification-template"
+                                    rows="4">Dear Parents, Please note that due to road maintenance on Main Street, Route A1 will be temporarily rerouted via West Avenue starting tomorrow. This may add 5-10 minutes to the journey time. We apologize for any inconvenience caused.</textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Recipients</label>
+                                <div class="recipient-options">
+                                    <div class="recipient-option">
+                                        <input type="radio" id="all-parents" name="recipients" value="all">
+                                        <label for="all-parents">All Parents</label>
+                                    </div>
+                                    <div class="recipient-option">
+                                        <input type="radio" id="route-parents" name="recipients" value="route" checked>
+                                        <label for="route-parents">Route-specific Parents</label>
+                                    </div>
+                                    <div class="recipient-option">
+                                        <input type="radio" id="specific-drivers" name="recipients" value="drivers">
+                                        <label for="specific-drivers">Specific Drivers</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group" id="route-selection">
+                                <label for="notification-routes">Select Routes</label>
+                                <select id="notification-routes" multiple>
+                                    <option value="a1" selected>Route A1 (CBD - School)</option>
+                                    <option value="a2">Route A2 (Eastlands - School)</option>
+                                    <option value="b3">Route B3 (Karen - School)</option>
+                                    <option value="b4">Route B4 (Westlands - School)</option>
+                                </select>
+                                <div class="help-text">Hold Ctrl/Cmd to select multiple routes</div>
+                            </div>
+
+                            <div class="form-group" id="driver-selection" style="display: none;">
+                                <label for="notification-drivers">Select Drivers</label>
+                                <select id="notification-drivers" multiple>
+                                    <option value="1">John Mbugua</option>
+                                    <option value="2">James Odhiambo</option>
+                                    <option value="3">Sarah Mwangi</option>
+                                    <option value="4">Peter Wanjiku</option>
+                                </select>
+                                <div class="help-text">Hold Ctrl/Cmd to select multiple drivers</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Delivery Methods</label>
+                                <div class="delivery-options">
+                                    <div class="delivery-option">
+                                        <input type="checkbox" id="in-app" name="delivery" value="in-app" checked>
+                                        <label for="in-app">In-app Notification</label>
+                                    </div>
+                                    <div class="delivery-option">
+                                        <input type="checkbox" id="sms-alert" name="delivery" value="sms" checked>
+                                        <label for="sms-alert">SMS Alert</label>
+                                    </div>
+                                    <div class="delivery-option">
+                                        <input type="checkbox" id="email-notification" name="delivery" value="email">
+                                        <label for="email-notification">Email Notification</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="notification-schedule">Schedule (Optional)</label>
+                                <div class="schedule-options">
+                                    <div class="schedule-option">
+                                        <input type="radio" id="send-now" name="schedule" value="now" checked>
+                                        <label for="send-now">Send Now</label>
+                                    </div>
+                                    <div class="schedule-option">
+                                        <input type="radio" id="schedule-later" name="schedule" value="later">
+                                        <label for="schedule-later">Schedule for Later</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group" id="schedule-time-group" style="display: none;">
+                                <label for="schedule-time">Select Date & Time</label>
+                                <input type="datetime-local" id="schedule-time">
+                            </div>
+
+                            <div class="notification-preview">
+                                <h4>Preview</h4>
+                                <div class="preview-container">
+                                    <div class="preview-header">
+                                        <div class="preview-icon">
+                                            <i class="fas fa-map-signs"></i>
+                                        </div>
+                                        <div class="preview-title">Route Change</div>
+                                    </div>
+                                    <div class="preview-body">
+                                        Dear Parents, Please note that due to road maintenance on Main Street, Route A1
+                                        will be temporarily rerouted via West Avenue starting tomorrow. This may add
+                                        5-10 minutes to the journey time. We apologize for any inconvenience caused.
+                                    </div>
+                                    <div class="preview-footer">
+                                        <span class="preview-time">Now</span>
+                                        <span class="preview-sender">Safiri by Citrus - School Admin</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="cancel-btn">Cancel</button>
+                                <button type="button" class="action-btn" id="send-notification-btn">
+                                    <i class="fas fa-paper-plane"></i> Send Notification
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Emergency Alerts Section -->
+                    <section class="emergency-section" id="emergency-alerts">
+                        <div class="section-header">
+                            <h2>Emergency Alerts</h2>
+                        </div>
+
+                        <div class="emergency-options">
+                            <div class="emergency-card">
+                                <div class="emergency-icon">
+                                    <i class="fas fa-car-crash"></i>
+                                </div>
+                                <h4>Vehicle Breakdown</h4>
+                                <p>Alert for vehicle mechanical failure or breakdown requiring immediate attention.</p>
+                                <button class="emergency-btn" data-type="breakdown">
+                                    Create Alert
+                                </button>
+                            </div>
+
+                            <div class="emergency-card">
+                                <div class="emergency-icon">
+                                    <i class="fas fa-traffic-light"></i>
+                                </div>
+                                <h4>Traffic Incident</h4>
+                                <p>Alert for major traffic incidents affecting routes and causing significant delays.
+                                </p>
+                                <button class="emergency-btn" data-type="traffic">
+                                    Create Alert
+                                </button>
+                            </div>
+
+                            <div class="emergency-card">
+                                <div class="emergency-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <h4>Medical Emergency</h4>
+                                <p>Alert for medical emergencies involving students, drivers, or others on the vehicle.
+                                </p>
+                                <button class="emergency-btn" data-type="medical">
+                                    Create Alert
+                                </button>
+                            </div>
+
+                            <div class="emergency-card">
+                                <div class="emergency-icon">
+                                    <i class="fas fa-random"></i>
+                                </div>
+                                <h4>Route Diversion</h4>
+                                <p>Alert for necessary route diversions due to unexpected road closures or events.</p>
+                                <button class="emergency-btn" data-type="diversion">
+                                    Create Alert
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="recent-alerts">
+                            <h4>Recent Emergency Alerts</h4>
+                            <div class="alerts-list">
+                                <div class="alert-item">
+                                    <div class="alert-icon traffic">
+                                        <i class="fas fa-traffic-light"></i>
+                                    </div>
+                                    <div class="alert-details">
+                                        <div class="alert-title">Traffic Incident - Route B3</div>
+                                        <div class="alert-description">Major traffic congestion due to accident on Ngong
+                                            Road. Route B3 delayed by approximately 25 minutes.</div>
+                                        <div class="alert-meta">
+                                            <span class="alert-time">Today, 07:45 AM</span>
+                                            <span class="alert-status resolved">Resolved</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="alert-item">
+                                    <div class="alert-icon breakdown">
+                                        <i class="fas fa-car-crash"></i>
+                                    </div>
+                                    <div class="alert-details">
+                                        <div class="alert-title">Vehicle Breakdown - Bus A2</div>
+                                        <div class="alert-description">Bus A2 experienced a flat tire near City Park.
+                                            Backup vehicle dispatched. Delay of approximately 15 minutes expected.</div>
+                                        <div class="alert-meta">
+                                            <span class="alert-time">Yesterday, 03:30 PM</span>
+                                            <span class="alert-status resolved">Resolved</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="alert-item">
+                                    <div class="alert-icon diversion">
+                                        <i class="fas fa-random"></i>
+                                    </div>
+                                    <div class="alert-details">
+                                        <div class="alert-title">Route Diversion - Route A1</div>
+                                        <div class="alert-description">Route A1 diverted due to water pipe burst on
+                                            Haile Selassie Avenue. Alternate route via Moi Avenue being used.</div>
+                                        <div class="alert-meta">
+                                            <span class="alert-time">March 16, 2025, 07:15 AM</span>
+                                            <span class="alert-status resolved">Resolved</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="view-all-link">View All Emergency Alerts</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="https://citruslabs.co.ke/" target="_blank">Corporate Website</a>
+                </div>
+                <div class="copyright">
+                    © 2025 Citrus Labs. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Overlay for Popups -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Notifications Popup -->
+    <div class="notifications-popup" id="notifications-popup">
+        <div class="popup-header">
+            <h3>Notifications</h3>
+            <button class="close-popup" id="close-notifications">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notifications-list">
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">Bus A1 has arrived at <strong>City Primary School</strong>.</div>
+                    <div class="notification-time">2 minutes ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">Bus B3 is experiencing a <strong>15-minute delay</strong> due to
+                        heavy traffic on Ngong Road.</div>
+                    <div class="notification-time">15 minutes ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item unread">
+                <div class="notification-icon">
+                    <i class="fas fa-user-times"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text"><strong>5 students</strong> have been marked absent today.</div>
+                    <div class="notification-time">1 hour ago</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">Scheduled maintenance for Bus A2 is due on <strong>March 25,
+                            2025</strong>.</div>
+                    <div class="notification-time">Yesterday</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="notification-item">
+                <div class="notification-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-text">All transport vehicles have completed their morning routes.</div>
+                    <div class="notification-time">Yesterday</div>
+                </div>
+                <div class="notification-actions">
+                    <button class="mark-read">
+                        <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-notifications">
+            <a
+                href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Notifications\notifications.html">View
+                All Notifications</a>
+        </div>
+    </div>
+
+    <!-- User Profile Popup -->
+    <div class="user-profile-popup" id="user-profile-popup">
+        <div class="popup-header">
+            <h3>Profile</h3>
+            <button class="close-popup" id="close-profile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="user-profile-content">
+            <div class="user-profile-info">
+                <div class="user-avatar">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png"
+                        alt="User Avatar">
+                </div>
+                <div class="user-details">
+                    <h4>Jane Doe</h4>
+                    <p>School Administrator</p>
+                </div>
+            </div>
+            <ul class="profile-options">
+                <li>
+                    <a href="#" id="my-profile-link">
+                        <i class="fas fa-user"></i>
+                        My Profile
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="settings-link">
+                        <i class="fas fa-cog"></i>
+                        Settings
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="activity-history-link">
+                        <i class="fas fa-history"></i>
+                        Activity History
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="subscriptions-link">
+                        <i class="fas fa-credit-card"></i>
+                        Subscriptions
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\School Account\Landing Page\landing_page.html">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Log Out
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- My Profile Section -->
+    <div class="profile-section" id="my-profile-section">
+        <div class="popup-header">
+            <h3>My Profile</h3>
+            <button class="close-popup" id="close-my-profile">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="profile-image-section">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png"
+                    alt="Profile Picture">
+                <button class="change-image-btn">Change Profile Picture</button>
+            </div>
+            <form id="profile-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" value="Jane Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="jane.doe@school.edu">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" value="+254 712 345 678">
+                </div>
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" id="role" value="School Administrator" disabled>
+                </div>
+                <div class="form-buttons">
+                    <button type="button" class="cancel-btn" id="cancel-profile-edit">Cancel</button>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="profile-section" id="settings-section">
+        <div class="popup-header">
+            <h3>Settings</h3>
+            <button class="close-popup" id="close-settings">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="settings-sections">
+                <div class="settings-group">
+                    <h4>Account Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Password</span>
+                            <button class="change-btn" id="change-password">Change</button>
+                        </div>
+                        <div class="settings-description">Secure your account with a strong password</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Two-Factor Authentication</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Add an extra layer of security to your account</div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <h4>Notification Preferences</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Receive notifications via email</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>SMS Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Receive notifications via SMS</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Emergency Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Get notified about emergency situations</div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <h4>Display Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Language</span>
+                            <select class="language-select">
+                                <option value="en">English</option>
+                                <option value="sw">Swahili</option>
+                                <option value="fr">French</option>
+                            </select>
+                        </div>
+                        <div class="settings-description">Set your preferred language</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Time Zone</span>
+                            <button class="settings-btn">Change</button>
+                        </div>
+                        <div class="settings-description">Currently set to: East Africa Time (EAT)</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Default Map View</span>
+                            <select class="map-view-select">
+                                <option value="standard">Standard</option>
+                                <option value="satellite">Satellite</option>
+                            </select>
+                        </div>
+                        <div class="settings-description">Set your preferred map view</div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <h4>Tracking Settings</h4>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Auto-refresh Tracking</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Automatically refresh vehicle tracking every 30 seconds</div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-item-header">
+                            <span>Show Traffic Information</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="settings-description">Display real-time traffic information on maps</div>
+                    </div>
+                </div>
+            </div>
+            <div class="form-buttons">
+                <button type="button" class="cancel-btn" id="cancel-settings">Cancel</button>
+                <button type="button" class="save-btn" id="save-settings">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity History Section -->
+    <div class="profile-section" id="activity-history-section">
+        <div class="popup-header">
+            <h3>Activity History</h3>
+            <button class="close-popup" id="close-activity">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="activity-type">Activity Type:</label>
+                    <select id="activity-type">
+                        <option value="all">All Activities</option>
+                        <option value="tracking">Tracking</option>
+                        <option value="notification">Notifications</option>
+                        <option value="emergency">Emergency Alerts</option>
+                        <option value="attendance">Attendance</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="date-range">Date Range:</label>
+                    <select id="date-range">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month" selected>This Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+            </div>
+            <div class="activity-history-list">
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">10:15 AM</span>
+                    </div>
+                    <div class="activity-icon emergency">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Created a traffic incident emergency alert for Route B3 due to
+                            accident on Ngong Road.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 19, 2025</span>
+                        <span class="time">08:30 AM</span>
+                    </div>
+                    <div class="activity-icon notification">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Sent a route change notification to parents of students on
+                            Route A1.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">04:45 PM</span>
+                    </div>
+                    <div class="activity-icon tracking">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">System</div>
+                        <div class="activity-description">All afternoon routes completed successfully.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">02:15 PM</span>
+                    </div>
+                    <div class="activity-icon attendance">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">Jane Doe (You)</div>
+                        <div class="activity-description">Updated attendance records for March 18, 2025. Marked 8
+                            students as absent.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 18, 2025</span>
+                        <span class="time">07:45 AM</span>
+                    </div>
+                    <div class="activity-icon tracking">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">System</div>
+                        <div class="activity-description">All morning routes started on schedule.</div>
+                    </div>
+                </div>
+                <div class="activity-history-item">
+                    <div class="activity-time">
+                        <span class="date">Mar 17, 2025</span>
+                        <span class="time">03:30 PM</span>
+                    </div>
+                    <div class="activity-icon emergency">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="activity-details">
+                        <div class="activity-user">John Mbugua (Driver)</div>
+                        <div class="activity-description">Reported vehicle breakdown for Bus A2. Backup vehicle
+                            dispatched.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="pagination">
+                <button class="pagination-btn prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="pagination-info">Page 1 of 8</div>
+                <button class="pagination-btn next">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscriptions Section -->
+    <div class="profile-section" id="subscriptions-section">
+        <div class="popup-header">
+            <h3>Subscriptions</h3>
+            <button class="close-popup" id="close-subscriptions">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="profile-section-content">
+            <div class="current-plan">
+                <div class="plan-header">
+                    <h4>Current Plan</h4>
+                    <div class="plan-badge premium">Premium</div>
+                </div>
+                <div class="plan-details">
+                    <div class="plan-info">
+                        <p><strong>Billing Cycle:</strong> Monthly</p>
+                        <p><strong>Next Billing Date:</strong> April 15, 2025</p>
+                        <p><strong>Amount:</strong> KES 12,500 per month</p>
+                        <p><strong>Status:</strong> Active</p>
+                    </div>
+                    <div class="plan-features">
+                        <h5>Plan Features</h5>
+                        <ul>
+                            <li>Real-time GPS tracking</li>
+                            <li>Unlimited routes and vehicles</li>
+                            <li>Advanced emergency alerts</li>
+                            <li>Attendance tracking</li>
+                            <li>SMS notifications</li>
+                            <li>Priority customer support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <a href="#" class="change-plan-btn">Change Plan</a>
+                    <a href="#" class="manage-payment-btn">Manage Payment</a>
+                </div>
+            </div>
+            <div class="payment-history">
+                <h4>Payment History</h4>
+                <div class="payment-history-list">
+                    <div class="payment-history-item">
+                        <div class="payment-date">Mar 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Feb 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Jan 15, 2025</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    <div class="payment-history-item">
+                        <div class="payment-date">Dec 15, 2024</div>
+                        <div class="payment-description">Monthly Subscription - Premium Plan</div>
+                        <div class="payment-amount">KES 12,500</div>
+                        <div class="payment-status success">Paid</div>
+                        <button class="download-invoice-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Emergency Alert Modal -->
+    <div class="modal" id="emergency-alert-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="emergency-modal-title">Create Emergency Alert</h3>
+                <button class="close-modal" id="close-emergency-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="emergency-type">Emergency Type</label>
+                    <select id="emergency-type">
+                        <option value="breakdown">Vehicle Breakdown</option>
+                        <option value="traffic">Traffic Incident</option>
+                        <option value="medical">Medical Emergency</option>
+                        <option value="diversion">Route Diversion</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="affected-vehicle">Affected Vehicle</label>
+                    <select id="affected-vehicle">
+                        <option value="">Select Vehicle</option>
+                        <option value="A1">Bus A1 - Toyota Coaster (KDA 123A)</option>
+                        <option value="A2">Bus A2 - Toyota Coaster (KDB 456B)</option>
+                        <option value="B3">Bus B3 - Isuzu Bus (KDC 789C)</option>
+                        <option value="B4">Bus B4 - Isuzu Bus (KDD 012D)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="incident-location">Incident Location</label>
+                    <input type="text" id="incident-location" placeholder="Enter location or click on map">
+                    <div class="location-map" id="incident-location-map"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="incident-description">Description</label>
+                    <textarea id="incident-description" rows="4"
+                        placeholder="Describe the emergency situation"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Required Actions</label>
+                    <div class="action-checkboxes">
+                        <div class="action-checkbox">
+                            <input type="checkbox" id="notify-parents" checked>
+                            <label for="notify-parents">Notify Parents</label>
+                        </div>
+                        <div class="action-checkbox">
+                            <input type="checkbox" id="emergency-services">
+                            <label for="emergency-services">Contact Emergency Services</label>
+                        </div>
+                        <div class="action-checkbox">
+                            <input type="checkbox" id="backup-vehicle">
+                            <label for="backup-vehicle">Dispatch Backup Vehicle</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-severity">Severity Level</label>
+                    <select id="emergency-severity">
+                        <option value="low">Low - Minor Delay</option>
+                        <option value="medium" selected>Medium - Significant Delay</option>
+                        <option value="high">High - Critical Situation</option>
+                    </select>
+                </div>
+
+                <div class="notification-preview emergency-preview">
+                    <h4>Parent Notification Preview</h4>
+                    <div class="preview-container">
+                        <div class="preview-header">
+                            <div class="preview-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="preview-title">Emergency Alert: Traffic Incident</div>
+                        </div>
+                        <div class="preview-body">
+                            Dear Parent, We are experiencing a delay on Route B3 due to a traffic incident on Ngong
+                            Road. The bus is currently stopped safely and will continue its journey as soon as possible.
+                            Expected delay is approximately 25 minutes. We apologize for any inconvenience.
+                        </div>
+                        <div class="preview-footer">
+                            <span class="preview-time">Now</span>
+                            <span class="preview-sender">Safiri by Citrus - School Admin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="emergency-action-btn" id="send-emergency-alert">
+                        <i class="fas fa-exclamation-triangle"></i> Send Emergency Alert
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Send Message Modal -->
+    <div class="modal" id="send-message-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Send Message to Driver</h3>
+                <button class="close-modal" id="close-message-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="driver-info">
+                    <div class="driver-avatar">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                            alt="Driver Avatar">
+                    </div>
+                    <div class="driver-details">
+                        <h4 id="message-driver-name">John Mbugua</h4>
+                        <p id="message-vehicle-info">Bus A1 - Toyota Coaster (KDA 123A)</p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message-type">Message Type</label>
+                    <select id="message-type">
+                        <option value="inquiry">General Inquiry</option>
+                        <option value="instruction">Special Instruction</option>
+                        <option value="update">Route Update</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message-content">Message</label>
+                    <textarea id="message-content" rows="4" placeholder="Type your message here..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <div class="priority-option">
+                        <input type="checkbox" id="priority-message">
+                        <label for="priority-message">Mark as Priority Message</label>
+                    </div>
+                </div>
+
+                <div class="recent-messages">
+                    <h4>Recent Messages</h4>
+                    <div class="message-history">
+                        <div class="message-item sent">
+                            <div class="message-content">Please confirm when you reach Westlands Stage.</div>
+                            <div class="message-time">Today, 8:45 AM</div>
+                        </div>
+                        <div class="message-item received">
+                            <div class="message-content">Arrived at Westlands Stage. Picking up students now.</div>
+                            <div class="message-time">Today, 9:02 AM</div>
+                        </div>
+                        <div class="message-item sent">
+                            <div class="message-content">Thank you for the update. Please proceed to the next stop.
+                            </div>
+                            <div class="message-time">Today, 9:03 AM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="action-btn" id="send-driver-message">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip Details Modal -->
+    <div class="modal" id="trip-details-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Trip Details</h3>
+                <button class="close-modal" id="close-trip-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="trip-header">
+                    <div class="trip-title">
+                        <h4 id="trip-route-name">Route A1 (CBD - School)</h4>
+                        <span class="status-badge success" id="trip-status">Completed</span>
+                    </div>
+                    <div class="trip-time">
+                        <div class="time-row">
+                            <span class="time-label">Scheduled:</span>
+                            <span class="time-value" id="trip-scheduled">7:00 AM - 8:30 AM</span>
+                        </div>
+                        <div class="time-row">
+                            <span class="time-label">Actual:</span>
+                            <span class="time-value" id="trip-actual">7:05 AM - 8:40 AM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-details-grid">
+                    <div class="detail-item">
+                        <span class="detail-label">Vehicle</span>
+                        <span class="detail-value" id="trip-vehicle">Bus A1 - Toyota Coaster</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Driver</span>
+                        <span class="detail-value" id="trip-driver">John Mbugua</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Students</span>
+                        <span class="detail-value" id="trip-student-count">26/30</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Distance</span>
+                        <span class="detail-value" id="trip-distance">12.5 km</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Delay</span>
+                        <span class="detail-value" id="trip-delay">10 minutes</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Weather</span>
+                        <span class="detail-value" id="trip-weather">Partly Cloudy</span>
+                    </div>
+                </div>
+
+                <div class="trip-route-timeline">
+                    <h4>Stop Timeline</h4>
+                    <div class="timeline-container">
+                        <div class="timeline-stop completed">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <span class="stop-name">CBD Central Station</span>
+                                    <span class="stop-time">7:05 AM</span>
+                                </div>
+                                <div class="timeline-details">
+                                    <span class="pickup-count">8 students boarded</span>
+                                    <span class="time-status on-time">On time</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-stop completed">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <span class="stop-name">Ngong Road Junction</span>
+                                    <span class="stop-time">7:25 AM</span>
+                                </div>
+                                <div class="timeline-details">
+                                    <span class="pickup-count">6 students boarded</span>
+                                    <span class="time-status delayed">5 min delay</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-stop completed">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <span class="stop-name">Westlands Stage</span>
+                                    <span class="stop-time">7:50 AM</span>
+                                </div>
+                                <div class="timeline-details">
+                                    <span class="pickup-count">12 students boarded</span>
+                                    <span class="time-status delayed">10 min delay</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-stop completed">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <span class="stop-name">City Primary School</span>
+                                    <span class="stop-time">8:40 AM</span>
+                                </div>
+                                <div class="timeline-details">
+                                    <span class="dropoff-count">26 students disembarked</span>
+                                    <span class="time-status delayed">10 min delay</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-notes">
+                    <h4>Notes</h4>
+                    <div class="notes-content" id="trip-notes">
+                        Heavy traffic encountered at Ngong Road Junction due to ongoing road construction. Caused a
+                        5-minute delay which persisted through the route. Weather was partly cloudy with light rain at
+                        Westlands Stage.
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="action-btn" id="view-full-report">
+                        <i class="fas fa-file-alt"></i> View Full Report
+                    </button>
+                    <button type="button" class="action-btn" id="export-trip-details">
+                        <i class="fas fa-download"></i> Export Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Attendance Modal -->
+    <div class="modal" id="student-attendance-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Student Attendance Details</h3>
+                <button class="close-modal" id="close-attendance-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="student-profile">
+                    <div class="student-avatar">
+                        <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png"
+                            alt="Student Avatar">
+                    </div>
+                    <div class="student-info">
+                        <h4 id="attendance-student-name">Emily Mwangi</h4>
+                        <div class="student-details">
+                            <span id="attendance-grade">Grade 5</span> •
+                            <span id="attendance-route">Route B4 (Westlands - School)</span>
+                        </div>
+                        <div class="parent-info">
+                            <span class="parent-label">Parent:</span>
+                            <span id="attendance-parent">James Mwangi</span> •
+                            <span id="attendance-contact">+254 712 345 678</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="attendance-record">
+                    <div class="record-header">
+                        <h4>Attendance Record for March 2025</h4>
+                        <span class="attendance-rate">Present: 18/20 days (90%)</span>
+                    </div>
+                    <div class="calendar-view">
+                        <div class="calendar-header">
+                            <div>Mon</div>
+                            <div>Tue</div>
+                            <div>Wed</div>
+                            <div>Thu</div>
+                            <div>Fri</div>
+                        </div>
+                        <div class="calendar-body" id="attendance-calendar">
+                            <!-- Calendar will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div class="calendar-legend">
+                        <div class="legend-item">
+                            <span class="legend-dot present"></span>
+                            <span>Present</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot absent"></span>
+                            <span>Absent</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot notified"></span>
+                            <span>Parent-notified</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot weekend"></span>
+                            <span>Weekend/Holiday</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-absences">
+                    <h4>Recent Absences</h4>
+                    <div class="absence-list" id="absence-list">
+                        <div class="absence-item">
+                            <div class="absence-date">
+                                <div class="date-day">15</div>
+                                <div class="date-month">Mar</div>
+                            </div>
+                            <div class="absence-details">
+                                <div class="absence-reason">Doctor's appointment</div>
+                                <div class="absence-notification">
+                                    <i class="fas fa-check-circle"></i> Parent notified in advance
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absence-item">
+                            <div class="absence-date">
+                                <div class="date-day">8</div>
+                                <div class="date-month">Mar</div>
+                            </div>
+                            <div class="absence-details">
+                                <div class="absence-reason">Illness (flu)</div>
+                                <div class="absence-notification">
+                                    <i class="fas fa-check-circle"></i> Parent notified same day
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="attendance-actions">
+                    <button type="button" class="action-btn" id="contact-parent-btn">
+                        <i class="fas fa-phone-alt"></i> Contact Parent
+                    </button>
+                    <button type="button" class="action-btn" id="update-attendance-btn">
+                        <i class="fas fa-edit"></i> Update Attendance
+                    </button>
+                    <button type="button" class="action-btn" id="attendance-history-btn">
+                        <i class="fas fa-history"></i> View Full History
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Export Logs Modal -->
+    <div class="modal" id="export-logs-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Export Logs</h3>
+                <button class="close-modal" id="close-export-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="export-log-type">Log Type</label>
+                    <select id="export-log-type">
+                        <option value="trips">Trip Records</option>
+                        <option value="attendance">Student Attendance</option>
+                        <option value="punctuality">Transport Punctuality</option>
+                        <option value="all">All Logs</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="export-date-range">Date Range</label>
+                    <select id="export-date-range">
+                        <option value="day" selected>Current Day (March 19, 2025)</option>
+                        <option value="week">Current Week</option>
+                        <option value="month">Current Month</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+
+                <div class="form-group custom-date-range" id="custom-export-dates" style="display: none;">
+                    <div class="date-inputs">
+                        <div class="date-input-group">
+                            <label for="export-start-date">Start Date</label>
+                            <input type="date" id="export-start-date">
+                        </div>
+                        <div class="date-input-group">
+                            <label for="export-end-date">End Date</label>
+                            <input type="date" id="export-end-date">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="export-format">Export Format</label>
+                    <div class="format-options">
+                        <div class="format-option">
+                            <input type="radio" id="csv-format" name="export-format" value="csv" checked>
+                            <label for="csv-format">
+                                <i class="fas fa-file-csv"></i>
+                                <span>CSV</span>
+                            </label>
+                        </div>
+                        <div class="format-option">
+                            <input type="radio" id="excel-format" name="export-format" value="excel">
+                            <label for="excel-format">
+                                <i class="fas fa-file-excel"></i>
+                                <span>Excel</span>
+                            </label>
+                        </div>
+                        <div class="format-option">
+                            <input type="radio" id="pdf-format" name="export-format" value="pdf">
+                            <label for="pdf-format">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>PDF</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="include-option">
+                        <input type="checkbox" id="include-summary" checked>
+                        <label for="include-summary">Include Summary Statistics</label>
+                    </div>
+                </div>
+
+                <div class="export-summary">
+                    <h4>Export Summary</h4>
+                    <div class="summary-details">
+                        <div class="summary-item">
+                            <span class="summary-label">Content:</span>
+                            <span class="summary-value">Trip Records</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Date Range:</span>
+                            <span class="summary-value">March 19, 2025</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Format:</span>
+                            <span class="summary-value">CSV (.csv)</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Estimated Size:</span>
+                            <span class="summary-value">~45 KB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="button" class="action-btn" id="download-logs-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Success Modal -->
+    <div class="modal" id="notification-success-modal">
+        <div class="modal-content small-modal">
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Notification Sent!</h3>
+                <p>Your notification has been successfully sent to <span id="recipient-count">42</span> recipients.</p>
+                <div class="action-buttons">
+                    <button type="button" class="action-btn" id="close-success-modal">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <script src="transport_tracking.js"></script>
+</body>
+
+</html>

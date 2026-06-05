@@ -1,0 +1,119 @@
+flowchart TD
+    A[Privacy Policy\nParent/Student Account] --> B[1. Introduction & Overview]
+    A --> C[2. Definitions]
+    A --> D[3. Data Collection]
+    A --> E[4. Legal Basis for Processing]
+    A --> F[5. Purpose & Use of Data]
+    A --> G[6. Data Storage & Security Measures]
+    A --> H[7. Data Sharing & Third-Party Disclosures]
+    A --> I[8. User Rights]
+    A --> J[9. Cookies & Tracking Technologies]
+    A --> K[10. Data Breach Notification]
+    A --> L[11. Policy Updates]
+    A --> M[12. Contact Information and Complaints]
+    A --> N[13. Governing Law & Jurisdiction]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[Compliance with Kenyan\nData Protection laws]
+    B --> B2[Real-time visibility and control\nover school transport]
+    
+    C --> C1[Personal Data]
+    C --> C2[Processing]
+    C --> C3[Data Subject]
+    C --> C4[Data Controller]
+    C --> C5[Data Processor]
+    C --> C6[Sensitive Data]
+    C --> C7[Cookies]
+    
+    D --> D1[Personal Information]
+    D --> D2[Usage Data]
+    D --> D3[Device Information]
+    D --> D4[Cookies and Tracking Data]
+    D --> D5[Sensitive Data]
+    
+    E --> E1[Consent]
+    E --> E2[Contractual Necessity]
+    E --> E3[Legal Obligation]
+    E --> E4[Legitimate Interests]
+    
+    F --> F1[Service Delivery]
+    F --> F2[Customer Support]
+    F --> F3[System Improvement]
+    F --> F4[Security]
+    F --> F5[Marketing & Communication]
+    F --> F6[Compliance]
+    
+    G --> G1[Data Storage]
+    G --> G2[Security Measures]
+    G2 --> G2a[Encryption]
+    G2 --> G2b[Access Controls]
+    G2 --> G2c[Regular Audits]
+    G2 --> G2d[Data Backup]
+    
+    H --> H1[Third-Party Service Providers]
+    H --> H2[Legal Disclosures]
+    H --> H3[Cross-Border Transfers]
+    
+    I --> I1[Right to Access]
+    I --> I2[Right to Rectification]
+    I --> I3[Right to Erasure]
+    I --> I4[Right to Restrict Processing]
+    I --> I5[Right to Data Portability]
+    I --> I6[Right to Object]
+    
+    J --> J1[Usage of Cookies]
+    J --> J2[User Management]
+    
+    K --> K1[Detection and Reporting]
+    K --> K2[Notification Procedures]
+    K --> K3[Response Plan]
+    
+    L --> L1[Amendments]
+    L --> L2[User Acceptance]
+    
+    M --> M1[Contact Details]
+    M --> M2[Escalation Process]
+    
+    N --> N1[Governed by laws of Kenya]
+    N --> N2[Exclusive jurisdiction of\ncourts in Nairobi]
+    
+    %% Document metadata
+    O[Document Metadata] --> O1[Effective Date: January 11th, 2025]
+    O --> O2[Last Updated: March 17th, 2025]
+    O --> O3[Contact Information]
+    O3 --> O3a[Email: legal@citruslabs.co.ke]
+    O3 --> O3b[Mailing Address: P.O. Box 23983 - 00100]
+    O3 --> O3c[Phone: +254 712 400 000]
+    
+    %% Parent/Student Platform Features
+    P[Parent/Student Features] --> P1[Live Bus Tracking]
+    P --> P2[Transport Schedule Notifications]
+    P --> P3[Secure Communication\nwith School Administrators]
+    P --> P4[Secure Communication\nwith Drivers]
+    P --> P5[Student Safety Monitoring]
+    
+    %% User Privacy Journey
+    Q[User Privacy Journey] --> Q1[Provide Information\n& Consent]
+    Q1 --> Q2[Use Platform\nFeatures]
+    Q2 --> Q3[Exercise Data\nRights]
+    Q3 --> Q4[Resolve Privacy\nConcerns]
+    
+    %% Connect metadata, features and journey to main flow
+    A --- O
+    A --- P
+    A --- Q
+    
+    %% Styling
+    classDef mainSection fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subSection fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef detailPoint fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef metaData fill:#F5EEF8,stroke:#8E44AD,stroke-width:2px;
+    classDef features fill:#FADBD8,stroke:#E74C3C,stroke-width:2px;
+    classDef journey fill:#D5F5E3,stroke:#27AE60,stroke-width:2px;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N mainSection;
+    class B1,B2,C1,C2,C3,C4,C5,C6,C7,D1,D2,D3,D4,D5,E1,E2,E3,E4,F1,F2,F3,F4,F5,F6,G1,G2,H1,H2,H3,I1,I2,I3,I4,I5,I6,J1,J2,K1,K2,K3,L1,L2,M1,M2,N1,N2 subSection;
+    class G2a,G2b,G2c,G2d detailPoint;
+    class O,O1,O2,O3,O3a,O3b,O3c metaData;
+    class P,P1,P2,P3,P4,P5 features;
+    class Q,Q1,Q2,Q3,Q4 journey;

@@ -1,0 +1,71 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Transport Subscription]
+    
+    %% View Fee Structure Section
+    B --> C[View Fee Structure]
+    C --> C1[School Transport Fees]
+    C --> C2[Service Fee Details]
+    C2 --> C2a[Platform Fee 10%]
+    C --> C3[Route-based Pricing]
+    C --> C4[Compare Fee Options]
+    
+    %% Subscription Plans Section
+    B --> D[Subscription Plans]
+    D --> D1[Full-term Payment]
+    D1 --> D1a[Term Details]
+    D1 --> D1b[Fee Calculation]
+    D1 --> D1c[Discount Options]
+    D1 --> D1d[Payment Confirmation]
+    
+    D --> D2[Monthly Payment]
+    D2 --> D2a[Monthly Breakdown]
+    D2 --> D2b[Fee Calculation]
+    D2 --> D2c[Automatic Renewal Options]
+    D2 --> D2d[Payment Schedule]
+    
+    %% View Service Details Section
+    B --> E[View Service Details]
+    E --> E1[Transport Schedule]
+    E1 --> E1a[Pickup Times]
+    E1 --> E1b[Drop-off Times]
+    E1 --> E1c[School Calendar Integration]
+    
+    E --> E2[Route Information]
+    E2 --> E2a[Route Map]
+    E2 --> E2b[Stops & Timings]
+    E2 --> E2c[Distance & Duration]
+    
+    E --> E3[Vehicle Information]
+    E3 --> E3a[Vehicle Type]
+    E3 --> E3b[Capacity]
+    E3 --> E3c[Safety Features]
+    
+    E --> E4[Driver Information]
+    E4 --> E4a[Driver Profile]
+    E4 --> E4b[Contact Details]
+    E4 --> E4c[Ratings & Reviews]
+    
+    %% Subscription Management Section
+    B --> F[Subscription Management]
+    F --> F1[Current Subscription Status]
+    F --> F2[Change Subscription Plan]
+    F --> F3[Cancel Subscription]
+    F --> F4[View Payment History]
+    
+    %% Multi-student Management
+    B --> G[Multi-student Subscription]
+    G --> G1[View All Student Subscriptions]
+    G --> G2[Manage Individual Subscriptions]
+    G --> G3[Apply Family Discount]
+    
+    %% Payment Options Section
+    B --> H[Payment Options]
+    H --> H1[Platform Payment]
+    H1 --> H1a[M-Pesa]
+    H1 --> H1b[Card Payment]
+    H1 --> H1c[Bank Transfer]
+    
+    H --> H2[External Payment]
+    H2 --> H2a[Register External Payment]
+    H2 --> H2b[Upload Payment Proof]
+    H2 --> H2c[Track Verification Status]

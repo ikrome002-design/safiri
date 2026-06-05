@@ -1,0 +1,47 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> C[Account Administration]
+    
+    %% School Profile Management Section
+    C --> C1[School Profile Management]
+    C1 --> C1a[Update School Details]
+    C1a --> C1a1[School Name]
+    C1a --> C1a2[Registration Number]
+    C1a --> C1a3[Address]
+    C1a --> C1a4[Contact Information]
+    
+    C1 --> C1b[Configure Transport Services]
+    C1b --> C1b1[Set Transport Fee Structure]
+    C1b --> C1b2[Define Service Areas]
+    
+    C1 --> C1c[Set Payment Preferences]
+    C1c --> C1c1[Platform Payments\n10% Service Fee to Parents]
+    C1c --> C1c2[External Payments\n10% Subscription Fee to School]
+    
+    %% User Management Section
+    C --> C2[User Management]
+    C2 --> C2a[Add Sub-Admins]
+    C2a --> C2a1[Input Admin Details]
+    C2a --> C2a2[Send Login Credentials]
+    
+    C2 --> C2b[Assign Roles & Permissions]
+    C2b --> C2b1[Finance Team]
+    C2b --> C2b2[Transport Team]
+    C2b --> C2b3[Communication Team]
+    
+    C2 --> C2c[Manage Access Control]
+    C2c --> C2c1[Activate/Deactivate Users]
+    C2c --> C2c2[Reset Passwords]
+    C2c --> C2c3[View Access Logs]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class C,C1,C2 subNode;
+    class C1a,C1b,C1c,C2a,C2b,C2c actionNode;
+    class C1a1,C1a2,C1a3,C1a4,C1b1,C1b2,C1c1,C1c2,C2a1,C2a2,C2b1,C2b2,C2b3,C2c1,C2c2,C2c3 optionNode;

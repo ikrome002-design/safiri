@@ -1,0 +1,41 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> D[Revenue Management]
+    
+    D --> D1[Earnings Dashboard]
+    D1 --> D1a[View Total Revenue]
+    D1 --> D1b[Revenue Breakdown by School]
+    D1 --> D1c[Income by Time Period]
+    
+    D --> D2[Fee Administration]
+    D2 --> D2a[Manage 10% Platform Fee]
+    D2 --> D2b[Monitor Fee Collection]
+    D2 --> D2c[Subscription Tiers Management]
+    
+    D --> D3[Invoicing System]
+    D3 --> D3a[Generate School Invoices]
+    D3 --> D3b[Track Outstanding Balances]
+    D3 --> D3c[Send Payment Reminders]
+    
+    D --> D4[Payment Processing]
+    D4 --> D4a[M-Pesa Integration]
+    D4 --> D4b[Bank Transfer Verification]
+    D4 --> D4c[Transaction Analytics]
+    
+    D --> D5[SMS Cost Management]
+    D5 --> D5a[Track SMS Expenses]
+    D5 --> D5b[Invoice SMS Costs to Parents]
+    
+    D --> D6[Financial Reports]
+    D6 --> D6a[Generate Monthly Reports]
+    D6 --> D6b[Generate Quarterly Reports]
+    D6 --> D6c[Export Financial Data]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class D,D1,D2,D3,D4,D5,D6 mainSection;
+    class D1a,D1b,D1c,D2a,D2b,D2c,D3a,D3b,D3c,D4a,D4b,D4c,D5a,D5b,D6a,D6b,D6c subSection;

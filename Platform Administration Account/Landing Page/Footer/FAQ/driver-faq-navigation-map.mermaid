@@ -1,0 +1,109 @@
+flowchart TD
+    A[FAQ\nDriver Account] --> B[1. What is the Safiri by Citrus Driver account?]
+    A --> C[2. How do I create a Driver account?]
+    A --> D[3. What if my registration details are incorrect or incomplete?]
+    A --> E[4. How is my account verified?]
+    A --> F[5. How do I access real-time route updates and trip information?]
+    A --> G[6. What features are available in the Driver dashboard?]
+    A --> H[7. How secure is my data on the Platform?]
+    A --> I[8. What should I do if I forget my password?]
+    A --> J[9. Who can I contact for technical support?]
+    A --> K[10. How do I report an incident or safety concern?]
+    A --> L[11. Can I view my trip history and performance metrics?]
+    A --> M[12. What devices and browsers are supported?]
+    A --> N[13. Is there a mobile application available for drivers?]
+    
+    %% Detailed breakdown of key sections
+    B --> B1[User-friendly platform\nfor school transport drivers]
+    B --> B2[Real-time route updates]
+    B --> B3[Trip management]
+    B --> B4[Student tracking]
+    B --> B5[Communication tools]
+    
+    C --> C1[Register via Driver portal]
+    C --> C2[Enter personal details]
+    C --> C3[Enter driver credentials]
+    C --> C4[Enter vehicle details]
+    C --> C5[Verification process]
+    
+    G --> G1[Trip Management]
+    G1 --> G1a[Start/complete trips]
+    G1 --> G1b[View daily schedule]
+    G1 --> G1c[Access trip history]
+    
+    G --> G2[Student Management]
+    G2 --> G2a[Mark pick-ups/drop-offs]
+    G2 --> G2b[Record attendance]
+    
+    G --> G3[Communication]
+    G3 --> G3a[Send messages]
+    G3 --> G3b[Receive messages]
+    
+    G --> G4[Vehicle Performance]
+    G4 --> G4a[Monitor vehicle details]
+    G4 --> G4b[Maintenance alerts]
+    
+    G --> G5[Notifications]
+    G5 --> G5a[Route updates]
+    G5 --> G5b[Delays]
+    G5 --> G5c[Emergencies]
+    
+    H --> H1[Industry-standard security]
+    H --> H2[Encryption]
+    H --> H3[Secure cloud storage]
+    H --> H4[Strict access controls]
+    H --> H5[Kenyan data protection compliance]
+    
+    J --> J1[Email: support@citruslabs.co.ke]
+    J --> J2[Phone: +254 712 400 000]
+    J --> J3[Business hours availability]
+    
+    M --> M1[Desktop devices]
+    M --> M2[Mobile devices]
+    M --> M3[Supported browsers]
+    M3 --> M3a[Google Chrome]
+    M3 --> M3b[Mozilla Firefox]
+    M3 --> M3c[Safari]
+    M3 --> M3d[Microsoft Edge]
+    
+    %% Key Categories
+    subgraph Account Management
+    C
+    D
+    E
+    I
+    end
+    
+    subgraph Daily Operations
+    F
+    G
+    K
+    L
+    end
+    
+    subgraph Support & Access
+    J
+    M
+    N
+    end
+    
+    subgraph Security
+    H
+    end
+    
+    %% Styling
+    classDef mainFAQ fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef subDetail fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef feature fill:#FCF3CF,stroke:#F4D03F,stroke-width:1px;
+    classDef categoryAccount fill:#FADBD8,stroke:#E74C3C,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categoryOperations fill:#D5F5E3,stroke:#27AE60,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categorySupport fill:#F5EEF8,stroke:#8E44AD,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef categorySecurity fill:#F8F9F9,stroke:#85929E,stroke-width:1px,stroke-dasharray: 5 5;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N mainFAQ;
+    class B1,B2,B3,B4,B5,C1,C2,C3,C4,C5,H1,H2,H3,H4,H5,J1,J2,J3 subDetail;
+    class G1,G2,G3,G4,G5,G1a,G1b,G1c,G2a,G2b,G3a,G3b,G4a,G4b,G5a,G5b,G5c,M1,M2,M3,M3a,M3b,M3c,M3d feature;
+    class Account Management categoryAccount;
+    class Daily Operations categoryOperations;
+    class Support & Access categorySupport;
+    class Security categorySecurity;

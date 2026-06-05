@@ -1,0 +1,188 @@
+flowchart TB
+    subgraph "Authentication & Access Control"
+        Login[Admin Login] --> Dashboard
+        Login --> 2FA[Two-Factor Authentication]
+        2FA --> Dashboard
+        AccessControl[Role-Based Access Control] --> SuperAdmin
+        AccessControl --> FinanceAdmin
+        AccessControl --> SupportAdmin
+        AccessControl --> MarketingAdmin
+    end
+    
+    subgraph "Master Admin Dashboard"
+        Dashboard[Platform Admin Dashboard] --> SchoolManagement
+        Dashboard --> RevenueManagement
+        Dashboard --> PlatformAnalytics
+        Dashboard --> CommunicationCenter
+        Dashboard --> SecurityCompliance
+        Dashboard --> MarketingGrowth
+        Dashboard --> AIAutomation
+        Dashboard --> SupportCenter
+    end
+    
+    subgraph "School Management"
+        SchoolManagement[School Management] --> SchoolOnboarding
+        SchoolOnboarding[School Onboarding] --> VerificationReview
+        VerificationReview[Review Verification Documents] --> ApproveSchool
+        VerificationReview --> RejectSchool
+        
+        SchoolManagement --> ActiveSchools
+        ActiveSchools[Active Schools] --> SchoolDetails
+        SchoolDetails[School Details] --> SchoolUsers
+        SchoolDetails --> SchoolMetrics
+        
+        SchoolManagement --> SchoolAccountActions
+        SchoolAccountActions[Account Actions] --> SuspendSchool
+        SchoolAccountActions --> DeactivateSchool
+        SchoolAccountActions --> BlacklistSchool
+        
+        SchoolManagement --> OnboardingMaterials
+        OnboardingMaterials[Onboarding Resources] --> TrainingMaterials
+        OnboardingMaterials --> SystemTutorials
+    end
+    
+    subgraph "Revenue & Billing"
+        RevenueManagement[Revenue Management] --> EarningsDashboard
+        EarningsDashboard[Earnings Dashboard] --> RevenueBreakdown
+        RevenueBreakdown[Revenue Breakdown] --> SchoolRevenue
+        RevenueBreakdown --> RegionalRevenue
+        RevenueBreakdown --> TimeBasedRevenue
+        
+        RevenueManagement --> ServiceFeeManagement
+        ServiceFeeManagement[Service Fee Management] --> DirectPaymentFees
+        ServiceFeeManagement --> SubscriptionFees
+        
+        RevenueManagement --> InvoiceManagement
+        InvoiceManagement[Invoice Management] --> GenerateInvoices
+        InvoiceManagement --> OutstandingBalances
+        InvoiceManagement --> PaymentReminders
+        
+        RevenueManagement --> PaymentIntegrations
+        PaymentIntegrations[Payment Integrations] --> MPesaIntegration
+        PaymentIntegrations --> BankIntegration
+    end
+    
+    subgraph "Platform Analytics"
+        PlatformAnalytics[Platform Performance] --> UsageAnalytics
+        UsageAnalytics[Usage Analytics] --> ActiveUsersMetrics
+        UsageAnalytics --> TripCompletionRates
+        UsageAnalytics --> ServiceQualityScores
+        
+        PlatformAnalytics --> TransactionMonitoring
+        TransactionMonitoring[Transaction Monitoring] --> FraudDetection
+        TransactionMonitoring --> FailedTransactions
+        TransactionMonitoring --> ChargebackRequests
+        
+        PlatformAnalytics --> ReportGeneration
+        ReportGeneration[Report Generation] --> MonthlyReports
+        ReportGeneration --> QuarterlyReports
+        ReportGeneration --> AnnualReports
+        ReportGeneration --> ExportData
+    end
+    
+    subgraph "Communication Management"
+        CommunicationCenter[Communication Center] --> PlatformAnnouncements
+        PlatformAnnouncements[Platform Announcements] --> SystemUpdates
+        PlatformAnnouncements --> PolicyChanges
+        PlatformAnnouncements --> DowntimeNotices
+        
+        CommunicationCenter --> MessagingOversight
+        MessagingOversight[Messaging Oversight] --> MonitorChats
+        MessagingOversight --> MessageRestrictions
+        
+        CommunicationCenter --> SMSManagement
+        SMSManagement[SMS Management] --> SMSCostTracking
+        SMSManagement --> SMSBilling
+        
+        CommunicationCenter --> SentimentAnalysis
+        SentimentAnalysis[AI Sentiment Analysis] --> FlaggedMessages
+        SentimentAnalysis --> DisputeFlags
+    end
+    
+    subgraph "Support System"
+        SupportCenter[Support Center] --> TicketingSystem
+        TicketingSystem[Ticketing System] --> OpenTickets
+        TicketingSystem --> ResolvedTickets
+        
+        SupportCenter --> LiveChatSupport
+        LiveChatSupport[Live Chat Support] --> SchoolSupport
+        LiveChatSupport --> ParentSupport
+        
+        SupportCenter --> EscalationManagement
+        EscalationManagement[Escalation Management] --> AssignToManager
+        EscalationManagement --> EscalationQueue
+        
+        SupportCenter --> DisputeResolution
+        DisputeResolution[Dispute Resolution] --> BillingDisputes
+        DisputeResolution --> RefundRequests
+        DisputeResolution --> ServiceComplaints
+        
+        SupportCenter --> KnowledgeBase
+        KnowledgeBase[Knowledge Base Management] --> CreateFAQs
+        KnowledgeBase --> UpdateHelp
+    end
+    
+    subgraph "Security & Compliance"
+        SecurityCompliance[Security & Compliance] --> DataPrivacy
+        DataPrivacy[Data Privacy Management] --> PrivacyPolicies
+        DataPrivacy --> UserConsent
+        DataPrivacy --> DataEncryption
+        
+        SecurityCompliance --> ActivityMonitoring
+        ActivityMonitoring[Activity Monitoring] --> UserLogs
+        ActivityMonitoring --> TransactionLogs
+        ActivityMonitoring --> MessageLogs
+        
+        SecurityCompliance --> AuditReporting
+        AuditReporting[Audit Reporting] --> ComplianceReports
+        AuditReporting --> SecurityAudits
+        
+        SecurityCompliance --> IncidentResponse
+        IncidentResponse[Incident Response] --> SecurityAlerts
+        IncidentResponse --> BreachWorkflow
+    end
+    
+    subgraph "Marketing & Growth"
+        MarketingGrowth[Marketing & Growth] --> LeadManagement
+        LeadManagement[Lead Management] --> PotentialSchools
+        LeadManagement --> LeadTracking
+        LeadManagement --> AutomatedFollowups
+        
+        MarketingGrowth --> ReferralPrograms
+        ReferralPrograms[Referral Programs] --> SchoolReferrals
+        ReferralPrograms --> ParentReferrals
+        
+        MarketingGrowth --> AdvertisingPromotion
+        AdvertisingPromotion[Advertising & Promotion] --> ManageAds
+        AdvertisingPromotion --> PremiumListings
+        
+        MarketingGrowth --> CampaignManagement
+        CampaignManagement[Campaign Management] --> EmailCampaigns
+        CampaignManagement --> SMSCampaigns
+        CampaignManagement --> SocialMediaTracking
+    end
+    
+    subgraph "AI & Automation"
+        AIAutomation[AI & Automation] --> RouteOptimization
+        RouteOptimization[Route Optimization] --> TrafficAnalysis
+        RouteOptimization --> EfficiencyMetrics
+        
+        AIAutomation --> FeedbackCollection
+        FeedbackCollection[Feedback Collection] --> SurveyManagement
+        FeedbackCollection --> FeedbackAnalytics
+        
+        AIAutomation --> ChatbotManagement
+        ChatbotManagement[Chatbot Management] --> TrainChatbot
+        ChatbotManagement --> ChatbotAnalytics
+    end
+    
+    %% Key connections between subgraphs
+    ApproveSchool --> ActiveSchools
+    SchoolDetails --> InvoiceManagement
+    SuspendSchool --> UsageAnalytics
+    MonitorChats --> FlaggedMessages
+    FlaggedMessages --> TicketingSystem
+    OpenTickets --> EscalationManagement
+    BillingDisputes --> TransactionMonitoring
+    TrafficAnalysis --> RouteOptimization
+    MonthlyReports --> EarningsDashboard

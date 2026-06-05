@@ -1,0 +1,88 @@
+flowchart TD
+    Start[Landing Page] --> OurMission[Driver Account - Our Mission]
+    
+    %% Main Mission Categories
+    OurMission --> Safety[Ensuring Student Safety]
+    OurMission --> Efficiency[Optimizing Transport Efficiency]
+    OurMission --> Communication[Streamlining Communication]
+    OurMission --> Transparency[Promoting Transparency]
+    OurMission --> Support[Providing Driver Support]
+    
+    %% Safety Details
+    Safety --> SafePickup[Safe Pickup & Drop-off]
+    Safety --> EmergencyResponse[Emergency Response Systems]
+    Safety --> ComplianceStandards[Compliance with Safety Standards]
+    
+    SafePickup --> VerificationSystems[Student Verification Systems]
+    SafePickup --> AuthorizedHandovers[Authorized Guardian Handovers]
+    
+    EmergencyResponse --> SOSFeatures[SOS Button for Emergencies]
+    EmergencyResponse --> IncidentReporting[Immediate Incident Reporting]
+    
+    ComplianceStandards --> IdentityVerification[Driver Identity Verification]
+    ComplianceStandards --> SafeDriving[Safe Driving Practices]
+    
+    %% Efficiency Details
+    Efficiency --> RouteOptimization[Intelligent Route Optimization]
+    Efficiency --> TimeManagement[Effective Time Management]
+    Efficiency --> ResourceUtilization[Resource Utilization]
+    
+    RouteOptimization --> AIRoutes[AI-Powered Route Suggestions]
+    RouteOptimization --> TrafficAdaptation[Real-time Traffic Adaptation]
+    
+    TimeManagement --> AutomatedLogging[Automated Time Logging]
+    TimeManagement --> PunctualityTracking[Punctuality Tracking]
+    
+    ResourceUtilization --> FuelEfficiency[Fuel Efficiency Monitoring]
+    ResourceUtilization --> VehicleMaintenance[Proactive Vehicle Maintenance]
+    
+    %% Communication Details
+    Communication --> RealTimeUpdates[Real-Time Updates]
+    Communication --> SeamlessMessaging[Seamless Messaging]
+    Communication --> TransparentNotifications[Transparent Notifications]
+    
+    RealTimeUpdates --> StatusChanges[Trip Status Changes]
+    RealTimeUpdates --> ETAUpdates[ETA Updates for Stakeholders]
+    
+    SeamlessMessaging --> SchoolCommunication[School Admin Communication]
+    SeamlessMessaging --> ParentCommunication[Parent Communication]
+    
+    TransparentNotifications --> DelayAlerts[Delay & Disruption Alerts]
+    TransparentNotifications --> ArrivalNotices[Arrival & Departure Notices]
+    
+    %% Transparency Details
+    Transparency --> PerformanceMetrics[Clear Performance Metrics]
+    Transparency --> AccountabilitySystem[Accountability System]
+    Transparency --> FeedbackLoop[Continuous Feedback Loop]
+    
+    PerformanceMetrics --> PunctualityScores[Punctuality Scores]
+    PerformanceMetrics --> SafetyRatings[Safety Ratings]
+    
+    AccountabilitySystem --> TripHistory[Comprehensive Trip History]
+    AccountabilitySystem --> IncidentTracking[Incident Tracking]
+    
+    FeedbackLoop --> ParentRatings[Parent Ratings & Reviews]
+    FeedbackLoop --> SchoolEvaluations[School Administrator Evaluations]
+    
+    %% Support Details
+    Support --> ProfessionalDevelopment[Professional Development]
+    Support --> TechnicalAssistance[Technical Assistance]
+    Support --> FinancialTransparency[Financial Transparency]
+    
+    ProfessionalDevelopment --> SafetyTraining[Safety Training Resources]
+    ProfessionalDevelopment --> CustomerService[Customer Service Best Practices]
+    
+    TechnicalAssistance --> AppSupport[App Usage Support]
+    TechnicalAssistance --> TroubleshootingGuides[Troubleshooting Guides]
+    
+    FinancialTransparency --> EarningsVisibility[Clear Earnings Visibility]
+    FinancialTransparency --> ExpenseTracking[Expense Tracking System]
+    
+    %% Styling
+    classDef section fill:#f9f,stroke:#333,stroke-width:2px
+    classDef subsection fill:#bbf,stroke:#333,stroke-width:1px
+    classDef detail fill:#dfd,stroke:#333,stroke-width:1px
+    
+    class Safety,Efficiency,Communication,Transparency,Support section
+    class SafePickup,EmergencyResponse,ComplianceStandards,RouteOptimization,TimeManagement,ResourceUtilization,RealTimeUpdates,SeamlessMessaging,TransparentNotifications,PerformanceMetrics,AccountabilitySystem,FeedbackLoop,ProfessionalDevelopment,TechnicalAssistance,FinancialTransparency subsection
+    class VerificationSystems,AuthorizedHandovers,SOSFeatures,IncidentReporting,IdentityVerification,SafeDriving,AIRoutes,TrafficAdaptation,AutomatedLogging,PunctualityTracking,FuelEfficiency,VehicleMaintenance,StatusChanges,ETAUpdates,SchoolCommunication,ParentCommunication,DelayAlerts,ArrivalNotices,PunctualityScores,SafetyRatings,TripHistory,IncidentTracking,ParentRatings,SchoolEvaluations,SafetyTraining,CustomerService,AppSupport,TroubleshootingGuides,EarningsVisibility,ExpenseTracking detail

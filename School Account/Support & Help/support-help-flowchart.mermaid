@@ -1,0 +1,96 @@
+flowchart TD
+    A[School Login] --> B[School Admin Dashboard]
+    B --> M[Support & Help]
+    
+    %% Live Chat with Support Section
+    M --> M1[Live Chat with Support]
+    M1 --> M1a[Connect with Support Agent]
+    M1a --> M1a1[General Support]
+    M1a --> M1a2[Technical Issues]
+    M1a --> M1a3[Billing Support]
+    
+    M1 --> M1b[Chat History]
+    M1b --> M1b1[Previous Conversations]
+    M1b --> M1b2[Resolved Issues]
+    M1b --> M1b3[Follow-up Requests]
+    
+    M1 --> M1c[Support Availability]
+    M1c --> M1c1[Support Hours]
+    M1c --> M1c2[Expected Response Time]
+    M1c --> M1c3[Support Team Contact]
+    
+    %% Submit Support Tickets Section
+    M --> M2[Submit Support Tickets]
+    M2 --> M2a[Create New Ticket]
+    M2a --> M2a1[Issue Category Selection]
+    M2a --> M2a2[Priority Setting]
+    M2a --> M2a3[Detailed Description]
+    M2a --> M2a4[Attach Screenshots/Files]
+    
+    M2 --> M2b[Ticket Management]
+    M2b --> M2b1[View Active Tickets]
+    M2b --> M2b2[Track Ticket Status]
+    M2b --> M2b3[Add Comments/Updates]
+    
+    M2 --> M2c[Ticket Resolution]
+    M2c --> M2c1[Review Proposed Solutions]
+    M2c --> M2c2[Provide Feedback]
+    M2c --> M2c3[Close Resolved Tickets]
+    
+    %% Access Help Center Section
+    M --> M3[Access Help Center]
+    M3 --> M3a[Knowledge Base]
+    M3a --> M3a1[Getting Started Guides]
+    M3a --> M3a2[Feature Documentation]
+    M3a --> M3a3[Troubleshooting Articles]
+    
+    M3 --> M3b[Video Tutorials]
+    M3b --> M3b1[Platform Walkthrough]
+    M3b --> M3b2[Feature Demonstrations]
+    M3b --> M3b3[Best Practices]
+    
+    M3 --> M3c[Resources]
+    M3c --> M3c1[User Manuals]
+    M3c --> M3c2[Quick Reference Cards]
+    M3c --> M3c3[Latest Updates]
+    
+    %% View FAQs & Tutorials Section
+    M --> M4[View FAQs & Tutorials]
+    M4 --> M4a[Frequently Asked Questions]
+    M4a --> M4a1[General FAQs]
+    M4a --> M4a2[Financial FAQs]
+    M4a --> M4a3[Technical FAQs]
+    
+    M4 --> M4b[Step-by-Step Guides]
+    M4b --> M4b1[User Setup Guide]
+    M4b --> M4b2[Transport Management Guide]
+    M4b --> M4b3[Payment Setup Guide]
+    
+    M4 --> M4c[Topic Search]
+    M4c --> M4c1[Search by Keyword]
+    M4c --> M4c2[Browse by Category]
+    M4c --> M4c3[Popular Topics]
+    
+    %% Training & Onboarding Section
+    M --> M5[Training & Onboarding]
+    M5 --> M5a[Onboarding Checklist]
+    M5a --> M5a1[Initial Setup Tasks]
+    M5a --> M5a2[Configuration Steps]
+    M5a --> M5a3[Launch Preparation]
+    
+    M5 --> M5b[Training Materials]
+    M5b --> M5b1[Admin Training]
+    M5b --> M5b2[Driver Training]
+    M5b --> M5b3[Parent Guides]
+    
+    %% Style Definitions
+    classDef mainNode fill:#f9d5e5,stroke:#333,stroke-width:1px;
+    classDef subNode fill:#eeeeee,stroke:#333,stroke-width:1px;
+    classDef actionNode fill:#e3f2fd,stroke:#333,stroke-width:1px;
+    classDef optionNode fill:#e8f5e9,stroke:#333,stroke-width:1px;
+    
+    %% Apply Styles
+    class A,B mainNode;
+    class M subNode;
+    class M1,M2,M3,M4,M5 actionNode;
+    class M1a,M1b,M1c,M2a,M2b,M2c,M3a,M3b,M3c,M4a,M4b,M4c,M5a,M5b optionNode;

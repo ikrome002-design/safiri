@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Administrator Login | Safiri by Citrus</title>
+
+    <!-- Favicon links -->
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon-16x16.png">
+    <link rel="icon"
+        href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Favicon\favicon.icon"
+        type="image/x-icon">
+
+    <!-- Google Fonts - Montserrat, Inter, and Poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS stylesheet link -->
+    <link rel="stylesheet" href="log_in.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Left Panel - Branding -->
+        <div class="brand-panel">
+            <div class="logo-container">
+                <a
+                    href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Platform Administration Account\Landing Page\landing_page.html">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png"
+                        alt="Safiri by Citrus Logo" class="logo">
+                </a>
+            </div>
+            <div class="brand-content">
+                <h1>Smart. Safe. Seamless.</h1>
+                <p>Platform Administrator Portal</p>
+                <div class="brand-features">
+                    <div class="feature">
+                        <div class="feature-icon">🔒</div>
+                        <div class="feature-text">Role-Based Access Control</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-text">Comprehensive Dashboards</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🛡️</div>
+                        <div class="feature-text">Enhanced Security Protocols</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel - Login Form -->
+        <div class="login-panel">
+            <div class="login-container">
+                <h2>Administrator Login</h2>
+                <p class="login-description">Access your administrative dashboard using your work email and verification
+                    code.</p>
+
+                <!-- Login Form with Two Steps -->
+                <div class="login-form">
+                    <!-- Step 1: Email Input -->
+                    <div id="email-step" class="login-step active">
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" placeholder="Enter your work email" required>
+                            <p class="error-message" id="email-error"></p>
+                        </div>
+                        <button type="button" id="request-code-btn" class="primary-button">Request Verification
+                            Code</button>
+                        <div class="form-footer">
+                            <p>Having trouble? <a href="#" id="contact-support">Contact Support</a></p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Verification Code Input -->
+                    <div id="verification-step" class="login-step">
+                        <div class="email-display">
+                            <p>Code sent to: <span id="display-email"></span></p>
+                            <button type="button" id="change-email-btn" class="text-button">Change</button>
+                        </div>
+                        <div class="form-group">
+                            <label for="verification-code">Verification Code</label>
+                            <input type="text" id="verification-code" placeholder="Enter 6-digit code" maxlength="6"
+                                required>
+                            <p class="error-message" id="code-error"></p>
+                        </div>
+                        <button type="button" id="verify-code-btn" class="primary-button">Verify & Login</button>
+                        <div class="form-footer">
+                            <p>Didn't receive code? <a href="#" id="resend-code">Resend Code</a></p>
+                            <p id="countdown" class="countdown"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Information -->
+                <div class="security-info">
+                    <h3>Security Information</h3>
+                    <ul>
+                        <li>Your session will automatically timeout after inactivity</li>
+                        <li>All login attempts are logged for security purposes</li>
+                        <li>Multiple failed attempts will trigger a security alert</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p id="loading-message">Processing...</p>
+    </div>
+
+    <!-- JavaScript file link -->
+    <script src="log_in.js"></script>
+</body>
+
+</html>

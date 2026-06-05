@@ -1,0 +1,113 @@
+flowchart TD
+    A[Platform Admin Landing Page] --> B[Secure Login]
+    A --> C[System Status]
+    A --> D[Platform Features]
+    A --> E[Admin Documentation]
+    
+    B --> F[Master Admin Dashboard]
+    
+    F --> G[Platform Administration]
+    F --> H[Revenue Management]
+    F --> I[Performance Monitoring]
+    F --> J[Communication Hub]
+    F --> K[Security & Compliance]
+    F --> L[Messaging Oversight]
+    F --> M[Marketing & Growth]
+    F --> N[AI & Automation]
+    
+    G --> G1[User Management]
+    G --> G2[School Onboarding]
+    G --> G3[School Verification]
+    G --> G4[System Settings]
+    G --> G5[Platform Policies]
+    
+    G1 --> G1A[School Accounts]
+    G1 --> G1B[Parent Accounts]
+    G1 --> G1C[Driver Accounts]
+    G1 --> G1D[Account Actions]
+    
+    G1D --> G1D1[Suspend Account]
+    G1D --> G1D2[Deactivate Account]
+    G1D --> G1D3[Blacklist Account]
+    
+    H --> H1[Revenue Dashboard]
+    H --> H2[Service Fee Management]
+    H --> H3[Subscription Management]
+    H --> H4[Invoicing System]
+    H --> H5[Payment Integration]
+    
+    H2 --> H2A[Platform Fee Settings]
+    H2 --> H2B[Revenue Sharing Config]
+    
+    H3 --> H3A[Subscription Tiers]
+    H3 --> H3B[School Billing]
+    H3 --> H3C[Payment Reminders]
+    
+    H5 --> H5A[M-Pesa Integration]
+    H5 --> H5B[Bank Integration]
+    H5 --> H5C[Payment Verification]
+    
+    I --> I1[Usage Analytics]
+    I --> I2[Transaction Monitoring]
+    I --> I3[Fraud Detection]
+    I --> I4[Report Generation]
+    
+    I1 --> I1A[Active Users Stats]
+    I1 --> I1B[Trip Completion Rates]
+    I1 --> I1C[Service Quality Scores]
+    
+    I4 --> I4A[Monthly Reports]
+    I4 --> I4B[Quarterly Reports]
+    I4 --> I4C[Annual Reports]
+    I4 --> I4D[Custom Reports]
+    
+    J --> J1[Announcement System]
+    J --> J2[Support Center Management]
+    J --> J3[Escalation Management]
+    J --> J4[Dispute Resolution]
+    
+    J1 --> J1A[System Updates]
+    J1 --> J1B[Policy Changes]
+    J1 --> J1C[Feature Announcements]
+    
+    J3 --> J3A[Issue Assignment]
+    J3 --> J3B[Regional Manager Console]
+    
+    K --> K1[Data Privacy Controls]
+    K --> K2[User Activity Logs]
+    K --> K3[RBAC Management]
+    K --> K4[Security Incident Response]
+    
+    K3 --> K3A[Role Definition]
+    K3 --> K3B[Permission Assignment]
+    K3 --> K3C[Access Control]
+    
+    L --> L1[Message Monitoring]
+    L --> L2[Communication Rules]
+    L --> L3[SMS Billing Management]
+    L --> L4[Sentiment Analysis]
+    
+    L4 --> L4A[Issue Flagging]
+    L4 --> L4B[Feedback Analysis]
+    
+    M --> M1[School Acquisition]
+    M --> M2[Referral Programs]
+    M --> M3[Promotional Management]
+    M --> M4[Marketing Campaigns]
+    
+    M1 --> M1A[Lead Management]
+    M1 --> M1B[Onboarding Automation]
+    
+    N --> N1[Route Optimization]
+    N --> N2[Feedback Collection]
+    N --> N3[Chatbot Management]
+    
+    classDef primary fill:#4682B4,stroke:#333,stroke-width:1px,color:white;
+    classDef secondary fill:#90EE90,stroke:#333,stroke-width:1px,color:black;
+    classDef tertiary fill:#FFD700,stroke:#333,stroke-width:1px,color:black;
+    classDef quaternary fill:#FFA07A,stroke:#333,stroke-width:1px,color:black;
+    
+    class A,F primary;
+    class G,H,I,J,K,L,M,N secondary;
+    class G1,G2,G3,G4,G5,H1,H2,H3,H4,H5,I1,I2,I3,I4,J1,J2,J3,J4,K1,K2,K3,K4,L1,L2,L3,L4,M1,M2,M3,M4,N1,N2,N3 tertiary;
+    class G1A,G1B,G1C,G1D,G1D1,G1D2,G1D3,H2A,H2B,H3A,H3B,H3C,H5A,H5B,H5C,I1A,I1B,I1C,I4A,I4B,I4C,I4D,J1A,J1B,J1C,J3A,J3B,K3A,K3B,K3C,L4A,L4B,M1A,M1B quaternary;

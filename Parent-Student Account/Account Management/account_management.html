@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Management - Safiri by Citrus</title>
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/Technical Writings/Images/Favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Technical Writings/Images/Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Technical Writings/Images/Favicon/favicon-16x16.png">
+    <link rel="icon" href="/Technical Writings/Images/Favicon/favicon.icon">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="account_management.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Dashboard\parent_dashboard.html">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Random Logo\logo.png" alt="Safiri by Citrus Logo" class="logo">
+            </a>
+        </div>
+        
+        <div class="header-right">
+            <!-- Notification Icon -->
+            <div class="notification-icon" id="notificationIcon">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+            
+            <!-- Notifications Popup -->
+            <div class="notifications-popup" id="notificationsPopup">
+                <div class="notifications-header">
+                    <h3>Notifications</h3>
+                    <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Notifications\notifications.html" class="view-all">View All</a>
+                </div>
+                <div class="notifications-list">
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-bus"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p><strong>Bus #123 has arrived at school</strong></p>
+                            <span class="notification-time">Just now</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p><strong>March transport payment successful</strong></p>
+                            <span class="notification-time">30 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item unread">
+                        <div class="notification-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p><strong>Security settings updated successfully</strong></p>
+                            <span class="notification-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notification-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New feature: Real-time traffic updates added!</p>
+                            <span class="notification-time">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- User Profile -->
+            <div class="user-profile" id="userProfile">
+                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-48.png" alt="User Profile" class="profile-image">
+                <span class="profile-name">John Doe</span>
+            </div>
+            
+            <!-- Profile Popup -->
+            <div class="profile-popup" id="profilePopup">
+                <div class="profile-popup-header">
+                    <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-account-64.png" alt="User Profile" class="popup-profile-image">
+                    <div>
+                        <h3>John Doe</h3>
+                        <p>john.doe@example.com</p>
+                    </div>
+                </div>
+                <ul class="profile-popup-menu">
+                    <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Account Management\account_management.html"><i class="fas fa-user"></i> My Profile</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                    <li><a href="#"><i class="fas fa-history"></i> Activity History</a></li>
+                    <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Support & Help\support_&_help.html"><i class="fas fa-question-circle"></i> Help & Support</a></li>
+                    <li><a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Landing Page\landing_page.html"><i class="fas fa-sign-out-alt"></i> Log Out</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Dashboard\parent_dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Account Management\account_management.html">
+                            <i class="fas fa-user-cog"></i>
+                            <span>Account Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Student Management\student_management.html">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Student Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Transport Subscription\transport_subscription.html">
+                            <i class="fas fa-bus"></i>
+                            <span>Transport Subscription</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Payments & Billing\payments_&_billing.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Payments & Billing</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Transport Tracking\transport_tracking.html">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Transport Tracking</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Attendance Management\attendance_management.html">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Attendance Management</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Communication Center\communication_center.html">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication Center</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Ride Verification\ride_verification.html">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ride Verification</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Reports & Analytics\reports_&_analytics.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Reports & Analytics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Language & Accessibility\language_&_accessibility.html">
+                            <i class="fas fa-language"></i>
+                            <span>Language & Accessibility</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Safiri by Citrus Account Users\Parent-Student Account\Support & Help\support_&_help.html">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Support & Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Account Management</h1>
+                <p class="date-time" id="currentDateTime">Monday, March 15, 2025 | 10:30 AM</p>
+            </div>
+            
+            <!-- Tabs Navigation -->
+            <div class="account-tabs">
+                <button class="tab-btn active" data-tab="profile">Profile Management</button>
+                <button class="tab-btn" data-tab="security">Security Settings</button>
+                <button class="tab-btn" data-tab="access">Access Management</button>
+                <button class="tab-btn" data-tab="linked">Linked Students</button>
+                <button class="tab-btn" data-tab="history">Account History</button>
+            </div>
+            
+            <!-- Tab Content -->
+            <div class="tab-content">
+                <!-- Profile Management Tab -->
+                <div class="tab-pane active" id="profile">
+                    <div class="profile-section">
+                        <div class="profile-header">
+                            <div class="profile-image-section">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-100-2.png" alt="Profile Picture" class="profile-image-large">
+                                <button class="btn btn-primary btn-sm change-photo-btn">
+                                    <i class="fas fa-camera"></i> Change Photo
+                                </button>
+                            </div>
+                            <div class="profile-info">
+                                <h2>John Doe</h2>
+                                <p class="user-type">Parent Account</p>
+                                <p class="user-email">john.doe@example.com</p>
+                                <p class="user-phone">+254 712 345 678</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Profile Information Sections -->
+                        <div class="profile-grid">
+                            <!-- Personal Information -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-user"></i> Personal Information</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="info-item">
+                                        <span class="info-label">Full Name</span>
+                                        <span class="info-value">John Doe</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Date of Birth</span>
+                                        <span class="info-value">15 March 1982</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Gender</span>
+                                        <span class="info-value">Male</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Relationship to Student</span>
+                                        <span class="info-value">Father</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Contact Information -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-address-card"></i> Contact Information</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="info-item">
+                                        <span class="info-label">Email Address</span>
+                                        <span class="info-value">john.doe@example.com</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Phone Number</span>
+                                        <span class="info-value">+254 712 345 678</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Alternative Phone</span>
+                                        <span class="info-value">+254 798 765 432</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Residential Address</span>
+                                        <span class="info-value">123 Mombasa Road, Nairobi</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Emergency Contacts -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-phone-alt"></i> Emergency Contacts</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="contact-item">
+                                        <div class="contact-header">
+                                            <span class="contact-name">Jane Doe</span>
+                                            <span class="contact-relation">Spouse</span>
+                                        </div>
+                                        <div class="contact-details">
+                                            <span class="contact-phone">+254 723 456 789</span>
+                                            <span class="contact-email">jane.doe@example.com</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <div class="contact-header">
+                                            <span class="contact-name">James Smith</span>
+                                            <span class="contact-relation">Neighbor</span>
+                                        </div>
+                                        <div class="contact-details">
+                                            <span class="contact-phone">+254 734 567 890</span>
+                                            <span class="contact-email">james.smith@example.com</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-outline btn-block add-contact-btn">
+                                        <i class="fas fa-plus"></i> Add New Contact
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Payment Methods -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-credit-card"></i> Payment Methods</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Manage
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="payment-method-item">
+                                        <div class="payment-method-icon">
+                                            <i class="fas fa-credit-card"></i>
+                                        </div>
+                                        <div class="payment-method-details">
+                                            <span class="payment-method-name">Visa ending in 4321</span>
+                                            <span class="payment-method-expiry">Expires 12/26</span>
+                                        </div>
+                                        <div class="payment-method-actions">
+                                            <span class="default-badge">Default</span>
+                                        </div>
+                                    </div>
+                                    <div class="payment-method-item">
+                                        <div class="payment-method-icon">
+                                            <i class="fab fa-cc-mastercard"></i>
+                                        </div>
+                                        <div class="payment-method-details">
+                                            <span class="payment-method-name">Mastercard ending in 8765</span>
+                                            <span class="payment-method-expiry">Expires 09/25</span>
+                                        </div>
+                                        <div class="payment-method-actions">
+                                            <button class="btn btn-text make-default-btn">Make Default</button>
+                                        </div>
+                                    </div>
+                                    <div class="payment-method-item">
+                                        <div class="payment-method-icon">
+                                            <i class="fas fa-money-bill-wave"></i>
+                                        </div>
+                                        <div class="payment-method-details">
+                                            <span class="payment-method-name">M-Pesa</span>
+                                            <span class="payment-method-expiry">+254 712 345 678</span>
+                                        </div>
+                                        <div class="payment-method-actions">
+                                            <button class="btn btn-text make-default-btn">Make Default</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-outline btn-block add-payment-method-btn">
+                                        <i class="fas fa-plus"></i> Add Payment Method
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Notification Preferences -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-bell"></i> Notification Preferences</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Edit
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="preference-item">
+                                        <div class="preference-details">
+                                            <span class="preference-name">Transport Alerts</span>
+                                            <span class="preference-description">Bus arrival, departure, and delay notifications</span>
+                                        </div>
+                                        <div class="preference-toggle">
+                                            <label class="switch">
+                                                <input type="checkbox" checked>
+                                                <span class="slider round"></span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="preference-item">
+                                        <div class="preference-details">
+                                            <span class="preference-name">Payment Reminders</span>
+                                            <span class="preference-description">Upcoming and overdue payment notifications</span>
+                                        </div>
+                                        <div class="preference-toggle">
+                                            <label class="switch">
+                                                <input type="checkbox" checked>
+                                                <span class="slider round"></span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="preference-item">
+                                        <div class="preference-details">
+                                            <span class="preference-name">System Updates</span>
+                                            <span class="preference-description">New features and platform updates</span>
+                                        </div>
+                                        <div class="preference-toggle">
+                                            <label class="switch">
+                                                <input type="checkbox">
+                                                <span class="slider round"></span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="preference-item">
+                                        <div class="preference-details">
+                                            <span class="preference-name">Marketing Communications</span>
+                                            <span class="preference-description">Promotions, offers, and newsletters</span>
+                                        </div>
+                                        <div class="preference-toggle">
+                                            <label class="switch">
+                                                <input type="checkbox">
+                                                <span class="slider round"></span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Language Settings -->
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3><i class="fas fa-language"></i> Language Settings</h3>
+                                    <button class="btn btn-outline btn-sm edit-btn">
+                                        <i class="fas fa-pencil-alt"></i> Change
+                                    </button>
+                                </div>
+                                <div class="profile-card-content">
+                                    <div class="info-item">
+                                        <span class="info-label">Current Language</span>
+                                        <span class="info-value"><i class="fas fa-globe"></i> English (US)</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Alternative Languages</span>
+                                        <div class="language-options">
+                                            <span class="language-option">Swahili</span>
+                                            <span class="language-option">French</span>
+                                            <span class="language-option">Arabic</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Security Settings Tab -->
+                <div class="tab-pane" id="security">
+                    <div class="security-section">
+                        <div class="security-summary">
+                            <div class="security-status">
+                                <div class="security-score">
+                                    <svg viewBox="0 0 36 36" class="security-score-chart">
+                                        <path class="security-score-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <path class="security-score-fill" stroke-dasharray="85, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <text x="18" y="20.35" class="security-score-text">85%</text>
+                                    </svg>
+                                </div>
+                                <div class="security-status-info">
+                                    <h3>Security Status</h3>
+                                    <p>Your account security is good, but could be improved.</p>
+                                    <button class="btn btn-primary">Improve Security</button>
+                                </div>
+                            </div>
+                            <div class="security-recommendations">
+                                <h3>Recommended Actions</h3>
+                                <ul class="recommendations-list">
+                                    <li class="recommendation-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Enable two-factor authentication</span>
+                                    </li>
+                                    <li class="recommendation-item">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>Set up biometric login for mobile</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Security Settings Cards -->
+                        <div class="security-grid">
+                            <!-- Two-factor Authentication -->
+                            <div class="security-card">
+                                <div class="security-card-header">
+                                    <div class="security-card-title">
+                                        <h3><i class="fas fa-key"></i> Two-factor Authentication</h3>
+                                        <span class="security-status-badge disabled">Not Enabled</span>
+                                    </div>
+                                    <p class="security-card-description">
+                                        Add an extra layer of security to your account by requiring a verification code in addition to your password.
+                                    </p>
+                                </div>
+                                <div class="security-card-content">
+                                    <div class="options-list">
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">SMS Verification</span>
+                                                <span class="option-description">Receive codes via text message</span>
+                                            </div>
+                                            <button class="btn btn-primary btn-sm">Set Up</button>
+                                        </div>
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Authentication App</span>
+                                                <span class="option-description">Use apps like Google Authenticator</span>
+                                            </div>
+                                            <button class="btn btn-primary btn-sm">Set Up</button>
+                                        </div>
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Backup Codes</span>
+                                                <span class="option-description">Generate one-time use codes</span>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm" disabled>Generate</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Biometric Login -->
+                            <div class="security-card">
+                                <div class="security-card-header">
+                                    <div class="security-card-title">
+                                        <h3><i class="fas fa-fingerprint"></i> Biometric Login</h3>
+                                        <span class="security-status-badge enabled">Partially Enabled</span>
+                                    </div>
+                                    <p class="security-card-description">
+                                        Use your device's biometric features for faster and more secure login.
+                                    </p>
+                                </div>
+                                <div class="security-card-content">
+                                    <div class="options-list">
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Fingerprint Authentication</span>
+                                                <span class="option-description">Use on supported mobile devices</span>
+                                            </div>
+                                            <div class="toggle-container">
+                                                <label class="switch">
+                                                    <input type="checkbox" checked>
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Face ID Authentication</span>
+                                                <span class="option-description">Use on supported mobile devices</span>
+                                            </div>
+                                            <div class="toggle-container">
+                                                <label class="switch">
+                                                    <input type="checkbox">
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="device-list">
+                                        <h4>Authorized Devices</h4>
+                                        <div class="device-item">
+                                            <div class="device-info">
+                                                <i class="fas fa-mobile-alt"></i>
+                                                <div class="device-details">
+                                                    <span class="device-name">iPhone 13</span>
+                                                    <span class="device-last-used">Last used: Today at 9:45 AM</span>
+                                                </div>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm btn-danger">Remove</button>
+                                        </div>
+                                        <div class="device-item">
+                                            <div class="device-info">
+                                                <i class="fas fa-tablet-alt"></i>
+                                                <div class="device-details">
+                                                    <span class="device-name">iPad Pro</span>
+                                                    <span class="device-last-used">Last used: March 10, 2025</span>
+                                                </div>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm btn-danger">Remove</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Password Management -->
+                            <div class="security-card">
+                                <div class="security-card-header">
+                                    <div class="security-card-title">
+                                        <h3><i class="fas fa-lock"></i> Password Management</h3>
+                                    </div>
+                                    <p class="security-card-description">
+                                        Update your password regularly to keep your account secure.
+                                    </p>
+                                </div>
+                                <div class="security-card-content">
+                                    <div class="password-info">
+                                        <div class="info-item">
+                                            <span class="info-label">Password Last Changed</span>
+                                            <span class="info-value">January 15, 2025 (59 days ago)</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Password Strength</span>
+                                            <div class="strength-meter">
+                                                <div class="strength-bar strong"></div>
+                                                <span class="strength-text">Strong</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary btn-block change-password-btn">
+                                        <i class="fas fa-key"></i> Change Password
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Account Recovery -->
+                            <div class="security-card">
+                                <div class="security-card-header">
+                                    <div class="security-card-title">
+                                        <h3><i class="fas fa-life-ring"></i> Account Recovery Options</h3>
+                                    </div>
+                                    <p class="security-card-description">
+                                        Set up recovery methods to regain access to your account if you get locked out.
+                                    </p>
+                                </div>
+                                <div class="security-card-content">
+                                    <div class="options-list">
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Recovery Email</span>
+                                                <span class="option-description">john.backup@example.com</span>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm">Update</button>
+                                        </div>
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Recovery Phone</span>
+                                                <span class="option-description">+254 798 765 432</span>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm">Update</button>
+                                        </div>
+                                        <div class="option-item">
+                                            <div class="option-details">
+                                                <span class="option-name">Security Questions</span>
+                                                <span class="option-description">3 questions set</span>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm">Manage</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Login History -->
+                            <div class="security-card full-width">
+                                <div class="security-card-header">
+                                    <div class="security-card-title">
+                                        <h3><i class="fas fa-history"></i> Recent Login Activity</h3>
+                                    </div>
+                                    <p class="security-card-description">
+                                        Review recent logins to ensure no unauthorized access to your account.
+                                    </p>
+                                </div>
+                                <div class="security-card-content">
+                                    <div class="login-history">
+                                        <div class="login-item">
+                                            <div class="login-details">
+                                                <i class="fas fa-laptop"></i>
+                                                <div class="login-info">
+                                                    <span class="login-device">MacBook Pro - Chrome</span>
+                                                    <span class="login-location">Nairobi, Kenya</span>
+                                                </div>
+                                            </div>
+                                            <div class="login-time">
+                                                <span class="timestamp">Today, 10:30 AM</span>
+                                                <span class="login-status current">Current Session</span>
+                                            </div>
+                                        </div>
+                                        <div class="login-item">
+                                            <div class="login-details">
+                                                <i class="fas fa-mobile-alt"></i>
+                                                <div class="login-info">
+                                                    <span class="login-device">iPhone - Safari</span>
+                                                    <span class="login-location">Nairobi, Kenya</span>
+                                                </div>
+                                            </div>
+                                            <div class="login-time">
+                                                <span class="timestamp">Yesterday, 5:45 PM</span>
+                                                <span class="login-status">Success</span>
+                                            </div>
+                                        </div>
+                                        <div class="login-item">
+                                            <div class="login-details">
+                                                <i class="fas fa-tablet-alt"></i>
+                                                <div class="login-info">
+                                                    <span class="login-device">iPad - Safari</span>
+                                                    <span class="login-location">Nairobi, Kenya</span>
+                                                </div>
+                                            </div>
+                                            <div class="login-time">
+                                                <span class="timestamp">March 12, 2025, 8:20 AM</span>
+                                                <span class="login-status">Success</span>
+                                            </div>
+                                        </div>
+                                        <div class="login-item suspicious">
+                                            <div class="login-details">
+                                                <i class="fas fa-desktop"></i>
+                                                <div class="login-info">
+                                                    <span class="login-device">Windows PC - Firefox</span>
+                                                    <span class="login-location">Mombasa, Kenya</span>
+                                                </div>
+                                            </div>
+                                            <div class="login-time">
+                                                <span class="timestamp">March 10, 2025, 9:15 PM</span>
+                                                <span class="login-status failure">Failed Attempt</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-outline">View Full Activity Log</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Access Management Tab -->
+                <div class="tab-pane" id="access">
+                    <div class="access-section">
+                        <div class="section-intro">
+                            <h2>Access Management</h2>
+                            <p>Control who has access to your account and what permissions they have.</p>
+                        </div>
+                        
+                        <!-- Authorized Guardians -->
+                        <div class="access-card">
+                            <div class="access-card-header">
+                                <h3><i class="fas fa-users"></i> Authorized Guardians</h3>
+                                <button class="btn btn-primary add-guardian-btn">
+                                    <i class="fas fa-plus"></i> Add Guardian
+                                </button>
+                            </div>
+                            <div class="access-card-content">
+                                <div class="guardian-list">
+                                    <div class="guardian-item">
+                                        <div class="guardian-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Jane Doe" class="guardian-image">
+                                            <div class="guardian-details">
+                                                <h4>Jane Doe</h4>
+                                                <span class="relationship">Spouse</span>
+                                                <span class="access-type">Full Access</span>
+                                            </div>
+                                        </div>
+                                        <div class="guardian-actions">
+                                            <button class="btn btn-outline btn-sm">Edit Permissions</button>
+                                            <button class="btn btn-outline btn-sm btn-danger">Remove</button>
+                                        </div>
+                                    </div>
+                                    <div class="guardian-item">
+                                        <div class="guardian-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-40.png" alt="Michael Doe" class="guardian-image">
+                                            <div class="guardian-details">
+                                                <h4>Michael Doe</h4>
+                                                <span class="relationship">Grandparent</span>
+                                                <span class="access-type">Limited Access</span>
+                                            </div>
+                                        </div>
+                                        <div class="guardian-actions">
+                                            <button class="btn btn-outline btn-sm">Edit Permissions</button>
+                                            <button class="btn btn-outline btn-sm btn-danger">Remove</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="permission-details">
+                                    <h4>Access Levels</h4>
+                                    <div class="permission-item">
+                                        <span class="permission-name">Full Access</span>
+                                        <span class="permission-description">Can view all information, make payments, and manage transport settings</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <span class="permission-name">Limited Access</span>
+                                        <span class="permission-description">Can view transport information and student location only</span>
+                                    </div>
+                                    <div class="permission-item">
+                                        <span class="permission-name">Payment Only</span>
+                                        <span class="permission-description">Can only make payments and view payment history</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Student Access Controls -->
+                        <div class="access-card">
+                            <div class="access-card-header">
+                                <h3><i class="fas fa-user-graduate"></i> Student Access Controls</h3>
+                            </div>
+                            <div class="access-card-content">
+                                <div class="student-access-list">
+                                    <div class="student-access-item">
+                                        <div class="student-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png" alt="Alice Doe" class="student-image">
+                                            <div class="student-details">
+                                                <h4>Alice Doe</h4>
+                                                <span class="student-grade">Grade 8</span>
+                                                <span class="access-status">Limited Access</span>
+                                            </div>
+                                        </div>
+                                        <div class="student-permissions">
+                                            <div class="permission-toggle">
+                                                <span>View Schedule</span>
+                                                <label class="switch">
+                                                    <input type="checkbox" checked>
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>Track Bus</span>
+                                                <label class="switch">
+                                                    <input type="checkbox" checked>
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>Request Changes</span>
+                                                <label class="switch">
+                                                    <input type="checkbox">
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>View Payments</span>
+                                                <label class="switch">
+                                                    <input type="checkbox">
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="student-access-item">
+                                        <div class="student-info">
+                                            <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-64.png" alt="Bob Doe" class="student-image">
+                                            <div class="student-details">
+                                                <h4>Bob Doe</h4>
+                                                <span class="student-grade">Grade 5</span>
+                                                <span class="access-status">View Only</span>
+                                            </div>
+                                        </div>
+                                        <div class="student-permissions">
+                                            <div class="permission-toggle">
+                                                <span>View Schedule</span>
+                                                <label class="switch">
+                                                    <input type="checkbox" checked>
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>Track Bus</span>
+                                                <label class="switch">
+                                                    <input type="checkbox" checked>
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>Request Changes</span>
+                                                <label class="switch">
+                                                    <input type="checkbox">
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                            <div class="permission-toggle">
+                                                <span>View Payments</span>
+                                                <label class="switch">
+                                                    <input type="checkbox">
+                                                    <span class="slider round"></span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Linked Students Tab -->
+                <div class="tab-pane" id="linked">
+                    <div class="linked-students-section">
+                        <div class="section-intro">
+                            <h2>Linked Students</h2>
+                            <p>Manage students linked to your account and their transport preferences.</p>
+                        </div>
+                        
+                        <div class="student-cards">
+                            <!-- Student 1 -->
+                            <div class="student-card">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-80.png" alt="Alice Doe" class="student-image">
+                                <h3>Alice Doe</h3>
+                                <p>Grade 8 • ABC International School</p>
+                                <div class="student-details">
+                                    <div class="detail-item">
+                                        <span class="label">Student ID</span>
+                                        <span class="value">STU-2025-001</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Transport Route</span>
+                                        <span class="value">Route A - Morning & Evening</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Pick-up Point</span>
+                                        <span class="value">Stop #12 - Central Mall</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Transport Status</span>
+                                        <span class="value status-active">Active</span>
+                                    </div>
+                                </div>
+                                <div class="student-actions">
+                                    <button class="btn btn-outline">View Details</button>
+                                    <button class="btn btn-outline btn-danger">Remove</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Student 2 -->
+                            <div class="student-card">
+                                <img src="C:\Users\nderu\Documents\Development\Product\Safiri by Citrus\Technical Writings\Images\Icons\icons8-profile-picture-80.png" alt="Bob Doe" class="student-image">
+                                <h3>Bob Doe</h3>
+                                <p>Grade 5 • ABC International School</p>
+                                <div class="student-details">
+                                    <div class="detail-item">
+                                        <span class="label">Student ID</span>
+                                        <span class="value">STU-2025-002</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Transport Route</span>
+                                        <span class="value">Route A - Morning & Evening</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Pick-up Point</span>
+                                        <span class="value">Stop #12 - Central Mall</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="label">Transport Status</span>
+                                        <span class="value status-active">Active</span>
+                                    </div>
+                                </div>
+                                <div class="student-actions">
+                                    <button class="btn btn-outline">View Details</button>
+                                    <button class="btn btn-outline btn-danger">Remove</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Add Student Card -->
+                            <div class="add-student-card">
+                                <div class="add-icon">
+                                    <i class="fas fa-plus"></i>
+                                </div>
+                                <h3>Add New Student</h3>
+                                <p>Link another student to your account</p>
+                                <button class="btn btn-primary">Add Student</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Account History Tab -->
+                <div class="tab-pane" id="history">
+                    <div class="history-section">
+                        <div class="section-intro">
+                            <h2>Account History</h2>
+                            <p>Review account activities and changes to ensure everything is as expected.</p>
+                        </div>
+                        
+                        <!-- Activity Filters -->
+                        <div class="history-filters">
+                            <div class="filter-group">
+                                <label for="activity-type">Activity Type</label>
+                                <select id="activity-type" class="form-select">
+                                    <option value="all">All Activities</option>
+                                    <option value="login">Login & Security</option>
+                                    <option value="profile">Profile Changes</option>
+                                    <option value="payment">Payment Methods</option>
+                                    <option value="student">Student Management</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label for="date-range">Date Range</label>
+                                <select id="date-range" class="form-select">
+                                    <option value="7days">Last 7 Days</option>
+                                    <option value="30days">Last 30 Days</option>
+                                    <option value="90days">Last 90 Days</option>
+                                    <option value="all">All Time</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-outline btn-export">
+                                <i class="fas fa-download"></i> Export History
+                            </button>
+                        </div>
+                        
+                        <!-- Activity Timeline -->
+                        <div class="activity-timeline">
+                            <div class="timeline-date">Today</div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Account Login</h4>
+                                    <p>Logged in from MacBook Pro (Chrome) in Nairobi, Kenya</p>
+                                    <span class="timeline-time">10:30 AM</span>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-date">Yesterday</div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Payment Method Added</h4>
+                                    <p>Added Mastercard ending in 8765</p>
+                                    <span class="timeline-time">3:45 PM</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Account Login</h4>
+                                    <p>Logged in from iPhone (Safari) in Nairobi, Kenya</p>
+                                    <span class="timeline-time">5:45 PM</span>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-date">March 14, 2025</div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-user-edit"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Profile Information Updated</h4>
+                                    <p>Updated phone number from +254 711 222 333 to +254 712 345 678</p>
+                                    <span class="timeline-time">11:20 AM</span>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-date">March 12, 2025</div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Notification Preferences Updated</h4>
+                                    <p>Enabled transport alerts and payment reminders</p>
+                                    <span class="timeline-time">2:15 PM</span>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-date">March 10, 2025</div>
+                            <div class="timeline-item warning">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Failed Login Attempt</h4>
+                                    <p>Failed login from Windows PC (Firefox) in Mombasa, Kenya</p>
+                                    <span class="timeline-time">9:15 PM</span>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-outline btn-block load-more-btn">
+                                <i class="fas fa-history"></i> Load More History
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/@citruske" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/LabsCitrus" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100063778943426" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@citrus-labs" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/company/citrus-labs" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="corporate-link">
+                <a href="https://citruslabs.co.ke/" target="_blank">Visit Citrus Labs</a>
+            </div>
+            <div class="copyright">
+                © 2025 Citrus Labs. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="account_management.js"></script>
+</body>
+</html>

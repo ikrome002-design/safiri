@@ -1,0 +1,73 @@
+flowchart TD
+    A[Terms and Conditions\nDriver Account] --> B[1. Definitions & Interpretations]
+    A --> C[2. License Grant & Scope of Use]
+    A --> D[3. User Eligibility & Account Registration]
+    A --> E[4. Subscription, Payment & Billing Terms]
+    A --> F[5. Prohibited Conduct & User Obligations]
+    A --> G[6. Intellectual Property Rights]
+    A --> H[7. Data Protection & Privacy]
+    A --> I[8. Disclaimers & Limitation of Liability]
+    A --> J[9. Indemnification]
+    A --> K[10. Term & Termination]
+    A --> L[11. Governing Law & Dispute Resolution]
+    A --> M[12. Amendments]
+    A --> N[13. Third-Party Services & Links]
+    A --> O[14. Force Majeure & Severability]
+    A --> P[15. Contact Information]
+    
+    %% Detailed items for key sections
+    B --> B1["Service: Safiri by Citrus platform for school transport drivers"]
+    B --> B2["User/Driver: Individual registered with Driver account"]
+    B --> B3["Subscription: Fee-based plan if applicable"]
+    B --> B4["Content: Materials, data, information provided"]
+    B --> B5["Platform: Safiri by Citrus web and mobile interfaces"]
+    
+    C --> C1["Non-exclusive, non-transferable license"]
+    C --> C2["Limited to school transport duties"]
+    C --> C3["Unauthorized use prohibited"]
+    
+    D --> D1["Legal eligibility under Kenyan law"]
+    D --> D2["Accurate submission of credentials"]
+    D --> D3["Login credential safeguarding"]
+    
+    F --> F1["No misuse of Service"]
+    F --> F2["Compliance with laws and regulations"]
+    F --> F3["Violations may result in termination"]
+    
+    I --> I1["As is and as available basis"]
+    I --> I2["No liability for indirect damages"]
+    I --> I3["Liability limited to fees paid"]
+    
+    K --> K1["Effective until terminated"]
+    K --> K2["30 days written notice required"]
+    K --> K3["Upon termination, access revoked"]
+    
+    %% Document metadata
+    Q[Document Metadata] --> Q1[Effective Date: January 11th, 2025]
+    Q --> Q2[Last Updated: March 17th, 2025]
+    Q --> Q3[Contact Information]
+    Q3 --> Q3a[Email: legal@citruslabs.co.ke]
+    Q3 --> Q3b[Mailing Address: P.O. Box 23983 - 00100]
+    Q3 --> Q3c[Phone: +254 712 400 000]
+    
+    %% Key driver responsibilities
+    R[Key Driver Responsibilities] --> R1["Provide accurate personal & professional details"]
+    R --> R2["Use platform only for intended purpose"]
+    R --> R3["Report unauthorized access immediately"]
+    R --> R4["Comply with applicable laws & regulations"]
+    R --> R5["Maintain accurate information & update as needed"]
+    
+    %% Connect metadata and responsibilities to main flow
+    A --- Q
+    A --- R
+    
+    %% Styling
+    classDef mainSection fill:#D6EAF8,stroke:#2E86C1,stroke-width:2px;
+    classDef detailPoint fill:#E8F8F5,stroke:#1ABC9C,stroke-width:1px;
+    classDef metaData fill:#F5EEF8,stroke:#8E44AD,stroke-width:2px;
+    classDef responsibilities fill:#FADBD8,stroke:#E74C3C,stroke-width:2px;
+    
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P mainSection;
+    class B1,B2,B3,B4,B5,C1,C2,C3,D1,D2,D3,F1,F2,F3,I1,I2,I3,K1,K2,K3 detailPoint;
+    class Q,Q1,Q2,Q3,Q3a,Q3b,Q3c metaData;
+    class R,R1,R2,R3,R4,R5 responsibilities;

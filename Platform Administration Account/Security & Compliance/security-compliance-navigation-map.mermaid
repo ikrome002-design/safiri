@@ -1,0 +1,27 @@
+flowchart TD
+    A[Platform Admin Login] --> B[Master Administrator Dashboard]
+    B --> H[Security & Compliance]
+    
+    H --> H2[Basic Audit System]
+    H2 --> H2a[Activity Logs]
+    H2a --> H2a1[User Login History]
+    H2a --> H2a2[Admin Actions Log]
+    H2a --> H2a3[System Changes Log]
+    H2 --> H2b[Security Alerts]
+    H2b --> H2b1[Suspicious Login Attempts]
+    H2b --> H2b2[Unusual Activity Detection]
+    H2b --> H2b3[Real-time Alert Settings]
+    H2 --> H2c[Audit Reports]
+    H2c --> H2c2[Security Incident Reports]
+    H2c --> H2c3[Activity Summary]
+    
+    %% Styling
+    classDef dashboard fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef mainSection fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef subSection fill:#ddf,stroke:#333,stroke-width:1px;
+    classDef detailSection fill:#eef,stroke:#333,stroke-width:1px;
+    
+    class B dashboard;
+    class H,H2 mainSection;
+    class H2a,H2b,H2c subSection;
+    class H2a1,H2a2,H2a3,H2b1,H2b2,H2b3,H2c2,H2c3 detailSection;

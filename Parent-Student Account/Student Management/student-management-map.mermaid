@@ -1,0 +1,67 @@
+flowchart TD
+    A[Parent Dashboard] --> B[Student Management]
+    
+    %% Add New Student Section
+    B --> C[Add New Student]
+    C --> C1[Student Information]
+    C1 --> C1a[Personal Details]
+    C1 --> C1b[Educational Information]
+    C1 --> C1c[Medical Information]
+    C1 --> C1d[Transport Requirements]
+    
+    %% Link Student to School Section
+    B --> D[Link Student to School]
+    D --> D1[Select School]
+    D --> D2[Submit Linking Request]
+    D --> D3[View Request Status]
+    D3 --> D3a[Pending]
+    D3 --> D3b[Approved]
+    D3 --> D3c[Declined]
+    
+    %% Manage Multiple Students Section
+    B --> E[Manage Multiple Students]
+    E --> E1[Student List]
+    E --> E2[Switch Active Student]
+    E --> E3[Compare Student Schedules]
+    E --> E4[Bulk Actions]
+    E4 --> E4a[Mark Multiple Absent]
+    E4 --> E4b[Update Multiple Profiles]
+    
+    %% Authorized Guardians Section
+    B --> F[Authorized Guardians]
+    F --> F1[View Guardians]
+    F --> F2[Add Guardian]
+    F2 --> F2a[Guardian Details]
+    F2 --> F2b[Contact Information]
+    F2 --> F2c[Relationship to Student]
+    F2 --> F2d[Pickup Authorization]
+    F2 --> F2e[ID Verification]
+    
+    F --> F3[Remove Guardian]
+    F --> F4[Edit Guardian]
+    F4 --> F4a[Update Details]
+    F4 --> F4b[Update Permissions]
+    
+    %% Student Profile Management
+    B --> G[Student Profile Management]
+    G --> G1[View Student Profile]
+    G --> G2[Edit Student Details]
+    G --> G3[Upload Student Photo]
+    G --> G4[Manage Student Documents]
+    
+    %% Transport Schedule
+    B --> H[Transport Schedule]
+    H --> H1[View Schedule]
+    H --> H2[Edit Pickup/Drop-off Preferences]
+    
+    %% Student Attendance
+    B --> I[Student Attendance]
+    I --> I1[Mark Student Absent]
+    I --> I2[View Attendance History]
+    I --> I3[Request Schedule Change]
+    
+    %% Student Security
+    B --> J[Student Security]
+    J --> J1[QR/PIN Management]
+    J --> J2[View Security Logs]
+    J --> J3[Security Notifications]
