@@ -1,30 +1,774 @@
-/vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
+# ==========================================================
+# Safiri by Citrus - .gitignore
+# Modern Laravel SaaS Web App
+# Backend: Laravel / PHP
+# Frontend: Vue.js or React.js with JavaScript / TypeScript
+# Styling: Tailwind CSS or Bootstrap 5
+# Database: MySQL / PostgreSQL
+# API/Auth: Laravel Sanctum or Passport
+# ==========================================================
 
-# Laravel 4 specific
-bootstrap/compiled.php
-app/storage/
 
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
+# ==========================================================
+# 1. OPERATING SYSTEM FILES
+# ==========================================================
 
-# Laravel 5 & Lumen specific with changed public path
-public_html/storage
-public_html/hot
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-storage/*.key
+
+# ==========================================================
+# 2. EDITOR / IDE FILES
+# ==========================================================
+
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
+
+# Local editor settings
+.editorconfig.local
+*.code-workspace
+
+
+# ==========================================================
+# 3. ENVIRONMENT VARIABLES & SECRET CONFIGURATION
+# Never commit secrets, API keys, app keys, database credentials,
+# M-Pesa credentials, SMS provider keys, GPS API keys, OAuth secrets,
+# mail credentials, or production URLs.
+# ==========================================================
+
 .env
-Homestead.yaml
-Homestead.json
-/.vagrant
+.env.*
+!.env.example
+!.env.testing.example
+
+*.env
+*.local
+*.secret
+*.secrets
+secrets/
+secret/
+private/
+credentials/
+keys/
+
+# Common secret files
+auth.json
+oauth-private.key
+oauth-public.key
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+
+# Laravel Passport keys
+storage/oauth-private.key
+storage/oauth-public.key
+
+
+# ==========================================================
+# 4. PHP / COMPOSER / LARAVEL DEPENDENCIES
+# ==========================================================
+
+/vendor/
+
+# Composer cache and local artifacts
+composer.phar
 .phpunit.result.cache
 
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
-auth.json
+# Keep composer.lock committed for applications.
+# Do not ignore composer.lock for Safiri by Citrus.
+
+
+# ==========================================================
+# 5. LARAVEL CORE GENERATED FILES
+# ==========================================================
+
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitignore
+
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+/storage/app/*
+!/storage/app/.gitignore
+
+/storage/app/public/*
+!/storage/app/public/.gitignore
+
+/public/storage
+
+# Laravel Horizon / queue / Telescope local data
+.horizon/
+.telescope/
+storage/debugbar/
+storage/clockwork/
+
+
+# ==========================================================
+# 6. NODE / JAVASCRIPT / TYPESCRIPT DEPENDENCIES
+# ==========================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+.yarn/install-state.gz
+
+# Keep package-lock.json, pnpm-lock.yaml, and yarn.lock committed
+# for reproducible builds.
+
+
+# ==========================================================
+# 7. FRONTEND BUILD OUTPUTS
+# Vue / React / Vite / TypeScript / Tailwind / Bootstrap assets
+# ==========================================================
+
+/public/build/
+/public/hot
+/public/mix-manifest.json
+/public/js/*
+/public/css/*
+/public/assets/*
+/public/fonts/*
+/public/images/generated/*
+/public/uploads/*
+/dist/
+/build/
+/.vite/
+/.cache/
+/.parcel-cache/
+/.next/
+/nuxt/
+/.output/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Frontend coverage reports
+coverage/
+.nyc_output/
+
+
+# ==========================================================
+# 8. SAFIRI-SPECIFIC SENSITIVE UPLOADS
+# The platform handles schools, parents, students, drivers,
+# transport subscriptions, invoices, route data, and safety records.
+# These files must not be pushed to GitHub.
+# ==========================================================
+
+# Parent/student records
+storage/app/students/
+storage/app/parents/
+storage/app/student-profiles/
+storage/app/parent-profiles/
+storage/app/guardians/
+storage/app/authorized-pickups/
+
+# School onboarding and verification documents
+storage/app/schools/
+storage/app/school-documents/
+storage/app/school-verification/
+storage/app/onboarding-documents/
+
+# Driver and vehicle documents
+storage/app/drivers/
+storage/app/driver-documents/
+storage/app/driver-licenses/
+storage/app/vehicles/
+storage/app/vehicle-documents/
+storage/app/vehicle-insurance/
+storage/app/vehicle-maintenance/
+
+# Ride verification files
+storage/app/qr-codes/
+storage/app/pins/
+storage/app/ride-verification/
+storage/app/check-in/
+storage/app/check-out/
+storage/app/student-attendance/
+
+# Incident and safety reports
+storage/app/incidents/
+storage/app/safety-reports/
+storage/app/emergency-reports/
+storage/app/audit-evidence/
+
+# Transport route imports/exports
+storage/app/routes/
+storage/app/route-imports/
+storage/app/route-exports/
+storage/app/pickup-points/
+storage/app/dropoff-points/
+
+
+# ==========================================================
+# 9. GPS / MAPS / LOCATION DATA
+# Safiri includes live GPS tracking, ETA updates, geofencing,
+# vehicle movement logs, route optimization, and location history.
+# Do not commit live or exported location data.
+# ==========================================================
+
+storage/app/gps/
+storage/app/maps/
+storage/app/location/
+storage/app/locations/
+storage/app/geofences/
+storage/app/eta/
+storage/app/route-optimization/
+storage/app/live-tracking/
+storage/app/trip-logs/
+storage/app/location-history/
+
+*.gpx
+*.kml
+*.geojson
+*.mbtiles
+
+
+# ==========================================================
+# 10. PAYMENT / BILLING / M-PESA / BANKING DATA
+# Safiri handles transport fees, invoices, external payment
+# confirmations, 10% service fees, settlements, and SMS billing.
+# Never commit payment records, reconciliation exports, or provider logs.
+# ==========================================================
+
+storage/app/payments/
+storage/app/mpesa/
+storage/app/m-pesa/
+storage/app/billing/
+storage/app/invoices/
+storage/app/receipts/
+storage/app/settlements/
+storage/app/reconciliation/
+storage/app/refunds/
+storage/app/chargebacks/
+storage/app/bank-transfers/
+storage/app/payment-confirmations/
+storage/app/subscription-fees/
+storage/app/service-fees/
+
+# Payment provider exports
+*.mpesa.csv
+*.mpesa.xlsx
+*mpesa*.csv
+*mpesa*.xlsx
+*payment*.csv
+*payment*.xlsx
+*invoice*.csv
+*invoice*.xlsx
+*receipt*.csv
+*receipt*.xlsx
+*settlement*.csv
+*settlement*.xlsx
+*reconciliation*.csv
+*reconciliation*.xlsx
+
+
+# ==========================================================
+# 11. SMS / PUSH NOTIFICATION / COMMUNICATION LOGS
+# Safiri uses real-time messaging, SMS fallback, push alerts,
+# emergency alerts, and route-based communication.
+# ==========================================================
+
+storage/app/sms/
+storage/app/notifications/
+storage/app/push-notifications/
+storage/app/firebase/
+storage/app/fcm/
+storage/app/twilio/
+storage/app/messages/
+storage/app/chats/
+storage/app/chat-attachments/
+storage/app/announcements/
+storage/app/emergency-alerts/
+
+*twilio*.log
+*fcm*.log
+*firebase*.log
+*sms*.log
+*notification*.log
+
+
+# ==========================================================
+# 12. DATABASE FILES, DUMPS, BACKUPS & SEEDS WITH REAL DATA
+# Keep migrations and safe sample seeders.
+# Ignore real database exports and production-like backups.
+# ==========================================================
+
+*.sqlite
+*.sqlite3
+database/*.sqlite
+database/*.sqlite3
+
+*.sql
+*.sql.gz
+*.dump
+*.backup
+*.bak
+*.db
+*.db3
+
+database/backups/
+database/dumps/
+database/exports/
+database/imports/
+database/production/
+database/staging/
+database/live/
+
+backups/
+backup/
+dumps/
+exports/
+
+# Real-data seeders
+database/seeders/RealDataSeeder.php
+database/seeders/ProductionSeeder.php
+database/seeders/LiveDataSeeder.php
+database/seeders/*Real*.php
+database/seeders/*Production*.php
+database/seeders/*Live*.php
+
+
+# ==========================================================
+# 13. LOGS, MONITORING, DEBUGGING & AUDIT OUTPUTS
+# Safiri includes audit logs, security reports, incident response,
+# transaction monitoring, and platform activity tracking.
+# Runtime logs must stay out of GitHub.
+# ==========================================================
+
+*.log
+logs/
+log/
+
+storage/logs/
+storage/app/logs/
+storage/app/audit-logs/
+storage/app/security-logs/
+storage/app/activity-logs/
+storage/app/transaction-logs/
+storage/app/access-logs/
+storage/app/error-logs/
+storage/app/fraud-detection/
+storage/app/compliance-reports/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Laravel debug tools
+debugbar/
+clockwork/
+.phpunit.cache/
+
+
+# ==========================================================
+# 14. TESTING, COVERAGE & QUALITY TOOL OUTPUTS
+# The manifesto requires proper testing and proof of resolution,
+# but generated reports and local caches should not be committed.
+# ==========================================================
+
+/coverage/
+/tests/coverage/
+/build/coverage/
+/reports/
+/test-results/
+/playwright-report/
+/cypress/videos/
+/cypress/screenshots/
+
+.phpunit.result.cache
+.pest.cache
+.php-cs-fixer.cache
+.phpstan.cache
+.psalm.cache
+rector-cache/
+infection.log
+
+# Local test artifacts
+tests/_output/
+tests/_support/_generated/
+storage/framework/testing/
+
+
+# ==========================================================
+# 15. AI / AUTOMATION / LOCAL AGENT OUTPUTS
+# Useful because the manifesto requires root-cause analysis,
+# precise fixes, testing, and proof. Keep local scratch/output files private.
+# ==========================================================
+
+.ai/
+.ai-output/
+.agent/
+.agent-output/
+.local-ai/
+scratch/
+tmp/
+temp/
+analysis/
+diagnostics/
+root-cause/
+proof/
+proofs/
+fix-reports/
+generated-reports/
+*.analysis.md
+*.diagnostics.md
+*.fix-report.md
+*.test-report.md
+
+
+# ==========================================================
+# 16. CACHE DIRECTORIES
+# ==========================================================
+
+.cache/
+.tmp/
+tmp/
+temp/
+var/cache/
+.cache-loader/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rollup.cache/
+
+
+# ==========================================================
+# 17. DOCKER / LOCAL INFRASTRUCTURE FILES
+# Commit Dockerfile and docker-compose examples.
+# Ignore local overrides, volumes, and generated runtime data.
+# ==========================================================
+
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.*.local.yml
+
+.docker/
+docker/data/
+docker/db/
+docker/mysql/
+docker/postgres/
+docker/redis/
+docker/storage/
+docker/logs/
+
+# Local database containers
+mysql-data/
+postgres-data/
+redis-data/
+
+
+# ==========================================================
+# 18. QUEUE, CACHE, SESSION, BROADCASTING & REAL-TIME RUNTIME DATA
+# Safiri may use queues for notifications, SMS, emails, invoices,
+# payment confirmations, GPS updates, and alerts.
+# ==========================================================
+
+storage/app/jobs/
+storage/app/queues/
+storage/app/failed-jobs/
+storage/app/broadcasts/
+storage/app/events/
+storage/app/websockets/
+storage/app/cache/
+storage/app/sessions/
+
+
+# ==========================================================
+# 19. EMAIL, PDF, EXPORTS & GENERATED DOCUMENTS
+# Safiri generates invoices, receipts, reports, attendance records,
+# safety reports, and school/accounting exports.
+# Generated documents should not be committed.
+# ==========================================================
+
+storage/app/reports/
+storage/app/generated/
+storage/app/generated-pdfs/
+storage/app/pdf/
+storage/app/pdfs/
+storage/app/exports/
+storage/app/imports/
+storage/app/csv/
+storage/app/excel/
+storage/app/spreadsheets/
+storage/app/accounting/
+storage/app/statements/
+
+*.pdf
+*.csv
+*.xls
+*.xlsx
+
+# Allow intentional documentation PDFs/spreadsheets in docs
+!docs/**/*.pdf
+!docs/**/*.csv
+!docs/**/*.xls
+!docs/**/*.xlsx
+
+
+# ==========================================================
+# 20. USER-GENERATED MEDIA
+# Parent profile photos, student photos, driver photos,
+# vehicle photos, incident evidence, and uploaded files must stay private.
+# ==========================================================
+
+storage/app/public/uploads/
+storage/app/public/profile-photos/
+storage/app/public/student-photos/
+storage/app/public/parent-photos/
+storage/app/public/driver-photos/
+storage/app/public/vehicle-photos/
+storage/app/public/incident-photos/
+storage/app/public/documents/
+storage/app/public/attachments/
+
+public/uploads/
+public/user-content/
+public/profile-photos/
+public/student-photos/
+public/driver-photos/
+public/vehicle-photos/
+public/attachments/
+
+
+# ==========================================================
+# 21. MOBILE APP ARTIFACTS
+# The broader transport concept may later include React Native
+# or Flutter mobile apps for parents/drivers.
+# Ignore generated mobile build outputs.
+# ==========================================================
+
+# React Native
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+ios/Pods/
+ios/build/
+ios/DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+
+# ==========================================================
+# 22. LARAVEL SAIL / LOCAL DEVELOPMENT
+# ==========================================================
+
+/.env.backup
+/.env.production
+/.env.staging
+/.env.local
+/.env.development
+
+# Local shell aliases or helper scripts containing private paths
+.sail/
+.local/
+local/
+dev-local/
+
+
+# ==========================================================
+# 23. DEPLOYMENT / SERVER / HOSTING ARTIFACTS
+# ==========================================================
+
+.deploy/
+deployment/
+deployments/
+release/
+releases/
+.server/
+.serverless/
+.vercel/
+.netlify/
+forge/
+envoyer/
+cpanel/
+public_html/
+
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+
+# ==========================================================
+# 24. SECURITY SCANS & PRIVATE COMPLIANCE OUTPUTS
+# Commit only sanitized security documentation.
+# ==========================================================
+
+security-reports/
+security-scans/
+vulnerability-reports/
+pentest-reports/
+compliance/private/
+compliance/reports/
+audit/private/
+audit/reports/
+
+*.sarif
+*.spdx
+*.cyclonedx.json
+
+
+# ==========================================================
+# 25. LOCAL CONFIGURATION FOR TOOLS
+# ==========================================================
+
+.envrc
+.direnv/
+.tool-versions.local
+.nvmrc.local
+.php-version.local
+
+# Local-only config
+config/local.php
+config/*.local.php
+
+
+# ==========================================================
+# 26. PACKAGE / BUILD MANAGER ARTIFACTS
+# ==========================================================
+
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+bower_components/
+
+
+# ==========================================================
+# 27. OPTIONAL MONOREPO / WORKSPACE OUTPUTS
+# ==========================================================
+
+.turbo/
+.nx/
+lerna-debug.log
+pnpm-debug.log
+rush-debug.log
+
+
+# ==========================================================
+# 28. KEEP EMPTY DIRECTORIES TRACKABLE
+# Laravel commonly needs empty directories preserved.
+# Keep .gitignore placeholders.
+# ==========================================================
+
+!storage/app/.gitignore
+!storage/app/public/.gitignore
+!storage/framework/.gitignore
+!storage/framework/cache/.gitignore
+!storage/framework/cache/data/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/testing/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
+!bootstrap/cache/.gitignore
+
+
+# ==========================================================
+# 29. DOCUMENTATION THAT SHOULD REMAIN COMMITTED
+# Keep project documentation, examples, and safe templates.
+# ==========================================================
+
+!README.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
+!docs/
+!docs/**
+!.env.example
+!.env.testing.example
+
+
+# ==========================================================
+# 30. FINAL SAFIRI SAFETY NET
+# Extra protection against accidental commits of sensitive school,
+# student, transport, payment, and platform-owner data.
+# ==========================================================
+
+*student-data*
+*parent-data*
+*school-data*
+*driver-data*
+*vehicle-data*
+*guardian-data*
+*pickup-data*
+*dropoff-data*
+*route-data*
+*gps-data*
+*location-data*
+*payment-data*
+*billing-data*
+*mpesa-data*
+*invoice-data*
+*receipt-data*
+*attendance-data*
+*incident-data*
+*audit-data*
+*security-data*
+*production-data*
+*live-data*
